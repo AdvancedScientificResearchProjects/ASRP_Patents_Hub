@@ -1,0 +1,3 @@
+[submodule "patents/atlant"]
+	path = patents/atlant
+	url = ../Atlant_Patents.git
