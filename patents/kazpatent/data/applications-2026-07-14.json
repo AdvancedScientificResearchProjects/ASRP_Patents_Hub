@@ -1,0 +1,167 @@
+{
+  "source": "newcab.kazpatent.kz authenticated cabinet via AdvancedScientificResearchProjects/kazpatent",
+  "harvested": "2026-07-14",
+  "pii_note": "NON-PII export: applications/stages/document-metadata only. people/contacts/participant_roles (ИИН, phone, email, applicant names) deliberately excluded per memory-policy.",
+  "stage_date_caveat": "stages.start_date = sync-capture time, NOT real transition date; only applications.filing_date is authoritative.",
+  "applications": [
+    {
+      "app_number": "2025/1095.1",
+      "title": "ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ",
+      "status": "Полная экспертиза",
+      "app_type": "Патент на изобретение",
+      "filing_date": "07.11.2025 15:19",
+      "barcode": "3733535"
+    },
+    {
+      "app_number": "2025/1096.1",
+      "title": "ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ",
+      "status": "Полная экспертиза",
+      "app_type": "Патент на изобретение",
+      "filing_date": "07.11.2025 11:04",
+      "barcode": "3733542"
+    },
+    {
+      "app_number": "2025/1097.1",
+      "title": "БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА",
+      "status": "Полная экспертиза",
+      "app_type": "Патент на изобретение",
+      "filing_date": "08.11.2025 03:07",
+      "barcode": "3733549"
+    },
+    {
+      "app_number": "2026/000010",
+      "title": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО",
+      "status": "Регистрация",
+      "app_type": "РСТ патент на изобретение",
+      "filing_date": "08.11.2025 05:30",
+      "barcode": "3885356"
+    },
+    {
+      "app_number": "2026/0347.1",
+      "title": "ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ",
+      "status": "Формальная экспертиза, Ожидаем ответ",
+      "app_type": "Патент на изобретение",
+      "filing_date": "12.11.2025 18:39",
+      "barcode": "3905481"
+    }
+  ],
+  "stages": [
+    {
+      "app_number": "2025/1095.1",
+      "name": "Подготовка",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1095.1",
+      "name": "Регистрация",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1095.1",
+      "name": "Формальная экспертиза",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1095.1",
+      "name": "Экспертиза по существу",
+      "status": "work"
+    },
+    {
+      "app_number": "2025/1096.1",
+      "name": "Подготовка",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1096.1",
+      "name": "Регистрация",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1096.1",
+      "name": "Формальная экспертиза",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1096.1",
+      "name": "Экспертиза по существу",
+      "status": "work"
+    },
+    {
+      "app_number": "2025/1097.1",
+      "name": "Подготовка",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1097.1",
+      "name": "Регистрация",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1097.1",
+      "name": "Формальная экспертиза",
+      "status": "done"
+    },
+    {
+      "app_number": "2025/1097.1",
+      "name": "Экспертиза по существу",
+      "status": "work"
+    },
+    {
+      "app_number": "2026/000010",
+      "name": "Подготовка",
+      "status": "done"
+    },
+    {
+      "app_number": "2026/000010",
+      "name": "Регистрация",
+      "status": "done"
+    },
+    {
+      "app_number": "2026/0347.1",
+      "name": "Подготовка",
+      "status": "done"
+    },
+    {
+      "app_number": "2026/0347.1",
+      "name": "Регистрация",
+      "status": "done"
+    },
+    {
+      "app_number": "2026/0347.1",
+      "name": "Формальная экспертиза",
+      "status": "work"
+    }
+  ],
+  "documents": [
+    {
+      "app_number": "2025/1095.1",
+      "section": "other",
+      "file_type": "PDF",
+      "file_path": "HFS_FIGURE.pdf"
+    },
+    {
+      "app_number": "2025/1096.1",
+      "section": "other",
+      "file_type": "PDF",
+      "file_path": "GFS_FIGURE_1_V1.pdf"
+    },
+    {
+      "app_number": "2025/1097.1",
+      "section": "other",
+      "file_type": "PDF",
+      "file_path": "Figure_OptichEEGV1.pdf"
+    },
+    {
+      "app_number": "2026/000010",
+      "section": "other",
+      "file_type": "PDF",
+      "file_path": "-1.pdf"
+    },
+    {
+      "app_number": "2026/0347.1",
+      "section": "other",
+      "file_type": "PDF",
+      "file_path": "Figure1SynchroV1.pdf"
+    }
+  ]
+}
