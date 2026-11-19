@@ -1,0 +1,13 @@
+# --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
+id: asrp.patents-hub
+title: "ASRP Patents Hub"
+title_ru: "Патентный хаб ASRP"
+organization: AdvancedScientificResearchProjects
+type: hub
+status: active
+data_classification: INTERNAL
+description: "Patent portfolio hub: Kazpatent cabinet status snapshot and documents; Atlant patents (nested submodule)."
+description_ru: "Хаб патентного портфеля: снимок статуса кабинета Kazpatent и документы; патенты Atlant (вложенный субмодуль)."
+language: [en, ru]
+memory_path: sources/legal/patents-hub
+last_updated: "2026-11-19"

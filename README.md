@@ -1,5 +1,8 @@
 # asrp.patents-hub
 
+<!-- asrp.memory:passport -->
+> **Passport / Паспорт:** `asrp.patents-hub` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/legal/patents-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
+
 Хаб патентного портфеля ASRP. Собирает патентные репозитории организации в одном месте —
 по образцу `asrp.research-hub` / `asrp.courses-hub` / `asrp.partnerships-hub`.
 
