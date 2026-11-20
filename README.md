@@ -14,7 +14,7 @@
 asrp.patents-hub/
 └── patents/
     ├── atlant/       → Atlant_Patents (submodule, org-owned)
-    └── kazpatent/    → README.md — заглушка, репо НЕ подключены (см. ниже)
+    └── kazpatent/    → README.md, cabinet-status-2026-07-14.md, data/, documents/ (копии документов); 7 Kazpatent-репо НЕ подключены как субмодули (см. ниже)
 ```
 
 ## `patents/atlant/` — подключён
