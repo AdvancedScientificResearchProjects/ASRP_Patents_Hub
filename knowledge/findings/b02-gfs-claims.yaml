@@ -1,0 +1,720 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-gfscl-identity
+  claim_en: The claims file prints no application number, filing date, receiving office or examination status; only the folder
+    name patents/kazpatent/documents/2025_1096.1 and the Kazpatent cabinet snapshot tie it to application 2025/1096.1, and
+    nothing in the text says the application was granted. It also names no applicant.
+  claim_ru: Файл формулы не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы; с заявкой 2025/1096.1
+    его связывают только имя папки patents/kazpatent/documents/2025_1096.1 и снимок кабинета Казпатента, а о выдаче в тексте
+    ничего не сказано. Заявителей он тоже не называет.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, applicant, office, number and
+    date; the file carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», «заявитель», ведомство, номер и дата;
+    в файле нет колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:2
+    quote: Формула изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-title
+  claim_en: 'The claims file opens with the invention''s title: a system for forecasting social, geopolitical and economic
+    events based on analysis of dreams, animal behaviour, open-source data and quantum effects of brain interaction with hyperbolic
+    fields.'
+  claim_ru: 'Файл формулы открывается названием изобретения: система прогнозирования социальных, геополитических и экономических
+    событий на основе анализа снов, поведения животных, данных открытых источников и квантовых эффектов взаимодействия мозга
+    с гиперболическими полями.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:3
+    quote: Система прогнозирования социальных, геополитических и экономических событий на основе анализа снов, поведения животных,
+      данных из открытых источников и квантовых эффектов взаимодействия мозга с гиперболическими полями.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-one-claim
+  claim_en: The claim is one paragraph for a forecasting system comprising a multilingual dream-recording app and web resources,
+    AI cameras observing animals, polysomnographs and neurointerfaces, an open-source data integration module, software with
+    data-processing algorithms and neural-network models, a method for synchronising dreams in a user group, and a prognostic
+    module; the extracted text shows no dependent claims.
+  claim_ru: Пункт - один абзац о системе прогнозирования, содержащей многоязыковое приложение для записи снов и веб-ресурсы,
+    камеры с ИИ для наблюдения за животными, полисомнографы и нейроинтерфейсы, модуль интеграции данных открытых источников,
+    ПО с алгоритмами обработки данных и нейросетевыми моделями, методику синхронизации снов в группе пользователей и прогностический
+    модуль; в извлечённом тексте зависимых пунктов нет.
+  type: definition
+  polarity: null
+  scope_en: Structure read from the extracted paragraphs; the .docx may use numbering that extraction does not show.
+  scope_ru: Структура прочитана по извлечённым абзацам; .docx может использовать нумерацию, которую извлечение не показывает.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:5
+    quote: Система прогнозирования, содержащая многоязыковое приложение для записи снов и веб-ресурсы, камеры с искусственным
+      интеллектом, выполненные с возможностью наблюдения за поведением животных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-claim-basis
+  claim_en: The claim says the prognostic module is 'based on quantum effects of brain interaction with hyperbolic fields'
+    and that signals from the brain are processed 'on the basis of the theory of hyperbolic fields'. No work for the theory
+    or the effects is named.
+  claim_ru: Формула говорит, что прогностический модуль «основан на квантовых эффектах взаимодействия мозга с гиперболическими
+    полями» и что сигналы мозга обрабатываются «на основе теории гиперболических полей». Работа для теории и эффектов не названа.
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfscl-brain-field-hypothesis
+    locator: knowledge/texts/b02-gfs-claims/content.txt:5
+    quote: прогностический модуль, основанный на квантовых эффектах взаимодействия мозга с гиперболическими полями
+    relation: supports
+  - source: gfscl-brain-field-hypothesis
+    locator: knowledge/texts/b02-gfs-claims/content.txt:5
+    quote: обработку сигналов от мозга и других биологических источников на основе теории гиперболических полей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-claim-vs-description
+  claim_en: The claim presents the prognostic module as based on quantum effects and on a 'theory' of hyperbolic fields, while
+    the technical-solution section of the same file says the module 'optionally uses hypotheses' about such effects to re-weight
+    features and refine probabilities.
+  claim_ru: Формула представляет прогностический модуль как основанный на квантовых эффектах и «теории» гиперболических полей,
+    тогда как раздел технического решения того же файла говорит, что модуль «опционально использует гипотезы» о таких эффектах
+    для перераспределения весов признаков и уточнения вероятностей.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: A difference in strength of wording inside one file ('based on' and 'theory' against 'optionally uses hypotheses');
+    it may reflect claim style against description style.
+  scope_ru: Разница в силе формулировок внутри одного файла («основан на» и «теория» против «опционально использует гипотезы»);
+    она может отражать стиль формулы и стиль описания.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfscl-brain-field-hypothesis
+    locator: knowledge/texts/b02-gfs-claims/content.txt:5
+    quote: прогностический модуль, основанный на квантовых эффектах взаимодействия мозга с гиперболическими полями
+    relation: supports
+  - source: gfscl-brain-field-hypothesis
+    locator: knowledge/texts/b02-gfs-claims/content.txt:11
+    quote: опционально использует гипотезы о квантовых эффектах взаимодействия мозга с гиперболическими полями для перераспределения
+      весов признаков и уточнения вероятностей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passed as a difference in strength of wording between lines 5 and 11, as the scope already says; it is not shown
+      that the claim and the description contradict.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-result
+  claim_en: The stated technical result is higher accuracy and lead time of forecasts through multi-factor processing and
+    synchronisation of heterogeneous data streams. The file gives no accuracy or lead-time figure.
+  claim_ru: 'Заявленный технический результат: повышение точности и заблаговременности прогнозов за счёт мультифакторной обработки
+    и синхронизации разнородных потоков информации. Цифр точности или заблаговременности файл не приводит.'
+  type: causal
+  polarity: null
+  scope_en: No hit rate, error score or comparison with another method appears in the extracted text.
+  scope_ru: Ни доли попаданий, ни оценки ошибки, ни сравнения с другим методом в извлечённом тексте нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:8
+    quote: Технический результат заключается в повышении точности и заблаговременности прогнозов за счёт мультифакторной обработки
+      и синхронизации разнородных потоков информации.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-inputs
+  claim_en: 'Data registration means named: a multilingual app and web resources for dreams with timestamps; cameras with
+    AI that classify atypical animal behaviour; polysomnographs and neurointerfaces recording EEG, heart rhythm and breathing;
+    and an open-data module for news, social messages and financial indicators.'
+  claim_ru: 'Названные средства регистрации данных: многоязычное приложение и веб-ресурсы для записи снов с временными метками;
+    камеры с ИИ, классифицирующие атипичное поведение животных; полисомнографы и нейроинтерфейсы для ЭЭГ, сердечного ритма
+    и дыхания; модуль открытых данных для новостей, соцсообщений и финансовых индикаторов.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:9
+    quote: камеры с интегрированными алгоритмами искусственного интеллекта, выполненные с возможностью фиксировать и классифицировать
+      атипичное поведение животных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-preprocessing
+  claim_en: Pre-processing is said to filter noise, normalise, unify texts across languages and synchronise by timestamps.
+  claim_ru: Предобработка, как сказано, фильтрует шум, нормализует, унифицирует тексты на разных языках и синхронизирует по
+    временным меткам.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:9
+    quote: фильтрация шумов, нормализация, мультиязычная унификация текстов и синхронизация по временным меткам
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-algorithm
+  claim_en: A named algorithm is said to extract key markers from dreams and match them with events from objective sources,
+    computing a similarity index from which event hypotheses are formed. No procedure, parameter or test is given.
+  claim_ru: Названный алгоритм, как сказано, извлекает ключевые маркеры из снов и сопоставляет их с событиями из объективных
+    источников, вычисляя индекс сходства, по которому формируются гипотезы событий. Процедуры, параметров и проверки не приводится.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:10
+    quote: обеспечивающий извлечение ключевых маркеров из сновидений и сопоставление их с событиями из объективных источников
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:12
+    quote: сопоставляет описания снов с объективными процессами и вычисляет индекс сходства, на основе которого формируются
+      гипотезы событий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-group-coherence
+  claim_en: A dream-synchronisation method for a group of users is said to compute a coherence index and raise the weight
+    of forecasts when the plots of different participants coincide.
+  claim_ru: Методика синхронизации снов в группе пользователей, как сказано, рассчитывает индекс когерентности и повышает
+    вес прогнозов при совпадении сюжетов у разных участников.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:10
+    quote: позволяет рассчитывать индекс когерентности и повышать вес прогнозов при совпадении сюжетов у разных участников
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-ai-ensemble
+  claim_en: 'Event hypotheses are said to be refined by an ensemble of AI models: natural-language processing, graph algorithms
+    for links and time-series models for economic indicators.'
+  claim_ru: 'Гипотезы о событиях, как сказано, уточняются ансамблем моделей ИИ: обработка естественного языка, графовые алгоритмы
+    выявления связей и модели временных рядов для экономических индикаторов.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:10
+    quote: уточняются ансамблем моделей искусственного интеллекта, включающих системы обработки естественного языка, графовые
+      алгоритмы выявления связей и модели временных рядов для экономических индикаторов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-prognostic-output
+  claim_en: The prognostic module is said to use discrete time windows for possible realisation of events and to output forecasts
+    with probabilities, confidence intervals and scenario corridors.
+  claim_ru: Прогностический модуль, как сказано, учитывает дискретные временные окна возможной реализации событий и выдаёт
+    прогнозы с вероятностями, доверительными интервалами и сценарными коридорами.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:11
+    quote: Результатом работы модуля являются прогнозы с указанием вероятностей, доверительных интервалов и сценарных коридоров
+      развития событий.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-verify-reward
+  claim_en: Forecasts may be verified by comparison with events that actually occur; the system records matches and rewards
+    users in the cryptocurrency 'Kapusta'.
+  claim_ru: Прогнозы могут проверяться сопоставлением с реально наступившими событиями; система фиксирует совпадения и вознаграждает
+    пользователей в криптовалюте «Капуста».
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:11
+    quote: Полученные прогнозы могут быть верифицированы путём сопоставления с реально наступившими событиями, при этом система
+      фиксирует совпадения и осуществляет вознаграждение пользователей в криптовалюте «Капуста».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-stages
+  claim_en: 'The operating principle has stages: registration of data from all sources, processing (cleaning, normalisation,
+    synchronisation, event markers), matching of dreams with objective processes, a coherence index for coinciding group dreams,
+    refinement by the prognostic module, output of a forecast with probability and explainability labels, and a reward module
+    when an event is confirmed.'
+  claim_ru: 'Принцип работы включает этапы: регистрация данных из всех источников, обработка (очистка, нормализация, синхронизация,
+    маркеры событий), сопоставление снов с объективными процессами, индекс когерентности для совпадающих снов группы, уточнение
+    прогностическим модулем, выдача прогноза с вероятностью и метками объяснимости, модуль вознаграждения при подтверждении
+    события.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:12
+    quote: На заключительном этапе система формирует прогноз с указанием вероятности и меток объяснимости, а при подтверждении
+      события запускает модуль вознаграждения.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-uses
+  claim_en: 'Stated uses: early detection of indicators of military and social threats, forecasting market swings and macro-economic
+    trends, research on links between dreams, biological indicators and social processes, and monitoring of emergencies and
+    prediction of catastrophic events.'
+  claim_ru: 'Заявленные применения: раннее выявление индикаторов военных и социальных угроз, прогнозирование рыночных колебаний
+    и макроэкономических тенденций, изучение связи снов, биологических индикаторов и социальных процессов, мониторинг чрезвычайных
+    ситуаций и предсказание катастрофических событий.'
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:13
+    quote: В области геополитики и безопасности она может использоваться для раннего выявления индикаторов военных и социальных
+      угроз.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfscl-feasible
+  claim_en: The file says the system is highly feasible technically because it uses existing hardware (AI cameras, neurointerfaces,
+    polysomnographs) and open software platforms, and that the architecture is scalable.
+  claim_ru: Файл говорит, что система высоко реализуема технически, так как использует существующую аппаратуру (камеры с ИИ,
+    нейроинтерфейсы, полисомнографы) и открытые программные платформы, а архитектура масштабируема.
+  type: opinion
+  polarity: null
+  scope_en: Feasibility of building the components is stated; the file does not say the whole system was built or tested.
+  scope_ru: Заявлена осуществимость построения компонентов; файл не говорит, что вся система построена или испытана.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-claims/content.txt:14
+    quote: Система обладает высокой степенью технологической реализуемости за счёт использования существующих аппаратных решений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

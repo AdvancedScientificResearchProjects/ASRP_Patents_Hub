@@ -1,0 +1,50 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-patents-hub-metadata
+  path: metadata.yaml
+  title_en: asrp.patents-hub metadata.yaml (uniform memory passport)
+  title_ru: metadata.yaml asrp.patents-hub (единый паспорт памяти)
+  genre: reference
+  topic: patents
+  thesis_en: The passport identifies the hub (id, type hub, status active, classification INTERNAL, mount path) and describes
+    it as holding a Kazpatent cabinet snapshot and documents plus Atlant patents; it gives no application numbers or statuses.
+  thesis_ru: Паспорт идентифицирует хаб (id, тип hub, статус active, классификация INTERNAL, путь монтирования) и описывает
+    его как содержащий снимок кабинета Kazpatent, документы и патенты Atlant; номеров заявок и статусов в нём нет.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-hubmeta-passport
+    relation: supports
+  - finding: f-hubmeta-description
+    relation: supports
+  - finding: f-hubmeta-mount
+    relation: supports
+  source_base_en: A short machine-readable passport in the common memory format; it rests on the repository itself and cites
+    only the convention file. No external source and no data.
+  source_base_ru: Короткий машиночитаемый паспорт в общем формате памяти; опирается на сам репозиторий и ссылается только
+    на файл-соглашение. Внешних источников и данных нет.
+  links_internal:
+  - document: README.md
+    relation: related
+    note_en: The README passport line points to this file as the machine-readable form.
+    note_ru: Паспортная строка README указывает на этот файл как на машиночитаемую форму.
+    evidence: README.md:4
+  links_research: []
+  links_other_hubs:
+  - target: 'repo: asrp.memory'
+    relation: part_of
+    note_en: memory_path names the mount point in asrp.memory.
+    note_ru: memory_path называет точку монтирования в asrp.memory.
+  open_questions_en:
+  - The description says 'Atlant patents'; do any of those items carry an office, number or grant status anywhere?
+  open_questions_ru:
+  - Описание говорит «патенты Atlant»; есть ли где-либо у этих объектов ведомство, номер или статус выдачи?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

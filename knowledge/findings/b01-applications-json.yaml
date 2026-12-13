@@ -1,0 +1,692 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-appsjson-provenance
+  claim_en: The export says its source is the authenticated Kazpatent cabinet via the organisation's kazpatent tool and that
+    it was harvested on 2026-07-14.
+  claim_ru: Экспорт говорит, что его источник - аутентифицированный кабинет Kazpatent через org-тул kazpatent и что выгрузка
+    сделана 2026-07-14.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:2
+    quote: '"source": "newcab.kazpatent.kz authenticated cabinet via AdvancedScientificResearchProjects/kazpatent",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:3
+    quote: '"harvested": "2026-07-14",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-pii-note
+  claim_en: 'The export says it is non-personal: applications, stages and document metadata only, with people, contacts and
+    participant roles (identity numbers, phone, e-mail, applicant names) deliberately excluded under the memory policy.'
+  claim_ru: 'Экспорт говорит, что он без персональных данных: только заявки, стадии и метаданные документов, а люди, контакты
+    и роли участников (ИИН, телефон, e-mail, имена заявителей) намеренно исключены по политике памяти.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/data/applications-2026-07-14.json:4
+    quote: '"pii_note": "NON-PII export: applications/stages/document-metadata only. people/contacts/participant_roles'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-stage-date-caveat
+  claim_en: The export warns that stage start dates are the sync-capture time, not real transition dates, and that only the
+    application filing date is authoritative.
+  claim_ru: Экспорт предупреждает, что даты начала стадий - время захвата при синхронизации, а не реальные даты переходов,
+    и что авторитетна только дата подачи заявки.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: The export itself carries no stage dates, so the caveat concerns the source system.
+  scope_ru: В самом экспорте дат стадий нет, оговорка относится к системе-источнику.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/data/applications-2026-07-14.json:5
+    quote: '"stage_date_caveat": "stages.start_date = sync-capture time, NOT real transition date; only applications.filing_date
+      is authoritative."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-app-1095
+  claim_en: The export record for application 2025/1095.1 (the Fractal Biomedical System of Hyperbolic Fields) gives status
+    'Full examination', application type 'Патент на изобретение' and filing date 07.11.2025 15:19; it is an application record,
+    not a grant record.
+  claim_ru: Запись экспорта о заявке 2025/1095.1 («Фрактальная биомедицинская система гиперболических полей») даёт статус
+    «Полная экспертиза», тип заявки «Патент на изобретение» и дату подачи 07.11.2025 15:19; это запись заявки, а не выдачи.
+  type: observation
+  polarity: positive
+  scope_en: Filing date and time as printed; 'Патент на изобретение' names the kind of application (invention), not a grant.
+  scope_ru: Дата и время подачи как напечатаны; «Патент на изобретение» называет вид заявки (изобретение), а не выдачу.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:9
+    quote: '"app_number": "2025/1095.1",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:10
+    quote: '"title": "ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:11
+    quote: '"status": "Полная экспертиза",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:12
+    quote: '"app_type": "Патент на изобретение",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:13
+    quote: '"filing_date": "07.11.2025 15:19",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-app-1096
+  claim_en: The export record for application 2025/1096.1 (the Global Forecasting System) gives status 'Full examination',
+    application type 'Патент на изобретение' and filing date 07.11.2025 11:04; it is an application record, not a grant record.
+  claim_ru: Запись экспорта о заявке 2025/1096.1 («Глобальная система прогнозирования») даёт статус «Полная экспертиза», тип
+    заявки «Патент на изобретение» и дату подачи 07.11.2025 11:04; это запись заявки, а не выдачи.
+  type: observation
+  polarity: positive
+  scope_en: Filing date and time as printed; 'Патент на изобретение' names the kind of application (invention), not a grant.
+  scope_ru: Дата и время подачи как напечатаны; «Патент на изобретение» называет вид заявки (изобретение), а не выдачу.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:17
+    quote: '"app_number": "2025/1096.1",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:18
+    quote: '"title": "ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:19
+    quote: '"status": "Полная экспертиза",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:20
+    quote: '"app_type": "Патент на изобретение",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:21
+    quote: '"filing_date": "07.11.2025 11:04",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-app-1097
+  claim_en: The export record for application 2025/1097.1 (the Biophotonic Optical Neurodiagnostic System) gives status 'Full
+    examination', application type 'Патент на изобретение' and filing date 08.11.2025 03:07; it is an application record,
+    not a grant record.
+  claim_ru: Запись экспорта о заявке 2025/1097.1 («Биофотонная оптическая нейродиагностическая система») даёт статус «Полная
+    экспертиза», тип заявки «Патент на изобретение» и дату подачи 08.11.2025 03:07; это запись заявки, а не выдачи.
+  type: observation
+  polarity: positive
+  scope_en: Filing date and time as printed; 'Патент на изобретение' names the kind of application (invention), not a grant.
+  scope_ru: Дата и время подачи как напечатаны; «Патент на изобретение» называет вид заявки (изобретение), а не выдачу.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:25
+    quote: '"app_number": "2025/1097.1",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:26
+    quote: '"title": "БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:27
+    quote: '"status": "Полная экспертиза",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:28
+    quote: '"app_type": "Патент на изобретение",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:29
+    quote: '"filing_date": "08.11.2025 03:07",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-app-000010
+  claim_en: The export record for application 2026/000010 (a platform for noogenetic measurement of reactions to art) gives
+    status 'Registration', application type 'РСТ патент на изобретение' and filing date 08.11.2025 05:30; it is an application
+    record, not a grant record.
+  claim_ru: Запись экспорта о заявке 2026/000010 («платформа ноогенетического измерения реакций на искусство») даёт статус
+    «Регистрация», тип заявки «РСТ патент на изобретение» и дату подачи 08.11.2025 05:30; это запись заявки, а не выдачи.
+  type: observation
+  polarity: positive
+  scope_en: Filing date and time as printed; 'Патент на изобретение' names the kind of application (invention), not a grant.
+  scope_ru: Дата и время подачи как напечатаны; «Патент на изобретение» называет вид заявки (изобретение), а не выдачу.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:33
+    quote: '"app_number": "2026/000010",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:34
+    quote: '"title": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:35
+    quote: '"status": "Регистрация",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:36
+    quote: '"app_type": "РСТ патент на изобретение",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:37
+    quote: '"filing_date": "08.11.2025 05:30",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-app-0347
+  claim_en: The export record for application 2026/0347.1 (a platform of neurointegration isomorphic resonance for resonant
+    integrative functional transcommunication) gives status 'Formal examination, 'awaiting a response'', application type
+    'Патент на изобретение' and filing date 12.11.2025 18:39; it is an application record, not a grant record.
+  claim_ru: Запись экспорта о заявке 2026/0347.1 («платформа нейроинтеграционного изоморфного резонанса для резонансной интегративной
+    функциональной транскомуникации») даёт статус «Формальная экспертиза, Ожидаем ответ», тип заявки «Патент на изобретение»
+    и дату подачи 12.11.2025 18:39; это запись заявки, а не выдачи.
+  type: observation
+  polarity: positive
+  scope_en: Filing date and time as printed; 'Патент на изобретение' names the kind of application (invention), not a grant.
+  scope_ru: Дата и время подачи как напечатаны; «Патент на изобретение» называет вид заявки (изобретение), а не выдачу.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:41
+    quote: '"app_number": "2026/0347.1",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:42
+    quote: '"title": "ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:43
+    quote: '"status": "Формальная экспертиза, Ожидаем ответ",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:44
+    quote: '"app_type": "Патент на изобретение",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:45
+    quote: '"filing_date": "12.11.2025 18:39",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-stages-three
+  claim_en: The 17 stage records show, for 2025/1095.1, 2025/1096.1 and 2025/1097.1, preparation, registration and formal
+    examination as 'done' and substantive examination as 'work'.
+  claim_ru: 17 записей стадий показывают для 2025/1095.1, 2025/1096.1 и 2025/1097.1 подготовку, регистрацию и формальную экспертизу
+    как «done», а экспертизу по существу как «work».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:66
+    quote: '"name": "Экспертиза по существу",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:67
+    quote: '"status": "work"'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:86
+    quote: '"name": "Экспертиза по существу",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:106
+    quote: '"name": "Экспертиза по существу",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+    notes: 'Passed: all 12 stage records at lines 50-107 checked; quoted lines carry only part of the claim (the ''done''
+      statuses of preparation, registration, formal examination are at lines 52, 57, 62 and the same offsets for the other
+      two).'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-stages-others
+  claim_en: For 2026/000010 the stage records end at registration ('done'); for 2026/0347.1 formal examination is 'work'.
+  claim_ru: Для 2026/000010 записи стадий заканчиваются регистрацией («done»); для 2026/0347.1 формальная экспертиза - «work».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:116
+    quote: '"name": "Регистрация",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:131
+    quote: '"name": "Формальная экспертиза",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:132
+    quote: '"status": "work"'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-documents-figures
+  claim_en: The export lists five document records, one PDF per application in section 'other'; for 2026/000010 the file is
+    named '-1.pdf'.
+  claim_ru: Экспорт перечисляет пять записей документов, по одному PDF на заявку в разделе «other»; для 2026/000010 файл назван
+    «-1.pdf».
+  type: observation
+  polarity: positive
+  scope_en: The export lists only figure PDFs; the hub README speaks of 19 technical documents in the documents folder.
+  scope_ru: Экспорт перечисляет только PDF с фигурами; README хаба говорит о 19 технических документах в папке documents.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:140
+    quote: '"file_path": "HFS_FIGURE.pdf"'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:158
+    quote: '"file_path": "-1.pdf"'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+    notes: 'The scope attributes the ''19 technical documents'' remark to the hub README; it is in patents/kazpatent/README.md:54
+      (the hub README README.md has no such number). The main claim (five figure PDFs, ''-1.pdf'' for 2026/000010) is confirmed
+      at lines 140-158. RU: В scope замечание о ''19 технических документах'' приписано README хаба; оно стоит в patents/kazpatent/README.md:54
+      (в README.md хаба такого числа нет). Основное утверждение (пять PDF с фигурами, ''-1.pdf'' для 2026/000010) подтверждено
+      строками 140-158.'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-status-wording-differs
+  claim_en: 'The status words differ between this export and the prose snapshot of the same pull: the export says ''Полная
+    экспертиза'' (full examination) for 2025/1095.1 where the snapshot says ''Экспертиза по существу'' (substantive examination),
+    and ''Ожидаем ответ'' (awaiting a response) for 2026/0347.1 where the snapshot says ''in work''.'
+  claim_ru: 'Слова статусов различаются между этим экспортом и текстовым снимком той же выгрузки: экспорт даёт «Полная экспертиза»
+    для 2025/1095.1, где снимок говорит «Экспертиза по существу», и «Ожидаем ответ» для 2026/0347.1, где снимок говорит «в
+    работе».'
+  type: observation
+  polarity: negative
+  scope_en: Found by comparing the two files in this run; the files do not say whether the words are synonyms. 'Awaiting a
+    response' does not say from whom.
+  scope_ru: Найдено сравнением двух файлов в этом прогоне; файлы не говорят, синонимы ли слова. «Ожидаем ответ» не говорит,
+    от кого.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:10
+    quote: '"status": "Полная экспертиза",'
+    relation: supports
+  - source: appsjson-status-md
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:26
+    quote: Экспертиза по существу *(в работе)*
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:42
+    quote: '"status": "Формальная экспертиза, Ожидаем ответ",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+    notes: 'Passed: snapshot line 30 gives ''Формальная экспертиза *(в работе)*'' for 2026/0347.1 (not among the quotes);
+      comparison confirmed. [assemble] independence.asrp_affiliated → yes: rests on asrp-affiliated source(s) [''appsjson-status-md'']
+      (K10).'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-pct-type
+  claim_en: Only record 2026/000010 carries the application type 'РСТ патент на изобретение' (PCT invention patent); the other
+    four are 'Патент на изобретение'; the prose snapshot does not mention the type.
+  claim_ru: Только запись 2026/000010 имеет тип заявки «РСТ патент на изобретение»; остальные четыре - «Патент на изобретение»;
+    текстовый снимок тип не упоминает.
+  type: observation
+  polarity: positive
+  scope_en: A PCT-type label may mark an international or national-phase filing; the export does not explain it.
+  scope_ru: Метка типа PCT может обозначать международную или национальную фазу; экспорт её не объясняет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:35
+    quote: '"app_type": "РСТ патент на изобретение",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:12
+    quote: '"app_type": "Патент на изобретение",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-appsjson-no-grant-record
+  claim_en: No record in the export has a grant status or a stage after examination; the five application statuses range from
+    registration to full examination.
+  claim_ru: Ни одна запись экспорта не имеет статуса выдачи или стадии после экспертизы; пять статусов заявок лежат в диапазоне
+    от регистрации до полной экспертизы.
+  type: observation
+  polarity: negative
+  scope_en: An absence reading made by this run; the export does not itself say 'not granted'.
+  scope_ru: Вывод об отсутствии сделан этим прогоном; сам экспорт не говорит «не выдан».
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:10
+    quote: '"status": "Полная экспертиза",'
+    relation: supports
+  - source: appsjson-cabinet
+    locator: patents/kazpatent/data/applications-2026-07-14.json:34
+    quote: '"status": "Регистрация",'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

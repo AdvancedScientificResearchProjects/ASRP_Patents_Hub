@@ -1,0 +1,818 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-kazreadme-scope
+  claim_en: The README says the full documentation of the Kazpatent patent applications (official correspondence with Kazpatent,
+    examination stages, legal documents) lies in seven repositories under an individual's personal account, not in the organisation.
+  claim_ru: README говорит, что полная документация патентных заявок Kazpatent (официальная переписка с Казпатентом, стадии
+    экспертизы, юридические документы) лежит в семи репозиториях под личным аккаунтом физического лица, а не в организации.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-personal-repos
+    locator: patents/kazpatent/README.md:7
+    quote: Полная документация патентных заявок Kazpatent — официальная переписка с Казпатентом, стадии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-reason-url
+  claim_en: 'Reason 1: a relative submodule URL inherits the owner of the parent repository and does not resolve to another
+    account; a cross-account submodule would need an absolute URL, which the README says breaks the uniformity of .gitmodules
+    and the ''relative URLs inherit auth'' model.'
+  claim_ru: 'Причина 1: относительный URL субмодуля наследует владельца родительского репозитория и не резолвится на другой
+    аккаунт; кросс-аккаунтному субмодулю нужен абсолютный URL, что, по README, ломает единообразие .gitmodules и модель «относительные
+    URL наследуют auth».'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-architecture-docs
+    locator: patents/kazpatent/README.md:11
+    quote: Относительный URL `../<repo>.git` не резолвится
+    relation: supports
+  - source: kazreadme-architecture-docs
+    locator: patents/kazpatent/README.md:14
+    quote: «относительные URL наследуют auth» (см. `docs/02-architecture-principles.md`)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-reason-governance
+  claim_en: 'Reason 2: the README calls the personal account a single point of failure for a ''critical IP portfolio (key
+    patents of ASRP)'' and says the owner must decide on transfer or mirroring into the organisation, citing the inventory
+    and a caveat in the identifiers file that knowledge is scattered across 3+ accounts.'
+  claim_ru: 'Причина 2: README называет личный аккаунт единой точкой отказа для «критичного IP-портфеля (ключевые патенты
+    ASRP)» и говорит, что владелец должен решить о переносе или зеркалировании в организацию, ссылаясь на инвентарь и оговорку
+    в файле идентификаторов о том, что знание рассеяно по 3+ аккаунтам.'
+  type: opinion
+  polarity: negative
+  scope_en: The cited inventory and identifiers file were not opened; 'key patents of ASRP' is the README's wording (see the
+    wording inconsistency finding).
+  scope_ru: Указанные инвентарь и файл идентификаторов не открывались; «ключевые патенты ASRP» - формулировка README (см.
+    вывод о несогласованности формулировок).
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/README.md:15
+    quote: Governance-риск.** Личный аккаунт — единая точка отказа для критичного IP-портфеля
+    relation: supports
+  - source: kazreadme-identifiers
+    locator: patents/kazpatent/README.md:17
+    quote: знание рассеяно по 3+ аккаунтам, и владелец должен принять решение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-reason-fragile
+  claim_en: 'Reason 3: until the transfer is done, a link to a personal account in the critical part of the ''second memory''
+    of ASRP would create a fragile dependency on someone else''s personal space.'
+  claim_ru: 'Причина 3: пока перенос не выполнен, ссылка на личный аккаунт в критичной части «второй памяти» ASRP создавала
+    бы хрупкую зависимость от чужого личного пространства.'
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/README.md:19
+    quote: Пока перенос не выполнен, ссылка на личный аккаунт в критичной части «второй памяти» ASRP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-next-steps
+  claim_en: The README says that after the seven repositories are transferred or mirrored into the organisation they should
+    be attached as gitlink submodules, by analogy with sources/legal/patents/atlant/ and sources/legal/patents/reverse-engineering/.
+  claim_ru: README говорит, что после переноса или зеркалирования семи репозиториев в организацию их нужно подключить gitlink-субмодулями
+    по аналогии с sources/legal/patents/atlant/ и sources/legal/patents/reverse-engineering/.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-architecture-docs
+    locator: patents/kazpatent/README.md:24
+    quote: После переноса (или зеркалирования) этих 7 репозиториев в организацию
+    relation: supports
+  - source: kazreadme-architecture-docs
+    locator: patents/kazpatent/README.md:27
+    quote: аналогии с `sources/legal/patents/atlant/` и `sources/legal/patents/reverse-engineering/`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-row-fbhfs
+  claim_en: The table lists the repository for Fractal Biomedical System with KZ 2025/1095.1 labelled FBHFS, described as
+    built on the DAAT Crystal base plus a fashion and a plasma study. Table of seven repositories; the column is headed 'Патент'
+    (patent) but the README does not say whether each number is an application number, a grant number or another identifier,
+    and gives no office dates or status here.
+  claim_ru: 'Таблица называет репозиторий Fractal Biomedical System: KZ 2025/1095.1 с меткой FBHFS, описан как основанный
+    на базе DAAT Crystal плюс исследование моды и плазмы. Таблица из семи репозиториев; колонка названа «Патент», но README
+    не говорит, номер заявки это, номер выдачи или иной идентификатор, и не даёт здесь дат ведомства и статуса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-personal-repos
+    locator: patents/kazpatent/README.md:33
+    quote: KZ 2025/1095.1 — FBHFS (база DAAT Crystal + fashion + plasma study)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-row-inspira
+  claim_en: The table lists the repository for Inspira-X Respiratory Analysis with KZ 2025/0914.1 with a second number printed
+    as 'No. 399693'; the README does not say what the second number is. Table of seven repositories; the column is headed
+    'Патент' (patent) but the README does not say whether each number is an application number, a grant number or another
+    identifier, and gives no office dates or status here.
+  claim_ru: 'Таблица называет репозиторий Inspira-X Respiratory Analysis: KZ 2025/0914.1 со вторым номером «№ 399693»; README
+    не говорит, что это за второй номер. Таблица из семи репозиториев; колонка названа «Патент», но README не говорит, номер
+    заявки это, номер выдачи или иной идентификатор, и не даёт здесь дат ведомства и статуса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-personal-repos
+    locator: patents/kazpatent/README.md:34
+    quote: KZ 2025/0914.1 (№ 399693)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-row-gfs
+  claim_en: The table lists the repository for Global Forecasting System with KZ 2025/1096.1 labelled GFS, noted as the Kapusta
+    rating substrate. Table of seven repositories; the column is headed 'Патент' (patent) but the README does not say whether
+    each number is an application number, a grant number or another identifier, and gives no office dates or status here.
+  claim_ru: 'Таблица называет репозиторий Global Forecasting System: KZ 2025/1096.1 с меткой GFS, отмечен как подложка рейтинга
+    Kapusta. Таблица из семи репозиториев; колонка названа «Патент», но README не говорит, номер заявки это, номер выдачи
+    или иной идентификатор, и не даёт здесь дат ведомства и статуса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-personal-repos
+    locator: patents/kazpatent/README.md:35
+    quote: KZ 2025/1096.1 — GFS (Kapusta rating substrate)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-row-biophotonic
+  claim_en: The table lists the repository for Biophotonic Neurodiagnostic System with KZ 2025/1097.1 with no further description.
+    Table of seven repositories; the column is headed 'Патент' (patent) but the README does not say whether each number is
+    an application number, a grant number or another identifier, and gives no office dates or status here.
+  claim_ru: 'Таблица называет репозиторий Biophotonic Neurodiagnostic System: KZ 2025/1097.1 без дополнительного описания.
+    Таблица из семи репозиториев; колонка названа «Патент», но README не говорит, номер заявки это, номер выдачи или иной
+    идентификатор, и не даёт здесь дат ведомства и статуса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-personal-repos
+    locator: patents/kazpatent/README.md:36
+    quote: KZ 2025/1097.1
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-row-axionetic
+  claim_en: The table lists the repository for Axionetic Sensing Reactions Platform in Art with KZ 2025/0592.1 together with
+    'PCT 412362'; the README does not say what the PCT number refers to. Table of seven repositories; the column is headed
+    'Патент' (patent) but the README does not say whether each number is an application number, a grant number or another
+    identifier, and gives no office dates or status here.
+  claim_ru: 'Таблица называет репозиторий Axionetic Sensing Reactions Platform in Art: KZ 2025/0592.1 вместе с «PCT 412362»;
+    README не говорит, к чему относится номер PCT. Таблица из семи репозиториев; колонка названа «Патент», но README не говорит,
+    номер заявки это, номер выдачи или иной идентификатор, и не даёт здесь дат ведомства и статуса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-personal-repos
+    locator: patents/kazpatent/README.md:37
+    quote: KZ 2025/0592.1 + PCT 412362
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-row-drift
+  claim_en: The table lists the repository for Advanced Synchro Resonance Platform (ASRP.drift) with 'KZ 413554' labelled
+    ASRP.drift, a number in a different format from the other rows. Table of seven repositories; the column is headed 'Патент'
+    (patent) but the README does not say whether each number is an application number, a grant number or another identifier,
+    and gives no office dates or status here.
+  claim_ru: 'Таблица называет репозиторий Advanced Synchro Resonance Platform (ASRP.drift): «KZ 413554» с меткой ASRP.drift,
+    номер в другом формате, чем в остальных строках. Таблица из семи репозиториев; колонка названа «Патент», но README не
+    говорит, номер заявки это, номер выдачи или иной идентификатор, и не даёт здесь дат ведомства и статуса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-personal-repos
+    locator: patents/kazpatent/README.md:38
+    quote: KZ 413554 — ASRP.drift
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-row-bodyfood
+  claim_en: The table lists the repository for Body Food System with 'KZ application' with no number, linked to a US copyright
+    registration number. Table of seven repositories; the column is headed 'Патент' (patent) but the README does not say whether
+    each number is an application number, a grant number or another identifier, and gives no office dates or status here.
+  claim_ru: 'Таблица называет репозиторий Body Food System: «KZ заявка» без номера, связана с номером регистрации авторского
+    права США. Таблица из семи репозиториев; колонка названа «Патент», но README не говорит, номер заявки это, номер выдачи
+    или иной идентификатор, и не даёт здесь дат ведомства и статуса.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-us-copyright
+    locator: patents/kazpatent/README.md:39
+    quote: KZ заявка; связан с US Copyright TXu002116250
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-table-source
+  claim_en: The README says the table comes from docs/06-inventory.md section 4b (an ecosystem graph plus verification through
+    the API of the US Copyright Office public records).
+  claim_ru: README говорит, что таблица взята из docs/06-inventory.md, раздел 4b (граф экосистемы плюс проверка через API
+    публичных записей Бюро авторских прав США).
+  type: observation
+  polarity: positive
+  scope_en: The copyright-office API can verify a copyright link, not a Kazpatent application; the README does not say which
+    table entries were checked against the office.
+  scope_ru: API бюро авторских прав может проверить связь с авторским правом, но не заявку Kazpatent; README не говорит, какие
+    строки таблицы сверены с ведомством.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-inventory
+    locator: patents/kazpatent/README.md:41
+    quote: 'Источник: `docs/06-inventory.md` §4b (граф экосистемы + верификация через API'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-wording-mix
+  claim_en: The same README calls the items 'patent applications' in its opening and 'key patents of ASRP' and a column 'Patent'
+    later, without separating applications from grants.
+  claim_ru: Тот же README в начале называет объекты «патентными заявками», а далее «ключевыми патентами ASRP» и колонкой «Патент»,
+    не разделяя заявки и выдачу.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Not a contradiction of a number; a wording slip that the cabinet snapshot (a separate file) later resolves by
+    listing the stages.
+  scope_ru: Не противоречие номеров, а неточность формулировок, которую снимок кабинета (отдельный файл) потом уточняет перечнем
+    стадий.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/README.md:7
+    quote: Полная документация патентных заявок Kazpatent
+    relation: supports
+  - source: self
+    locator: patents/kazpatent/README.md:16
+    quote: (ключевые патенты ASRP)
+    relation: supports
+  - source: self
+    locator: patents/kazpatent/README.md:31
+    quote: '| Репо | Патент | Размер |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-cabinet-access
+  claim_en: The README says that on 2026-07-14 the authoritative status of the applications became available from the authenticated
+    Kazpatent cabinet through the organisation's kazpatent tool, with the owner logging in by digital signature (NCALayer);
+    the personal repositories are still not transferred.
+  claim_ru: README говорит, что 2026-07-14 авторитетный статус заявок стал доступен из аутентифицированного кабинета Kazpatent
+    через org-тул kazpatent, вход выполняет владелец по ЭЦП (NCALayer); личные репозитории всё ещё не перенесены.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-cabinet
+    locator: patents/kazpatent/README.md:46
+    quote: Личные репо ещё НЕ перенесены, но авторитетный статус заявок теперь доступен из
+    relation: supports
+  - source: kazreadme-cabinet
+    locator: patents/kazpatent/README.md:48
+    quote: (логин по ЭЦП/NCALayer владельцем)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-trust-tier
+  claim_en: The README calls the cabinet snapshot an organisation-controlled live source of the highest tier of the Trust
+    Order that avoids the governance risk of the personal account.
+  claim_ru: README называет снимок кабинета контролируемым организацией живым источником высшего уровня Trust Order, обходящим
+    governance-риск личного аккаунта.
+  type: opinion
+  polarity: positive
+  scope_en: A ranking statement made by the repository about its own source; the README does not show the Trust Order text
+    itself.
+  scope_ru: Утверждение о ранге, сделанное репозиторием о собственном источнике; сам текст Trust Order README не показывает.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/README.md:49
+    quote: Это org-контролируемый источник (live, высший tier Trust Order) — обходит governance-риск личного аккаунта.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-added-items
+  claim_en: 'The README lists what the 2026-07-14 snapshot added: a status snapshot of 5 applications and 17 stages (non-PII),
+    a machine-readable non-PII export, and 19 technical documents (description, claims, abstract, figures).'
+  claim_ru: 'README перечисляет, что добавил снимок 2026-07-14: статус-снимок 5 заявок и 17 стадий (без персональных данных),
+    машиночитаемый экспорт без персональных данных и 19 технических документов (описание, формула, реферат, фигуры).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-cabinet-status
+    locator: patents/kazpatent/README.md:53
+    quote: статус-снимок 5 заявок + 17 стадий (non-PII).
+    relation: supports
+  - source: self
+    locator: patents/kazpatent/README.md:55
+    quote: 19 технических документов (описание/формула/реферат/фигуры).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-pii-excluded
+  claim_en: The README says the copies exclude the applicant statements (identity number and contacts), payment receipts,
+    a letter on restoring priority and one unidentified file, as personal data under the memory policy.
+  claim_ru: README говорит, что из копий исключены заявления заявителя (ИИН и контакты), квитанции об оплате, письмо о восстановлении
+    приоритета и один неопознанный файл как персональные данные по политике памяти.
+  type: observation
+  polarity: positive
+  scope_en: Records only that the README names these exclusions; no legal inference about the priority letter is drawn here.
+  scope_ru: Фиксирует лишь, что README называет эти исключения; юридических выводов о письме о приоритете не делается.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/README.md:56
+    quote: '**⚠️ Исключены (PII):** `Заявление*` (ИИН/контакты заявителя), `Квитанция об оплате*` (платёж/персональные),'
+    relation: supports
+  - source: self
+    locator: patents/kazpatent/README.md:57
+    quote: письмо о восстановлении приоритета, неопознанный `ir1979_09`. См. memory-policy.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-kazreadme-reconciliation
+  claim_en: The README says that, compared with its table, three numbers matched the cabinet (FBHFS 1095.1, GFS 1096.1, Biophotonic
+    1097.1), two changed (Axionetic art from 2025/0592.1 to 2026/000010, ASRP.drift from KZ 413554 to 2026/0347.1) and two
+    are absent from the cabinet (Inspira-X 0914.1, Body Food System).
+  claim_ru: README говорит, что при сверке с его таблицей три номера совпали с кабинетом (FBHFS 1095.1, GFS 1096.1, Biophotonic
+    1097.1), два изменились (Axionetic art с 2025/0592.1 на 2026/000010, ASRP.drift с KZ 413554 на 2026/0347.1), а два в кабинете
+    отсутствуют (Inspira-X 0914.1, Body Food System).
+  type: observation
+  polarity: negative
+  scope_en: That the two 'changed' numbers are the same applications is the README's inference from titles; the table in this
+    very README gives different titles for those repositories (see the cabinet snapshot record).
+  scope_ru: То, что два «изменённых» номера - те же заявки, - вывод README по названиям; таблица в этом же README даёт для
+    этих репозиториев другие названия (см. запись о снимке кабинета).
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kazreadme-cabinet-status
+    locator: patents/kazpatent/README.md:58
+    quote: 3 совпали (FBHFS 1095.1 / GFS 1096.1 / Biophotonic 1097.1);
+    relation: supports
+  - source: kazreadme-cabinet-status
+    locator: patents/kazpatent/README.md:59
+    quote: у 2 СМЕНИЛИСЬ номера — Axionetic-art `2025/0592.1`→**`2026/000010`**, ASRP.drift `KZ 413554`→**`2026/0347.1`**;
+    relation: supports
+  - source: kazreadme-cabinet-status
+    locator: patents/kazpatent/README.md:60
+    quote: 2 отсутствуют в этом кабинете (Inspira-X `0914.1`, Body Food System).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

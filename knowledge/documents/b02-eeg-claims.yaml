@@ -1,0 +1,118 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-eeg-claims
+  path: knowledge/texts/b02-eeg-claims
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1097-1-biophotonic-application-files
+    part: 2
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Claims of the biophotonic optical neurodiagnostic system application files, file FormulaEEGoptichV1.docx in patents/kazpatent/documents/2025_1097.1
+  title_ru: Формула файлов заявки на биофотонную оптическую нейродиагностическую систему, файл FormulaEEGoptichV1.docx в patents/kazpatent/documents/2025_1097.1
+  thesis_en: The claims text sets out one claim for a passive device (avalanche photodiode or EMCCD, 450-650 nm filter, FFT
+    unit) that reads ultra-weak eye emission and extracts brain-rhythm components in natural light without electrodes. It
+    rests on an unnamed 'identified property' of the eye, names three works and unnamed experiments for the emission range,
+    lists off-the-shelf parts, and states a 0.85-0.9 correlation with EEG alpha without any data.
+  thesis_ru: Формула излагает один пункт для пассивного устройства (лавинный фотодиод или EMCCD, фильтр 450-650 нм, блок FFT),
+    считывающего ультраслабое излучение глаза и выделяющего компоненты ритмов мозга при естественном освещении без электродов.
+    Она опирается на безымянное «выявленное свойство» глаза, называет две работы и безымянные эксперименты для диапазона излучения,
+    перечисляет серийные узлы и заявляет корреляцию 0,85-0,9 с альфа-ритмом ЭЭГ без каких-либо данных.
+  rests_on:
+  - finding: f-eegcl-claim-features
+    relation: supports
+  - finding: f-eegcl-premise
+    relation: supports
+  - finding: f-eegcl-spectral-density
+    relation: supports
+  - finding: f-eegcl-experiment
+    relation: qualifies
+  - finding: f-eegcl-components
+    relation: supports
+  - finding: f-eegcl-natural-light
+    relation: supports
+  - finding: f-eegcl-identity
+    relation: qualifies
+  source_base_en: Own description plus two named papers (one identifiable, one not), unnamed Russian experiments, an unnamed
+    'identified property' and four named commercial parts. The works were not opened. The only measured result (a 0.85-0.9
+    correlation with EEG alpha at 500 lux) is stated with no protocol, sample or data. An application, not a granted patent;
+    applicants are natural persons and are not named here.
+  source_base_ru: Собственное описание плюс две названные работы (одна определима, другая нет), безымянные российские эксперименты,
+    безымянное «выявленное свойство» и четыре названных серийных узла. Работы не открывались. Единственный измеренный результат
+    (корреляция 0,85-0,9 с альфа-ритмом ЭЭГ при 500 лк) заявлен без протокола, выборки и данных. Заявка, а не выданный патент;
+    заявители - физические лица и здесь не названы.
+  links_internal:
+  - document: knowledge/texts/b02-eeg-abstract
+    relation: part_of_series
+    note_en: Another file of the same application folder (abstract). It develops the claim's features into eleven numbered
+      units and two processing schemes.
+    note_ru: Другой файл той же папки заявки (abstract). Оно развивает признаки формулы до одиннадцати пронумерованных узлов
+      и двух схем обработки.
+    evidence: thematic
+  - document: knowledge/texts/b02-eeg-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). It develops the claim's features into eleven numbered
+      units and two processing schemes.
+    note_ru: Другой файл той же папки заявки (description). Оно развивает признаки формулы до одиннадцати пронумерованных
+      узлов и двух схем обработки.
+    evidence: thematic
+  - document: knowledge/texts/b02-eeg-figure
+    relation: part_of_series
+    note_en: Another file of the same application folder (figure). It develops the claim's features into eleven numbered units
+      and two processing schemes.
+    note_ru: Другой файл той же папки заявки (figure). Оно развивает признаки формулы до одиннадцати пронумерованных узлов
+      и двух схем обработки.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim lists the biophotonic item among ecosystem patent items that are pending or lapsed applications,
+      not granted patents; this file is part of an application and says nothing about a grant.
+    note_ru: Утверждение хаба относит биофотонный объект к патентным объектам экосистемы, которые являются заявками (в работе
+      или прекращены), а не выданными патентами; этот файл - часть заявки и о выдаче не говорит.
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: A filing is an intellectual-property claim, not validation; the file states a correlation with EEG without showing
+      the data.
+    note_ru: Подача заявки - притязание на интеллектуальную собственность, а не подтверждение; файл заявляет корреляцию с
+      ЭЭГ, не показывая данных.
+  - target: inspira-x:f-p2-product-patent-complementary-application
+    relation: same_topic
+    strength: thematic
+    note_en: The Inspira-X study describes application KZ 2025/1097.1 as a neurodiagnostic complement to Inspira-X; this file
+      does not mention Inspira-X.
+    note_ru: Исследование Inspira-X описывает заявку KZ 2025/1097.1 как нейродиагностическое дополнение к Inspira-X; этот
+      файл Inspira-X не упоминает.
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1097.1 (Biophotonic Optical Neurodiagnostic System), its filing date
+      and examination stage, which this file does not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1097.1 (Биофотонная оптическая нейродиагностическая система), дату подачи
+      и стадию экспертизы, которых этот файл не печатает.
+  - target: 'paper: Kobayashi et al., PLoS ONE 2009 (ultra-weak photon emission)'
+    relation: cites
+    note_en: Named for the spectral range and photon density of the emission.
+    note_ru: Назван для спектрального диапазона и плотности фотонов излучения.
+  open_questions_en:
+  - Do the named works report emission specific to the eye region that is modulated with brain rhythms? Not checked.
+  - What experiment stands behind the 0.85-0.9 correlation at 500 lux? The file prints none.
+  - The claim fixes the filter at 450-650 nm while the description's optical window is 400-700 nm 'or any other range'; which
+    scope applies is for a human reader.
+  open_questions_ru:
+  - Сообщают ли названные работы об излучении именно области глаз, модулированном ритмами мозга? Не проверено.
+  - Какой эксперимент стоит за корреляцией 0,85-0,9 при 500 лк? Файл его не печатает.
+  - Формула фиксирует фильтр 450-650 нм, а оптическое окно в описании - 400-700 нм «или любой другой диапазон»; какой объём
+    действует, решает человек.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

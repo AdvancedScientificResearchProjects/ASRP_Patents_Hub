@@ -1,0 +1,75 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-gfs-figure
+  path: knowledge/texts/b02-gfs-figure
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1096-1-gfs-application-files
+    part: 4
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Figure of the GFS application files (Fig. 1 structural scheme), file GFS_FIGURE_1_V1.pdf in patents/kazpatent/documents/2025_1096.1
+  title_ru: Рисунок файлов заявки GFS (Фиг. 1 структурная схема), файл GFS_FIGURE_1_V1.pdf в patents/kazpatent/documents/2025_1096.1
+  thesis_en: 'The figure file is one page: Figure 1 is a structural scheme of ten modules joined in series from data registration
+    to forecasts and reward distribution. Its text layer holds the title and the caption.'
+  thesis_ru: 'Файл рисунка - одна страница: Фиг. 1 - структурная схема десяти модулей, соединённых последовательно от регистрации
+    данных до прогнозов и распределения вознаграждений. Текстовый слой содержит название и подпись.'
+  rests_on:
+  - finding: f-gfsfi-fig1
+    relation: supports
+  - finding: f-gfsfi-identity
+    relation: qualifies
+  source_base_en: Own caption only. No source is cited and no data is shown. An application file, not a granted patent.
+  source_base_ru: Только собственная подпись. Источники не названы, данных нет. Файл заявки, а не выданный патент.
+  links_internal:
+  - document: knowledge/texts/b02-gfs-abstract
+    relation: part_of_series
+    note_en: Another file of the same application folder (abstract). The description refers to this figure as Fig. 1 and lists
+      the ten modules.
+    note_ru: Другой файл той же папки заявки (abstract). Описание ссылается на этот рисунок как на Фиг. 1 и перечисляет десять
+      модулей.
+    evidence: thematic
+  - document: knowledge/texts/b02-gfs-claims
+    relation: part_of_series
+    note_en: Another file of the same application folder (claims). The description refers to this figure as Fig. 1 and lists
+      the ten modules.
+    note_ru: Другой файл той же папки заявки (claims). Описание ссылается на этот рисунок как на Фиг. 1 и перечисляет десять
+      модулей.
+    evidence: thematic
+  - document: knowledge/texts/b02-gfs-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). The description refers to this figure as Fig. 1 and
+      lists the ten modules.
+    note_ru: Другой файл той же папки заявки (description). Описание ссылается на этот рисунок как на Фиг. 1 и перечисляет
+      десять модулей.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says every ASRP ecosystem patent item, GFS included, is a pending or lapsed application, not a
+      granted patent; this file is part of an application and says nothing about a grant.
+    note_ru: 'Утверждение хаба: каждый патентный объект экосистемы ASRP, включая GFS, - заявка (в работе или прекращена),
+      а не выданный патент; этот файл - часть заявки и о выдаче не говорит.'
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1096.1 (GFS), its title and examination stage, which this file does
+      not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1096.1 (GFS), её название и стадию экспертизы, которых этот файл не печатает.
+  open_questions_en:
+  - Whether the diagram links the ten modules strictly in series or as a network, as the description's 'functional network'
+    wording suggests; needs an image reading.
+  open_questions_ru:
+  - Соединяет ли диаграмма десять модулей строго последовательно или сетью, как наводит формулировка описания про «функциональную
+    сеть»; нужно чтение изображения.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

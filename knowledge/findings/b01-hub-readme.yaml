@@ -1,0 +1,396 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-hubreadme-purpose
+  claim_en: The README presents the hub as a hub of ASRP's patent portfolio that collects the organisation's patent repositories
+    in one place, on the pattern of the research, courses and partnerships hubs.
+  claim_ru: README представляет хаб как хаб патентного портфеля ASRP, собирающий патентные репозитории организации в одном
+    месте по образцу хабов исследований, курсов и партнёрств.
+  type: definition
+  polarity: positive
+  scope_en: The word 'portfolio' is the README's; this line does not say whether the items are applications or granted patents.
+  scope_ru: Слово «портфель» из README; эта строка не говорит, заявки это или выданные патенты.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:6
+    quote: Хаб патентного портфеля ASRP. Собирает патентные репозитории организации в одном месте —
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-passport
+  claim_en: The passport line gives the hub status 'active' and classification 'INTERNAL' and says it is mounted in asrp.memory
+    at sources/legal/patents-hub.
+  claim_ru: Паспортная строка даёт хабу статус «active», классификацию «INTERNAL» и говорит, что он смонтирован в asrp.memory
+    в sources/legal/patents-hub.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hubreadme-asrp-memory
+    locator: README.md:4
+    quote: status `active` · classification `INTERNAL` · mounted in [asrp.memory]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-mount
+  claim_en: The README says the hub is attached to asrp.memory as a submodule under sources/legal/patents-hub/ and that its
+    visibility is private.
+  claim_ru: README говорит, что хаб подключён к asrp.memory субмодулем под sources/legal/patents-hub/ и что видимость - private.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hubreadme-asrp-memory
+    locator: README.md:9
+    quote: 'Подключается к `asrp.memory` субмодулем под `sources/legal/patents-hub/`. Видимость: **private**.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-structure-kaz
+  claim_en: The structure block says patents/kazpatent/ holds a README, the cabinet status snapshot of 2026-07-14, data/ and
+    documents/ (copies of documents), and that the seven Kazpatent repositories are not connected as submodules.
+  claim_ru: Блок структуры говорит, что patents/kazpatent/ содержит README, снимок статуса кабинета от 2026-07-14, data/ и
+    documents/ (копии документов), а семь репозиториев Kazpatent не подключены субмодулями.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:17
+    quote: README.md, cabinet-status-2026-07-14.md, data/, documents/ (копии документов); 7 Kazpatent-репо НЕ подключены как
+      субмодули (см. ниже)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-atlant
+  claim_en: The README says patents/atlant/ is connected as an ordinary gitlink submodule to Atlant_Patents, which it describes
+    as organisation-owned, private and about 28 MB.
+  claim_ru: README говорит, что patents/atlant/ подключён обычным gitlink-субмодулем к Atlant_Patents, который описан как
+    принадлежащий организации, приватный, около 28 МБ.
+  type: observation
+  polarity: positive
+  scope_en: The README does not say what Atlant_Patents contains or whether its items are applications or granted patents.
+  scope_ru: README не говорит, что внутри Atlant_Patents и заявки это или выданные патенты.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hubreadme-atlant
+    locator: README.md:22
+    quote: Обычный gitlink-субмодуль на `Atlant_Patents` (org-owned, private, ~28 MB).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-personal-account
+  claim_en: The README says the seven Kazpatent repositories live under a personal account of an individual and not under
+    the organisation.
+  claim_ru: README говорит, что семь репозиториев Kazpatent живут под личным аккаунтом физического лица, а не под организацией.
+  type: observation
+  polarity: negative
+  scope_en: The individual is not named here; the hub does not say who the applicants of the applications are.
+  scope_ru: Физическое лицо здесь не названо; хаб не говорит, кто заявители заявок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hubreadme-personal-repos
+    locator: README.md:26
+    quote: 7 Kazpatent-репозиториев живут под **личным** аккаунтом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-url-reason
+  claim_en: 'The README explains why the repositories are not submodules: a relative submodule URL inherits the owner of the
+    parent repository and does not resolve to another person''s account.'
+  claim_ru: 'README объясняет, почему репозитории не подключены субмодулями: относительный URL субмодуля наследует владельца
+    родительского репозитория и не резолвится на чужой личный аккаунт.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:27
+    quote: Относительный URL субмодуля (`../<repo>.git`) наследует
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-single-point
+  claim_en: The README judges that hard-coding an absolute URL to a personal space in a critical part of the memory is undesirable,
+    calling it a single point of failure for 'key IP'.
+  claim_ru: README считает нежелательным прописывать абсолютный URL на личное пространство в критичной части памяти и называет
+    это единой точкой отказа для «ключевого IP».
+  type: opinion
+  polarity: negative
+  scope_en: '''Key IP'' is the README''s phrase; it does not say whether the items concerned are applications or granted patents.'
+  scope_ru: «Ключевой IP» - выражение README; оно не говорит, заявки это или выданные патенты.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:29
+    quote: URL на личное пространство в критичной части памяти нежелательно (единая точка отказа для
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-no-status
+  claim_en: The README gives no application number, office, date or status for any item; it speaks of 'patents' and a 'patent
+    portfolio' and defers the list, numbers and transfer plan to patents/kazpatent/README.md.
+  claim_ru: README не приводит ни номера заявки, ни ведомства, ни даты, ни статуса ни для одного объекта; он говорит о «патентах»
+    и «патентном портфеле» и откладывает список, номера и план переноса в patents/kazpatent/README.md.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hubreadme-kaz-readme
+    locator: README.md:30
+    quote: Подробности, список из 7 репо и патентов, план переноса — в
+    relation: supports
+  - source: self
+    locator: README.md:6
+    quote: Хаб патентного портфеля ASRP.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubreadme-review-trigger
+  claim_en: 'The README says the hub should be revisited when the seven repositories are moved or mirrored into the organisation:
+    then they are to be connected as ordinary gitlink submodules and both READMEs updated.'
+  claim_ru: 'README говорит, что хаб нужно пересмотреть, когда семь репозиториев перенесены или зазеркалированы в организацию:
+    тогда их подключают обычными gitlink-субмодулями и обновляют оба README.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:35
+    quote: Как только эти 7 репо перенесены/зазеркалированы в организацию — подключить их сюда обычным
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

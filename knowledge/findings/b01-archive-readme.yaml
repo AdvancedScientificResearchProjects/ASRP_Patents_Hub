@@ -1,0 +1,203 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-archreadme-stub-line
+  claim_en: In the archived version the structure block describes patents/kazpatent/ as only a README stub and says the repositories
+    are not connected.
+  claim_ru: В архивной версии блок структуры описывает patents/kazpatent/ как одну лишь заглушку README и говорит, что репозитории
+    не подключены.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: archive/README_2026-11-20_pre-wording.md:17
+    quote: README.md — заглушка, репо НЕ подключены (см. ниже)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-archreadme-changed-line
+  claim_en: 'The current README and this archived copy differ in one line of the structure block: the archive calls the kazpatent
+    folder a stub, the current README lists a status snapshot, data and copies of documents.'
+  claim_ru: 'Текущий README и эта архивная копия различаются одной строкой блока структуры: архив называет папку kazpatent
+    заглушкой, текущий README перечисляет снимок статуса, данные и копии документов.'
+  type: observation
+  polarity: positive
+  scope_en: Found by a line comparison of the two files in this run; the archive file does not say itself why it was kept.
+  scope_ru: Найдено построчным сравнением двух файлов в этом прогоне; сам архивный файл не говорит, зачем сохранён.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: archive/README_2026-11-20_pre-wording.md:17
+    quote: README.md — заглушка, репо НЕ подключены (см. ниже)
+    relation: supports
+  - source: archreadme-current-readme
+    locator: README.md:17
+    quote: README.md, cabinet-status-2026-07-14.md, data/, documents/ (копии документов)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-archreadme-governance
+  claim_en: 'The archived README already carries the same governance reason as the current one: the seven Kazpatent repositories
+    live under a personal account of an individual, so they are not attached.'
+  claim_ru: 'Архивный README уже содержит ту же причину, что и текущий: семь репозиториев Kazpatent лежат под личным аккаунтом
+    физического лица и потому не подключены.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: archreadme-personal-repos
+    locator: archive/README_2026-11-20_pre-wording.md:26
+    quote: 7 Kazpatent-репозиториев живут под **личным** аккаунтом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-archreadme-single-point
+  claim_en: The archived README likewise calls an absolute URL to a personal space undesirable, a single point of failure
+    for 'key IP'.
+  claim_ru: Архивный README так же называет абсолютный URL на личное пространство нежелательным, единой точкой отказа для
+    «ключевого IP».
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: archive/README_2026-11-20_pre-wording.md:29
+    quote: URL на личное пространство в критичной части памяти нежелательно (единая точка отказа для
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-archreadme-no-date-inside
+  claim_en: The archived file states no date, reason for archiving or authorship inside its text; the date 2026-11-20 and
+    the word 'pre-wording' are only in its file name.
+  claim_ru: Архивный файл не указывает внутри текста ни даты, ни причины архивации, ни авторства; дата 2026-11-20 и слово
+    «pre-wording» есть только в имени файла.
+  type: observation
+  polarity: negative
+  scope_en: 'Absence claim: shown by the file''s first line being the ordinary README title and no date line existing.'
+  scope_ru: 'Утверждение об отсутствии: первая строка файла - обычный заголовок README, строки с датой нет.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: archive/README_2026-11-20_pre-wording.md:1
+    quote: '# asrp.patents-hub'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+    notes: 'Passed: whole file read; it contains no year, date or archiving note (diff to README.md is one line).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

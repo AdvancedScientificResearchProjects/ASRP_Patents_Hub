@@ -1,0 +1,76 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b03-k10-abstract
+  path: knowledge/texts/b03-k10-abstract
+  title_en: 'Abstract of the first application: system for analysing and transmitting states through works of art (file ''Реферат'',
+    .doc)'
+  title_ru: 'Реферат первой заявки: система анализа и передачи состояний через произведения искусства (файл «Реферат», .doc)'
+  genre: reference
+  topic: patents
+  thesis_en: The abstract presents a hardware-software complex that records author and viewer states around a work of art,
+    visualises and tokenises them, and is intended to objectify artistic value; it shows no data and gives no identifiers
+    of the application.
+  thesis_ru: Реферат представляет аппаратно-программный комплекс, регистрирующий состояния автора и зрителя вокруг произведения
+    искусства, визуализирующий и токенизирующий их и предназначенный для объективизации художественной ценности; данных нет,
+    идентификаторов заявки нет.
+  author_en: null
+  series:
+    id: kazpatent-2026-000010-documents
+    part: 1
+    of: 3
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-k10abs-complex
+    relation: supports
+  - finding: f-k10abs-author-viewer-states
+    relation: supports
+  - finding: f-k10abs-objective-value
+    relation: qualifies
+  - finding: f-k10abs-no-identifiers
+    relation: qualifies
+  source_base_en: The abstract rests on its own statements only; it cites no work and names organisations as intended users
+    without any reference. The applicants are natural persons and are not named here. It describes a proposal; it is not a
+    grant.
+  source_base_ru: Реферат опирается только на собственные утверждения; он не ссылается ни на какие работы и называет организации
+    как предполагаемых пользователей без ссылок. Заявители - физические лица, здесь не названы. Это описание предложения,
+    а не выдачи.
+  links_internal:
+  - document: knowledge/texts/b03-k10-claims
+    relation: part_of_series
+    note_en: 'Same application: the claims file.'
+    note_ru: 'Та же заявка: файл формулы.'
+    evidence: thematic
+  - document: knowledge/texts/b03-k10-description
+    relation: part_of_series
+    note_en: 'Same application: the description file.'
+    note_ru: 'Та же заявка: файл описания.'
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: Whatever the abstract proposes is the content of an application; a filing is not a granted patent and not validation
+      of the effect.
+    note_ru: Всё, что предлагает реферат, - содержание заявки; подача не есть выданный патент и не есть подтверждение эффекта.
+  - target: axionetic-art:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: The abstract's idea (author state recorded at creation, viewer state recorded at viewing) matches the hypothesis
+      of that study, which records it as not validated.
+    note_ru: Идея реферата (состояние автора при создании, состояние зрителя при просмотре) совпадает с гипотезой того исследования,
+      которое фиксирует её как не подтверждённую.
+  links_other_hubs: []
+  open_questions_en:
+  - Which application number, office, date and status belong to this abstract? The document does not say.
+  - Does any named organisation stand behind the applicability list?
+  open_questions_ru:
+  - Какие номер заявки, ведомство, дата и статус относятся к этому реферату? Документ не говорит.
+  - Стоит ли за списком применимости какая-либо из названных организаций?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

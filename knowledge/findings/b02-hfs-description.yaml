@@ -1,0 +1,834 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-hfsde-identity
+  claim_en: The description file prints no application number, filing date, receiving office or examination status; only the
+    folder name patents/kazpatent/documents/2025_1095.1 and the Kazpatent cabinet snapshot tie it to application 2025/1095.1,
+    and nothing in the text says the application was granted.
+  claim_ru: Файл описания не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы; с заявкой 2025/1095.1
+    его связывают только имя папки patents/kazpatent/documents/2025_1095.1 и снимок кабинета Казпатента, а о выдаче в тексте
+    ничего не сказано.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, office, number and date; the
+    .docx/.pdf carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», ведомство, номер и дата; в .docx/.pdf
+    нет колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:1
+    quote: Описание изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-field
+  claim_en: 'The description places the invention in biophysics, medical engineering and quantum biology: methods and systems
+    for generating, modulating and focusing hyperbolic fields, called a new class of physical radiation arising from non-linear
+    interaction of a geometric structure with excitation processes modulated by biologically oriented signals.'
+  claim_ru: 'Описание относит изобретение к биофизике, медицинской инженерии и квантовой биологии: методы и системы генерации,
+    модуляции и фокусировки гиперболических полей, названных новым классом физических излучений, возникающих при нелинейном
+    взаимодействии геометрической структуры с процессами возбуждения, модулируемыми биологически ориентированными сигналами.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:4
+    quote: методам и системам генерации, модуляции и фокусировки гиперболических полей — нового класса физических излучений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-prior-methods
+  claim_en: 'The description''s prior art lists four kinds of known methods of acting on cells and tissue: chemotherapy, ionising
+    radiation (DNA damage and apoptosis), genetic engineering and optogenetics, and ultrasound and magnetic stimulation. No
+    document is cited for the list.'
+  claim_ru: 'Уровень техники в описании перечисляет четыре вида известных методов воздействия на клетки и ткани: химиотерапию,
+    ионизирующую радиацию (повреждение ДНК и апоптоз), генную инженерию и оптогенетику, ультразвуковую и магнитную стимуляцию.
+    Документов для перечня не приведено.'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: hfsde-literature-implicit
+    locator: knowledge/texts/b02-hfs-description/content.txt:7
+    quote: Известны методы воздействия на клетки и ткани, использующие энергию различных физических носителей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-prior-limits
+  claim_en: The description says the known methods have low selectivity, side effects, high invasiveness and no direct control
+    of the space-time parameters of the cells' environment.
+  claim_ru: Описание говорит, что у известных методов низкая селективность, побочные эффекты, высокая инвазивность и нет прямого
+    управления пространственно-временными параметрами среды, где находятся клетки.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: hfsde-literature-implicit
+    locator: knowledge/texts/b02-hfs-description/content.txt:8
+    quote: низкая селективность, побочные эффекты, высокая инвазивность и отсутствие прямого управления пространственно-временными
+      параметрами среды, в которой находятся клетки
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-shape-effect
+  claim_en: The description says geometric resonators (pyramids, spheres, fractal structures) have been studied under a 'shape
+    effect' according to which geometry can amplify biochemical processes through morphogenetic or fractal fields. No work
+    is named for it in the text.
+  claim_ru: Описание говорит, что геометрические резонаторы (пирамиды, сферы, фрактальные структуры) изучались в рамках «эффекта
+    формы», по которому геометрия может усиливать биохимические процессы через морфогенетические или фрактальные поля. Работа
+    для этого в тексте не названа.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: hfsde-shape-effect-tradition
+    locator: knowledge/texts/b02-hfs-description/content.txt:10
+    quote: изучавшиеся в контексте эффекта формы (shape effect), согласно которому геометрия может усиливать биохимические
+      процессы посредством морфогенетических или фрактальных полей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-novelty
+  claim_en: 'The description asserts novelty: no known solution treats geometry as a non-linear energy converter forming a
+    new type of radiation, and no known method gives modulated action on cells through a controlled hyperbolic field. No prior-art
+    search is cited.'
+  claim_ru: 'Описание утверждает новизну: ни одно известное решение не рассматривает геометрию как нелинейный преобразователь
+    энергии, формирующий новый тип излучения, и ни один известный метод не обеспечивает модулируемое воздействие на клетки
+    через управляемое гиперболическое поле. Поиска по уровню техники не приведено.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:10
+    quote: ни одно из известных решений не рассматривает геометрию как нелинейный преобразователь энергии, формирующий новый
+      тип излучения
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:11
+    quote: ни один из известных методов не обеспечивает модулируемое воздействие на клетки посредством управляемого гиперболического
+      поля
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-indirect
+  claim_en: The description says the hyperbolic field is registered 'exclusively indirectly', by deviations of time and micro-gravity.
+  claim_ru: Описание говорит, что гиперболическое поле регистрируется «исключительно косвенно», по девиациям времени и микрогравитации.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:10
+    quote: регистрируемое исключительно косвенно по девиациям времени и микрогравитации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-mechanism
+  claim_en: The description says the system gives not only energy transfer but a controlled curvature of the local topology
+    of space-time, to which biological structures respond by changes in membrane potential, gene expression and metabolic
+    activity.
+  claim_ru: Описание говорит, что система обеспечивает не только передачу энергии, но и управляемое искривление локальной
+    топологии пространства-времени, на которое биологические структуры реагируют изменением мембранных потенциалов, экспрессии
+    генов и метаболической активности.
+  type: mechanism
+  polarity: null
+  scope_en: Stated as the mechanism of the invention; no experiment or source is attached in the text.
+  scope_ru: Заявлено как механизм изобретения; эксперимента или источника в тексте не приведено.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:14
+    quote: управляемое искривление локальной топологии пространства-времени, на которое биологические структуры реагируют
+      изменением мембранных потенциалов, экспрессии генов и метаболической активности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-magnitudes
+  claim_en: The description gives the size of the local deviations as a time change of about 10^-18 s and a micro-gravity
+    change of about 10^-12 g, and says cells are markedly sensitive to them. The focusing module is said to create a gradient
+    between 10^-18 and 10^-12. No measurement or source is given.
+  claim_ru: 'Описание указывает размер локальных девиаций: изменение времени порядка 10^-18 с и микрогравитации порядка 10^-12
+    g, и говорит, что клетки к ним заметно чувствительны. Модуль фокусировки, как сказано, создаёт градиент в пределах 10^-18
+    - 10^-12. Измерения или источника не приводится.'
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:20
+    quote: локальные девиации пространственно-временной метрики (Δt ~ 10⁻¹⁸ с, Δg ~ 10⁻¹² g), на которые клетки проявляют
+      выраженную чувствительность
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:27
+    quote: создаётся контролируемый градиент девиаций Δt и Δg в пределах 10⁻¹⁸ – 10⁻¹²
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-seven-modules
+  claim_en: 'The description says the system has seven functional modules (Fig. 2): the concentrator (1), excitation system
+    (2), biosignal modulation module (3), control and synchronisation module (4), focusing module (5), biological object (6)
+    and metrology module (7). The first list in the same file names five components; the biological object and the metrology
+    module are added in the detailed part.'
+  claim_ru: 'Описание говорит, что система включает семь функциональных модулей (Фиг. 2): концентратор (1), систему возбуждения
+    (2), модуль модуляции биосигналом (3), модуль управления и синхронизации (4), модуль фокусировки (5), биологический объект
+    (6) и метрологический модуль (7). Первый перечень в том же файле называет пять компонентов; биологический объект и метрологический
+    модуль добавлены в подробной части.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:23
+    quote: Система включает семь функциональных модулей, связанных в единую управляющую структуру.
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:29
+    quote: Метрологический модуль (7) обеспечивает регистрацию и верификацию гиперболического поля.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-basic-config
+  claim_en: The basic configuration of the excitation system is two coils at 90 degrees in a frequency range of 1 to 1000
+    Hz, said to create crossed wave modes and stable excitation of the concentrator's non-linear zone.
+  claim_ru: 'Базовая конфигурация системы возбуждения: две катушки под углом 90° в диапазоне частот 1-1000 Гц, которые, как
+    сказано, создают перекрёстные волновые моды и стабильное возбуждение нелинейной зоны концентратора.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:24
+    quote: В базовой конфигурации используются две катушки, ориентированные под углом 90°, в диапазоне частот 1–1000 Гц
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-biosignal-chain
+  claim_en: The description says neurophysiological signals are analysed (Fourier, wavelet, fractal compression), normalised,
+    shifted into the excitation range where needed and fed in as a control envelope, so that the field forms 'in resonance
+    with the natural rhythms of the organism'.
+  claim_ru: Описание говорит, что нейрофизиологические сигналы анализируются (Фурье, вейвлеты, фрактальная компрессия), нормируются,
+    при необходимости транспонируются в рабочий диапазон и подаются как управляющая огибающая, так что поле формируется «в
+    резонансе с естественными ритмами организма».
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:25
+    quote: гиперболическое поле формируется по биологическому принципу — в резонансе с естественными ритмами организма
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-control-hw
+  claim_en: Control is said to run on digital signal processors, FPGA or SoC modules with temperature-frequency compensation
+    and a link to the metrology module.
+  claim_ru: Управление, как сказано, выполняется на цифровых сигнальных процессорах, FPGA или SoC-модулях с температурно-частотной
+    компенсацией и связью с метрологическим модулем.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:26
+    quote: Управление осуществляется на базе цифровых сигнальных процессоров (DSP), FPGA или SoC-модулей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-metrology
+  claim_en: The metrology module is said to contain an array of quartz resonators (sensitivity df/f about 10^-12 to 10^-18),
+    precision gravimeters (about 10^-12 g) and attosecond spectrometers, and to confirm the existence and stability of the
+    field as a physical quantity.
+  claim_ru: Метрологический модуль, как сказано, содержит массив кварцевых резонаторов (чувствительность Δf/f порядка 10^-12
+    - 10^-18), прецизионные гравиметры (порядка 10^-12 g) и аттосекундные спектрометры и подтверждает существование и стабильность
+    поля как физической величины.
+  type: method
+  polarity: null
+  scope_en: A description of intended instruments; the file reports no reading from any of them.
+  scope_ru: Описание предполагаемых приборов; файл не сообщает ни одного показания.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:29
+    quote: массив кварцевых резонаторов (чувствительность Δf/f ≈ 10⁻¹² – 10⁻¹⁸), прецизионные гравиметры (Δg ≈ 10⁻¹² g) и
+      аттосекундные спектрометры
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:29
+    quote: Система измерений подтверждает существование и стабильность гиперболического поля как физической величины
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-result
+  claim_en: The stated technical result is a controllable, non-invasive and selective way of acting on tissue, with higher
+    precision and safety, addressed influence on single cell types, fewer side effects and a physically confirmed presence
+    of the field through micro-gravity and attosecond measurements. The file gives no data for any of these.
+  claim_ru: 'Заявленный технический результат: управляемый, неинвазивный и селективный способ воздействия на ткани, с большей
+    точностью и безопасностью, адресным влиянием на отдельные типы клеток, меньшим риском побочных эффектов и физически подтверждённым
+    наличием поля через микрогравитационные и аттосекундные измерения. Данных ни по одному пункту файл не приводит.'
+  type: causal
+  polarity: null
+  scope_en: The extracted text has no table, figure of measured values or experiment description; the figures are in the separate
+    figure file.
+  scope_ru: В извлечённом тексте нет таблицы, измеренных значений или описания эксперимента; рисунки лежат в отдельном файле.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-description/content.txt:31
+    quote: повышение точности и безопасности терапевтического воздействия, возможность адресного влияния на отдельные клеточные
+      типы, снижение риска побочных эффектов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-refs-block
+  claim_en: After the last paragraph the description prints a list of 17 references (numbered 32 to 48 in the paragraph order)
+    with no in-text markers; they are mostly cancer statistics and market-size reports, plus a few papers. The text of the
+    description does not say which statement each supports.
+  claim_ru: После последнего абзаца описание печатает список из 17 ссылок (нумерация 32-48 по порядку абзацев) без отсылок
+    в тексте; в основном это статистика рака и отчёты о размере рынка и несколько статей. Текст описания не говорит, какое
+    утверждение каждая подтверждает.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hfsde-ref-32
+    locator: knowledge/texts/b02-hfs-description/content.txt:32
+    quote: 'SEER Cancer Stat Facts: Soft Tissue including Heart Cancer.'
+    relation: supports
+  - source: hfsde-ref-44
+    locator: knowledge/texts/b02-hfs-description/content.txt:44
+    quote: 'IQVIA Global Oncology Trends 2025: Market Size.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim says the 17 references are ''numbered 32 to 48 in the paragraph order''; 32-48 are line numbers of the text
+      extraction, not numbering printed in the document (in the .docx the first entry is unnumbered and the others sit in
+      separate numbered lists). Count of 17 and the rest of the claim hold; the numbering wording is wrong. Stays open until
+      reworded. [assemble] basis own-text → study-text: rests on recorded source(s) [''hfsde-ref-32'', ''hfsde-ref-44''] (Addendum
+      C rule 3).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-ref-h-field
+  claim_en: The reference list includes a 2012 paper titled 'Exploratory Studies of Spatio-Temporal Effects of the So-Called
+    Hyperbolic or H-Field' (Space and Time Journal, issue 4(10)). It is the entry closest in subject to the invention; the
+    text does not say what it contributes.
+  claim_ru: В списке ссылок есть статья 2012 года «Exploratory Studies of Spatio-Temporal Effects of the So-Called Hyperbolic
+    or H-Field» (Space and Time Journal, выпуск 4(10)). Это запись, ближайшая по теме к изобретению; текст не говорит, что
+    она даёт.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hfsde-ref-36
+    locator: knowledge/texts/b02-hfs-description/content.txt:36
+    quote: 'Exploratory Studies of Spatio-Temporal Effects of the So-Called Hyperbolic or H-Field. Space and Time Journal.
+      Published: 2012, Issue 4(10).'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsde-ref-twin-titles
+  claim_en: Two reference entries have the same date (28 March 2023) and the same publisher family (AIP) but different titles,
+    one ending 'mechanisms of gene expression' and the other 'mechanisms that underlie the biological effects of physical
+    plasma'. The text does not say whether they are one work or two.
+  claim_ru: 'Две записи ссылок имеют одну дату (28 марта 2023) и одну группу издателей (AIP), но разные названия: одно оканчивается
+    «mechanisms of gene expression», другое «mechanisms that underlie the biological effects of physical plasma». Текст не
+    говорит, одна это работа или две.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hfsde-ref-34
+    locator: knowledge/texts/b02-hfs-description/content.txt:34
+    quote: An omics approach to delineating the molecular mechanisms of gene expression.
+    relation: supports
+  - source: hfsde-ref-38
+    locator: knowledge/texts/b02-hfs-description/content.txt:38
+    quote: An omics approach to delineating the molecular mechanisms that underlie the biological effects of physical plasma.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] basis own-text → study-text: rests on recorded source(s) [''hfsde-ref-34'', ''hfsde-ref-38''] (Addendum
+      C rule 3). [assemble] record_status proven → stated: a retelling (study-text) does not show what the retold source says
+      (K13).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

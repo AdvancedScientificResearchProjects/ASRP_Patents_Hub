@@ -1,0 +1,40 @@
+standard: asrp-knowledge/1.2
+run_id: run-patents-hub-b03
+date: '2026-12-13'
+corner: patents-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: knowledge/texts/b03-k10-abstract
+  sha256: null
+- path: knowledge/texts/b03-k10-claims
+  sha256: null
+- path: knowledge/texts/b03-k10-description
+  sha256: null
+- path: knowledge/texts/b03-k347-abstract
+  sha256: null
+- path: knowledge/texts/b03-k347-claims
+  sha256: null
+- path: knowledge/texts/b03-k347-description
+  sha256: null
+- path: knowledge/texts/b03-k347-figure
+  sha256: null
+outputs:
+- path: knowledge/findings/b03-k10-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b03-k10-claims.yaml
+  sha256: null
+- path: knowledge/findings/b03-k10-description.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-claims.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-description.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-figure.yaml
+  sha256: null
+counts:
+  findings: 101
+notes: Writer run; the model is not recorded in `origin`.

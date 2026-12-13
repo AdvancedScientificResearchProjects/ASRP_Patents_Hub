@@ -1,0 +1,117 @@
+standard: asrp-knowledge/1.2
+run_id: run-patents-hub-v01-check
+date: '2026-12-13'
+corner: patents-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: patents/kazpatent/data/applications-2026-07-14.json
+  sha256: 87e06493943f6f8fd8c87ce4650d1744d5661930f7634da8a9fbdaf03d46a24f
+- path: archive/README_2026-11-20_pre-wording.md
+  sha256: 5d0c23b61add126707294da8da6fb68f2eb0b2e85b9188ed5e6079291c6b8629
+- path: patents/kazpatent/cabinet-status-2026-07-14.md
+  sha256: cd9c76e22e987bfa3a120813e1e488a824511eb391d0f7a8d5ac9908d7bfba46
+- path: metadata.yaml
+  sha256: b24b7da3fa13595f5d310483e2496365be713476ae609a51edffb5b47733c239
+- path: README.md
+  sha256: c44d5cbc92d55672d121e6494f3a0b45df6522cda7428f27adb0f0b5e3a5bd19
+- path: patents/kazpatent/README.md
+  sha256: 4ff11ccbcc6439858a3bcd801628cab5ef8eaed156660c0de1c6a031e4393580
+outputs:
+- path: knowledge/findings/b01-applications-json.yaml
+  sha256: null
+- path: knowledge/findings/b01-archive-readme.yaml
+  sha256: null
+- path: knowledge/findings/b01-cabinet-status.yaml
+  sha256: null
+- path: knowledge/findings/b01-hub-metadata.yaml
+  sha256: null
+- path: knowledge/findings/b01-hub-readme.yaml
+  sha256: null
+- path: knowledge/findings/b01-kazpatent-readme.yaml
+  sha256: null
+counts:
+  findings_checked: 75
+  passed: 73
+  failed: 2
+  promoted_core: 28
+documents:
+- path: patents/kazpatent/data/applications-2026-07-14.json
+  findings_checked: 14
+  passed: 13
+  failed: 1
+  failed_ids:
+  - f-appsjson-documents-figures
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator and found verbatim; each claim compared with
+    the text around it; proven set only on own-text findings (the document says this). No personal names, contacts, prices
+    or contract terms found; the personal-account handle and applicant names are not recorded.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору и найдена дословно; утверждение сверено с окружающим
+    текстом; proven только у own-text (документ так говорит). Персональных имён, контактов, цен и условий договоров нет; имя
+    личного аккаунта и имена заявителей не записаны.
+- path: archive/README_2026-11-20_pre-wording.md
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 3
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator and found verbatim; each claim compared with
+    the text around it; proven set only on own-text findings (the document says this). No personal names, contacts, prices
+    or contract terms found; the personal-account handle and applicant names are not recorded.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору и найдена дословно; утверждение сверено с окружающим
+    текстом; proven только у own-text (документ так говорит). Персональных имён, контактов, цен и условий договоров нет; имя
+    личного аккаунта и имена заявителей не записаны.
+- path: patents/kazpatent/cabinet-status-2026-07-14.md
+  findings_checked: 22
+  passed: 21
+  failed: 1
+  failed_ids:
+  - f-cabinet-two-absent
+  promoted_core: 5
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator and found verbatim; each claim compared with
+    the text around it; proven set only on own-text findings (the document says this). No personal names, contacts, prices
+    or contract terms found; the personal-account handle and applicant names are not recorded.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору и найдена дословно; утверждение сверено с окружающим
+    текстом; proven только у own-text (документ так говорит). Персональных имён, контактов, цен и условий договоров нет; имя
+    личного аккаунта и имена заявителей не записаны.
+- path: metadata.yaml
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 3
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator and found verbatim; each claim compared with
+    the text around it; proven set only on own-text findings (the document says this). No personal names, contacts, prices
+    or contract terms found; the personal-account handle and applicant names are not recorded.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору и найдена дословно; утверждение сверено с окружающим
+    текстом; proven только у own-text (документ так говорит). Персональных имён, контактов, цен и условий договоров нет; имя
+    личного аккаунта и имена заявителей не записаны.
+- path: README.md
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator and found verbatim; each claim compared with
+    the text around it; proven set only on own-text findings (the document says this). No personal names, contacts, prices
+    or contract terms found; the personal-account handle and applicant names are not recorded.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору и найдена дословно; утверждение сверено с окружающим
+    текстом; proven только у own-text (документ так говорит). Персональных имён, контактов, цен и условий договоров нет; имя
+    личного аккаунта и имена заявителей не записаны.
+- path: patents/kazpatent/README.md
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator and found verbatim; each claim compared with
+    the text around it; proven set only on own-text findings (the document says this). No personal names, contacts, prices
+    or contract terms found; the personal-account handle and applicant names are not recorded.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору и найдена дословно; утверждение сверено с окружающим
+    текстом; proven только у own-text (документ так говорит). Персональных имён, контактов, цен и условий договоров нет; имя
+    личного аккаунта и имена заявителей не записаны.
+notes: 'Strict default-reject semantic verifier; not the writer of the records. Run id renamed from run-patents-hub-b01-verify
+  to run-patents-hub-v01-check at assembly: the old id contained the writer run id as a substring, which the checker reads
+  as writer = verifier; the verifier was a separate sonnet run.'

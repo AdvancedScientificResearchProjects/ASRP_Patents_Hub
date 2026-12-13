@@ -1,0 +1,575 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-eegcl-identity
+  claim_en: The claims file prints no application number, filing date, receiving office or examination status; only the folder
+    name patents/kazpatent/documents/2025_1097.1 and the Kazpatent cabinet snapshot tie it to application 2025/1097.1, and
+    nothing in the text says the application was granted.
+  claim_ru: Файл формулы не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы; с заявкой 2025/1097.1
+    его связывают только имя папки patents/kazpatent/documents/2025_1097.1 и снимок кабинета Казпатента, а о выдаче в тексте
+    ничего не сказано.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, office, number and date; the
+    file carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», ведомство, номер и дата; в файле нет
+    колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:1
+    quote: Формула изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-one-claim
+  claim_en: The claims text is one claim for a device that passively reads biophoton emission of the eyes and records brain
+    activity, comprising a high-sensitivity photon sensor, an optical filter and a signal-processing unit; the extracted text
+    shows no dependent claims.
+  claim_ru: Формула - один пункт для устройства пассивного считывания биофотонного излучения глаз и регистрации мозговой активности,
+    включающего фотонный сенсор высокой чувствительности, оптический фильтр и блок обработки сигналов; в извлечённом тексте
+    зависимых пунктов нет.
+  type: definition
+  polarity: null
+  scope_en: Structure read from the extracted paragraphs; the .docx may use numbering that extraction does not show.
+  scope_ru: Структура прочитана по извлечённым абзацам; .docx может использовать нумерацию, которую извлечение не показывает.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:3
+    quote: включающее фотонный сенсор высокой чувствительности, оптический фильтр и блок обработки сигналов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-claim-features
+  claim_en: 'Claimed features: recording of low-intensity biophoton emission from the human eye area in natural light without
+    external illumination or electrodes; a sensor as an avalanche photodiode or EMCCD array with a microcontroller and FFT;
+    a narrow-band filter in 450-650 nm with background-light suppression of at least 10^7; extraction of frequency components
+    matching delta, theta, alpha and beta brain rhythms; and a data interface to the user''s computing device.'
+  claim_ru: 'Заявленные признаки: регистрация низкоинтенсивного биофотонного излучения из области глаз человека при естественном
+    освещении без внешней подсветки и электродов; сенсор в виде лавинного фотодиода или EMCCD-матрицы с микроконтроллером
+    и FFT; узкополосный фильтр в диапазоне 450-650 нм с подавлением фонового света не менее 10^7; выделение частотных компонент,
+    соответствующих ритмам мозга дельта, тета, альфа и бета; интерфейс передачи данных в вычислительное устройство пользователя.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:3
+    quote: оптический фильтр выполнен узкополосным в диапазоне 450–650 нм с коэффициентом подавления фонового света не менее
+      10⁷
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:3
+    quote: фотонный сенсор выполнен в виде лавинного фотодиода или EMCCD-матрицы, подключённой к микроконтроллеру с модулем
+      быстрого преобразования Фурье (FFT)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-premise
+  claim_en: 'The technical-solution section says the invention rests on an ''identified property'' of the human eye: it emits
+    ultra-weak biophoton radiation whose intensity and time structure are related to the activity of the visual cortex and
+    other brain areas. The sentence names no work for the ''identification''.'
+  claim_ru: 'Раздел технического решения говорит, что изобретение основано на «выявленном свойстве» глаза человека: оно испускает
+    ультраслабое биофотонное излучение, интенсивность и временная структура которого связаны с активностью зрительной коры
+    и других отделов мозга. Предложение не называет работы, в которой это «выявлено».'
+  type: hypothesis
+  polarity: null
+  scope_en: The central scientific premise of the device; the next sentence names works only for the spectral range and photon
+    density.
+  scope_ru: Центральная научная посылка устройства; следующее предложение называет работы только для спектрального диапазона
+    и плотности фотонов.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: eegcl-premise-eye-emission
+    locator: knowledge/texts/b02-eeg-claims/content.txt:5
+    quote: Изобретение основано на выявленном свойстве глаза человека — испускать ультраслабое биофотонное излучение, интенсивность
+      и временная структура которого связаны с активностью зрительной коры и других отделов мозга.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-spectral-density
+  claim_en: The text says it is known that the spectral density of this emission lies in 450-650 nm at about 10 to 1000 photons
+    per cm2 per second, 'confirmed' by Kobayashi et al. (PLoS ONE, 2009), Rahnama et al. (Frontiers in Physics, 2019) and
+    unnamed Russian experiments on emission of the head and eyes under cognitive load.
+  claim_ru: 'Текст говорит, что известно: спектральная плотность такого излучения лежит в диапазоне 450-650 нм и составляет
+    порядка 10-1000 фотонов на см² в секунду, что «подтверждено» исследованиями Kobayashi и соавт. (PLoS ONE, 2009), Rahnama
+    и др. (Frontiers in Physics, 2019) и неназванными российскими экспериментами по излучению головы и глаз при когнитивных
+    нагрузках.'
+  type: review-statement
+  polarity: null
+  scope_en: The works were not opened; whether they report this range and density, or any emission specific to the eye, is
+    not checked here.
+  scope_ru: Работы не открывались; сообщают ли они этот диапазон и плотность или излучение именно глаза, здесь не проверено.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: eegcl-kobayashi-2009
+    locator: knowledge/texts/b02-eeg-claims/content.txt:5
+    quote: что подтверждено исследованиями Kobayashi и соавт. (PLoS ONE, 2009)
+    relation: supports
+  - source: eegcl-rahnama-2019
+    locator: knowledge/texts/b02-eeg-claims/content.txt:5
+    quote: Rahnama и др. (Frontiers in Physics, 2019)
+    relation: supports
+  - source: eegcl-russian-experiments
+    locator: knowledge/texts/b02-eeg-claims/content.txt:5
+    quote: а также российскими экспериментами по регистрации излучения головы и глаз при когнитивных нагрузках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-goal
+  claim_en: The stated goal is a portable device that records modulations of biophoton emission from the eye area, extracts
+    frequency components matching brain rhythms and sends results in real time without electrodes or darkening.
+  claim_ru: Заявленная цель - портативное устройство, регистрирующее модуляции биофотонного излучения из области глаз, выделяющее
+    частотные компоненты, соответствующие ритмам мозга, и передающее результаты в реальном времени без электродов и затемнения.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:6
+    quote: создание портативного устройства, способного регистрировать модуляции биофотонного излучения из области глаз
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-natural-light
+  claim_en: The filter and sensor are said to separate the eye's own emission even at natural illumination up to 1000 lux;
+    frequency peaks are compared with typical EEG rhythms, and a match of spectral structures is said to confirm a correlation
+    between optical and electrical manifestations of brain activity.
+  claim_ru: Фильтр и сенсор, как сказано, выделяют собственное излучение глаза даже при естественной освещённости до 1000
+    лк; частотные пики сравниваются с типичными ритмами ЭЭГ, а совпадение спектральных структур, как сказано, подтверждает
+    корреляцию между оптическим и электрическим проявлением мозговой активности.
+  type: causal
+  polarity: null
+  scope_en: A description of how a match would be judged; no matching is shown in the text.
+  scope_ru: Описание того, как совпадение будет оцениваться; самого совпадения в тексте нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:7
+    quote: что позволяет выделить собственное биофотонное излучение глаза даже при естественной освещённости до 1000 лк
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:7
+    quote: совпадение спектральных структур подтверждает корреляцию между оптическим и электрическим проявлением мозговой
+      активности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-components
+  claim_en: 'To check feasibility the text names off-the-shelf parts: Hamamatsu S13360 avalanche photodiodes (sensitivity
+    to 10^-15 W), Andor iXon Ultra EMCCD arrays for single photons, Thorlabs filters with selectivity above 10^7, and STM32
+    and ESP32 microcontrollers with FFT modules. No datasheet is cited.'
+  claim_ru: 'Для проверки осуществимости текст называет серийные узлы: лавинные фотодиоды Hamamatsu S13360 (чувствительность
+    до 10^-15 Вт), EMCCD-матрицы Andor iXon Ultra для единичных фотонов, фильтры Thorlabs с избирательностью выше 10^7, микроконтроллеры
+    STM32 и ESP32 с модулями FFT. Паспорта изделий не приведены.'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: eegcl-part-hamamatsu
+    locator: knowledge/texts/b02-eeg-claims/content.txt:8
+    quote: лавинные фотодиоды Hamamatsu S13360 с чувствительностью до 10⁻¹⁵ Вт
+    relation: supports
+  - source: eegcl-part-andor
+    locator: knowledge/texts/b02-eeg-claims/content.txt:8
+    quote: EMCCD-матрицы Andor iXon Ultra для фиксации единичных фотонов
+    relation: supports
+  - source: eegcl-part-thorlabs
+    locator: knowledge/texts/b02-eeg-claims/content.txt:8
+    quote: оптические фильтры Thorlabs с избирательностью > 10⁷
+    relation: supports
+  - source: eegcl-part-mcu
+    locator: knowledge/texts/b02-eeg-claims/content.txt:8
+    quote: микроконтроллеры STM32 и ESP32 с встроенными модулями FFT
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-experiment
+  claim_en: The text says that 'in experimental conditions' the device registers stable intensity modulations in phase with
+    the EEG alpha rhythm, with a correlation of 0.85-0.9 at 500 lux. It gives no protocol, number of participants, recordings,
+    device build or analysis, and the description file of the same application reports no experiment.
+  claim_ru: Текст говорит, что «в экспериментальных условиях» устройство регистрирует стабильные модуляции интенсивности,
+    синфазные с альфа-ритмом ЭЭГ, с корреляцией 0,85-0,9 при освещённости 500 лк. Протокола, числа участников, записей, конструкции
+    устройства и анализа не приводится, а файл описания той же заявки эксперимента не сообщает.
+  type: observation
+  polarity: null
+  scope_en: The one place where the application files state a measured correlation; recorded as the document's own statement
+    of a result, not as a shown result.
+  scope_ru: Единственное место в файлах заявки, где заявлена измеренная корреляция; записано как собственное утверждение документа
+    о результате, а не как показанный результат.
+  tier: core
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:9
+    quote: В экспериментальных условиях устройство регистрирует стабильные модуляции интенсивности, синфазные с альфа-ритмом
+      ЭЭГ (корреляция 0,85–0,9 при освещённости 500 лк), что подтверждает возможность практической реализации метода.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Passed as what the document says (a stated correlation, no protocol). basis own-data kept; record_status left
+      at stated: the data itself is not in the document.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-variants
+  claim_en: 'Three designs are named: a glasses module with sensors in the frame and Bluetooth, a VR-headset variant with
+    sensors in the headset, and a stationary medical module with 8 recording channels for clinical research.'
+  claim_ru: 'Названы три исполнения: очковый модуль с сенсорами в оправе и Bluetooth, VR-вариант с сенсорами в шлеме и стационарный
+    медицинский модуль с 8 каналами регистрации для клинических исследований.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:13
+    quote: Медицинский модуль — стационарное устройство с 8 каналами регистрации для клинических исследований.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Cited quote covers only the third design (line 13); the glasses and VR designs stand at lines 11-12 and match the
+      claim. Passed.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-feasible
+  claim_en: The text concludes that the device rests on known physical principles of ultra-weak emission recording and on
+    existing photoelectronic components, which it says confirms technological feasibility.
+  claim_ru: Текст заключает, что устройство опирается на известные физические принципы регистрации ультраслабого излучения
+    и существующие фотоэлектронные компоненты, что, по его словам, подтверждает технологическую реализуемость.
+  type: opinion
+  polarity: null
+  scope_en: Feasibility of the parts is argued; the text does not show that the eye emission can be recorded by them in the
+    stated conditions.
+  scope_ru: Аргументируется осуществимость частей; текст не показывает, что излучение глаза ими можно записать в заявленных
+    условиях.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:14
+    quote: Предлагаемое устройство опирается на известные физические принципы регистрации ультраслабого излучения и существующие
+      фотоэлектронные компоненты, что подтверждает его технологическую реализуемость.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegcl-structure
+  claim_en: After the claim paragraph the same file holds a section headed 'Техническое решение' (technical solution), which
+    states the premise, the sources, the parts, the experimental statement and the designs.
+  claim_ru: После абзаца формулы в том же файле идёт раздел «Техническое решение», излагающий посылку, источники, узлы, экспериментальное
+    утверждение и исполнения.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-claims/content.txt:4
+    quote: Техническое решение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

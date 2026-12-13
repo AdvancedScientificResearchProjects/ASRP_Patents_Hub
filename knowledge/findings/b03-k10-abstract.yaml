@@ -1,0 +1,301 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-k10abs-no-identifiers
+  claim_en: The abstract is headed only 'Реферат' and gives no application number, office, date or status; it is an abstract,
+    not a grant document.
+  claim_ru: Реферат озаглавлен только «Реферат» и не даёт номера заявки, ведомства, даты или статуса; это реферат, а не документ
+    о выдаче.
+  type: observation
+  polarity: negative
+  scope_en: The document text carries no application number, filing office, filing date or procedural status; the only identifier
+    near it is the folder name in the repository, which is not part of the document.
+  scope_ru: Текст документа не содержит номера заявки, ведомства, даты подачи или процессуального статуса; единственный идентификатор
+    рядом - имя папки в репозитории, оно не часть документа.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:1
+    quote: Реферат
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10abs-complex
+  claim_en: The abstract describes the invention as a hardware-software complex with sensors of different kinds (electrical,
+    magnetic, biochemical, quantum, hyperbolic and others), software, neural networks, algorithms and AI models.
+  claim_ru: Реферат описывает изобретение как аппаратно-программный комплекс с сенсорами разной природы (электрические, магнитные,
+    биохимические, квантовые, гиперболические и иные), программным обеспечением, нейросетями, алгоритмами и моделями ИИ.
+  type: definition
+  polarity: positive
+  scope_en: Quantum and hyperbolic sensors are listed in one phrase; this file describes none of them and shows no data.
+  scope_ru: Квантовые и гиперболические сенсоры названы одной фразой; в этом файле они не описаны, данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:3
+    quote: Изобретение представляет собой аппаратно-программный комплекс, включающий сенсоры различной природы (электрические,
+      магнитные, биохимические, квантовые, гиперболические и иные)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10abs-purpose
+  claim_en: The abstract states that the system's aim is to objectify the evaluation of works of art and that it belongs to
+    cognitive technology, neurotechnology and psychophysiological analysis.
+  claim_ru: Реферат называет целью системы объективизацию оценки произведений искусства и относит её к когнитивным технологиям,
+    нейротехнологиям и психофизиологическому анализу.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:3
+    quote: с целью объективизации оценки произведений искусств
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10abs-author-viewer-states
+  claim_en: The abstract says the system registers and analyses state parameters of the author and of the viewer, induced
+    by visual, auditory, kinaesthetic and other influences, including states created in altered states of consciousness (sleep,
+    meditation, lucid dreams).
+  claim_ru: Реферат говорит, что система регистрирует и анализирует параметры состояния автора и зрителя, вызванные визуальными,
+    аудиальными, кинестетическими и иными воздействиями, в том числе созданными в изменённых состояниях сознания (сон, медитация,
+    осознанные сновидения).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:3
+    quote: Система регистрирует и анализирует параметры состояния автора и зрителя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10abs-nft
+  claim_en: The abstract says the data are visualised, compared and tokenised as a digital artefact, including an NFT.
+  claim_ru: Реферат говорит, что данные визуализируются, сопоставляются и токенизируются в виде цифрового артефакта, включая
+    NFT.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:3
+    quote: Данные визуализируются, сопоставляются и токенизируются в виде цифрового артефакта (включая NFT).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10abs-objective-value
+  claim_en: The abstract states the system is intended to objectify artistic value and to be applicable in science, culture,
+    education, psychotherapy and patent examination.
+  claim_ru: Реферат утверждает, что система предназначена для объективизации художественной ценности и применима в науке,
+    культуре, образовании, психотерапии, патентной экспертизе.
+  type: hypothesis
+  polarity: positive
+  scope_en: No data, method or reference supports that artistic value can be objectified; the sentence is a statement of purpose
+    and applicability.
+  scope_ru: Ни данных, ни метода, ни ссылки в поддержку того, что художественную ценность можно объективизировать, нет; предложение
+    - заявление о назначении и применимости.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:3
+    quote: Система предназначена для объективизации художественной ценности и применима в науке, культуре, образовании, психотерапии,
+      патентной экспертизе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A blinded comparison in which the system's output for works of art is checked against an independent
+    criterion (for example expert ratings made without sight of the output, or repeat recordings of the same work); no agreement
+    beyond chance would show the claim of objectified artistic value false.
+  falsifiable_by_ru: Слепое сравнение, где выход системы по произведениям искусства сверяется с независимым критерием (например,
+    оценки экспертов, данные без знания выхода системы, или повторные записи на том же произведении); отсутствие согласия
+    сверх случайного показало бы, что утверждение об объективизации художественной ценности неверно.
+  alternatives_en:
+  - The recorded signals reflect general arousal or attention, not artistic value.
+  - '''Artistic value'' may not be a quantity that a sensor can measure.'
+  alternatives_ru:
+  - Записанные сигналы отражают общее возбуждение или внимание, а не художественную ценность.
+  - «Художественная ценность» может не быть величиной, которую измеряет датчик.
+  assumptions_en:
+  - That EEG, skin response, heart rate and sleep recordings carry information about value.
+  - That a stable value exists apart from the viewer.
+  assumptions_ru:
+  - Что ЭЭГ, кожная реакция, пульс и запись сна несут сведения о ценности.
+  - Что существует устойчивая ценность отдельно от зрителя.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10abs-named-bodies
+  claim_en: The abstract names auction houses, art-research and conservation bodies, law-enforcement and heritage bodies and
+    Kazakh museums and institutes as examples of where the system is applicable.
+  claim_ru: Реферат называет аукционные дома, организации по исследованию и консервации искусства, правоохранительные и охранные
+    структуры, а также музеи и институты Казахстана как примеры мест применения системы.
+  type: definition
+  polarity: positive
+  scope_en: The names are examples of intended use; the abstract does not say that any named body has used, tested or agreed
+    to use the system.
+  scope_ru: Названия приведены как примеры предполагаемого применения; реферат не говорит, что какая-либо из названных организаций
+    использовала, проверяла или согласилась использовать систему.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:3
+    quote: Sotheby’s, Christie’s, Phillips, Bonhams, Heritage Auctions
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-abstract/content.txt:3
+    quote: Национальный музей Республики Казахстан
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

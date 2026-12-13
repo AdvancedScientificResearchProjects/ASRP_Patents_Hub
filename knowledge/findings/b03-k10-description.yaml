@@ -1,0 +1,1215 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-k10de-no-identifiers
+  claim_en: The description is headed 'Описание изобретения' and gives no application number, office, date or status.
+  claim_ru: Описание озаглавлено «Описание изобретения» и не даёт номера заявки, ведомства, даты или статуса.
+  type: observation
+  polarity: negative
+  scope_en: The document text carries no application number, filing office, filing date or procedural status; the only identifier
+    near it is the folder name in the repository, which is not part of the document.
+  scope_ru: Текст документа не содержит номера заявки, ведомства, даты подачи или процессуального статуса; единственный идентификатор
+    рядом - имя папки в репозитории, оно не часть документа.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:1
+    quote: Описание изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-field
+  claim_en: The description places the invention in psychophysiology, neuropsychology, digital humanities and cognitive analysis,
+    for objective evaluation of the emotional and cognitive impact of all forms of art and recording of states of consciousness
+    of the author and the viewer.
+  claim_ru: Описание относит изобретение к психофизиологии, нейропсихологии, цифровой гуманитаристике и когнитивному анализу,
+    для объективной оценки эмоционального и когнитивного воздействия всех форм искусства и фиксации состояний сознания автора
+    и зрителя.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:7
+    quote: Изобретение относится к области психофизиологии, нейропсихологии, цифровой гуманитаристики и когнитивного анализа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-art-forms
+  claim_en: The description says the technology covers the whole range of art forms (objects, performing arts, literature,
+    digital art, science-mathematical art, bio-art and neuro-art), existing and future.
+  claim_ru: Описание говорит, что технология охватывает весь спектр форм искусства (объекты, исполнительское искусство, литература,
+    цифровое искусство, научно-математическое искусство, биоарт и нейроарт), существующих и будущих.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:9
+    quote: 'Заявляемая технология охватывает весь спектр художественных форм, включая, но не ограничиваясь:'
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:18
+    quote: Система применима как к уже существующим, так и к перспективным видам искусства
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-other-life
+  claim_en: The description says the system can analyse perceptual response and cognitive-physiological correlates not only
+    in humans but in mammals, birds, insects, and the interaction of art with plants, fungi, microorganisms and biomaterials.
+  claim_ru: Описание говорит, что система может анализировать перцептивную реакцию и когнитивно-физиологические корреляты
+    не только у человека, но и у млекопитающих, птиц, насекомых, а также взаимодействие искусства с растениями, грибами, микроорганизмами
+    и биоматериалами.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated without data or reference.
+  scope_ru: Заявлено без данных и ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:18
+    quote: не только у человека, но и у других форм жизни — включая млекопитающих, птиц, насекомых
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-prior-subjective
+  claim_en: The description states that existing methods of evaluating works of art are mostly subjective and rest on the
+    opinions of experts or the audience.
+  claim_ru: Описание утверждает, что существующие методы оценки произведений искусства в основном субъективны и основаны на
+    мнениях экспертов или аудитории.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:21
+    quote: Существующие методы оценки произведений искусства преимущественно субъективны и основаны на мнениях экспертов или
+      аудитории.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-chatterjee
+  claim_en: The description says Chatterjee (2016) treats the neurophysiological bases of aesthetic experience but does not
+    propose a system for objective evaluation of art.
+  claim_ru: Описание говорит, что Chatterjee (2016) рассматривает нейрофизиологические основы эстетического опыта, но не предлагает
+    системы объективной оценки искусства.
+  type: review-statement
+  polarity: positive
+  scope_en: A statement of what the cited work lacks; the work was not opened here.
+  scope_ru: Утверждение о том, чего нет в цитируемой работе; работа здесь не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-chatterjee
+    locator: knowledge/texts/b03-k10-description/content.txt:22
+    quote: рассматриваются нейрофизиологические основы эстетического опыта, однако не предлагается система для объективной
+      оценки искусства
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-magsamen
+  claim_en: The description says Magsamen and Ross (2019) discuss the effect of art on the brain but give no methodology for
+    quantifying it.
+  claim_ru: Описание говорит, что Magsamen и Ross (2019) обсуждают влияние искусства на мозг, но не дают методологии его количественной
+    оценки.
+  type: review-statement
+  polarity: positive
+  scope_en: A statement of what the cited work lacks; the work was not opened here.
+  scope_ru: Утверждение о том, чего нет в цитируемой работе; работа здесь не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-magsamen
+    locator: knowledge/texts/b03-k10-description/content.txt:22
+    quote: обсуждается влияние искусства на мозг, но отсутствует методология количественной оценки этого влияния [2]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-closest-analogue
+  claim_en: The description names US20230191073A1 as the closest analogue, calls it a 'patent' describing a system for analysing
+    neurophysiological reactions to stimuli including art, and says it does not take into account the artist's state at creation
+    nor compare it with viewers' reactions.
+  claim_ru: Описание называет ближайшим аналогом US20230191073A1, называет его «патентом», описывающим систему анализа нейрофизиологических
+    реакций на стимулы, включая искусство, и говорит, что она не учитывает состояние художника при создании и не сопоставляет
+    его с реакциями зрителей.
+  type: review-statement
+  polarity: positive
+  scope_en: The text calls the item a patent while the reference list prints the number as 'US 2023/0191073 A1' (line 61);
+    whether it is a granted patent is not stated in the document. The list also gives the title 'Method and apparatus for
+    neuroenhancement to enhance emotional response', which differs in wording from the text's description of the item. The
+    item was not opened.
+  scope_ru: Текст называет объект патентом, тогда как список печатает номер как «US 2023/0191073 A1» (строка 61); выдан ли
+    он как патент, документ не говорит. Список также даёт название «Method and apparatus for neuroenhancement to enhance emotional
+    response», по формулировке отличающееся от описания объекта в тексте. Объект не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-us-application
+    locator: knowledge/texts/b03-k10-description/content.txt:23
+    quote: Наиболее близким аналогом является патент US20230191073A1 [3], который описывает систему анализа нейрофизиологических
+      реакций на стимулы, включая искусство.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-kiu
+  claim_en: The description says Kiu (2023) analyses brain responses to art with functional MRI, but the method needs expensive
+    equipment and gives no tools for recording states of consciousness during creation.
+  claim_ru: Описание говорит, что Kiu (2023) анализирует реакции мозга на искусство с помощью функциональной МРТ, но метод
+    требует дорогого оборудования и не даёт инструментов для фиксации состояний сознания при создании.
+  type: review-statement
+  polarity: positive
+  scope_en: The work was not opened here.
+  scope_ru: Работа здесь не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-kiu
+    locator: knowledge/texts/b03-k10-description/content.txt:24
+    quote: анализируются реакции мозга на искусство с использованием функциональной МРТ
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-hyperscanning-claim
+  claim_en: The description says modern inter-brain synchrony and hyperscanning research shows that in joint tasks such as
+    team online games EEG synchronisation, mainly in alpha, beta and gamma bands, correlates with team success and productivity.
+  claim_ru: Описание говорит, что современные исследования межмозговой синхронности и гиперсканирования показывают, что в
+    совместных задачах, например командных онлайн-играх, синхронизация ЭЭГ, главным образом в альфа, бета и гамма диапазонах,
+    коррелирует с успехом и продуктивностью команды.
+  type: correlation
+  polarity: positive
+  scope_en: No study is named at this sentence; the retold finding cannot be checked from the text.
+  scope_ru: У этого предложения исследование не названо; пересказанный результат нельзя проверить по тексту.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-hyperscanning-implicit
+    locator: knowledge/texts/b03-k10-description/content.txt:25
+    quote: в задачах совместной деятельности — например, командные онлайн-игры — активируется синхронизация мозговых сигналов
+      (EEG), особенно в альфа, бета и гамма-диапазонах, что кореллирует с успехом командного взаимодействия и продуктивностью
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-hyperscanning-inference
+  claim_en: From that, the description infers that such signatures of cognitive convergence can be recorded and measured in
+    group artistic or performance practice.
+  claim_ru: Отсюда описание делает вывод, что подобные сигнатуры когнитивной конвергенции можно фиксировать и измерять в групповой
+    художественной или перформативной практике.
+  type: hypothesis
+  polarity: positive
+  scope_en: The inference goes from online team games to artistic practice without a cited test in art settings.
+  scope_ru: Вывод идёт от командных онлайн-игр к художественной практике без цитируемой проверки в художественных условиях.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: k10de-hyperscanning-implicit
+    locator: knowledge/texts/b03-k10-description/content.txt:25
+    quote: Это свидетельствует о том, что подобные сигнатуры когнитивной конвергенции можно фиксировать и измерять в условиях
+      групповой художественной или перформативной практики.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-barrett
+  claim_en: The description says Barrett (2017) shows that REM sleep activates visualisation and associative-thinking areas
+    with dopaminergic and serotonergic control switched off, which promotes cognitive flexibility and insights.
+  claim_ru: Описание говорит, что Barrett (2017) показывает, что REM-сон активирует зоны визуализации и ассоциативного мышления
+    при отключённом дофаминергическом и серотонинергическом контроле, что способствует когнитивной гибкости и инсайтам.
+  type: review-statement
+  polarity: positive
+  scope_en: The work was not opened here.
+  scope_ru: Работа здесь не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-barrett
+    locator: knowledge/texts/b03-k10-description/content.txt:26
+    quote: REM-сон активирует зоны визуализации и ассоциативного мышления при отключённом дофаминергическом и серотонинергическом
+      контроле, что способствует когнитивной гибкости и инсайтам [5]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-sleep-tasks
+  claim_en: The description says experimental data (for example the Number Reduction Task) show a higher probability of solving
+    tasks after sleep and that dream incubation can bring problem solutions in dreams.
+  claim_ru: Описание говорит, что экспериментальные данные (например, Number Reduction Task) показывают рост вероятности решения
+    задач после сна, а инкубация снов может приводить к решениям во сне.
+  type: review-statement
+  polarity: positive
+  scope_en: No source is named for the Number Reduction Task or the incubation statement.
+  scope_ru: Для Number Reduction Task и утверждения об инкубации источник не назван.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-dream-tasks-implicit
+    locator: knowledge/texts/b03-k10-description/content.txt:27
+    quote: Экспериментальные данные (например, Number Reduction Task) показывают рост вероятности решения задач после сна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-sleep-polysomnography-inference
+  claim_en: The description concludes that neurocognitive processes recorded with polysomnography have practical significance
+    and can be analysed within the claimed system.
+  claim_ru: Описание заключает, что нейрокогнитивные процессы, зафиксированные полисомнографией, имеют практическое значение
+    и могут быть проанализированы в рамках заявляемой системы.
+  type: opinion
+  polarity: positive
+  scope_en: The experiments just described are not stated to have used polysomnography.
+  scope_ru: О только что описанных экспериментах не сказано, что в них использовалась полисомнография.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: k10de-dream-tasks-implicit
+    locator: knowledge/texts/b03-k10-description/content.txt:27
+    quote: Это подтверждает, что зафиксированные с помощью полисомнографии нейрокогнитивные процессы имеют практическое значение
+      и могут быть проанализированы в рамках заявляемой системы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-johnson
+  claim_en: The description presents 'Johnson et al.' (2020) as a prototype that studies viewers' emotional reactions to art
+    with skin-response sensors but ignores the artist's cognitive processes and states of consciousness.
+  claim_ru: Описание представляет «Johnson et al.» (2020) как прототип, исследующий эмоциональные реакции зрителей на искусство
+    с датчиками кожно-гальванической реакции, но не учитывающий когнитивные процессы и состояния сознания художника.
+  type: review-statement
+  polarity: positive
+  scope_en: The cited work is not identified (see its source record); the characterisation cannot be checked.
+  scope_ru: Цитируемая работа не опознана (см. запись источника); характеристику нельзя проверить.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10de-johnson
+    locator: knowledge/texts/b03-k10-description/content.txt:28
+    quote: Прототипом изобретения также можно считать систему, описанную в статье Johnson et al. "Emotion Analysis in Art
+      Perception" (2020
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-prior-conclusion
+  claim_en: The description concludes that it is evident current approaches do not integrate data on the artist's state of
+    consciousness with viewers' reactions, and the invention aims to remove this gap.
+  claim_ru: 'Описание заключает, что очевидно: современные подходы не обеспечивают интеграции данных о состоянии сознания
+    художника и реакциях зрителей, и изобретение направлено на устранение этого недостатка.'
+  type: opinion
+  polarity: positive
+  scope_en: Judged against the six works cited in the text; no search method is described.
+  scope_ru: Оценка относительно шести цитируемых в тексте работ; метод поиска не описан.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: k10de-chatterjee
+    locator: knowledge/texts/b03-k10-description/content.txt:29
+    quote: очевидно, что современные подходы не обеспечивают интеграции данных о состоянии сознания художника и реакциях зрителей
+      для создания объективной системы оценки произведений искусства
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-essence
+  claim_en: The description's essence statement says the system records, analyses and compares the artist's neurophysiological
+    and cognitive data during creation, including when the work is visualised in a dream, with viewers' reactions, which allows
+    objective evaluation of the degree of transfer of emotional and cognitive state from author to audience.
+  claim_ru: 'Сущность изобретения: система фиксирует, анализирует и сопоставляет нейрофизиологические и когнитивные данные
+    художника при создании, в том числе когда произведение визуализируется во сне, с реакциями зрителей, что позволяет объективно
+    оценивать степень передачи эмоционального и когнитивного состояния от автора к аудитории.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated as a capability; no measurement of 'transfer of state' or of its degree is defined or shown.
+  scope_ru: Заявлено как возможность; измерение «передачи состояния» и её степени не определено и не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:32
+    quote: Это позволяет объективно оценивать степень передачи эмоционального и когнитивного состояния от автора к аудитории
+      через произведение искусства
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Showing that the system's measure of 'transfer of state' from author to audience does not differ between
+    real author-viewer pairs and shuffled pairs; no difference would show the stated capability false.
+  falsifiable_by_ru: Показать, что мера «передачи состояния» от автора к зрителю в системе не отличается у реальных пар автор-зритель
+    и у перемешанных пар; отсутствие различия показало бы, что заявленная способность неверна.
+  alternatives_en:
+  - Both author and viewer may react to the same stimulus without any transfer.
+  - Similarity of signals may reflect shared task or setting.
+  alternatives_ru:
+  - Автор и зритель могут реагировать на один стимул без всякой передачи.
+  - Сходство сигналов может отражать общую задачу или обстановку.
+  assumptions_en:
+  - That similar recordings mean a transferred state.
+  - That the author's state at creation can be recorded in the same way as the viewer's.
+  assumptions_ru:
+  - Что сходные записи означают переданное состояние.
+  - Что состояние автора при создании можно записать так же, как у зрителя.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-technical-result
+  claim_en: The technical result is stated as a system able to record, analyse and compare the author's states of consciousness
+    (including lucid dreams) and viewers' reactions with neurophysiological sensors and machine learning, and present them
+    in unified digital form with NFT tokenisation.
+  claim_ru: Технический результат заявлен как система, способная фиксировать, анализировать и сопоставлять состояния сознания
+    автора (включая осознанные сны) и реакции зрителей с помощью нейрофизиологических сенсоров и машинного обучения и представлять
+    их в унифицированной цифровой форме с токенизацией NFT.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:43
+    quote: Техническим результатом является создание системы, способной фиксировать, анализировать и сопоставлять состояния
+      сознания автора произведения (включая осознанные сны) и реакции зрителей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-figures-listed
+  claim_en: The description lists three figures (functional scheme, EEG processing algorithm, NFT structure); in this batch
+    no figure file stands with it and the text shows only the heading of Figure 1.
+  claim_ru: Описание перечисляет три фигуры (функциональная схема, алгоритм обработки ЭЭГ, структура NFT); в этой партии файла
+    фигур при нём нет, а в тексте повторён только заголовок Фигуры 1.
+  type: observation
+  polarity: positive
+  scope_en: Whether figure files exist elsewhere in the repository is not established by this document.
+  scope_ru: Существуют ли файлы фигур в другом месте репозитория, этот документ не устанавливает.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:38
+    quote: Figure 2 Алгоритм обработки данных от ЭЭГ и визуализации эмоциональных кластеров (блок-схема)
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:40
+    quote: Figure 3 Структура NFT с интеграцией биометрических метаданных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-architecture-sensors
+  claim_en: The description says the system records biometric parameters of the author at creation (1) and of viewers (2)
+    with EEG, skin response, heart rate, polysomnography and modules for 'energy parameters' (gas-discharge visualisation,
+    bioimpedance and Raman spectroscopy), and can record sleep phases including lucid dreams.
+  claim_ru: Описание говорит, что система регистрирует биометрические параметры автора при создании (1) и зрителей (2) с помощью
+    ЭЭГ, кожной реакции, пульса, полисомнографии и модулей «энергетических параметров» (газоразрядная визуализация, биоимпедансная
+    и рамановская спектроскопия) и может фиксировать фазы сна, включая осознанные сновидения.
+  type: definition
+  polarity: positive
+  scope_en: The text gives no definition of 'energy parameters' and no reference for what the named methods measure in this
+    setting.
+  scope_ru: Текст не определяет «энергетические параметры» и не даёт ссылок на то, что названные методы измеряют в этом контексте.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:49
+    quote: а также модули визуализации энергетических параметров (газоразрядная визуализация, биоимпедансная и рамановская
+      спектроскопия)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-architecture-processing
+  claim_en: The description says the data go to a collection and pre-processing module (3), then machine learning finds features,
+    correlations and clusters (4), results are shown as cognitive graphs and emotional maps (5), and an impact estimate is
+    formed from state-synchronisation and emotional-depth metrics (6).
+  claim_ru: Описание говорит, что данные поступают в модуль сбора и предобработки (3), затем машинное обучение выделяет признаки,
+    корреляции и кластеры (4), результаты показываются как когнитивные графы и эмоциональные карты (5), а оценка воздействия
+    формируется по метрикам синхронизации состояний и глубины эмоционального отклика (6).
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:50
+    quote: Далее происходит формирование оценки воздействия произведения через метрики синхронизации состояний и глубины эмоционального
+      отклика (6).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-block-numbering-gap
+  claim_en: The text refers to numbered blocks (1) to (6), then (9) and (10); blocks (7) and (8) are not mentioned.
+  claim_ru: Текст ссылается на пронумерованные блоки (1)-(6), затем (9) и (10); блоки (7) и (8) не упомянуты.
+  type: observation
+  polarity: negative
+  scope_en: The missing blocks may appear in a figure that is not part of this file.
+  scope_ru: Недостающие блоки могут быть на рисунке, не входящем в этот файл.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:50
+    quote: метрики синхронизации состояний и глубины эмоционального отклика (6)
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:51
+    quote: с использованием протокола NFT (9)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-nft-structure
+  claim_en: The description says the digital token holds the visual image, metadata on the creation process (including the
+    author's state-of-consciousness parameters) and data on viewers' reactions, standardised by a unification module compatible
+    with IPFS and ERC-721/1155.
+  claim_ru: Описание говорит, что цифровой токен содержит изображение, метаданные о процессе создания (включая параметры состояния
+    сознания автора) и данные о реакциях зрителей, стандартизируемые модулем унификации, совместимым с IPFS и ERC-721/1155.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:51
+    quote: Цифровой токен содержит визуальное изображение, метаданные о процессе создания (включая параметры состояния сознания
+      автора) и данные о реакциях зрителей.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-physical-transmission
+  claim_en: 'The description says the system realises digital and physical transmission of mental content: data recorded at
+    creation can be tied to a material carrier such as a canvas.'
+  claim_ru: 'Описание говорит, что система реализует цифровую и физическую передачу ментального содержания: данные, зафиксированные
+    при создании, можно привязать к материальному носителю, например холсту.'
+  type: hypothesis
+  polarity: positive
+  scope_en: What is described is attaching recorded data to a carrier or to metadata; no transfer of mental content to a person
+    is described or shown.
+  scope_ru: Описано прикрепление записанных данных к носителю или метаданным; передача ментального содержания человеку не
+    описана и не показана.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:52
+    quote: 'Система реализует как цифровую, так и физическую передачу ментального содержания: данные, зафиксированные в момент
+      создания, могут быть привязаны к материальному носителю (холсту, объекту)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-general-principle
+  claim_en: The description says the solution is not limited to a specific set of sensors or processing methods, so that what
+    is patented is not only a specific system but a general principle of linking measured neurophysiological parameters of
+    a biological object with the products of its neurocognitive activity.
+  claim_ru: Описание говорит, что решение не ограничено конкретным набором сенсоров или методов обработки, так что патентуется
+    не только конкретная система, но и общий принцип связывания измеряемых нейрофизиологических параметров биологического
+    объекта с результатами его нейрокогнитивной деятельности.
+  type: definition
+  polarity: positive
+  scope_en: This states the breadth the applicant intends for the description; what the claims text covers is the claim paragraph
+    (see the claims file), and the document does not say whether any scope was granted.
+  scope_ru: Здесь изложена ширина, которую имеет в виду заявитель; объём формулы определяет абзац формулы (см. файл формулы),
+    а выдан ли какой-либо объём, документ не говорит.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:53
+    quote: Тем самым патентуется не только конкретная система, но и общий принцип связывания измеряемых нейрофизиологических
+      параметров биологического объекта с результирующими произведениями его нейрокогнитивной деятельности.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-sleep-images-claim
+  claim_en: The description adds that polysomnography is provided for recording visual images arising in the artist's sleep,
+    as well as spectroscopic methods.
+  claim_ru: Описание добавляет, что предусмотрено использование полисомнографии для фиксации визуальных образов, возникающих
+    во сне художника, а также спектроскопических методов.
+  type: hypothesis
+  polarity: positive
+  scope_en: No source is cited for recording dream images by polysomnography; the fMRI works cited elsewhere in the application
+    concern perceived images.
+  scope_ru: Источник по фиксации образов сна полисомнографией не приведён; работы по фМРТ, цитируемые в заявке, касаются воспринимаемых
+    образов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:55
+    quote: Дополнительно предусмотрено использование полисомнографии для фиксации визуальных образов, возникающих во сне художника
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A test in which dream images recorded by polysomnography are compared with the sleeper's report on waking;
+    no better-than-chance match would show the claim false.
+  falsifiable_by_ru: Проверка, где образы сна, «записанные» полисомнографией, сравниваются с отчётом спавшего после пробуждения;
+    отсутствие совпадения лучше случая показало бы, что утверждение неверно.
+  alternatives_en:
+  - Polysomnography records sleep stages and body signals, not images.
+  - Any match could arise from chance or from the sleeper's expectations.
+  alternatives_ru:
+  - Полисомнография записывает стадии сна и телесные сигналы, а не образы.
+  - Любое совпадение может быть случайным или идти от ожиданий спящего.
+  assumptions_en:
+  - That visual dream content leaves a signal in polysomnographic channels.
+  - That the sleeper's report is a reliable reference.
+  assumptions_ru:
+  - Что зрительное содержание сна оставляет сигнал в каналах полисомнографии.
+  - Что отчёт спавшего служит надёжным эталоном.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-year-nishimoto
+  claim_en: The same application dates the Nishimoto reconstruction study 2011 in the claims file and 2012 in the description's
+    reference list.
+  claim_ru: Одна и та же заявка датирует исследование Nishimoto по реконструкции 2011 годом в файле формулы и 2012 годом в
+    списке литературы описания.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:10
+    quote: Nishimoto S. et al. (2011)
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:70
+    quote: Reconstructing visual experiences from brain activity evoked by natural movies; 2012
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-year-kiu
+  claim_en: The description dates the Kiu work 2023 in the prior-art text and 2024 in a later reference-list entry.
+  claim_ru: Описание датирует работу Kiu 2023 годом в тексте об уровне техники и 2024 годом в позднейшем пункте списка литературы.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:24
+    quote: '(Kiu, 2023, DOI: 10.1007/978-3-031-42323-9_2)'
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:75
+    quote: 'Art and Neuroaesthetics: Understanding the Brain''s Response to Art Article ; 2024'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10de-list-longer-than-citations
+  claim_en: The list of sources has 14 items although the text cites [1] to [6]; items 7 to 14 repeat or add works (including
+    a 2020 EEG synchronisation-stability study and the open dataset) without being tied to a sentence.
+  claim_ru: Список источников содержит 14 пунктов, хотя в тексте цитируются [1]-[6]; пункты 7-14 повторяют или добавляют работы
+    (в том числе ЭЭГ-исследование 2020 г. об устойчивости синхронизации и открытый набор данных) без привязки к предложению.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-description/content.txt:77
+    quote: '(Synchronization Stability Model of Complex Brain Networks: An EEG Study; 2020; PMID:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

@@ -1,0 +1,262 @@
+standard: asrp-knowledge/1.2
+run_id: run-patents-hub-v02-check
+date: '2026-12-13'
+corner: patents-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: knowledge/texts/b02-eeg-abstract
+  sha256: null
+- path: knowledge/texts/b02-eeg-claims
+  sha256: null
+- path: knowledge/texts/b02-eeg-description
+  sha256: null
+- path: knowledge/texts/b02-eeg-figure
+  sha256: null
+- path: knowledge/texts/b02-gfs-abstract
+  sha256: null
+- path: knowledge/texts/b02-gfs-claims
+  sha256: null
+- path: knowledge/texts/b02-gfs-description
+  sha256: null
+- path: knowledge/texts/b02-gfs-figure
+  sha256: null
+- path: knowledge/texts/b02-hfs-abstract
+  sha256: null
+- path: knowledge/texts/b02-hfs-claims
+  sha256: null
+- path: knowledge/texts/b02-hfs-description
+  sha256: null
+- path: knowledge/texts/b02-hfs-figure
+  sha256: null
+outputs:
+- path: knowledge/findings/b02-eeg-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b02-eeg-claims.yaml
+  sha256: null
+- path: knowledge/findings/b02-eeg-description.yaml
+  sha256: null
+- path: knowledge/findings/b02-eeg-figure.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-claims.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-description.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-figure.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-claims.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-description.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-figure.yaml
+  sha256: null
+counts:
+  findings_checked: 124
+  passed: 121
+  failed: 3
+  promoted_core: 65
+documents:
+- path: knowledge/texts/b02-eeg-abstract
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  promoted_core: 4
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-eeg-claims
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-eeg-description
+  findings_checked: 18
+  passed: 18
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-eeg-figure
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  failed_ids: []
+  promoted_core: 3
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-gfs-abstract
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-gfs-claims
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-gfs-description
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-gfs-figure
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  promoted_core: 2
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-hfs-abstract
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+- path: knowledge/texts/b02-hfs-claims
+  findings_checked: 16
+  passed: 14
+  failed: 2
+  failed_ids:
+  - f-hfscl-bib-books
+  - f-hfscl-bib-nelson
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted. Failed
+    ids carry the reason in verification.notes.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента. Причина у не прошедших — в verification.notes.'
+- path: knowledge/texts/b02-hfs-description
+  findings_checked: 18
+  passed: 17
+  failed: 1
+  failed_ids:
+  - f-hfsde-refs-block
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted. Failed
+    ids carry the reason in verification.notes.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента. Причина у не прошедших — в verification.notes.'
+- path: knowledge/texts/b02-hfs-figure
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  failed_ids: []
+  promoted_core: 3
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the extracted text and found verbatim (quote_check
+    0 errors); each claim compared with the surrounding text, and for the application claims and description the .docx structure
+    was checked where a claim depends on it. proven is set only on own-text findings (the document says this); study-text
+    and own-data findings stay stated. No applicant or other personal names, contacts, prices or contract terms recorded;
+    the placeholders for surnames in the GFS text are kept as placeholders. No finding says an application was granted.
+  notes_ru: 'Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check:
+    0 ошибок); утверждения сверены с окружающим текстом, структура .docx проверена там, где от неё зависит утверждение. proven
+    только у own-text (документ так говорит); study-text и own-data остаются stated. Имён заявителей и других лиц, контактов,
+    цен и условий договоров нет; заменители фамилий в тексте GFS оставлены заменителями. Ни одно утверждение не говорит о
+    выдаче патента.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,231 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-eegab-identity
+  claim_en: The abstract file prints no application number, filing date, receiving office or examination status; only the
+    folder name patents/kazpatent/documents/2025_1097.1 and the Kazpatent cabinet snapshot tie it to application 2025/1097.1,
+    and nothing in the text says the application was granted.
+  claim_ru: Файл реферата не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы; с заявкой 2025/1097.1
+    его связывают только имя папки patents/kazpatent/documents/2025_1097.1 и снимок кабинета Казпатента, а о выдаче в тексте
+    ничего не сказано.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, office, number and date; the
+    file carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», ведомство, номер и дата; в файле нет
+    колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-abstract/content.txt:1
+    quote: Реферат
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegab-field
+  claim_en: 'The abstract places the invention in biophysics and neurotechnology: a device for non-invasive recording of human
+    brain activity.'
+  claim_ru: 'Реферат относит изобретение к биофизике и нейротехнологиям: устройство для неинвазивной регистрации мозговой
+    активности человека.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-abstract/content.txt:3
+    quote: Изобретение относится к области биофизики и нейротехнологий, в частности к устройствам для неинвазивной регистрации
+      мозговой активности человека.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegab-principle
+  claim_en: The device is said to passively read low-intensity biophoton emission from the eye region and to analyse its modulations,
+    which are said to contain information on brain rhythms. No data is given.
+  claim_ru: Устройство, как сказано, пассивно считывает низкоинтенсивное биофотонное излучение из области глаз и анализирует
+    его модуляции, которые, как сказано, содержат информацию о ритмах мозга. Данных не приводится.
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-abstract/content.txt:3
+    quote: пассивного считывания низкоинтенсивного биофотонного излучения, исходящего из области глаз, и анализа его модуляций,
+      содержащих информацию о ритмах мозга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegab-parts
+  claim_en: 'Stated parts: high-sensitivity photon sensors, narrow-band optical filters, a microcontroller with a spectral-analysis
+    (FFT) module and a data interface.'
+  claim_ru: 'Заявленные части: фотонные сенсоры высокой чувствительности, узкополосные оптические фильтры, микроконтроллер
+    с модулем спектрального анализа (FFT) и интерфейс передачи данных.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-abstract/content.txt:3
+    quote: Система включает фотонные сенсоры высокой чувствительности, узкополосные оптические фильтры, микроконтроллер с
+      программным модулем спектрального анализа (FFT) и интерфейс передачи данных.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegab-bands
+  claim_en: The device is said to extract alpha, beta, theta and delta rhythms in natural light, without electrodes or illumination
+    sources; the stated technical result is real-time non-invasive recording and portable use in natural light.
+  claim_ru: Устройство, как сказано, выделяет альфа-, бета-, тета- и дельта-ритмы при естественном освещении без электродов
+    и источников подсветки; заявленный технический результат - неинвазивная регистрация в реальном времени и портативное использование
+    при естественном освещении.
+  type: causal
+  polarity: null
+  scope_en: No recording, comparison with EEG or accuracy is shown in the abstract.
+  scope_ru: Реферат не показывает ни записи, ни сравнения с ЭЭГ, ни точности.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-abstract/content.txt:3
+    quote: Устройство обеспечивает выделение альфа-, бета-, тета- и дельта-ритмов при естественной освещённости без применения
+      электродов и источников подсветки.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

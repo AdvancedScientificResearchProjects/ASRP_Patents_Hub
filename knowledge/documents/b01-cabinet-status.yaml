@@ -1,0 +1,108 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-patents-cabinet-status
+  path: patents/kazpatent/cabinet-status-2026-07-14.md
+  title_en: Kazpatent cabinet - application status snapshot (2026-07-14)
+  title_ru: Kazpatent кабинет - снимок статуса заявок (2026-07-14)
+  genre: reference
+  topic: patents
+  thesis_en: 'A snapshot of an authenticated Kazpatent cabinet lists five applications (numbers, titles, filing dates of 7-12
+    November 2025, current stages: three in substantive examination, one in registration, one in formal examination), warns
+    that stage dates are sync times, and reconciles them with the memory canon: three numbers match, two changed, two are
+    absent. No granted patent appears.'
+  thesis_ru: 'Снимок аутентифицированного кабинета Kazpatent перечисляет пять заявок (номера, названия, даты подачи 7-12 ноября
+    2025, текущие стадии: три в экспертизе по существу, одна в регистрации, одна в формальной экспертизе), предупреждает,
+    что даты стадий - время синхронизации, и сверяет их с каноном памяти: три номера совпали, два изменились, два отсутствуют.
+    Выданных патентов нет.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-cabinet-app-1095
+    relation: supports
+  - finding: f-cabinet-app-1096
+    relation: supports
+  - finding: f-cabinet-app-1097
+    relation: supports
+  - finding: f-cabinet-stage-date-caveat
+    relation: qualifies
+  - finding: f-cabinet-no-grant-stage
+    relation: supports
+  - finding: f-cabinet-art-number-change
+    relation: hypothesis_source
+  source_base_en: 'The authenticated Kazpatent cabinet, read by the organisation''s tool (login-only, not opened in this run),
+    so the rows are the file''s account of the office''s own record; the reconciliation rests on asrp.memory canon files and
+    investigations that were not opened. It marks its own limits: stage dates are sync times, applicant data left out, two
+    items not found. Number-change readings are inferences from titles.'
+  source_base_ru: 'Аутентифицированный кабинет Kazpatent, считанный тулом организации (только по входу, в этом прогоне не
+    открывался), поэтому строки - изложение файлом собственной записи ведомства; сверка опирается на файлы канона asrp.memory
+    и исследования, не открывавшиеся. Файл сам обозначает пределы: даты стадий - время синка, данные заявителей исключены,
+    два объекта не найдены. Утверждения об изменении номеров - выводы по названиям.'
+  links_internal:
+  - document: patents/kazpatent/README.md
+    relation: related
+    note_en: Its table of seven repositories is the list the reconciliation compares against, and its last section summarises
+      this snapshot.
+    note_ru: Его таблица семи репозиториев - список, с которым сверяется снимок, а последний раздел пересказывает снимок.
+    evidence: patents/kazpatent/cabinet-status-2026-07-14.md:53
+  - document: patents/kazpatent/data/applications-2026-07-14.json
+    relation: related
+    note_en: Machine-readable export of the same cabinet pull; the numbers and filing dates agree, the status wording differs.
+    note_ru: Машиночитаемый экспорт той же выгрузки кабинета; номера и даты подачи совпадают, формулировки статусов различаются.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-patent-exam-stage-substantive-examination
+    relation: supports
+    strength: direct
+    finding: f-cabinet-app-1095
+    note_en: The snapshot places KZ 2025/1095.1 in substantive examination (in progress).
+    note_ru: Снимок помещает KZ 2025/1095.1 в экспертизу по существу (в работе).
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: supports
+    strength: direct
+    finding: f-cabinet-no-grant-stage
+    note_en: No grant stage appears among the five histories.
+    note_ru: Стадии выдачи нет ни в одной из пяти историй.
+  - target: asrp-drift:p-two-primary-documents
+    relation: qualifies
+    strength: direct
+    finding: f-cabinet-drift-number-change
+    note_en: The study's KZ 413554 is read by the snapshot as superseded by cabinet number 2026/0347.1, status formal examination.
+    note_ru: Номер исследования KZ 413554 снимок читает как заменённый номером кабинета 2026/0347.1, статус - формальная экспертиза.
+  - target: inspira-x:p-4
+    relation: supports
+    strength: direct
+    finding: f-cabinet-two-absent
+    note_en: Inspira-X 2025/0914.1 is not found in this cabinet, so its status remains unchecked.
+    note_ru: Inspira-X 2025/0914.1 в этом кабинете не найден, статус остаётся непроверенным.
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: same_topic
+    strength: thematic
+    note_en: The snapshot lists applications under examination, which are filings and not scientific validation.
+    note_ru: Снимок перечисляет заявки в экспертизе, то есть подачи, а не научную валидацию.
+  links_other_hubs:
+  - target: 'repo: kazpatent (organisation tool)'
+    relation: cites
+    note_en: Pulled the cabinet.
+    note_ru: Считал кабинет.
+  - target: 'copyright: US TXu002114560'
+    relation: mentions
+    note_en: Compared with the GFS title.
+    note_ru: Сопоставлено с названием GFS.
+  open_questions_en:
+  - Are the real stage dates and the office's own wording of statuses available from official correspondence?
+  - Are cabinet 2026/000010 and 2026/0347.1 the same filings as the canon's 2025/0592.1 + PCT 412362 and KZ 413554, or separate
+    ones?
+  - Where are Inspira-X 2025/0914.1 and Body Food System registered?
+  open_questions_ru:
+  - Доступны ли реальные даты стадий и формулировки статусов самого ведомства из официальной переписки?
+  - Те ли же это подачи, что 2025/0592.1 + PCT 412362 и KZ 413554 в каноне, или отдельные?
+  - Где зарегистрированы Inspira-X 2025/0914.1 и Body Food System?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

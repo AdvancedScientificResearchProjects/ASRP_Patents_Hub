@@ -1,0 +1,54 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b03-k347-figure
+  path: knowledge/texts/b03-k347-figure
+  title_en: 'Figure of the second application: structural diagram of the multilevel system (file Figure1SynchroV1.pdf)'
+  title_ru: 'Фигура второй заявки: структурная схема многоуровневой системы (файл Figure1SynchroV1.pdf)'
+  genre: reference
+  topic: patents
+  thesis_en: The PDF carries one figure captioned as the structural diagram of the multilevel system (МСМКНиОКП); its text
+    layer holds only the title and the caption, so the diagram itself is not read here.
+  thesis_ru: PDF содержит одну фигуру, подписанную как структурная схема многоуровневой системы (МСМКНиОКП); в текстовом слое
+    только название и подпись, сама схема здесь не прочитана.
+  author_en: null
+  series:
+    id: kazpatent-2026-0347-documents
+    part: 4
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-k347fig-caption
+    relation: supports
+  - finding: f-k347fig-system-and-method
+    relation: qualifies
+  - finding: f-k347fig-no-identifiers
+    relation: qualifies
+  source_base_en: The file is a drawing; only its text layer was extracted. It cites nothing.
+  source_base_ru: Файл - чертёж; извлечён только его текстовый слой. Ничего не цитирует.
+  links_internal:
+  - document: knowledge/texts/b03-k347-description
+    relation: part_of_series
+    note_en: The description refers to this figure as Fig. 1 and lists six blocks of it.
+    note_ru: Описание ссылается на эту фигуру как на Фиг. 1 и перечисляет шесть её блоков.
+    evidence: thematic
+  - document: knowledge/texts/b03-k347-claims
+    relation: part_of_series
+    note_en: The claims file uses the same name МСМКНиОКП.
+    note_ru: Файл формулы использует то же имя МСМКНиОКП.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Do the blocks drawn in the diagram match the six blocks the description lists?
+  - Is any text inside the diagram graphic only?
+  open_questions_ru:
+  - Совпадают ли блоки на схеме с шестью блоками, которые перечисляет описание?
+  - Есть ли текст внутри схемы только в виде графики?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

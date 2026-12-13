@@ -1,0 +1,2937 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+sources:
+- id: appsjson-cabinet
+  kind: other
+  title: Kazpatent authenticated cabinet (newcab.kazpatent.kz) via the organisation's kazpatent tool, harvested 2026-07-14
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/data/applications-2026-07-14.json:2
+  - patents/kazpatent/data/applications-2026-07-14.json:3
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: The export header names the cabinet and the tool; login-only, not opened by this run.
+  resolution_note_ru: Заголовок экспорта называет кабинет и тул; доступ только по входу, этим прогоном не открывался.
+  asrp_ref: null
+- id: appsjson-status-md
+  kind: other
+  title: patents/kazpatent/cabinet-status-2026-07-14.md of the same hub (the prose snapshot of the same pull)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/data/applications-2026-07-14.json:3
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: resolved
+  resolution_note_en: Same repository and date; extracted in this batch.
+  resolution_note_ru: Тот же репозиторий и дата; извлечён в этой партии.
+  asrp_ref: null
+- id: archreadme-current-readme
+  kind: other
+  title: README.md of the same hub (the current version this archive copy precedes)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - archive/README_2026-11-20_pre-wording.md:17
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: resolved
+  resolution_note_en: Same repository; the archive file name says 'pre-wording' and the commit history names the later fix.
+  resolution_note_ru: Тот же репозиторий; имя архивного файла говорит «pre-wording», а история коммитов называет последующую
+    правку.
+  asrp_ref: null
+- id: archreadme-personal-repos
+  kind: other
+  title: Seven Kazpatent repositories held under an individual's personal GitHub account
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - archive/README_2026-11-20_pre-wording.md:26
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: 'Same source as in the README: seven repositories under a personal account; handle not recorded, not
+    opened.'
+  resolution_note_ru: 'Тот же источник, что в README: семь репозиториев под личным аккаунтом; логин не записан, не открывались.'
+  asrp_ref: null
+- id: cabinet-hub-readme
+  kind: other
+  title: README.md section 'list of repos' (titles compared in the reconciliation)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/cabinet-status-2026-07-14.md:53
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Cited as 'README.md §список-репо'; the corresponding table is in patents/kazpatent/README.md of this
+    hub.
+  resolution_note_ru: Указан как «README.md §список-репо»; соответствующая таблица - в patents/kazpatent/README.md этого хаба.
+  asrp_ref: null
+- id: cabinet-investigations
+  kind: other
+  title: asrp.memory investigations 2026-07-14-doi-resolution and 2026-07-14-presentations-docdump-harvest
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/cabinet-status-2026-07-14.md:52
+  - patents/kazpatent/cabinet-status-2026-07-14.md:65
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Cited by folder name; not opened.
+  resolution_note_ru: Указаны по имени папки; не открывались.
+  asrp_ref: null
+- id: cabinet-kazpatent
+  kind: other
+  title: Kazpatent authenticated cabinet (newcab.kazpatent.kz), pulled by the organisation's kazpatent tool on 2026-07-14
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/cabinet-status-2026-07-14.md:6
+  - patents/kazpatent/cabinet-status-2026-07-14.md:13
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Host and tool named in the file; the cabinet is login-only (digital signature) and was not opened by
+    this run. The office's own record is the authority the snapshot claims to copy.
+  resolution_note_ru: В файле названы хост и тул; кабинет доступен только по входу (ЭЦП) и этим прогоном не открывался. Собственная
+    запись ведомства - авторитет, который копирует снимок.
+  asrp_ref: null
+- id: cabinet-memory-canon
+  kind: other
+  title: asrp.memory canon files named in the reconciliation (materials/identifiers.md, maps/clusters/rnd.md lines 34 and
+    151)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/cabinet-status-2026-07-14.md:46
+  - patents/kazpatent/cabinet-status-2026-07-14.md:47
+  - patents/kazpatent/cabinet-status-2026-07-14.md:48
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Cited by file and line; not opened (outside this repository).
+  resolution_note_ru: Указаны по файлу и строке; не открывались (вне этого репозитория).
+  asrp_ref: null
+- id: cabinet-us-copyright-gfs
+  kind: other
+  title: US Copyright registration TXu002114560, 'Global Foresight System'
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/cabinet-status-2026-07-14.md:64
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Number and title printed in the file; the record was not opened.
+  resolution_note_ru: Номер и название напечатаны в файле; запись не открывалась.
+  asrp_ref: null
+- id: eegcl-kobayashi-2009
+  kind: article
+  title: Kobayashi et al., PLoS ONE (2009), as named in the text
+  authors:
+  - Kobayashi, M.
+  year: 2009
+  venue: PLoS ONE
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:5
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Named by first author, journal and year only. Identified from background knowledge, not opened; a 2009
+    PLoS ONE paper on imaging of ultra-weak photon emission from the human body fits the printed data.
+  resolution_note_ru: Назван только первым автором, журналом и годом. Определено по фоновым знаниям, не открывалось; статья
+    PLoS ONE 2009 года по визуализации ультраслабого излучения тела человека соответствует напечатанным данным.
+  asrp_ref: null
+- id: eegcl-part-andor
+  kind: other
+  title: Andor iXon Ultra EMCCD arrays (as named in the text)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:8
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: A commercial part named in the text; identified from background knowledge, not opened; no datasheet
+    cited.
+  resolution_note_ru: Серийная деталь, названная в тексте; определена по фоновым знаниям, не открывалась; паспорт не указан.
+  asrp_ref: null
+- id: eegcl-part-hamamatsu
+  kind: other
+  title: Hamamatsu S13360 avalanche photodiodes (as named in the text)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:8
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: A commercial part named in the text; identified from background knowledge, not opened; no datasheet
+    cited.
+  resolution_note_ru: Серийная деталь, названная в тексте; определена по фоновым знаниям, не открывалась; паспорт не указан.
+  asrp_ref: null
+- id: eegcl-part-mcu
+  kind: other
+  title: STM32 and ESP32 microcontrollers (as named in the text)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:8
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Commercial parts named in the text; identified from background knowledge, not opened.
+  resolution_note_ru: Серийные детали, названные в тексте; определены по фоновым знаниям, не открывались.
+  asrp_ref: null
+- id: eegcl-part-thorlabs
+  kind: other
+  title: Thorlabs optical filters (as named in the text)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:8
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: A commercial part named in the text without a model; identified from background knowledge, not opened.
+  resolution_note_ru: Серийная деталь, названная в тексте без модели; определена по фоновым знаниям, не открывалась.
+  asrp_ref: null
+- id: eegcl-premise-eye-emission
+  kind: unspecified
+  title: 'Unnamed ''identified property'' of the eye: ultra-weak emission linked to visual-cortex and brain activity'
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:5
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The sentence states the property as identified but names no work or author.
+  resolution_note_ru: Предложение подаёт свойство как выявленное, но не называет ни работы, ни автора.
+  asrp_ref: null
+- id: eegcl-rahnama-2019
+  kind: article
+  title: Rahnama et al., Frontiers in Physics (2019), as named in the text
+  authors:
+  - Rahnama, M.
+  year: 2019
+  venue: Frontiers in Physics
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:5
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Named by first author, journal and year only; no exact work could be identified from the printed data
+    and none was opened.
+  resolution_note_ru: Назван только первым автором, журналом и годом; точную работу по напечатанным данным определить не удалось,
+    ничего не открывалось.
+  asrp_ref: null
+- id: eegcl-russian-experiments
+  kind: unspecified
+  title: Unnamed Russian experiments on emission of the head and eyes under cognitive load
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-claims/content.txt:5
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Described only as 'Russian experiments'; no author, work or year.
+  resolution_note_ru: Описаны только как «российские эксперименты»; ни автора, ни работы, ни года.
+  asrp_ref: null
+- id: eegde-literature-implicit
+  kind: unspecified
+  title: Unnamed prior-art literature behind the description's statements on EEG, MEG, fMRI, optical, EOG and UPE methods
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:12
+  - knowledge/texts/b02-eeg-description/content.txt:13
+  - knowledge/texts/b02-eeg-description/content.txt:14
+  - knowledge/texts/b02-eeg-description/content.txt:15
+  - knowledge/texts/b02-eeg-description/content.txt:16
+  - knowledge/texts/b02-eeg-description/content.txt:17
+  - knowledge/texts/b02-eeg-description/content.txt:18
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The prior-art section describes methods and their drawbacks without citing any document.
+  resolution_note_ru: Раздел уровня техники описывает методы и их недостатки, не ссылаясь ни на один документ.
+  asrp_ref: null
+- id: eegde-ref-1
+  kind: article
+  title: Exploring ultraweak photon emissions as optical markers of brain activity
+  authors:
+  - Casey, H.
+  year: null
+  venue: PMC
+  ids:
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11927727/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:35
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись.
+  asrp_ref: null
+- id: eegde-ref-2
+  kind: article
+  title: Ultraweak photon emission in the brain (J Integr Neurosci, 14(3) 41929)
+  authors:
+  - Salari, V.
+  year: null
+  venue: Journal of Integrative Neuroscience
+  ids:
+    pmid: '26336891'
+    url: https://pubmed.ncbi.nlm.nih.gov/26336891/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:36
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись.
+  asrp_ref: null
+- id: eegde-ref-3
+  kind: article
+  title: Human ultraweak photon emission as noninvasive spectroscopic tool (2021)
+  authors: []
+  year: 2021
+  venue: ScienceDirect
+  ids:
+    url: https://www.sciencedirect.com/science/article/pii/S1011134421000191
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:37
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись.
+  asrp_ref: null
+- id: eegde-ref-4
+  kind: article
+  title: Ultra weak photon emission - a brief review (2024)
+  authors: []
+  year: 2024
+  venue: PMC
+  ids:
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10899412/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:38
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись.
+  asrp_ref: null
+- id: eegde-ref-5
+  kind: article
+  title: Biophotonic activity and transmission mediated by mutual actions of neurotransmitters are involved in the origin
+    and altered states of consciousness (2018)
+  authors: []
+  year: 2018
+  venue: PMC
+  ids:
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5960451/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:39
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись.
+  asrp_ref: null
+- id: eegde-ref-6
+  kind: article
+  title: 'Biophotons: A Hard Problem (2022, as printed)'
+  authors: []
+  year: 2022
+  venue: MDPI
+  ids:
+    url: https://www.mdpi.com/2076-3417/14/13/5496
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:40
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only. The printed year 2022 sits beside a link path that may point to a later volume; not checked.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись. Напечатанный год 2022 стоит рядом со ссылкой, путь которой может указывать на более поздний том; не проверялось.
+  asrp_ref: null
+- id: eegde-ref-7
+  kind: article
+  title: The concept of biophoton signaling in the human body and brain (2025)
+  authors:
+  - Nevoit, G.
+  year: 2025
+  venue: Frontiers in Systems Neuroscience
+  ids:
+    url: https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2025.1597329/full
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:41
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись.
+  asrp_ref: null
+- id: eegde-ref-8
+  kind: media-article
+  title: Зри наоборот (Техника - молодёжи, 1970, no. 2)
+  authors:
+  - Скурлатов, В.
+  year: 1970
+  venue: Техника - молодёжи
+  ids:
+    url: https://fantlab.ru/edition386382
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:42
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and link printed in the reference list; the target was not opened, so the record rests on the
+    printed entry only.
+  resolution_note_ru: Название и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только на напечатанную
+    запись.
+  asrp_ref: null
+- id: eegde-ref-9
+  kind: media-article
+  title: Подсознание на фотобумаге (Изобретатель и рационализатор, 1979, no. 9)
+  authors: []
+  year: 1979
+  venue: Изобретатель и рационализатор
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-eeg-description/content.txt:43
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Printed with the note that no link was found in open access; not identified or opened.
+  resolution_note_ru: Напечатана с пометкой, что ссылка в открытом доступе не найдена; не определялась и не открывалась.
+  asrp_ref: null
+- id: gfsab-brain-field-hypothesis
+  kind: unspecified
+  title: Unnamed hypothesis of quantum effects of brain interaction with hyperbolic fields
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-abstract/content.txt:2
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The abstract calls the basis a hypothesis and names no work or author.
+  resolution_note_ru: Реферат называет основу гипотезой и не называет ни работы, ни автора.
+  asrp_ref: null
+- id: gfscl-brain-field-hypothesis
+  kind: unspecified
+  title: Unnamed hypothesis of quantum effects of brain interaction with hyperbolic fields
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-claims/content.txt:5
+  - knowledge/texts/b02-gfs-claims/content.txt:11
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text leans on a hypothesis of brain interaction with hyperbolic fields without naming any work or
+    author.
+  resolution_note_ru: Текст опирается на гипотезу о взаимодействии мозга с гиперболическими полями, не называя ни работы,
+    ни автора.
+  asrp_ref: null
+- id: gfsde-brain-field-hypothesis
+  kind: unspecified
+  title: Unnamed hypothesis of quantum effects of brain interaction with hyperbolic fields
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-description/content.txt:12
+  - knowledge/texts/b02-gfs-description/content.txt:21
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text leans on a hypothesis of brain interaction with hyperbolic fields without naming any work or
+    author.
+  resolution_note_ru: Текст опирается на гипотезу о взаимодействии мозга с гиперболическими полями, не называя ни работы,
+    ни автора.
+  asrp_ref: null
+- id: gfsde-prior-analytics-platforms
+  kind: other
+  title: Analytical platforms Palantir, DataRobot and similar systems (as named in the prior art)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-description/content.txt:6
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Commercial products named in the text; identified from background knowledge, not opened; no document
+    or version is cited.
+  resolution_note_ru: Коммерческие продукты, названные в тексте; определены по фоновым знаниям, не открывались; документ или
+    версия не указаны.
+  asrp_ref: null
+- id: gfsde-prior-finance-platforms
+  kind: other
+  title: BlackRock Aladdin, Bloomberg Analytics and other corporate risk-management platforms (as named in the prior art)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-description/content.txt:7
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Commercial products named in the text; identified from background knowledge, not opened; no document
+    or version is cited.
+  resolution_note_ru: Коммерческие продукты, названные в тексте; определены по фоновым знаниям, не открывались; документ или
+    версия не указаны.
+  asrp_ref: null
+- id: gfsde-prior-neurointerfaces
+  kind: other
+  title: NeuroSky, Emotiv and other commercial EEG recording complexes (as named in the prior art)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-description/content.txt:9
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Commercial products named in the text; identified from background knowledge, not opened; no document
+    or version is cited.
+  resolution_note_ru: Коммерческие продукты, названные в тексте; определены по фоновым знаниям, не открывались; документ или
+    версия не указаны.
+  asrp_ref: null
+- id: gfsde-prior-open-source-services
+  kind: other
+  title: Google Trends, Dataminr and Bloomberg Terminal (as named in the prior art)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-description/content.txt:8
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Commercial services named in the text; identified from background knowledge, not opened; no document
+    or version is cited.
+  resolution_note_ru: Коммерческие сервисы, названные в тексте; определены по фоновым знаниям, не открывались; документ или
+    версия не указаны.
+  asrp_ref: null
+- id: gfsde-prototype-ai-forecasting
+  kind: unspecified
+  title: Unnamed AI forecasting system on big data offered as the nearest analogue (prototype)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-gfs-description/content.txt:11
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The prototype is described generically; no system, author or document is named.
+  resolution_note_ru: Прототип описан обобщённо; ни система, ни автор, ни документ не названы.
+  asrp_ref: null
+- id: hfscl-ref-16
+  kind: web
+  title: Аттосекундная физика (Wikipedia, RU)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://ru.wikipedia.org/wiki/Аттосекундная_физика
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:16
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-17
+  kind: media-article
+  title: НКЖ news item
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://www.nkj.ru/news/48751/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:17
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-18
+  kind: video
+  title: YouTube video
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://youtu.be/_n742d_BH2Q
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:18
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-19
+  kind: web
+  title: PubMed page 40292246
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://pubmed.ncbi.nlm.nih.gov/40292246/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:19
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-20
+  kind: web
+  title: Nature page s41467-025-62162-6
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://www.nature.com/articles/s41467-025-62162-6
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:20
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-21
+  kind: web
+  title: PMC page PMC11988870
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11988870/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:21
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-22
+  kind: web
+  title: Nature page s41526-024-00432-1
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://www.nature.com/articles/s41526-024-00432-1
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:22
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-23
+  kind: web
+  title: PMC page PMC11896355
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11896355/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:23
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-24
+  kind: web
+  title: Nature page s42003-024-06014-x
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://www.nature.com/articles/s42003-024-06014-x
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:24
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-25
+  kind: media-article
+  title: Phys.org news item 2025-09 on spaceflight and human stem-cell ageing
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://phys.org/news/2025-09-spaceflight-human-stem-cell-aging.html
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:25
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-26
+  kind: media-article
+  title: Scripps press-room item 2024-12-16 (Loring, stem cells)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://www.scripps.edu/news-and-events/press-room/2024/20241216-loring-stem-cells.html
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:26
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-27
+  kind: web
+  title: PubMed page 39441987
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://pubmed.ncbi.nlm.nih.gov/39441987/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:27
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-28
+  kind: web
+  title: Nature page s41526-024-00355-x
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://www.nature.com/articles/s41526-024-00355-x
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:28
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-29
+  kind: web
+  title: IJFMR paper (2024, vol 3, no. 21403, PDF)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://www.ijfmr.com/papers/2024/3/21403.pdf
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:29
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-30
+  kind: web
+  title: PhilArchive item BOSTRN
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://philarchive.org/archive/BOSTRN
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:30
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a link is printed in the bibliography; the target was not opened, so title, authors and year are
+    not recorded.
+  resolution_note_ru: В библиографии напечатана только ссылка; целевая страница не открывалась, поэтому название, авторы и
+    год не записаны.
+  asrp_ref: null
+- id: hfscl-ref-31
+  kind: book
+  title: Sheldrake, R. A New Science of Life
+  authors:
+  - Sheldrake, R.
+  year: 1981
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:31
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Identified from background knowledge, not opened.
+  resolution_note_ru: Определено по фоновым знаниям, не открывалось.
+  asrp_ref: null
+- id: hfscl-ref-32
+  kind: book
+  title: Mandelbrot, B. The Fractal Geometry of Nature
+  authors:
+  - Mandelbrot, B.
+  year: 1982
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:32
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Identified from background knowledge, not opened.
+  resolution_note_ru: Определено по фоновым знаниям, не открывалось.
+  asrp_ref: null
+- id: hfscl-ref-33
+  kind: article
+  title: Nelson, C.M. et al. Tissue geometry determines sites of mammary branching morphogenesis
+  authors:
+  - Nelson, C.M.
+  year: 2005
+  venue: Nature (as printed)
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:33
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Identified from background knowledge, not opened.
+  resolution_note_ru: Определено по фоновым знаниям, не открывалось.
+  asrp_ref: null
+- id: hfscl-ref-34
+  kind: book
+  title: West, B.J. Fractal Physiology and Chaos in Medicine
+  authors:
+  - West, B.J.
+  year: 1990
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:34
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Identified from background knowledge, not opened.
+  resolution_note_ru: Определено по фоновым знаниям, не открывалось.
+  asrp_ref: null
+- id: hfscl-ref-35
+  kind: book
+  title: Ratcliffe, J.G. Foundations of Hyperbolic Manifolds
+  authors:
+  - Ratcliffe, J.G.
+  year: 1994
+  venue: Springer
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:35
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Identified from background knowledge, not opened.
+  resolution_note_ru: Определено по фоновым знаниям, не открывалось.
+  asrp_ref: null
+- id: hfscl-ref-36
+  kind: book
+  title: Buzsáki, G. Rhythms of the Brain
+  authors:
+  - Buzsáki, G.
+  year: 2006
+  venue: Oxford
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:36
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: probable
+  resolution_note_en: Identified from background knowledge, not opened.
+  resolution_note_ru: Определено по фоновым знаниям, не открывалось.
+  asrp_ref: null
+- id: hfscl-ref-37
+  kind: article
+  title: Valles, J.M. Cytomagnetics
+  authors:
+  - Valles, J.M.
+  year: 2001
+  venue: J Phys Chem Solids (as printed)
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-claims/content.txt:37
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The entry names the work by author, year and a short title; no exact work could be identified and none
+    was opened.
+  resolution_note_ru: Запись называет работу автором, годом и кратким названием; точную работу определить не удалось, ничего
+    не открывалось.
+  asrp_ref: null
+- id: hfsde-literature-implicit
+  kind: unspecified
+  title: Unnamed prior-art literature behind the description's statements on known methods
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:7
+  - knowledge/texts/b02-hfs-description/content.txt:8
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The prior-art paragraphs describe known methods and their limits without citing any document.
+  resolution_note_ru: Абзацы уровня техники описывают известные методы и их ограничения, не ссылаясь ни на один документ.
+  asrp_ref: null
+- id: hfsde-ref-32
+  kind: dataset
+  title: 'SEER Cancer Stat Facts: Soft Tissue including Heart Cancer (SEER Program, updated May 2025)'
+  authors: []
+  year: 2025
+  venue: Surveillance, Epidemiology, and End Results (SEER) Program
+  ids:
+    url: https://seer.cancer.gov/statfacts/html/soft.html
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:32
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-33
+  kind: article
+  title: Psychological outcomes in patients with rare cancers (eClinicalMedicine, 2024)
+  authors: []
+  year: 2024
+  venue: eClinicalMedicine (The Lancet)
+  ids:
+    url: https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(24)00210-4/fulltext
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:33
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-34
+  kind: article
+  title: An omics approach to delineating the molecular mechanisms of gene expression (American Institute of Physics, 28 March
+    2023)
+  authors: []
+  year: 2023
+  venue: American Institute of Physics
+  ids:
+    url: https://aip.scitation.org/doi/10.1063/5.0089831
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:34
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-35
+  kind: article
+  title: Evaluating Hyperbolic Dispersion Materials for Cancer Detection (Biosensors, MDPI, 30 May 2023)
+  authors: []
+  year: 2023
+  venue: Biosensors (MDPI)
+  ids:
+    url: https://www.mdpi.com/2079-6374/13/6/595
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:35
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-36
+  kind: article
+  title: Exploratory Studies of Spatio-Temporal Effects of the So-Called Hyperbolic or H-Field (Space and Time Journal, 2012,
+    issue 4(10))
+  authors: []
+  year: 2012
+  venue: Space and Time Journal
+  ids:
+    url: https://cyberleninka.ru/article/n/poiskovye-issledovaniya-prostranstvenno-vremennyh-effektov-tak-nazyvaemogo-giperbolicheskogo-ili-n-polya/viewer
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:36
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-37
+  kind: preprint
+  title: Entropy Production in a Cell and Reversal of Entropy Flow as an Anticancer Therapy (arXiv preprint, 1 February 2008)
+  authors: []
+  year: 2008
+  venue: arXiv
+  ids:
+    url: https://arxiv.org/abs/0802.0048
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:37
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-38
+  kind: article
+  title: An omics approach to delineating the molecular mechanisms that underlie the biological effects of physical plasma
+    (Biophysics Reports, AIP, 28 March 2023)
+  authors: []
+  year: 2023
+  venue: Biophysics Reports (AIP)
+  ids:
+    url: https://pubs.aip.org/aip/bpr/article-abstract/4/1/011312/2879153/An-omics-approach-to-delineating-the-molecular
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:38
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-39
+  kind: report
+  title: American Cancer Society Cancer Facts & Figures 2025 (Overall US Cancer Statistics)
+  authors: []
+  year: 2025
+  venue: American Cancer Society
+  ids:
+    url: https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2025/2025-cancer-facts-and-figures-acs.pdf
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:39
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-40
+  kind: web
+  title: 'NCI Cancer Statistics: 2025 New Cases and Deaths (National Cancer Institute, updated 2025)'
+  authors: []
+  year: 2025
+  venue: National Cancer Institute
+  ids:
+    url: https://www.cancer.gov/about-cancer/understanding/statistics
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:40
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-41
+  kind: article
+  title: 'Cancer Statistics, 2025 (CA: A Cancer Journal for Clinicians)'
+  authors: []
+  year: 2025
+  venue: 'CA: A Cancer Journal for Clinicians'
+  ids:
+    doi: 10.3322/caac.21871
+    url: https://pubmed.ncbi.nlm.nih.gov/39817679/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:41
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-42
+  kind: report
+  title: 'GLOBOCAN 2022: Global Cancer Incidence Estimates, extrapolated for rare cancers (IARC)'
+  authors: []
+  year: 2022
+  venue: International Agency for Research on Cancer
+  ids:
+    url: https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:42
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-43
+  kind: report
+  title: 'Annual Report to the Nation 2025: Overall Cancer Statistics (SEER incidence trends)'
+  authors: []
+  year: 2025
+  venue: SEER Program
+  ids:
+    url: https://seer.cancer.gov/report_to_nation/statistics.html
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:43
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-44
+  kind: report
+  title: 'IQVIA Global Oncology Trends 2025: Market Size'
+  authors: []
+  year: 2025
+  venue: IQVIA Institute
+  ids:
+    url: https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/global-oncology-trends-2025
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:44
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-45
+  kind: report
+  title: Rare Disease Treatment Market Size, includes rare cancer subsets (Grand View Research, updated 2025)
+  authors: []
+  year: 2025
+  venue: Grand View Research
+  ids:
+    url: https://www.grandviewresearch.com/industry-analysis/rare-diseases-treatment-market-report
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:45
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-46
+  kind: article
+  title: Annual Report to the Nation on the Status of Cancer, 1975-2022 (Journal of the National Cancer Institute, 28 March
+    2025)
+  authors: []
+  year: 2025
+  venue: Journal of the National Cancer Institute
+  ids:
+    doi: 10.1093/jnci/djaf045
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:46
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-47
+  kind: report
+  title: Cancer Statistics Review, 1975-2018 (SEER Program, NCI, November 2021)
+  authors: []
+  year: 2021
+  venue: SEER Program, National Cancer Institute
+  ids:
+    url: https://seer.cancer.gov/archive/csr/1975_2018/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:47
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-ref-48
+  kind: dataset
+  title: 'SEER Cancer Stat Facts: Rare Cancers (SEER Program, updated May 2025)'
+  authors: []
+  year: 2025
+  venue: SEER Program
+  ids:
+    url: https://seer.cancer.gov/statfacts/
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:48
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, venue and link printed in the reference list; the target was not opened, so the record rests
+    on the printed entry only.
+  resolution_note_ru: Название, площадка и ссылка напечатаны в списке ссылок; цель не открывалась, запись опирается только
+    на напечатанную запись.
+  asrp_ref: null
+- id: hfsde-shape-effect-tradition
+  kind: tradition
+  title: The 'shape effect' (geometry amplifying biochemical processes through morphogenetic or fractal fields)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b02-hfs-description/content.txt:10
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Named as a concept ('shape effect') with no author or work; not identified.
+  resolution_note_ru: Назван как понятие («эффект формы») без автора и работы; не определён.
+  asrp_ref: null
+- id: hubmeta-asrp-memory-index
+  kind: other
+  title: asrp.memory index.md, section 'Источники' (the uniform passport convention)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - metadata.yaml:1
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The file header points to the convention by file and section name only; not opened here.
+  resolution_note_ru: Заголовок файла указывает на соглашение только по имени файла и раздела; здесь не открывался.
+  asrp_ref: null
+- id: hubreadme-asrp-memory
+  kind: other
+  title: asrp.memory repository (the memory hub into which the patents hub is mounted)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: https://github.com/AdvancedScientificResearchProjects/asrp.memory
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:4
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: The passport line prints the repository link; not opened in this run.
+  resolution_note_ru: Паспортная строка печатает ссылку на репозиторий; в этом прогоне не открывался.
+  asrp_ref: null
+- id: hubreadme-atlant
+  kind: other
+  title: Atlant_Patents (organisation-owned submodule named by the README)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:16
+  - README.md:22
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Named by repository name only; no link or content shown in the README, not opened here.
+  resolution_note_ru: Назван только именем репозитория; ссылки и содержимого в README нет, здесь не открывался.
+  asrp_ref: null
+- id: hubreadme-kaz-readme
+  kind: other
+  title: patents/kazpatent/README.md of the same hub (details of the seven repositories and the transfer plan)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:30
+  - README.md:31
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: Path printed in the README; the file is in this repository and is extracted in this batch.
+  resolution_note_ru: Путь напечатан в README; файл лежит в этом репозитории и извлечён в этой партии.
+  asrp_ref: null
+- id: hubreadme-personal-repos
+  kind: other
+  title: Seven Kazpatent repositories held under an individual's personal GitHub account
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:26
+  - README.md:30
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The README names the account and says seven repositories; the individual's handle is not recorded here
+    and the repositories were not opened.
+  resolution_note_ru: README называет аккаунт и говорит о семи репозиториях; логин физического лица здесь не записан, репозитории
+    не открывались.
+  asrp_ref: null
+- id: k10cl-nishimoto
+  kind: article
+  title: Reconstructing visual experiences from brain activity evoked by natural movies (as listed in the same application's
+    description)
+  authors: []
+  year: 2011
+  venue: null
+  ids:
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3326357/
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-claims/content.txt:10
+  - knowledge/texts/b03-k10-claims/content.txt:33
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: PMCID printed in the list (item 2); the text says 'Nishimoto S. et al. (2011)'; title taken from the
+    description's list, which gives the year as 2012. Identified from background knowledge, not opened.
+  resolution_note_ru: PMCID напечатан в списке (пункт 2); текст говорит «Nishimoto S. et al. (2011)»; название взято из списка
+    описания, где год указан как 2012. Опознано по фоновым знаниям, не открывалось.
+  asrp_ref: null
+- id: k10cl-nsd
+  kind: dataset
+  title: Natural Scenes Dataset (open dataset named in the text)
+  authors: []
+  year: 2021
+  venue: null
+  ids:
+    url: http://naturalscenesdataset.org
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-claims/content.txt:12
+  - knowledge/texts/b03-k10-claims/content.txt:34
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Name, 'Allen et al., 2021' and the web address are printed; the dataset is not opened here.
+  resolution_note_ru: Название, «Allen et al., 2021» и веб-адрес напечатаны; набор данных здесь не открывался.
+  asrp_ref: null
+- id: k10cl-shen2019
+  kind: article
+  title: Deep image reconstruction from human brain activity (as listed in the same application's description)
+  authors: []
+  year: 2019
+  venue: null
+  ids:
+    doi: 10.1371/journal.pcbi.1006633
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-claims/content.txt:10
+  - knowledge/texts/b03-k10-claims/content.txt:32
+  - knowledge/texts/b03-k10-description/content.txt:71
+  - knowledge/texts/b03-k10-description/content.txt:72
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: DOI printed at the list of literature (item 1) and the text calls the work 'Shen G. et al. (2019)';
+    identified from the printed DOI and the title printed in the description's list; not opened in this run.
+  resolution_note_ru: DOI напечатан в списке литературы (пункт 1), текст называет работу «Shen G. et al. (2019)»; опознана
+    по напечатанному DOI и названию из списка описания; в этом прогоне не открывалась.
+  asrp_ref: null
+- id: k10de-barrett
+  kind: article
+  title: Dreams and creative problem-solving (Annals of the New York Academy of Sciences, 1406(1), 64-67)
+  authors:
+  - Barrett, D.
+  year: 2017
+  venue: Annals of the New York Academy of Sciences
+  ids:
+    doi: 10.1111/nyas.13412
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:26
+  - knowledge/texts/b03-k10-description/content.txt:63
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Author, title, journal, pages and DOI printed (lines 26, 63); not opened.
+  resolution_note_ru: Автор, название, журнал, страницы и DOI напечатаны (строки 26, 63); не открывалась.
+  asrp_ref: null
+- id: k10de-chatterjee
+  kind: article
+  title: 'Neuroaesthetics: The Cognitive Neuroscience of Aesthetic Experience (2016)'
+  authors:
+  - Chatterjee, A.
+  year: 2016
+  venue: null
+  ids:
+    doi: 10.1177/1745691615621274
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:22
+  - knowledge/texts/b03-k10-description/content.txt:59
+  - knowledge/texts/b03-k10-description/content.txt:66
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, year and DOI printed (lines 22, 59, 66); identified from the printed data, not opened.
+  resolution_note_ru: Название, год и DOI напечатаны (строки 22, 59, 66); опознана по напечатанным данным, не открывалась.
+  asrp_ref: null
+- id: k10de-dream-tasks-implicit
+  kind: unspecified
+  title: Unnamed experimental data on the Number Reduction Task and dream incubation
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:27
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text names the Number Reduction Task and 'dream incubation' without any reference.
+  resolution_note_ru: Текст называет Number Reduction Task и «инкубацию снов» без ссылки.
+  asrp_ref: null
+- id: k10de-hyperscanning-implicit
+  kind: unspecified
+  title: Unnamed 'modern research on inter-brain synchrony and hyperscanning'
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:25
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: The text refers to modern research without naming a work; a list entry (item 14, a 2020 EEG study of
+    synchronisation stability) is printed but not tied to the sentence.
+  resolution_note_ru: Текст ссылается на современные исследования без названия работы; пункт списка 14 (ЭЭГ-исследование 2020
+    г. об устойчивости синхронизации) напечатан, но к предложению не привязан.
+  asrp_ref: null
+- id: k10de-johnson
+  kind: article
+  title: Emotion Analysis in Art Perception (named 'Johnson et al.', 2020)
+  authors: []
+  year: 2020
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:28
+  - knowledge/texts/b03-k10-description/content.txt:64
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Author, title, year and a DOI are printed (lines 28, 64; the printed DOI is 10.1177/1745691619897963)
+    but the match between the printed title, author and DOI was not checked, so the work is not identified; no identifier
+    is recorded.
+  resolution_note_ru: Автор, название, год и DOI напечатаны (строки 28, 64; напечатанный DOI 10.1177/1745691619897963), но
+    соответствие названия, автора и DOI не проверялось, работа не опознана; идентификатор не записан.
+  asrp_ref: null
+- id: k10de-kiu
+  kind: chapter
+  title: 'Art and Neuroaesthetics: Understanding the Brain''s Response to Art (Kiu)'
+  authors:
+  - Kiu
+  year: 2023
+  venue: null
+  ids:
+    doi: 10.1007/978-3-031-42323-9_2
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:24
+  - knowledge/texts/b03-k10-description/content.txt:62
+  - knowledge/texts/b03-k10-description/content.txt:75
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, author surname, DOI printed (lines 24, 62); the text gives 2023 and a later list entry gives
+    2024; not opened.
+  resolution_note_ru: Название, фамилия автора и DOI напечатаны (строки 24, 62); текст даёт 2023, позднейший пункт списка
+    даёт 2024; не открывалась.
+  asrp_ref: null
+- id: k10de-magsamen
+  kind: article
+  title: 'Your Brain on Art: The Case for Neuroaesthetics (2019)'
+  authors:
+  - Magsamen, S.
+  - Ross, E.
+  year: 2019
+  venue: null
+  ids:
+    pmid: '32206171'
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:22
+  - knowledge/texts/b03-k10-description/content.txt:60
+  - knowledge/texts/b03-k10-description/content.txt:68
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, year, PMCID and PMID printed (lines 22, 60, 68); identified from the printed data, not opened.
+  resolution_note_ru: Название, год, PMCID и PMID напечатаны (строки 22, 60, 68); опознана по напечатанным данным, не открывалась.
+  asrp_ref: null
+- id: k10de-nishimoto
+  kind: article
+  title: Reconstructing visual experiences from brain activity evoked by natural movies (list item 10)
+  authors: []
+  year: 2012
+  venue: null
+  ids:
+    pmid: '21945275'
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:70
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, PMCID and PMID printed with the year 2012 (lines 70); the claims file says 2011; not opened.
+  resolution_note_ru: Название, PMCID и PMID напечатаны с годом 2012 (строка 70); файл формулы говорит 2011; не открывалась.
+  asrp_ref: null
+- id: k10de-sync-stability
+  kind: article
+  title: 'Synchronization Stability Model of Complex Brain Networks: An EEG Study (list item 14)'
+  authors: []
+  year: 2020
+  venue: null
+  ids:
+    pmid: '33343416'
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:76
+  - knowledge/texts/b03-k10-description/content.txt:77
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title, year, PMCID link and PMID printed at the end of the list (lines 76, 77); never cited by number
+    in the text; not opened.
+  resolution_note_ru: Название, год, ссылка PMCID и PMID напечатаны в конце списка (строки 76, 77); по номеру в тексте не
+    цитируется; не открывалась.
+  asrp_ref: null
+- id: k10de-us-application
+  kind: patent-application
+  title: Method and apparatus for neuroenhancement to enhance emotional response, US 2023/0191073 A1 (named 'US20230191073A1'
+    in the text)
+  authors: []
+  year: 2022
+  venue: null
+  ids:
+    url: https://patents.google.com/patent/US20230191073A1/en
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k10-description/content.txt:23
+  - knowledge/texts/b03-k10-description/content.txt:61
+  - knowledge/texts/b03-k10-description/content.txt:69
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Number printed in two forms and the title printed in the list (line 61); the list gives 2022 (line 69).
+    Not opened. The text calls it a 'patent'; the printed form 'A1' is the form used for application publications (background
+    knowledge, not stated in the text).
+  resolution_note_ru: Номер напечатан в двух видах, название - в списке (строка 61); список даёт 2022 (строка 69). Не открывалась.
+    Текст называет её «патентом»; напечатанная форма «A1» применяется для публикаций заявок (фоновые знания, в тексте не сказано).
+  asrp_ref: null
+- id: k347de-asrp-media-interview
+  kind: interview
+  title: ASRP.media interview on training athletes in sleep, lucid-dream induction, VR and new research
+  authors: []
+  year: 2024
+  venue: ASRP.media
+  ids:
+    url: https://asrp.media/ru/interviews/trenirovki-sportsmenov-vo-sne-vr-daniel-erlacher
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:16
+  - knowledge/texts/b03-k347-description/content.txt:38
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Named in the text as 'ASRP Media, 2024' for oneiro-interfaces and VR platforms (line 16) and printed
+    with its address as bibliography item 2 (line 38); the text describes it as an interview, not as a technical description
+    of systems. Not opened.
+  resolution_note_ru: Названо в тексте как «ASRP Media, 2024» для онейроинтерфейсов и VR-платформ (строка 16) и напечатано
+    с адресом как пункт 2 библиографии (строка 38); текст называет это интервью, а не техническим описанием систем. Не открывалось.
+  asrp_ref: null
+- id: k347de-author-forecasting-paper
+  kind: other
+  title: ResearchGate publication on forecasting social, geopolitical and economic events (bibliography item 5)
+  authors: []
+  year: null
+  venue: ResearchGate
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:41
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Listed as item 5 with a note addressed to the author; the title carries a personal name, so it is not
+    reproduced; no sentence of the text leans on it; not opened.
+  resolution_note_ru: Указана как пункт 5 с пометкой, адресованной автору; название содержит личное имя, поэтому не воспроизводится;
+    ни одно предложение текста на неё не опирается; не открывалась.
+  asrp_ref: null
+- id: k347de-biofeedback-doi
+  kind: article
+  title: Work printed by DOI as an example of collective biofeedback methods (line 14)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:14
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a DOI is printed in the text (10.1016/j.neuroimage.2021.118508); the title and authors are not
+    given and the work was not opened. The DOI does not appear in the bibliography list.
+  resolution_note_ru: В тексте напечатан только DOI (10.1016/j.neuroimage.2021.118508); названия и авторов нет, работа не
+    открывалась. В списке библиографии этого DOI нет.
+  asrp_ref: null
+- id: k347de-dream-sync-paper
+  kind: asrp-study
+  title: ASRP-linked paper on a mnemonic dream synchronisation method for joint synchronisation of dream elements, including
+    lucid dreams (International Internal Medicine Journal, 2024)
+  authors: []
+  year: 2024
+  venue: International Internal Medicine Journal
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:15
+  - knowledge/texts/b03-k347-description/content.txt:37
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Cited as a method by a first author's initial and 'et al., 2024, ResearchGate' (line 15) and as bibliography
+    item 1 with journal and year (line 37); the title carries a personal name and the authors are natural persons, so neither
+    is recorded here. Identified as the dream-synchronisation paper of the research hub from background knowledge and the
+    hub catalog, not opened in this run.
+  resolution_note_ru: Цитируется как метод по инициалу первого автора и «et al., 2024, ResearchGate» (строка 15) и как пункт
+    1 библиографии с журналом и годом (строка 37); название содержит личное имя, авторы - физические лица, поэтому здесь не
+    записаны. Опознана как статья о синхронизации сновидений хаба исследований по фоновым знаниям и каталогу хаба, в этом
+    прогоне не открывалась.
+  asrp_ref: banchenko-dream-research
+- id: k347de-gfs-video
+  kind: video
+  title: Video/presentation 'GFS by ASRP at the European Conference & Hackathon, Theta Network, Berlin 2025'
+  authors: []
+  year: 2025
+  venue: YouTube
+  ids:
+    url: https://youtu.be/8ubUtSxpi-g
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:39
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Title and address printed as bibliography item 3 (line 39); no sentence of the text leans on it; not
+    opened.
+  resolution_note_ru: Название и адрес напечатаны как пункт 3 библиографии (строка 39); ни одно предложение текста на него
+    не опирается; не открывалось.
+  asrp_ref: null
+- id: k347de-hyperscanning-doi
+  kind: article
+  title: Work printed by DOI as an 'EEG hyperscanning platform' example (line 13)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:13
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Only a DOI is printed in the text (10.1016/j.bandc.2022.105836); the title and authors are not given
+    and the work was not opened. The DOI does not appear in the bibliography list.
+  resolution_note_ru: В тексте напечатан только DOI (10.1016/j.bandc.2022.105836); названия и авторов нет, работа не открывалась.
+    В списке библиографии этого DOI нет.
+  asrp_ref: null
+- id: k347de-sciencedirect-pii
+  kind: article
+  title: ScienceDirect article identified only by a PII, listed as an inter-brain synchronisation publication
+  authors: []
+  year: null
+  venue: ScienceDirect
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:40
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Bibliography item 4 prints a PII (S0028393222001750) and a link and calls it an inter-brain synchronisation
+    publication; title and authors are not given; not opened; no sentence of the text leans on it.
+  resolution_note_ru: Пункт 4 библиографии печатает PII (S0028393222001750) и ссылку и называет это публикацией по межмозговой
+    синхронизации; названия и авторов нет; не открывалась; ни одно предложение текста на неё не опирается.
+  asrp_ref: null
+- id: k347de-stress-method-paper
+  kind: other
+  title: ResearchGate publication on a stress-diagnosis and stress-management methodology (bibliography item 6)
+  authors: []
+  year: null
+  venue: ResearchGate
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:42
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Listed as item 6; the title carries a personal name, so it is not reproduced; no sentence of the text
+    leans on it; not opened.
+  resolution_note_ru: Указана как пункт 6; название содержит личное имя, поэтому не воспроизводится; ни одно предложение текста
+    на неё не опирается; не открывалась.
+  asrp_ref: null
+- id: k347de-ysu-pdf
+  kind: other
+  title: YSU library PDF described as an additional theoretical resource (bibliography item 7)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    url: http://lib.ysu.am/disciplines_bk/aac33ee64ccf0d561934f1b87b0bb31a.pdf
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - knowledge/texts/b03-k347-description/content.txt:43
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+  attribution: explicit
+  resolution: unresolved
+  resolution_note_en: Listed as item 7 with a web address and no title; not opened; no sentence of the text leans on it.
+  resolution_note_ru: Указан как пункт 7 с веб-адресом без названия; не открывался; ни одно предложение текста на него не
+    опирается.
+  asrp_ref: null
+- id: kazreadme-architecture-docs
+  kind: other
+  title: asrp.memory docs/02-architecture-principles.md and docs/05-submodule-layer.md (submodule rules)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:14
+  - patents/kazpatent/README.md:26
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Cited by file; not opened.
+  resolution_note_ru: Указаны по файлам; не открывались.
+  asrp_ref: null
+- id: kazreadme-cabinet
+  kind: other
+  title: Kazpatent authenticated cabinet (newcab.kazpatent.kz), read through the organisation's kazpatent tool
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:46
+  - patents/kazpatent/README.md:47
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: Host and tool repository named in the README; the cabinet is login-only and was not opened by this run.
+  resolution_note_ru: В README названы хост и репозиторий тула; кабинет доступен только по входу и этим прогоном не открывался.
+  asrp_ref: null
+- id: kazreadme-cabinet-status
+  kind: other
+  title: patents/kazpatent/cabinet-status-2026-07-14.md of the same hub
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:53
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: Path printed in the README; file extracted in this batch.
+  resolution_note_ru: Путь напечатан в README; файл извлечён в этой партии.
+  asrp_ref: null
+- id: kazreadme-copyright-office
+  kind: other
+  title: US Copyright Office public records API (publicrecords.copyright.gov), named as the verification channel for the copyright
+    link
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:41
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: probable
+  resolution_note_en: Named by host name only; identified from background knowledge, not opened.
+  resolution_note_ru: Назван только именем хоста; определён по фоновым знаниям, не открывался.
+  asrp_ref: null
+- id: kazreadme-identifiers
+  kind: other
+  title: asrp.memory materials/identifiers.md, caveat (b)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:17
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Cited by file and caveat letter; not opened.
+  resolution_note_ru: Указан по файлу и букве оговорки; не открывался.
+  asrp_ref: null
+- id: kazreadme-inventory
+  kind: other
+  title: asrp.memory docs/06-inventory.md section 4b (ecosystem graph and copyright-office check)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:16
+  - patents/kazpatent/README.md:41
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Cited by file and section; the repository is not part of this hub and was not opened.
+  resolution_note_ru: Указан по файлу и разделу; репозиторий не входит в этот хаб и не открывался.
+  asrp_ref: null
+- id: kazreadme-personal-repos
+  kind: other
+  title: Seven Kazpatent repositories held under an individual's personal GitHub account (official correspondence, examination
+    stages, legal documents)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:7
+  - patents/kazpatent/README.md:29
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The README names the account and lists seven repository names; the handle is not recorded and none was
+    opened.
+  resolution_note_ru: README называет аккаунт и перечисляет семь имён репозиториев; логин не записан, ни один не открывался.
+  asrp_ref: null
+- id: kazreadme-us-copyright
+  kind: other
+  title: US Copyright registration TXu002116250 (named as linked to the Body Food System repository)
+  authors: []
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - patents/kazpatent/README.md:39
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: Number printed in the table; the record was not opened and its title and claimant are not stated here.
+  resolution_note_ru: Номер напечатан в таблице; запись не открывалась, название и правообладатель здесь не указаны.
+  asrp_ref: null

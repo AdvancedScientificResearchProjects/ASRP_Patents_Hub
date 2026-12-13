@@ -1,0 +1,730 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-hfscl-identity
+  claim_en: The claims file prints no application number, filing date, receiving office or examination status; only the folder
+    name patents/kazpatent/documents/2025_1095.1 and the Kazpatent cabinet snapshot tie it to application 2025/1095.1, and
+    nothing in the text says the application was granted.
+  claim_ru: Файл формулы не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы; с заявкой 2025/1095.1
+    его связывают только имя папки patents/kazpatent/documents/2025_1095.1 и снимок кабинета Казпатента, а о выдаче в тексте
+    ничего не сказано.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, office, number and date; the
+    .docx/.pdf carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», ведомство, номер и дата; в .docx/.pdf
+    нет колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:1
+    quote: Формула изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-one-claim
+  claim_en: 'The claims text sets out one claim paragraph: a system for generating and modulating hyperbolic fields, characterised
+    by a geometric concentrator, an excitation system, a biosignal modulation module, a control and synchronisation module
+    and a focusing module. The extracted text shows no numbered or dependent claims.'
+  claim_ru: 'Формула содержит один абзац-пункт: систему генерации и модуляции гиперболических полей, отличающуюся геометрическим
+    концентратором, системой возбуждения, модулем модуляции биосигналом, модулем управления и синхронизации и модулем фокусировки.
+    В извлечённом тексте нет нумерованных и зависимых пунктов.'
+  type: definition
+  polarity: null
+  scope_en: Structure read from the extracted paragraphs; the .docx may use numbering that extraction does not show.
+  scope_ru: Структура прочитана по извлечённым абзацам; .docx может использовать нумерацию, которую извлечение не показывает.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:3
+    quote: Система генерации и модуляции гиперболических полей, отличающаяся тем, что содержит геометрический концентратор
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-concentrator
+  claim_en: 'Claimed concentrator: a hyperbolic lens, pyramid, resonator or other spatial structure of dielectric, composite
+    or mineral material that is said to convert excitation energy non-linearly into the hyperbolic field.'
+  claim_ru: 'Заявленный концентратор: гиперболическая линза, пирамида, резонатор или иная пространственная структура из диэлектрического,
+    композитного либо минерального материала, которая, как сказано, нелинейно преобразует энергию возбуждения в гиперболическое
+    поле.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:3
+    quote: выполненный в виде гиперболической линзы, пирамиды, резонатора или иной пространственной структуры из диэлектрического,
+      композитного либо минерального материала, обеспечивающего нелинейное преобразование энергии возбуждения в гиперболическое
+      поле
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-excitation
+  claim_en: 'Claimed excitation system: at least one element from the group of acoustic, electromagnetic, plasma, optical,
+    thermal or high-frequency emitter, interacting with the concentrator.'
+  claim_ru: 'Заявленная система возбуждения: не менее одного элемента из группы акустический, электромагнитный, плазменный,
+    оптический, термический или высокочастотный излучатель, взаимодействующий с концентратором.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:3
+    quote: 'по меньшей мере один элемент из группы: акустический, электромагнитный, плазменный, оптический, термический или
+      высокочастотный излучатель'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-biosignal
+  claim_en: 'Claimed biosignal module: receives, converts and filters neurophysiological signals (EEG, ECG, enteric EEG, myographic
+    and others) and forms the control programme for exciting the field.'
+  claim_ru: 'Заявленный модуль биосигнала: принимает, преобразует и фильтрует нейрофизиологические сигналы (ЭЭГ, ЭКГ, энтеро-ЭЭГ,
+    миографические и другие) и формирует управляющую программу возбуждения поля.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:3
+    quote: приёма, преобразования и фильтрации нейрофизиологических сигналов (ЭЭГ, ЭКГ, энтеро-ЭЭГ, миографических и других)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-result-in-claim
+  claim_en: 'The claim itself states the technical result: a controllable hyperbolic field causing local deviations of the
+    space-time metric and a selective non-invasive action on cells, tissues and crystal structures, including division, regeneration
+    and differentiation.'
+  claim_ru: 'Сама формула называет технический результат: управляемое гиперболическое поле, вызывающее локальные девиации
+    пространственно-временной метрики, и селективное неинвазивное воздействие на клетки, ткани и кристаллические структуры,
+    включая деление, регенерацию и дифференциацию.'
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:3
+    quote: создании управляемого гиперболического поля, вызывающего локальные девиации пространственно-временной метрики и
+      обеспечивающего селективное неинвазивное воздействие на клетки, ткани и кристаллические структуры, включая процессы
+      деления, регенерации и дифференциации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-not-known-energy
+  claim_en: The text says the hyperbolic field is not any known kind of energy (electromagnetic, acoustic, plasma, gravitational)
+    and shows itself as a local deviation of the space-time metric.
+  claim_ru: Текст говорит, что гиперболическое поле не относится ни к одному известному виду энергии (электромагнитной, акустической,
+    плазменной, гравитационной) и проявляется как локальная девиация пространственно-временной метрики.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:5
+    quote: Получаемое гиперболическое поле не относится к известным видам энергии — электромагнитным, акустическим, плазменным
+      или гравитационным, — и проявляется как локальная девиация пространственно-временной метрики
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-indirect
+  claim_en: 'The text says the field is detected only indirectly: by changes in quartz-resonator frequencies, micro-gravity
+    anomalies and attosecond phase shifts of electron clouds. It names no measurement made with a built device.'
+  claim_ru: 'Текст говорит, что поле фиксируется лишь косвенно: по изменению частот кварцевых резонаторов, микрогравитационным
+    аномалиям и аттосекундным фазовым сдвигам электронных облаков. Измерений на построенном устройстве не названо.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:5
+    quote: фиксируемая косвенно по изменению частот кварцевых резонаторов, микрогравитационным аномалиям и аттосекундным фазовым
+      сдвигам электронных облаков
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-magnitudes
+  claim_en: The text states the size of the field's action as a micro-gravity change of about 10^-12 g and a time change in
+    the attosecond range, to which biological systems are said to be highly sensitive. No measurement or source is given.
+  claim_ru: 'Текст указывает масштаб действия поля: изменение микрогравитации порядка 10^-12 g и времени в аттосекундном диапазоне,
+    к которым, как сказано, биологические системы высоко чувствительны. Измерения или источника не приводится.'
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:12
+    quote: Воздействие гиперболического поля приводит к изменению параметров микрогравитации (Δg ~ 10⁻¹² g) и времени (Δt
+      ~ аттосекундный диапазон), на которые биологические системы проявляют высокую чувствительность.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-cell-effects
+  claim_en: The text states a regulated effect on proliferation, differentiation, reprogramming and regeneration and on the
+    activity of stem, nerve and immune cells.
+  claim_ru: Текст утверждает регулируемое влияние на пролиферацию, дифференциацию, репрограммирование, регенерацию и на активность
+    стволовых, нервных и иммунных клеток.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:12
+    quote: 'В результате достигается регулируемое влияние на клеточные процессы: пролиферацию, дифференциацию, репрограммирование,
+      регенерацию и модуляцию активности стволовых, нервных и иммунных клеток.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-safe
+  claim_en: The text says the system acts selectively and non-invasively through body tissue without chemical or thermal damage,
+    with personalised programming through a library of biosignals.
+  claim_ru: Текст говорит, что система действует селективно и неинвазивно через ткани организма без химического или термического
+    повреждения, с персонализированным программированием через библиотеку биосигналов.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:13
+    quote: Система обеспечивает селективное неинвазивное воздействие через ткани организма без химического или термического
+      повреждения, с возможностью персонализированного программирования через библиотеку биосигналов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-auto-control
+  claim_en: The text says control is automatic and uses correlation analysis and neural-network optimisation algorithms; no
+    algorithm or parameter is given.
+  claim_ru: Текст говорит, что управление автоматическое и использует алгоритмы корреляционного анализа и нейросетевой оптимизации;
+    алгоритмов и параметров не приводится.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:13
+    quote: Управление осуществляется автоматически, с применением алгоритмов корреляционного анализа и нейросетевой оптимизации.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-structure
+  claim_en: The same file holds, after the claim paragraph, a section headed 'Техническое решение' (technical solution) and
+    a numbered bibliography; the five modules of the claim are repeated in the technical-solution section.
+  claim_ru: В том же файле после абзаца формулы идут раздел «Техническое решение» и нумерованная библиография; пять модулей
+    формулы повторены в разделе технического решения.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:4
+    quote: Техническое решение
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-hfs-claims/content.txt:15
+    quote: Библиография
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-bib-mixed
+  claim_en: 'The bibliography mixes kinds of sources: a Wikipedia page on attosecond physics, a news site, a YouTube video,
+    links to PubMed and Nature pages and press items, and books and papers listed by author and year. No entry is tied to
+    a particular statement in the text.'
+  claim_ru: 'Библиография смешивает виды источников: страницу Википедии об аттосекундной физике, новостной сайт, видео YouTube,
+    ссылки на PubMed и Nature и новостные материалы, а также книги и статьи с автором и годом. Ни одна запись не привязана
+    к конкретному утверждению текста.'
+  type: observation
+  polarity: null
+  scope_en: No in-text citation markers appear in the extracted text.
+  scope_ru: Маркеров цитирования в извлечённом тексте нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hfscl-ref-16
+    locator: knowledge/texts/b02-hfs-claims/content.txt:16
+    quote: Аттосекундная физика. https://ru.wikipedia.org/wiki/Аттосекундная_физика
+    relation: supports
+  - source: hfscl-ref-18
+    locator: knowledge/texts/b02-hfs-claims/content.txt:18
+    quote: YouTube. https://youtu.be/_n742d_BH2Q
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Passed; the .docx bibliography entries are list-numbered (decimal) though the extraction omits the numbers. [assemble]
+      basis own-text → study-text: rests on recorded source(s) [''hfscl-ref-16'', ''hfscl-ref-18''] (Addendum C rule 3). [assemble]
+      record_status proven → stated: a retelling (study-text) does not show what the retold source says (K13).'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-bib-books
+  claim_en: The bibliography names, with a topic label in brackets, a work on morphogenetic fields (Sheldrake 1981), one on
+    fractals in biology (Mandelbrot 1982), one on hyperbolic manifolds (Ratcliffe 1994) and one on rhythms of the brain (Buzsaki
+    2006). The file does not say what each is used for beyond the label.
+  claim_ru: Библиография называет с пометкой темы в скобках работу о морфогенетических полях (Sheldrake 1981), о фракталах
+    в биологии (Mandelbrot 1982), о гиперболических многообразиях (Ratcliffe 1994) и о ритмах мозга (Buzsáki 2006). Кроме
+    пометки, файл не говорит, для чего каждая нужна.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hfscl-ref-31
+    locator: knowledge/texts/b02-hfs-claims/content.txt:31
+    quote: Sheldrake, R. (1981). A New Science of Life. (Морфогенетические поля).
+    relation: supports
+  - source: hfscl-ref-32
+    locator: knowledge/texts/b02-hfs-claims/content.txt:32
+    quote: Mandelbrot, B. (1982). The Fractal Geometry of Nature. (Фракталы в биологии).
+    relation: supports
+  - source: hfscl-ref-35
+    locator: knowledge/texts/b02-hfs-claims/content.txt:35
+    quote: Ratcliffe, J.G. (1994). Foundations of Hyperbolic Manifolds. Springer.
+    relation: supports
+  - source: hfscl-ref-36
+    locator: knowledge/texts/b02-hfs-claims/content.txt:36
+    quote: Buzsáki, G. (2006). Rhythms of the Brain. Oxford.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the four works are named 'with a topic label in brackets'; only Sheldrake and Mandelbrot carry a bracketed
+      label (lines 31-32); Ratcliffe and Buzsaki (lines 35-36) carry none, the topic is only in the title. Quotes verbatim;
+      wording says more than the text. Stays open until reworded.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfscl-bib-nelson
+  claim_en: The bibliography lists Nelson et al. (2005) 'Tissue geometry determines sites of mammary branching morphogenesis'
+    as a Nature paper, with a 'fractals' sibling West (1990). The printed venue and year are recorded as printed; the work
+    was not opened.
+  claim_ru: Библиография указывает Nelson et al. (2005) «Tissue geometry determines sites of mammary branching morphogenesis»
+    как статью Nature, а рядом West (1990) о фрактальной физиологии. Площадка и год записаны как напечатаны; работа не открывалась.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hfscl-ref-33
+    locator: knowledge/texts/b02-hfs-claims/content.txt:33
+    quote: Nelson, C.M. et al. (2005). Tissue geometry determines sites of mammary branching morphogenesis. Nature.
+    relation: supports
+  - source: hfscl-ref-34
+    locator: knowledge/texts/b02-hfs-claims/content.txt:34
+    quote: West, B.J. (1990). Fractal Physiology and Chaos in Medicine.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says West (1990) is a 'fractals' sibling; the text prints no topic label on the West entry (only the title
+      'Fractal Physiology and Chaos in Medicine'); the label '(Фракталы в биологии)' stands on the Mandelbrot entry. Quote
+      is verbatim, claim wording says more than the text. Stays open until reworded.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

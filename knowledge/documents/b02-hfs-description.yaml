@@ -1,0 +1,126 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-hfs-description
+  path: knowledge/texts/b02-hfs-description
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1095-1-fbhfs-application-files
+    part: 3
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Description of the FBHFS application files (fractal biomedical system of hyperbolic fields), file HFS_DESCRIPTION_OF_INVENTION_V1.docx
+    in patents/kazpatent/documents/2025_1095.1
+  title_ru: Описание файлов заявки ФБСГП (фрактальная биомедицинская система гиперболических полей), файл HFS_DESCRIPTION_OF_INVENTION_V1.docx
+    в patents/kazpatent/documents/2025_1095.1
+  thesis_en: The description sets out a seven-item system (concentrator, excitation coils, biosignal modulation, control,
+    focusing, biological object, metrology) said to produce a hyperbolic field that is not a known kind of energy and is seen
+    only indirectly, and claims novelty over chemical, radiation, optogenetic, ultrasound and shape-effect methods. It states
+    mechanism, magnitudes and benefits without data and ends with 17 untied references.
+  thesis_ru: Описание излагает систему из семи позиций (концентратор, катушки возбуждения, модуляция биосигналом, управление,
+    фокусировка, биологический объект, метрология), которая, как сказано, создаёт гиперболическое поле, не являющееся известным
+    видом энергии и видимое только косвенно, и заявляет новизну относительно химических, лучевых, оптогенетических, ультразвуковых
+    методов и эффекта формы. Механизм, величины и польза заявлены без данных; в конце 17 ссылок без привязки.
+  rests_on:
+  - finding: f-hfsde-mechanism
+    relation: supports
+  - finding: f-hfsde-magnitudes
+    relation: supports
+  - finding: f-hfsde-novelty
+    relation: supports
+  - finding: f-hfsde-metrology
+    relation: supports
+  - finding: f-hfsde-result
+    relation: supports
+  - finding: f-hfsde-indirect
+    relation: qualifies
+  - finding: f-hfsde-identity
+    relation: qualifies
+  source_base_en: Own description of the invention. The prior-art section names kinds of methods and an unnamed 'shape effect'
+    with no document. The 17 references at the end are not tied to statements; most are cancer statistics and market reports,
+    one is a 2012 paper on the 'H-field'. The mechanism, magnitudes and benefits are the document's own statements with no
+    measurement; the metrology module is described as intended apparatus. An application, not a granted patent.
+  source_base_ru: Собственное описание изобретения. Раздел уровня техники называет виды методов и безымянный «эффект формы»
+    без документов. 17 ссылок в конце не привязаны к утверждениям; большинство - статистика рака и отчёты о рынке, одна -
+    статья 2012 года о «Н-поле». Механизм, величины и польза - собственные утверждения документа без измерений; метрологический
+    модуль описан как предполагаемая аппаратура. Заявка, а не выданный патент.
+  links_internal:
+  - document: knowledge/texts/b02-hfs-abstract
+    relation: part_of_series
+    note_en: Another file of the same application folder (abstract). The claims and the abstract restate parts of this description.
+    note_ru: Другой файл той же папки заявки (abstract). Формула и реферат повторяют части этого описания.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-claims
+    relation: part_of_series
+    note_en: Another file of the same application folder (claims). The claims and the abstract restate parts of this description.
+    note_ru: Другой файл той же папки заявки (claims). Формула и реферат повторяют части этого описания.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-figure
+    relation: part_of_series
+    note_en: Another file of the same application folder (figure). The claims and the abstract restate parts of this description.
+    note_ru: Другой файл той же папки заявки (figure). Формула и реферат повторяют части этого описания.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+    relation: hypothesis_source
+    strength: thematic
+    note_en: The file states that a hyperbolic field changes cell processes; the studies of the emitter on yeast, plasma and
+      plants later test related effects (dates by the cabinet snapshot, not by this file).
+    note_ru: Файл утверждает, что гиперболическое поле меняет клеточные процессы; исследования эмиттера на дрожжах, плазме
+      и растениях позже проверяют связанные эффекты (даты - по снимку кабинета, не по этому файлу).
+  - target: research-hub:c-no-direct-primary-endpoint-measured
+    relation: same_topic
+    strength: thematic
+    note_en: The file describes a metrology module (quartz resonators, gravimeters, attosecond spectrometers) as confirming
+      the field; the hub claim records that no hyperbolic-field study measured its direct endpoint.
+    note_ru: 'Файл описывает метрологический модуль (кварцевые резонаторы, гравиметры, аттосекундные спектрометры) как подтверждающий
+      поле; утверждение хаба: ни одно исследование гиперболического поля не измерило свой прямой конечный показатель.'
+  - target: hyperbolic-emitter-programs:p-emitter-intent
+    relation: same_topic
+    strength: thematic
+    note_en: The emitter-programs study ties its programs to the application named KZ 2025/1095.1; this file is from that
+      application's folder but prints no number itself.
+    note_ru: Исследование программ эмиттера связывает свои программы с заявкой KZ 2025/1095.1; этот файл из папки этой заявки,
+      но номера сам не печатает.
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says every ASRP ecosystem patent item is a pending or lapsed application, not a granted patent;
+      this file is part of an application and says nothing about a grant.
+    note_ru: 'Утверждение хаба: каждый патентный объект экосистемы ASRP - заявка (в работе или прекращена), а не выданный
+      патент; этот файл - часть заявки и о выдаче не говорит.'
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: A filing is an intellectual-property claim, not validation; the file states effects and a metrology module but
+      shows no measurement.
+    note_ru: Подача заявки - притязание на интеллектуальную собственность, а не подтверждение; файл заявляет эффекты и метрологический
+      модуль, но не показывает измерений.
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1095.1 (FBHFS), the title and the examination stage this file does
+      not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1095.1 (FBHFS), название и стадию экспертизы, которых этот файл не печатает.
+  - target: 'paper: Space and Time Journal 2012 (issue 4(10)), H-field exploratory studies'
+    relation: cites
+    note_en: The reference list names a 2012 paper on the so-called hyperbolic or H-field.
+    note_ru: Список ссылок называет статью 2012 года о так называемом гиперболическом или Н-поле.
+  open_questions_en:
+  - Does the claim paragraph cover the metrology module (7) that the description says confirms the field?
+  - Which statement does each of the 17 references support? The file does not say.
+  - Are the two AIP entries of 28 March 2023 one work or two?
+  open_questions_ru:
+  - Охватывает ли абзац формулы метрологический модуль (7), который, по описанию, подтверждает поле?
+  - Какое утверждение подтверждает каждая из 17 ссылок? Файл этого не говорит.
+  - Две записи AIP от 28 марта 2023 - одна работа или две?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] 1 rests_on entr(y/ies) dropped: finding failed verification (open).'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

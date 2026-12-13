@@ -1,0 +1,82 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-patents-hub-readme
+  path: README.md
+  title_en: asrp.patents-hub README (hub overview and the governance reason why the Kazpatent repositories are not attached)
+  title_ru: README asrp.patents-hub (обзор хаба и причина, по которой репозитории Kazpatent не подключены)
+  genre: reference
+  topic: patents
+  thesis_en: The README describes the hub as the patent portfolio hub of ASRP with one attached submodule (Atlant_Patents)
+    and seven Kazpatent repositories deliberately left unattached because they sit under an individual's personal account;
+    it states no application numbers, offices, dates or statuses itself.
+  thesis_ru: README описывает хаб как хаб патентного портфеля ASRP с одним подключённым субмодулем (Atlant_Patents) и семью
+    репозиториями Kazpatent, намеренно не подключёнными, так как они лежат под личным аккаунтом физического лица; сам README
+    не приводит номеров заявок, ведомств, дат и статусов.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-hubreadme-personal-account
+    relation: supports
+  - finding: f-hubreadme-single-point
+    relation: supports
+  - finding: f-hubreadme-structure-kaz
+    relation: supports
+  - finding: f-hubreadme-atlant
+    relation: supports
+  - finding: f-hubreadme-no-status
+    relation: qualifies
+  source_base_en: Own description of the hub plus pointers to the asrp.memory mount, the Atlant_Patents submodule, the seven
+    repositories under a personal account and the kazpatent README; nothing is cited with data. Applications are not distinguished
+    from granted patents anywhere in this file; the details sit in another file.
+  source_base_ru: Собственное описание хаба и указатели на монтирование в asrp.memory, субмодуль Atlant_Patents, семь репозиториев
+    под личным аккаунтом и README kazpatent; ничего не подтверждено данными. В файле нигде не различаются заявки и выданные
+    патенты; детали лежат в другом файле.
+  links_internal:
+  - document: patents/kazpatent/README.md
+    relation: cites
+    note_en: Sends the reader there for the list of seven repositories, their patents and the transfer plan.
+    note_ru: Отсылает читателя туда за списком семи репозиториев, их патентов и планом переноса.
+    evidence: README.md:30
+  - document: archive/README_2026-11-20_pre-wording.md
+    relation: related
+    note_en: A byte-near copy kept as archive; the only differing line is the kazpatent line of the structure block.
+    note_ru: Почти побайтная копия в архиве; различается только строка kazpatent в блоке структуры.
+    evidence: thematic
+  - document: metadata.yaml
+    relation: related
+    note_en: The passport line points to the machine-readable passport.
+    note_ru: Паспортная строка указывает на машиночитаемый паспорт.
+    evidence: README.md:4
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The README calls the held items 'patents' and 'key IP' without separating applications from grants; the hub claim
+      says the ecosystem items are applications.
+    note_ru: README называет объекты «патентами» и «ключевым IP», не разделяя заявки и выдачу; утверждение хаба говорит, что
+      объекты экосистемы - заявки.
+  links_other_hubs:
+  - target: 'repo: asrp.memory'
+    relation: part_of
+    note_en: Mounted at sources/legal/patents-hub.
+    note_ru: Смонтирован в sources/legal/patents-hub.
+  - target: 'repo: Atlant_Patents'
+    relation: mentions
+    note_en: Attached as the only submodule.
+    note_ru: Подключён как единственный субмодуль.
+  open_questions_en:
+  - Are the seven repositories already transferred or mirrored into the organisation (the trigger the README names for its
+    own revision)?
+  - Is the 'patent portfolio' wording meant to include applications only, or are any items granted?
+  open_questions_ru:
+  - Перенесены ли уже семь репозиториев в организацию или зазеркалированы (триггер пересмотра, названный в самом README)?
+  - Включает ли формулировка «патентный портфель» только заявки или есть выданные патенты?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

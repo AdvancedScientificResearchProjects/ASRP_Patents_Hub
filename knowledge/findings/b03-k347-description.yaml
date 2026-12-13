@@ -1,0 +1,891 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-k347de-no-identifiers
+  claim_en: The description is headed 'Описание изобретения' and gives no application number, office, date or status.
+  claim_ru: Описание озаглавлено «Описание изобретения» и не даёт номера заявки, ведомства, даты или статуса.
+  type: observation
+  polarity: negative
+  scope_en: The document text carries no application number, filing office, filing date or procedural status; the only identifier
+    near it is the folder name in the repository, which is not part of the document.
+  scope_ru: Текст документа не содержит номера заявки, ведомства, даты подачи или процессуального статуса; единственный идентификатор
+    рядом - имя папки в репозитории, оно не часть документа.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:1
+    quote: Описание изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-field
+  claim_en: The description places the invention in neurotechnology, biotelemetry and cognitive computing, for multimodal
+    synchronisation of the physiological and cognitive states of several participants and for forecasting collective behavioural
+    and cognitive patterns from biological, psychophysiological and oneirological data.
+  claim_ru: Описание относит изобретение к нейротехнологиям, биотелеметрии и когнитивным вычислительным системам, для многомодальной
+    синхронизации физиологических и когнитивных состояний нескольких участников и для прогнозирования коллективных поведенческих
+    и когнитивных паттернов по биологическим, психофизиологическим и онейрологическим данным.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:7
+    quote: изобретение предназначено для многомодальной синхронизации физиологических и когнитивных состояний нескольких участников
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-essence-integration
+  claim_en: The description says the technical essence is integration of neurophysiological measurements with semantic analysis
+    of oneirological records (dreams, verbal reports, voice notes) processed by machine learning and forecasting models.
+  claim_ru: Описание говорит, что техническая сущность - интеграция нейрофизиологических измерений с семантическим анализом
+    онейрологических записей (сновидений, вербальных отчётов, голосовых заметок), обрабатываемых машинным обучением и прогнозными
+    моделями.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:8
+    quote: Техническая сущность изобретения основана на интеграции нейрофизиологических измерений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-use-sectors
+  claim_en: 'The description lists intended uses: sports training, military-operational and rescue structures for coordination
+    and stability when connection is lost or under stress, scientific and engineering teams, and rehabilitation and medical
+    complexes for group neuropsychological therapy and recovery after stressful or post-traumatic states.'
+  claim_ru: 'Описание перечисляет предполагаемые применения: спортивная подготовка, военно-операционные и спасательные структуры
+    для координации и устойчивости при потере связи или стрессе, научные и инженерные коллективы, реабилитационные и медицинские
+    комплексы для групповой нейропсихологической терапии и восстановления после стрессовых или посттравматических состояний.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Applicability statements with no data, trial or reference.
+  scope_ru: Заявления о применимости без данных, испытаний и ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:9
+    quote: для координации действий личного состава и повышения устойчивости в условиях потери связи или стресса
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:9
+    quote: для групповой нейропсихологической терапии и восстановления после стрессовых или посттравматических состояний
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-lucid-dream-tech
+  claim_en: The description says the invention also relates to neuro-analytics, oneiro-interfaces and lucid-dream technologies
+    used for diagnosis, training and controlled stimulation of cognitive processes.
+  claim_ru: Описание говорит, что изобретение относится также к средствам нейроаналитики, онейроинтерфейсов и технологий осознанных
+    сновидений, используемых для диагностики, тренировки и управляемой стимуляции когнитивных процессов.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:10
+    quote: используемых для диагностики, тренировки и управляемой стимуляции когнитивных процессов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-prior-hyperscanning
+  claim_en: The description says EEG hyperscanning platforms (cited by a DOI) record EEG and ECG of several participants,
+    send data to a server and analyse inter-brain coherence statistically, but are limited to observation and statistical
+    correlation and do not provide active predictive synchronisation or use dream data as predictors.
+  claim_ru: Описание говорит, что платформы EEG hyperscanning (с цитированием по DOI) регистрируют ЭЭГ и ЭКГ нескольких участников,
+    передают данные на сервер и статистически анализируют межмозговую когерентность, но ограничены наблюдением и статистической
+    корреляцией и не дают активной прогностической синхронизации и не используют данные о сновидениях как предикторы.
+  type: review-statement
+  polarity: positive
+  scope_en: The work behind the DOI is not identified here and the DOI is missing from the bibliography; the characterisation
+    cannot be checked.
+  scope_ru: Работа за DOI здесь не опознана, а DOI в библиографии отсутствует; характеристику нельзя проверить.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k347de-hyperscanning-doi
+    locator: knowledge/texts/b03-k347-description/content.txt:13
+    quote: 'Такие решения, в частности платформы EEG hyperscanning (DOI: 10.1016/j.bandc.2022.105836), обеспечивают одновременную
+      регистрацию ЭЭГ- и ЭКГ-сигналов у нескольких участников'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-prior-biofeedback
+  claim_en: The description says collective-biofeedback neuro-coordination methods (cited by a DOI) form coordinated motor
+    and cognitive reactions in real time and have 'proven effectiveness' in wakefulness, but do not cover sleep or adaptive
+    correction when communication is lost.
+  claim_ru: Описание говорит, что методы нейрокоординации с коллективной биологической обратной связью (с цитированием по
+    DOI) формируют согласованные двигательные и когнитивные реакции в реальном времени и имеют «доказанную эффективность»
+    в бодрствовании, но не охватывают сон и адаптивную коррекцию при потере связи.
+  type: review-statement
+  polarity: positive
+  scope_en: '''Proven effectiveness'' is the text''s wording for the cited method; the work behind the DOI is not identified
+    here and the DOI is missing from the bibliography.'
+  scope_ru: «Доказанная эффективность» - формулировка текста о цитируемом методе; работа за DOI здесь не опознана, а DOI в
+    библиографии отсутствует.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k347de-biofeedback-doi
+    locator: knowledge/texts/b03-k347-description/content.txt:14
+    quote: Несмотря на доказанную эффективность в условиях бодрствования, данные подходы не охватывают фазу сна
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-prior-dream-sync
+  claim_en: The description says a mnemonic dream-synchronisation method (a 2024 ResearchGate paper) demonstrates the possibility
+    of interpersonal coordination in sleep and a change in the structure of dream content under systematic synchronisation.
+  claim_ru: Описание говорит, что метод мнемонической синхронизации сновидений (работа 2024 г. на ResearchGate) демонстрирует
+    возможность межличностной координации во сне и изменение структуры содержания снов при системных синхронизациях.
+  type: review-statement
+  polarity: positive
+  scope_en: The text states this as a demonstrated result; the hub catalog records the underlying pilot as small and uncontrolled,
+    with diary counts and no brain signal measured. The paper was not opened here.
+  scope_ru: Текст подаёт это как продемонстрированный результат; каталог хаба фиксирует, что исходный пилот мал и без контроля,
+    с подсчётом записей дневника и без измерения сигналов мозга. Работа здесь не открывалась.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k347de-dream-sync-paper
+    locator: knowledge/texts/b03-k347-description/content.txt:15
+    quote: демонстрирующий возможность межличностной координации во сне и изменение структуры содержания снов при системных
+      синхронизациях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-prior-dream-sync-limit
+  claim_en: The description says such dream methods are mostly psychological and experimental practices not integrated with
+    biotelemetric devices and forecasting systems, so their patterns cannot be used as engineering protocol elements.
+  claim_ru: Описание говорит, что такие методы работы со сновидениями реализуются в основном как психологические и экспериментальные
+    практики, не интегрированные с биотелеметрическими устройствами и системами прогнозирования, и потому их паттерны нельзя
+    использовать как элементы инженерных протоколов.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k347de-dream-sync-paper
+    locator: knowledge/texts/b03-k347-description/content.txt:15
+    quote: не интегрированные с биотелеметрическими устройствами и вычислительными системами прогнозирования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-prior-oneiro-vr
+  claim_en: The description says oneiro-interfaces and VR platforms (credited to an ASRP.media item from 2024) are used in
+    sports and cognitive research to induce lucid dreams and train image-motor reactions, but work at a single control level
+    without a multilevel strategic, operational and tactical hierarchy.
+  claim_ru: Описание говорит, что онейроинтерфейсы и VR-платформы (со ссылкой на материал ASRP.media 2024 г.) применяются
+    в спортивных и когнитивных исследованиях для индукции осознанных сновидений и тренировки образно-моторных реакций, но
+    работают на одном уровне управления без многоуровневой иерархии стратегического, операционного и тактического контроля.
+  type: review-statement
+  polarity: positive
+  scope_en: The bibliography describes the source as an interview; whether it makes the single-control-level statement is
+    not established here.
+  scope_ru: Библиография описывает источник как интервью; делает ли оно утверждение об одном уровне управления, здесь не установлено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k347de-asrp-media-interview
+    locator: knowledge/texts/b03-k347-description/content.txt:16
+    quote: применяемые в спортивных и когнитивных исследованиях для индукции осознанных сновидений и тренировки образно-моторных
+      реакций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-prior-conclusion
+  claim_en: The description concludes that no multilevel system integrating biosignal telemetry, oneirological data and adaptive
+    neurostimulation with autonomous predictive control exists, which makes the invention necessary.
+  claim_ru: Описание заключает, что многоуровневой системы, объединяющей телеметрию биосигналов, онейрологические данные и
+    адаптивную нейростимуляцию с автономным прогностическим управлением, не существует, что и определяет необходимость изобретения.
+  type: opinion
+  polarity: positive
+  scope_en: Judged against four items and two DOIs the text names; no search method is described.
+  scope_ru: Оценка относительно четырёх объектов и двух DOI, названных в тексте; метод поиска не описан.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: k347de-hyperscanning-doi
+    locator: knowledge/texts/b03-k347-description/content.txt:18
+    quote: в современной технике отсутствует многоуровневая система, обеспечивающая единую интеграцию телеметрии биосигналов,
+      онейрологических данных и адаптивной нейростимуляции
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-technical-result
+  claim_en: The description states the technical result as higher consistency, stability and predictability of collective
+    behaviour by integrating biotelemetry, oneirological data and adaptive neurostimulation in one multilevel architecture
+    able to work autonomously.
+  claim_ru: Описание заявляет технический результат как повышение согласованности, устойчивости и предсказуемости поведения
+    коллективов за счёт интеграции биотелеметрии, онейрологических данных и адаптивной нейростимуляции в единую многоуровневую
+    архитектуру с возможностью автономной работы.
+  type: hypothesis
+  polarity: positive
+  scope_en: No data, trial or cited study shows the stated result.
+  scope_ru: Ни данных, ни испытаний, ни цитируемых исследований в подтверждение заявленного результата нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:22
+    quote: Изобретение направлено на достижение технического результата, заключающегося в повышении согласованности, устойчивости
+      и предсказуемости поведения коллективов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison of group consistency and predictability with and without the integrated biotelemetry, dream
+    data and neurostimulation; no gain would show the stated result false.
+  falsifiable_by_ru: Сравнение согласованности и предсказуемости групп с интегрированной биотелеметрией, данными о снах и
+    нейростимуляцией и без них; отсутствие выигрыша показало бы, что заявленный результат неверен.
+  alternatives_en:
+  - Gains may come from any single component or from plain training.
+  - Dream data may add no predictive value.
+  alternatives_ru:
+  - Выигрыш может идти от любого одного компонента или от обычной тренировки.
+  - Данные о снах могут не добавлять предсказательной силы.
+  assumptions_en:
+  - That dream data predict cognitive states.
+  - That the three parts combine into a measurable gain.
+  assumptions_ru:
+  - Что данные о снах предсказывают когнитивные состояния.
+  - Что три части вместе дают измеримый выигрыш.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-block-wearable-gateway
+  claim_en: The description lists block (1) wearable biosignal subsystem with local caching and block (2) local gateway (smartphone,
+    microcomputer or portable processing module) that filters, stores, encrypts and sends data and starts autonomous mode
+    when the network is lost.
+  claim_ru: Описание перечисляет блок (1) носимая подсистема съёма биосигналов с локальным кешированием и блок (2) локальный
+    шлюз (смартфон, микрокомпьютер или портативный процессорный модуль), фильтрующий, хранящий, шифрующий и передающий данные
+    и включающий автономный режим при потере сети.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:25
+    quote: При утрате сетевого соединения шлюз автоматически инициирует автономный режим и активирует предустановленные алгоритмы
+      синхронизации.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-block-server-gfs
+  claim_en: The description lists block (3) server subsystem (the 'GFS module') with pre-processing and biomarker extraction,
+    machine-learning forecasting, an NLP dream-analysis module and a security module, which forms a collective reference profile
+    and generates corrective commands for stimulation devices.
+  claim_ru: Описание перечисляет блок (3) серверная подсистема («GFS-модуль») с предобработкой и выделением биомаркеров, прогнозированием
+    на машинном обучении, NLP-модулем анализа сновидений и модулем безопасности, формирующая коллективный референтный профиль
+    и генерирующая корректирующие команды для стимуляционных устройств.
+  type: definition
+  polarity: positive
+  scope_en: '''GFS'' is not expanded here; whether it is the forecasting system of the research hub is not stated in the document.'
+  scope_ru: «GFS» здесь не расшифровано; является ли это системой прогнозирования хаба исследований, документ не говорит.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:26
+    quote: GFS обеспечивает формирование коллективного референтного профиля и генерацию корректирующих команд для стимуляционных
+      устройств.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-block-stimulation
+  claim_en: The description lists block (4) reverse non-invasive stimulation of audio, visual, tactile and power-limited electromodulation
+    kinds, under a safety unit limiting power, frequency and duration.
+  claim_ru: Описание перечисляет блок (4) обратной неинвазивной стимуляции аудио-, визуального, тактильного и ограниченного
+    по мощности электромодуляционного вида под контролем блока безопасности, ограничивающего мощность, частоту и длительность.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:27
+    quote: Все воздействия находятся под контролем блока безопасности с ограничением параметров по мощности, частоте и длительности.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-block-autonomous-external
+  claim_en: The description lists block (5) autonomous-behaviour module holding standardised procedural sets (action algorithms,
+    breathing, motor and cognitive patterns) activated on loss of connection, and block (6) external-integration interface
+    to video recorders, fixed cameras and geolocation sources.
+  claim_ru: Описание перечисляет блок (5) модуль автономного поведения со стандартизированными процедурными наборами (алгоритмы
+    действий, дыхательные, моторные и когнитивные паттерны), включаемыми при потере связи, и блок (6) интерфейс внешней интеграции
+    с видеорегистраторами, стационарными камерами и геолокационными источниками.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:28
+    quote: Модуль автономного поведения — программно-аппаратный компонент, хранящий стандартизированные процедурные наборы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-two-modes
+  claim_en: The description says the system works in a network (online) mode with full analytics and model training and in
+    an autonomous (offline) mode with local coordination by block (5).
+  claim_ru: Описание говорит, что система работает в сетевом (онлайн) режиме с полной аналитикой и обучением моделей и в автономном
+    (офлайн) режиме с локальной координацией блоком (5).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:31
+    quote: Функционирование системы может осуществляться в двух режимах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-coherence-result
+  claim_en: The description says the combined features achieve lasting interpersonal coherence, forecasting and adaptation
+    of collective states in network and autonomous settings, and safe neurostimulation synchronised with objective biomarkers
+    and oneirological patterns.
+  claim_ru: Описание говорит, что совокупность признаков обеспечивает устойчивую межличностную когерентность, прогнозирование
+    и адаптацию коллективных состояний в сетевой и автономной среде и безопасную нейростимуляцию, синхронизированную с объективными
+    биомаркерами и онейрологическими паттернами.
+  type: hypothesis
+  polarity: positive
+  scope_en: No data, trial or measurement of 'interpersonal coherence' is shown in this file.
+  scope_ru: Данных, испытаний или измерения «межличностной когерентности» в этом файле нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:32
+    quote: формирование устойчивой межличностной когерентности, возможность прогнозирования и адаптации коллективных состояний
+      как в сетевой, так и в автономной среде
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measurement of interpersonal coherence in groups using the system against groups not using it; no difference
+    would show the stated coherence result false.
+  falsifiable_by_ru: Измерение межличностной когерентности в группах с системой и без неё; отсутствие различия показало бы,
+    что заявленный результат по когерентности неверен.
+  alternatives_en:
+  - Coherence may rise from shared activity alone.
+  - The measure of coherence used may not reflect any lasting state.
+  alternatives_ru:
+  - Когерентность может расти от одной лишь общей деятельности.
+  - Применяемая мера когерентности может не отражать никакого устойчивого состояния.
+  assumptions_en:
+  - That interpersonal coherence can be measured.
+  - That the stimulation, not the shared task, produces it.
+  assumptions_ru:
+  - Что межличностную когерентность можно измерить.
+  - Что её даёт стимуляция, а не общая задача.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-doi-not-in-list
+  claim_en: The two DOIs printed in the prior-art text (lines 13 and 14) do not appear in the bibliography list, which instead
+    lists a ScienceDirect article by PII and other items.
+  claim_ru: Два DOI, напечатанных в тексте об уровне техники (строки 13 и 14), не встречаются в списке библиографии, где вместо
+    них указана статья ScienceDirect по PII и другие пункты.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The ScienceDirect item may be the same work as one of the DOIs; the text does not say so.
+  scope_ru: Статья ScienceDirect может быть той же работой, что один из DOI; текст этого не говорит.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:13
+    quote: '(DOI: 10.1016/j.bandc.2022.105836)'
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:40
+    quote: 'Научная статья (ScienceDirect): статья с идентификатором S0028393222001750'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-bibliography-not-all-cited
+  claim_en: The bibliography is headed as items 'used and cited in the text', but items 3 to 7 (a video, a ScienceDirect article,
+    two ResearchGate items and a library PDF) are not tied to any sentence of the text, and item 7 is called an 'additional
+    theoretical resource'.
+  claim_ru: Библиография озаглавлена как «использованы и процитированы в тексте», но пункты 3-7 (видео, статья ScienceDirect,
+    две работы ResearchGate и PDF библиотеки) не привязаны ни к одному предложению текста, а пункт 7 назван «дополнительным
+    теоретическим ресурсом».
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:35
+    quote: 'Библиография — использованы и процитированы в тексте:'
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:43
+    quote: Дополнительный теоретический ресурс
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347de-drafting-note
+  claim_en: The bibliography keeps a drafting note addressed to the author, '(ваша публикация)' ('your publication'), at item
+    5.
+  claim_ru: В библиографии остаётся черновая пометка, адресованная автору, «(ваша публикация)», в пункте 5.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-description/content.txt:41
+    quote: (ваша публикация)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

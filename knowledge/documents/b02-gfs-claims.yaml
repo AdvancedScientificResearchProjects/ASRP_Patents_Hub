@@ -1,0 +1,153 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-gfs-claims
+  path: knowledge/texts/b02-gfs-claims
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1096-1-gfs-application-files
+    part: 2
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Claims of the GFS application files (system for forecasting social, geopolitical and economic events), file GFS_CLAIMS_V1.docx
+    in patents/kazpatent/documents/2025_1096.1
+  title_ru: Формула файлов заявки GFS (система прогнозирования социальных, геополитических и экономических событий), файл
+    GFS_CLAIMS_V1.docx в patents/kazpatent/documents/2025_1096.1
+  thesis_en: The claims text sets out one claim for a forecasting system that combines dream recording, AI observation of
+    animals, neurophysiological recording, open data, a group dream-synchronisation method and a prognostic module based on
+    brain-and-hyperbolic-field effects, with a token reward for confirmed forecasts. It states higher accuracy and lead time
+    without figures, and words the field basis more strongly in the claim than in its own technical-solution section.
+  thesis_ru: Формула излагает один пункт для системы прогнозирования, объединяющей запись снов, наблюдение за животными с
+    ИИ, нейрофизиологическую регистрацию, открытые данные, методику синхронизации снов в группе и прогностический модуль на
+    эффектах взаимодействия мозга и гиперболических полей, с вознаграждением токеном за подтверждённые прогнозы. Более высокая
+    точность и заблаговременность заявлены без цифр, а основа о поле сформулирована в формуле сильнее, чем в собственном разделе
+    технического решения.
+  rests_on:
+  - finding: f-gfscl-one-claim
+    relation: supports
+  - finding: f-gfscl-result
+    relation: supports
+  - finding: f-gfscl-claim-basis
+    relation: hypothesis_source
+  - finding: f-gfscl-claim-vs-description
+    relation: qualifies
+  - finding: f-gfscl-algorithm
+    relation: supports
+  - finding: f-gfscl-verify-reward
+    relation: supports
+  - finding: f-gfscl-identity
+    relation: qualifies
+  source_base_en: Own description of the system. No document is cited; the brain-and-hyperbolic-field basis rests on an unnamed
+    hypothesis. The named algorithm and the group method are the applicants' own and are described without procedure or test.
+    The file shows no forecast, no accuracy and no evidence that any part was built. An application, not a granted patent;
+    applicants are natural persons and are not named here.
+  source_base_ru: Собственное описание системы. Документы не названы; основа о мозге и гиперболических полях опирается на
+    безымянную гипотезу. Названный алгоритм и групповая методика принадлежат заявителям и описаны без процедуры и проверки.
+    Файл не показывает ни одного прогноза, ни точности, ни признаков того, что хоть одна часть построена. Заявка, а не выданный
+    патент; заявители - физические лица и здесь не названы.
+  links_internal:
+  - document: knowledge/texts/b02-gfs-abstract
+    relation: part_of_series
+    note_en: Another file of the same application folder (abstract). It repeats the claim's elements in a technical-solution
+      section and adds the stage list.
+    note_ru: Другой файл той же папки заявки (abstract). Оно повторяет элементы формулы в разделе технического решения и добавляет
+      перечень этапов.
+    evidence: thematic
+  - document: knowledge/texts/b02-gfs-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). It repeats the claim's elements in a technical-solution
+      section and adds the stage list.
+    note_ru: Другой файл той же папки заявки (description). Оно повторяет элементы формулы в разделе технического решения
+      и добавляет перечень этапов.
+    evidence: thematic
+  - document: knowledge/texts/b02-gfs-figure
+    relation: part_of_series
+    note_en: Another file of the same application folder (figure). It repeats the claim's elements in a technical-solution
+      section and adds the stage list.
+    note_ru: Другой файл той же папки заявки (figure). Оно повторяет элементы формулы в разделе технического решения и добавляет
+      перечень этапов.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-gfs-no-forecast-accuracy-shown
+    relation: supports
+    strength: thematic
+    note_en: The file claims higher accuracy and lead time of forecasts and shows no accuracy figure; this fits the hub claim
+      that GFS accuracy is claimed, not shown.
+    note_ru: Файл заявляет более высокую точность и заблаговременность прогнозов и не показывает ни одной цифры точности;
+      это согласуется с утверждением хаба, что точность GFS заявлена, а не показана.
+  - target: global-forecasting-system:p-mechanisms-speculative
+    relation: supports
+    strength: thematic
+    note_en: The brain-and-hyperbolic-field basis is called a hypothesis or assumption by the file itself, with no test; the
+      study treats such mechanism hypotheses as speculative.
+    note_ru: Основу о взаимодействии мозга и гиперболических полей сам файл называет гипотезой или предположением, без проверки;
+      исследование считает такие гипотезы механизма спекулятивными.
+  - target: research-hub:c-dreams-forecast-events-unproven
+    relation: same_topic
+    strength: thematic
+    note_en: The file's premise is that dreams carry information about future events; the hub claim records that the data
+      shown for it are tiny or null.
+    note_ru: 'Исходная посылка файла: сны несут информацию о будущих событиях; утверждение хаба фиксирует, что показанные
+      для этого данные малы или нулевые.'
+  - target: research-hub:c-kapusta-rating-substrate-not-implemented
+    relation: same_topic
+    strength: thematic
+    note_en: The file has users rewarded in a token called Kapusta for confirmed matches; the hub claim records that in code
+      Kapusta is an unrelated points balance.
+    note_ru: В файле пользователи вознаграждаются токеном «Капуста» за подтверждённые совпадения; утверждение хаба фиксирует,
+      что в коде «Капуста» - несвязанный баланс очков.
+  - target: research-hub:c-ai-dream-matching-unpublished
+    relation: same_topic
+    strength: thematic
+    note_en: The file names an algorithm that matches dream markers with events; the hub claim records that the performance
+      of the dream-matching model cannot be checked. That the two are the same model is not stated in the file.
+    note_ru: Файл называет алгоритм сопоставления маркеров снов с событиями; утверждение хаба фиксирует, что качество модели
+      сопоставления снов проверить нельзя. Что это одна и та же модель, файл не говорит.
+  - target: research-hub:c-biosensor-input-to-gfs-not-implemented
+    relation: same_topic
+    strength: thematic
+    note_en: The file lists EEG, heart-rate and breathing signals as inputs of the system; the hub claim records that biosensor
+      input to GFS is not implemented in code.
+    note_ru: Файл называет входами системы сигналы ЭЭГ, пульса и дыхания; утверждение хаба фиксирует, что вход биосенсоров
+      в GFS в коде не реализован.
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says every ASRP ecosystem patent item, GFS included, is a pending or lapsed application, not a
+      granted patent; this file is part of an application and says nothing about a grant.
+    note_ru: 'Утверждение хаба: каждый патентный объект экосистемы ASRP, включая GFS, - заявка (в работе или прекращена),
+      а не выданный патент; этот файл - часть заявки и о выдаче не говорит.'
+  - target: research-hub:c-gfs-patent-applicants-individuals-not-llp
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim records the applicants of 2025/1096.1 as individuals, not the LLP; this file names no applicant,
+      so it neither supports nor disputes that.
+    note_ru: Утверждение хаба фиксирует заявителей 2025/1096.1 как физических лиц, а не ТОО; этот файл заявителей не называет,
+      поэтому ни подтверждает, ни оспаривает это.
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1096.1 (GFS), its title and examination stage, which this file does
+      not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1096.1 (GFS), её название и стадию экспертизы, которых этот файл не печатает.
+  - target: 'product: token ''Kapusta'' (Капуста)'
+    relation: mentions
+    note_en: The file names a token for rewarding users.
+    note_ru: Файл называет токен для вознаграждения пользователей.
+  open_questions_en:
+  - Is the claim's 'based on quantum effects / theory of hyperbolic fields' meant as an essential feature or as an optional
+    one, as the technical-solution section says?
+  - Is the algorithm named in the claim the same model the dream-matching study discusses?
+  open_questions_ru:
+  - Следует ли понимать «основан на квантовых эффектах / теории гиперболических полей» в формуле как существенный признак
+    или как необязательный, как говорит раздел технического решения?
+  - Тот ли это алгоритм, что обсуждает исследование сопоставления снов?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

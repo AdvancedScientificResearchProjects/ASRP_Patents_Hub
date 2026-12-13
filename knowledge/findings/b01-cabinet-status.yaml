@@ -1,0 +1,942 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-cabinet-provenance
+  claim_en: The snapshot says its source is the authenticated cabinet newcab.kazpatent.kz, pulled by the organisation's kazpatent
+    tool after a login by the owner with a digital signature (NCALayer).
+  claim_ru: Снимок говорит, что его источник - аутентифицированный кабинет newcab.kazpatent.kz, считанный org-тулом kazpatent
+    после входа владельца по ЭЦП (NCALayer).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:13
+    quote: аутентифицированный личный кабинет `newcab.kazpatent.kz`, вытянут org-тулом
+    relation: supports
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:14
+    quote: (логин по ЭЦП/NCALayer владельцем)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-authority
+  claim_en: The snapshot ranks itself as a live source of the highest tier of the Trust Order, more authoritative than the
+    public register.
+  claim_ru: Снимок относит себя к живым источникам высшего уровня Trust Order, авторитетнее публичного реестра.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:15
+    quote: '**Провенанс:** live source (высший tier Trust Order) — авторитетнее публичного реестра.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-status-frontmatter
+  claim_en: The file header marks the document as type 'legal-disclosure' and status 'verified', dated 2026-07-14, without
+    saying who verified it or how.
+  claim_ru: Заголовок файла помечает документ как тип «legal-disclosure» со статусом «verified» от 2026-07-14, не говоря,
+    кто и как проверил.
+  type: observation
+  polarity: positive
+  scope_en: '''Verified'' is the file''s own label; no verification record is shown in the file.'
+  scope_ru: «Verified» - собственная метка файла; записи о проверке в файле нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:4
+    quote: 'type: legal-disclosure'
+    relation: supports
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:7
+    quote: 'status: verified'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-pii-excluded
+  claim_en: The snapshot says it includes only numbers, titles, stages, statuses and filing dates, and leaves out identity
+    numbers, contacts and names of applicants and authors under the memory policy.
+  claim_ru: Снимок говорит, что включает только номера, названия, стадии, статусы и даты подачи и не включает ИИН, контакты
+    и ФИО заявителей и авторов по политике памяти.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:17
+    quote: включены ТОЛЬКО номера/титулы/стадии/статусы/даты подачи. ИИН, контакты и ФИО
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-stage-date-caveat
+  claim_en: The snapshot warns that the stage dates in the cabinet are the moment of synchronisation (2026-07-14), not the
+    real transition dates; only the filing date is authoritative, and real stage dates lie in official correspondence that
+    was not exported.
+  claim_ru: Снимок предупреждает, что даты стадий в кабинете - момент синхронизации (2026-07-14), а не реальные даты переходов;
+    авторитетна только дата подачи, а реальные даты стадий лежат в официальной переписке, которая не выгружалась.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:19
+    quote: '**⚠️ Даты стадий** в кабинете = момент синка (2026-07-14), НЕ реальные даты переходов. Авторитетна'
+    relation: supports
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:20
+    quote: только `Дата подачи`. Реальные даты стадий — в официальной переписке (не выгружалась в этот снимок).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-app-1095
+  claim_en: 'The snapshot table lists application KZ 2025/1095.1 for the Fractal Biomedical System of Hyperbolic Fields (FBHFS),
+    filed 07.11.2025, current stage: Substantive examination (in progress). It is an application in the office''s procedure,
+    not shown as granted.'
+  claim_ru: 'Таблица снимка называет заявку KZ 2025/1095.1 на тему «Фрактальная биомедицинская система гиперболических полей
+    (FBHFS)», дата подачи 07.11.2025, текущая стадия: экспертиза по существу (в работе). Это заявка в процедуре ведомства,
+    выдача не показана.'
+  type: observation
+  polarity: positive
+  scope_en: Date as printed (dd.mm.yyyy); the stage is as of the 2026-07-14 snapshot, and stage dates are not authoritative
+    (see the caveat).
+  scope_ru: Дата как напечатана (дд.мм.гггг); стадия на момент снимка 2026-07-14, даты стадий не авторитетны (см. оговорку).
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:26
+    quote: KZ 2025/1095.1** | ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS) | 07.11.2025 | Экспертиза по
+      существу *(в работе)*
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-app-1096
+  claim_en: 'The snapshot table lists application KZ 2025/1096.1 for the Global Forecasting System (GFS), filed 07.11.2025,
+    current stage: Substantive examination (in progress). It is an application in the office''s procedure, not shown as granted.'
+  claim_ru: 'Таблица снимка называет заявку KZ 2025/1096.1 на тему «Глобальная система прогнозирования (GFS)», дата подачи
+    07.11.2025, текущая стадия: экспертиза по существу (в работе). Это заявка в процедуре ведомства, выдача не показана.'
+  type: observation
+  polarity: positive
+  scope_en: Date as printed (dd.mm.yyyy); the stage is as of the 2026-07-14 snapshot, and stage dates are not authoritative
+    (see the caveat).
+  scope_ru: Дата как напечатана (дд.мм.гггг); стадия на момент снимка 2026-07-14, даты стадий не авторитетны (см. оговорку).
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:27
+    quote: KZ 2025/1096.1** | ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS) | 07.11.2025 | Экспертиза по существу *(в работе)*
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-app-1097
+  claim_en: 'The snapshot table lists application KZ 2025/1097.1 for the Biophotonic Optical Neurodiagnostic System, filed
+    08.11.2025, current stage: Substantive examination (in progress). It is an application in the office''s procedure, not
+    shown as granted.'
+  claim_ru: 'Таблица снимка называет заявку KZ 2025/1097.1 на тему «Биофотонная оптическая нейродиагностическая система»,
+    дата подачи 08.11.2025, текущая стадия: экспертиза по существу (в работе). Это заявка в процедуре ведомства, выдача не
+    показана.'
+  type: observation
+  polarity: positive
+  scope_en: Date as printed (dd.mm.yyyy); the stage is as of the 2026-07-14 snapshot, and stage dates are not authoritative
+    (see the caveat).
+  scope_ru: Дата как напечатана (дд.мм.гггг); стадия на момент снимка 2026-07-14, даты стадий не авторитетны (см. оговорку).
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:28
+    quote: KZ 2025/1097.1** | БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА | 08.11.2025 | Экспертиза по существу *(в
+      работе)*
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-app-000010
+  claim_en: 'The snapshot table lists application KZ 2026/000010 for a platform for noogenetic measurement of reactions to
+    art, filed 08.11.2025, current stage: Registration. It is an application in the office''s procedure, not shown as granted.'
+  claim_ru: 'Таблица снимка называет заявку KZ 2026/000010 на тему «платформа ноогенетического измерения реакций на искусство»,
+    дата подачи 08.11.2025, текущая стадия: регистрация. Это заявка в процедуре ведомства, выдача не показана.'
+  type: observation
+  polarity: positive
+  scope_en: Date as printed (dd.mm.yyyy); the stage is as of the 2026-07-14 snapshot, and stage dates are not authoritative
+    (see the caveat).
+  scope_ru: Дата как напечатана (дд.мм.гггг); стадия на момент снимка 2026-07-14, даты стадий не авторитетны (см. оговорку).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:29
+    quote: KZ 2026/000010** | ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО | 08.11.2025 | Регистрация
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-app-0347
+  claim_en: 'The snapshot table lists application KZ 2026/0347.1 for a platform of neurointegration isomorphic resonance for
+    resonant integrative functional transcommunication, filed 12.11.2025, current stage: Formal examination (in progress).
+    It is an application in the office''s procedure, not shown as granted.'
+  claim_ru: 'Таблица снимка называет заявку KZ 2026/0347.1 на тему «платформа нейроинтеграционного изоморфного резонанса для
+    резонансной интегративной функциональной транскомуникации», дата подачи 12.11.2025, текущая стадия: формальная экспертиза
+    (в работе). Это заявка в процедуре ведомства, выдача не показана.'
+  type: observation
+  polarity: positive
+  scope_en: Date as printed (dd.mm.yyyy); the stage is as of the 2026-07-14 snapshot, and stage dates are not authoritative
+    (see the caveat).
+  scope_ru: Дата как напечатана (дд.мм.гггг); стадия на момент снимка 2026-07-14, даты стадий не авторитетны (см. оговорку).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:30
+    quote: KZ 2026/0347.1** | ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ
+      ТРАНСКОМУНИКАЦИИ | 12.11.2025 | Формальная экспертиза *(в работе)*
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-stages-three
+  claim_en: For KZ 2025/1095.1, 2025/1096.1 and 2025/1097.1 the stage history shows preparation, registration and formal examination
+    done, and substantive examination in work.
+  claim_ru: Для KZ 2025/1095.1, 2025/1096.1 и 2025/1097.1 история стадий показывает завершённые подготовку, регистрацию и
+    формальную экспертизу и экспертизу по существу в работе.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:34
+    quote: '**2025/1095.1 (FBHFS):** Подготовка ✓ → Регистрация ✓ → Формальная экспертиза ✓ → Экспертиза по существу ⏳'
+    relation: supports
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:35
+    quote: '**2025/1096.1 (GFS):** Подготовка ✓ → Регистрация ✓ → Формальная экспертиза ✓ → Экспертиза по существу ⏳'
+    relation: supports
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:36
+    quote: '**2025/1097.1 (Biophotonic):** Подготовка ✓ → Регистрация ✓ → Формальная экспертиза ✓ → Экспертиза по существу
+      ⏳'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-stages-two
+  claim_en: For KZ 2026/000010 the history stops at registration; for KZ 2026/0347.1 formal examination is in work.
+  claim_ru: Для KZ 2026/000010 история останавливается на регистрации; для KZ 2026/0347.1 формальная экспертиза в работе.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:37
+    quote: '**2026/000010 (Noogenetic art-reaction):** Подготовка ✓ → Регистрация ✓'
+    relation: supports
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:38
+    quote: '**2026/0347.1 (Neurointegration resonance):** Подготовка ✓ → Регистрация ✓ → Формальная экспертиза ⏳'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-no-grant-stage
+  claim_en: None of the five stage histories contains a grant or issue stage; the furthest stage shown is substantive examination,
+    so the snapshot shows no granted patent.
+  claim_ru: Ни одна из пяти историй стадий не содержит стадии выдачи; дальше всего показана экспертиза по существу, так что
+    снимок не показывает выданного патента.
+  type: observation
+  polarity: negative
+  scope_en: An absence reading made by this run from the listed stages; the snapshot does not itself say 'not granted'.
+  scope_ru: Вывод об отсутствии сделан этим прогоном по перечисленным стадиям; сам снимок не говорит «не выдан».
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:34
+    quote: Подготовка ✓ → Регистрация ✓ → Формальная экспертиза ✓ → Экспертиза по существу ⏳
+    relation: supports
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:37
+    quote: Подготовка ✓ → Регистрация ✓
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-documents
+  claim_en: 'The snapshot says one figure per application was downloaded into the tool''s data folder: five PDF files.'
+  claim_ru: 'Снимок говорит, что в папку данных тула скачано по одной фигуре на заявку: пять PDF-файлов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:40
+    quote: '## Документы (по 1 фигуре на заявку, скачаны в data/ тула)'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-numbers-match
+  claim_en: The reconciliation says the numbers of FBHFS, GFS and Biophotonic (1095.1, 1096.1, 1097.1) match the identifiers
+    file of the memory canon.
+  claim_ru: Сверка говорит, что номера FBHFS, GFS и Biophotonic (1095.1, 1096.1, 1097.1) совпадают с файлом идентификаторов
+    канона памяти.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-memory-canon
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:46
+    quote: '**Номера FBHFS/GFS/Biophotonic совпадают** с `materials/identifiers.md` (1095.1 / 1096.1 / 1097.1).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-resolves-fbhfs-conflict
+  claim_en: The reconciliation says the cabinet resolves a conflict in the memory canon (FBHFS examination status 'Substantive
+    Exam vs Filed vs TO VERIFY') in favour of substantive examination and removes an earlier 'not confirmed in Kazpatent'
+    caveat.
+  claim_ru: Сверка говорит, что кабинет разрешает конфликт в каноне памяти (статус экспертизы FBHFS «Substantive Exam vs Filed
+    vs TO VERIFY») в пользу экспертизы по существу и снимает прежнюю оговорку «не подтверждено в Kazpatent».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-memory-canon
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:47
+    quote: Разрешает конфликт `maps/clusters/rnd.md:151`
+    relation: supports
+  - source: cabinet-memory-canon
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:48
+    quote: TO VERIFY») → фактически **Экспертиза по существу**. Снимает и оговорку `rnd.md:34` «не подтверждено
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-publication-lag
+  claim_en: 'The snapshot reads ''not found'' in the public register as publication lag, not absence: all applications were
+    filed in November 2025 and Kazpatent applications are published after about 18 months.'
+  claim_ru: 'Снимок трактует «не найдено» в публичном реестре как задержку публикации, а не отсутствие: все заявки поданы
+    в ноябре 2025, а заявки Kazpatent публикуются примерно через 18 месяцев.'
+  type: hypothesis
+  polarity: positive
+  scope_en: The 18-month rule is stated without a legal citation; the cited investigation folders were not opened.
+  scope_ru: Правило 18 месяцев приведено без ссылки на норму; указанные папки исследований не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: cabinet-investigations
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:50
+    quote: Публичный реестр «не найдено» = publication lag, не отсутствие.
+    relation: supports
+  - source: cabinet-investigations
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:51
+    quote: публикация KZ-заявок ~через 18 мес → закономерно ещё не в открытом реестре (см.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-art-number-change
+  claim_en: The reconciliation reads cabinet record 2026/000010 as the same filing the canon records as 2025/0592.1 + PCT
+    412362 for the Axionetic art-reaction system, and calls the canon number old; the match is made by comparing titles.
+  claim_ru: Сверка трактует запись кабинета 2026/000010 как ту же подачу, которую канон записывает как 2025/0592.1 + PCT 412362
+    для системы Axionetic art-reaction, и называет номер канона устаревшим; совпадение установлено сравнением названий.
+  type: hypothesis
+  polarity: negative
+  scope_en: The table in this snapshot gives the title 'platform of noogenetic measurement of reactions to art' for 2026/000010,
+    while the reconciliation line quotes a different title ('system of analysis and transfer of states through works of art');
+    the export marks the record as a PCT type. The identification is the file's inference.
+  scope_ru: Таблица снимка даёт для 2026/000010 название «платформа ноогенетического измерения реакций на искусство», а строка
+    сверки приводит другое («система анализа и передачи состояний через произведения искусства»); экспорт помечает запись
+    типом PCT. Отождествление - вывод файла.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: cabinet-memory-canon
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:53
+    quote: '- 🔴 **Номера изменились у 2 патентов** (сверка титулов с `README.md` §список-репо):'
+    relation: supports
+  - source: cabinet-memory-canon
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:57
+    quote: Реальный текущий номер кабинета — **2026/000010** (стадия Регистрация). Канон-номер СТАРЫЙ.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-drift-number-change
+  claim_en: The reconciliation reads cabinet record 2026/0347.1 as the same filing the canon records as KZ 413554 for ASRP.drift
+    (Synchro-Resonance), identifies it by title and by document names ('Synchro'), and calls the canon number old.
+  claim_ru: Сверка трактует запись кабинета 2026/0347.1 как ту же подачу, которую канон записывает как KZ 413554 для ASRP.drift
+    (Synchro-Resonance), опознаёт её по названию и по именам документов («Synchro») и называет номер канона устаревшим.
+  type: hypothesis
+  polarity: negative
+  scope_en: The title in the cabinet differs from the repository name in the hub README table ('Advanced Synchro Resonance
+    Platform...'); the link rests on the document file names.
+  scope_ru: Название в кабинете отличается от имени репозитория в таблице README хаба («Advanced Synchro Resonance Platform...»);
+    связь опирается на имена файлов документов.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: cabinet-memory-canon
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:57
+    quote: '`2026/0347.1` («…нейроинтеграционного изоморфного резонанса…», docs=Synchro) = **ASRP.drift /'
+    relation: supports
+  - source: cabinet-memory-canon
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:58
+    quote: Synchro-Resonance** патент → канон записывает `KZ 413554`. Реальный кабинет — **2026/0347.1**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-two-absent
+  claim_en: The snapshot says two of the seven canon items, Inspira-X 2025/0914.1 (No. 399693) and Body Food System, are absent
+    from this cabinet, probably because of another account or cabinet, and must be checked separately.
+  claim_ru: Снимок говорит, что два из семи объектов канона, Inspira-X 2025/0914.1 (№ 399693) и Body Food System, в этом кабинете
+    отсутствуют, вероятно из-за другого аккаунта или кабинета, и их нужно сверить отдельно.
+  type: observation
+  polarity: negative
+  scope_en: Status of these two items stays unconfirmed by this snapshot.
+  scope_ru: Статус этих двух объектов этим снимком не подтверждён.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:60
+    quote: '**В этом кабинете ОТСУТСТВУЮТ** 2 из 7 канонных: `Inspira-X 2025/0914.1 (№399693)` и'
+    relation: supports
+  - source: cabinet-kazpatent
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:62
+    quote: '`Body Food System` — вероятно иной аккаунт/кабинет либо ещё не в этом личном кабинете. Сверить отдельно.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+    notes: 'The claim says the two items are absent ''probably because of another account or cabinet''; the file says ''вероятно
+      иной аккаунт/кабинет либо ещё не в этом личном кабинете'' (another account/cabinet, OR not yet in this cabinet). The
+      claim drops the second reading, which is materially different (a not-yet-visible filing). RU: Утверждение говорит, что
+      двух заявок нет в кабинете ''вероятно из-за другого аккаунта или кабинета''; в файле ''иной аккаунт/кабинет либо ещё
+      не в этом личном кабинете''. Второе прочтение (ещё не в кабинете) опущено, а оно по смыслу иное.'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-title-forecasting-foresight
+  claim_en: The snapshot notes that the GFS application title says 'Forecasting' while the US copyright TXu002114560 is titled
+    'Global Foresight System', and says both are right for their own registrations.
+  claim_ru: Снимок отмечает, что название заявки GFS - «Прогнозирования» (Forecasting), а авторское право США TXu002114560
+    названо «Global Foresight System», и говорит, что оба верны для своих регистраций.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cabinet-us-copyright-gfs
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:64
+    quote: 📝 Титул патента GFS = «Глобальная Система **Прогнозирования**» (Forecasting), тогда как US-copyright
+    relation: supports
+  - source: cabinet-us-copyright-gfs
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:65
+    quote: TXu002114560 = «Global **Foresight** System».
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-cabinet-title-two-versions
+  claim_en: 'The same snapshot gives two different titles for KZ 2026/000010: ''platform of noogenetic measurement of reactions
+    to art'' in the table and ''system of analysis and transfer of states through works of art'' in the reconciliation.'
+  claim_ru: 'Один и тот же снимок даёт два разных названия для KZ 2026/000010: «платформа ноогенетического измерения реакций
+    на искусство» в таблице и «система анализа и передачи состояний через произведения искусства» в сверке.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The second title also carries personal names in the file; they are not recorded here. A change of title between
+    filing and cabinet is one possible reading; this run does not decide.
+  scope_ru: Второе название в файле содержит и личные имена; здесь они не записаны. Смена названия между подачей и кабинетом
+    - одно из возможных прочтений; этот прогон не решает.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:29
+    quote: ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
+    relation: supports
+  - source: self
+    locator: patents/kazpatent/cabinet-status-2026-07-14.md:55
+    quote: '`2026/000010` («Система анализа и передачи состояний через произведения искусства'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

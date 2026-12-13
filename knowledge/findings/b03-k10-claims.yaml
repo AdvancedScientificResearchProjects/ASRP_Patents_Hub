@@ -1,0 +1,810 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-k10cl-no-identifiers
+  claim_en: The claims file is headed 'Формула изобретения' and gives no application number, office, date or status.
+  claim_ru: Файл формулы озаглавлен «Формула изобретения» и не даёт номера заявки, ведомства, даты или статуса.
+  type: observation
+  polarity: negative
+  scope_en: The document text carries no application number, filing office, filing date or procedural status; the only identifier
+    near it is the folder name in the repository, which is not part of the document.
+  scope_ru: Текст документа не содержит номера заявки, ведомства, даты подачи или процессуального статуса; единственный идентификатор
+    рядом - имя папки в репозитории, оно не часть документа.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:1
+    quote: Формула изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-claim-preamble
+  claim_en: The claim text opens with a system for objective evaluation of works of art that contains neurophysiological sensors
+    (EEG, galvanic skin response, heart rate, polysomnographic parameters), data-processing software, a data-transfer module
+    and a digital-representation standardisation module.
+  claim_ru: Текст формулы начинается с системы объективной оценки произведений искусства, содержащей нейрофизиологические
+    сенсоры (ЭЭГ, кожно-гальваническая реакция, сердечный ритм, полисомнографические параметры), программное обеспечение,
+    модуль передачи данных и модуль стандартизации цифрового представления.
+  type: definition
+  polarity: positive
+  scope_en: The file holds a single claim paragraph; it is not numbered and no dependent claims are shown.
+  scope_ru: В файле один абзац формулы; он не пронумерован, зависимых пунктов нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:4
+    quote: Система объективной оценки произведений искусства, содержащая нейрофизиологические сенсоры для регистрации биометрических
+      данных, включая электроэнцефалограмму, кожно-гальваническую реакцию, сердечный ритм и полисомнографические параметры
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-characterising-sync
+  claim_en: The characterising part says the sensors record synchronously the author's state of consciousness during creation
+    and the viewers' state at the moment of perception.
+  claim_ru: Отличительная часть говорит, что сенсоры синхронно фиксируют состояние сознания автора при создании и состояние
+    зрителей в момент восприятия.
+  type: definition
+  polarity: positive
+  scope_en: The claim speaks of recording a 'state of consciousness'; the sensors it lists are EEG, skin response, heart rate
+    and sleep parameters, and the text does not define how these show a state of consciousness.
+  scope_ru: Формула говорит о фиксации «состояния сознания»; перечисленные сенсоры - ЭЭГ, кожная реакция, пульс и параметры
+    сна, а как они показывают состояние сознания, текст не определяет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:4
+    quote: нейрофизиологические сенсоры обеспечивают синхронную фиксацию состояния сознания автора произведения в процессе
+      его создания и состояния зрителей в момент восприятия произведения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-ml-correlation
+  claim_en: The claim says the software uses machine-learning algorithms to find correlations and clusters in the biometric
+    data and generates impact indicators of the work.
+  claim_ru: Формула говорит, что программа использует алгоритмы машинного обучения для выявления корреляций и кластеров в
+    биометрических данных и порождает оценочные показатели воздействия произведения.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:4
+    quote: программное обеспечение использует алгоритмы машинного обучения для выявления корреляций и кластеров в биометрических
+      данных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-nft-standardisation
+  claim_en: The claim says the data-transfer module converts the information to a digital format that can be tokenised as
+    an NFT with metadata, and the standardisation module unifies formats of biometric and cognitive data for long-term storage
+    and comparison.
+  claim_ru: Формула говорит, что модуль передачи данных преобразует информацию в цифровой формат с возможностью токенизации
+    в виде NFT с метаданными, а модуль стандартизации унифицирует форматы биометрических и когнитивных данных для долговременного
+    хранения и сравнения.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:4
+    quote: модуль стандартизации обеспечивает унификацию форматов биометрических и когнитивных данных для долговременного
+      хранения и сравнительного анализа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-file-holds-description
+  claim_en: After the claim paragraph the same file continues with a 'Техническое решение' section and a literature list,
+    so the file mixes claim text with description-style text.
+  claim_ru: После абзаца формулы в том же файле идёт раздел «Техническое решение» и список литературы, то есть файл смешивает
+    текст формулы с текстом описательного характера.
+  type: observation
+  polarity: positive
+  scope_en: What the claims text legally covers is the claim paragraph; the later sections are descriptive and the file does
+    not mark where the claim ends.
+  scope_ru: Объём прав определяет абзац формулы; последующие разделы описательные, и файл не отмечает, где формула заканчивается.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:6
+    quote: Техническое решение
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:31
+    quote: 'Литература:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-devices
+  claim_en: The technical solution names portable EEG devices (NeuroSky, Emotiv Epoc) and polysomnography instruments of the
+    SomnoHD type as the means that register sleep phases and lucid dreams.
+  claim_ru: Техническое решение называет портативные ЭЭГ-устройства (NeuroSky, Emotiv Epoc) и полисомнографические приборы
+    типа SomnoHD как средства регистрации фаз сна и осознанных сновидений.
+  type: definition
+  polarity: positive
+  scope_en: The text says polysomnography registers 'lucid dreams'; no method or reference is given for recognising a lucid
+    dream from such recordings.
+  scope_ru: Текст говорит, что полисомнография регистрирует «осознанные сновидения»; метода или ссылки на распознавание осознанного
+    сна по таким записям нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:9
+    quote: Применяются портативные ЭЭГ-устройства (например, NeuroSky, Emotiv Epoc), а также полисомнографические приборы
+      типа SomnoHD, обеспечивающие регистрацию фаз сна и осознанных сновидений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-shen
+  claim_en: The text says Shen et al. (2019) reconstructed images perceived by a person from fMRI signals using deep convolutional
+    neural networks.
+  claim_ru: Текст говорит, что Shen et al. (2019) восстановили изображения, воспринимаемые человеком, по сигналам фМРТ с помощью
+    глубоких свёрточных нейросетей.
+  type: review-statement
+  polarity: positive
+  scope_en: The application states the method as fMRI-based; the work itself was not opened here.
+  scope_ru: Заявка описывает метод как основанный на фМРТ; сама работа здесь не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10cl-shen2019
+    locator: knowledge/texts/b03-k10-claims/content.txt:10
+    quote: Shen G. et al. (2019) реализовали восстановление изображений, воспринимаемых человеком, на основе сигналов фМРТ
+      с использованием глубоких сверточных нейронных сетей [1]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-nishimoto
+  claim_en: The text says Nishimoto et al. (2011) reproduced visual stimuli from a video sequence from visual-cortex activity
+    using linear decoders and fMRI.
+  claim_ru: Текст говорит, что Nishimoto et al. (2011) воспроизвели визуальные стимулы видеоряда по активности зрительной
+    коры с помощью линейных декодеров и фМРТ.
+  type: review-statement
+  polarity: positive
+  scope_en: The year 2011 here differs from 'Nishimoto ... 2012' in the description's reference list (see f-k10de-year-nishimoto).
+  scope_ru: Год 2011 здесь расходится с «Nishimoto ... 2012» в списке литературы описания (см. f-k10de-year-nishimoto).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10cl-nishimoto
+    locator: knowledge/texts/b03-k10-claims/content.txt:10
+    quote: Nishimoto S. et al. (2011), где визуальные стимулы, вызываемые видеорядом, были воспроизведены из активности зрительной
+      коры головного мозга с помощью линейных декодеров и фМРТ [2]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-feasibility-inference
+  claim_en: The text concludes that the two results confirm the feasibility of the key element of the claimed system, the
+    extraction and analysis of mental content from objective neurophysiological data.
+  claim_ru: Текст заключает, что эти два результата подтверждают реализуемость ключевого элемента заявляемой системы - извлечения
+    и анализа ментального содержания по объективным нейрофизиологическим данным.
+  type: review-statement
+  polarity: positive
+  scope_en: By the text's own description both works used fMRI on perceived images or films, while the claimed sensors are
+    EEG, skin response, heart rate and polysomnography; the text does not discuss this gap or show data from the claimed system.
+  scope_ru: По описанию самого текста обе работы использовали фМРТ на воспринимаемых изображениях или фильмах, тогда как заявленные
+    сенсоры - ЭЭГ, кожная реакция, пульс и полисомнография; текст не обсуждает этот разрыв и не показывает данных заявляемой
+    системы.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10cl-shen2019
+    locator: knowledge/texts/b03-k10-claims/content.txt:11
+    quote: Эти результаты подтверждают реализуемость ключевого элемента заявляемой системы — извлечения и анализа ментального
+      содержания на основе объективных нейрофизиологических данных.
+    relation: supports
+  - source: k10cl-nishimoto
+    locator: knowledge/texts/b03-k10-claims/content.txt:10
+    quote: визуальные стимулы, вызываемые видеорядом
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-software-stack
+  claim_en: The text says the software uses AI and neural networks on time series of biometric data with Python frameworks
+    (MNE, TensorFlow, Matplotlib) and open datasets such as the Natural Scenes Dataset.
+  claim_ru: Текст говорит, что программа использует ИИ и нейросети для временных рядов биометрических данных с фреймворками
+    Python (MNE, TensorFlow, Matplotlib) и открытыми наборами данных, например Natural Scenes Dataset.
+  type: method
+  polarity: positive
+  scope_en: Naming tools and a dataset does not show that the claimed system was built or trained on them.
+  scope_ru: Названия инструментов и набора данных не показывают, что заявляемая система была построена или обучена на них.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: k10cl-nsd
+    locator: knowledge/texts/b03-k10-claims/content.txt:12
+    quote: применяются фреймворки Python (включая MNE, TensorFlow, Matplotlib) и ресурсы с открытыми наборами данных, например
+      Natural Scenes Dataset Allen et al., 2021; [3]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-decode-artist-images
+  claim_en: The text says the algorithms decode visual images arising in the artist and form comparable emotional profiles
+    of the viewers.
+  claim_ru: Текст говорит, что алгоритмы декодируют визуальные образы, возникающие у художника, и формируют сопоставимые эмоциональные
+    профили зрителей.
+  type: hypothesis
+  polarity: positive
+  scope_en: No data from the claimed system are shown; the cited works reconstructed stimuli shown to people, not images 'arising'
+    in an artist.
+  scope_ru: Данных заявляемой системы нет; цитируемые работы восстанавливали показанные людям стимулы, а не образы, «возникающие»
+    у художника.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: k10cl-shen2019
+    locator: knowledge/texts/b03-k10-claims/content.txt:12
+    quote: Алгоритмы декодируют визуальные образы, возникающие у художника, и формируют сопоставимые эмоциональные профили
+      зрителей.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-nft-ethereum-ipfs
+  claim_en: The text says biometric data are included in an NFT token built on Ethereum standards and IPFS storage protocols.
+  claim_ru: Текст говорит, что биометрические данные включаются в NFT-токен, формируемый по стандартам Ethereum с хранением
+    по протоколам IPFS.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:13
+    quote: Биометрические данные включаются в NFT-токен, формируемый с использованием стандартов Ethereum и протоколов хранения
+      IPFS.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-four-stages
+  claim_en: 'The text says the principle of operation has four stages: author''s sleep (polysomnography), creation (synchronous
+    video and biometrics), demonstration to viewers (portable EEG), digital processing (NFT).'
+  claim_ru: 'Текст говорит, что принцип работы включает четыре этапа: сон автора (полисомнография), создание (синхронная запись
+    видео и биометрии), демонстрация зрителям (портативная ЭЭГ), цифровая обработка (NFT).'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:16
+    quote: 'Принцип функционирования системы включает четыре ключевых этапа:'
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:19
+    quote: На этапе демонстрации произведения зрители подключаются к портативным ЭЭГ-устройствам.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-sleep-reconstruction
+  claim_en: The sleep stage says the author's EEG, pulse, breathing and skin activity are analysed by neural networks to reconstruct
+    visual experience 'as described' in the works of Shen and Nishimoto.
+  claim_ru: Этап сна говорит, что ЭЭГ, пульс, дыхание и кожная активность автора анализируются нейросетями для реконструкции
+    визуального опыта «как это описано» в работах Shen и Nishimoto.
+  type: hypothesis
+  polarity: positive
+  scope_en: The text's own description of the two works (line 10) mentions waking perception and fMRI and does not mention
+    sleep; applying them to sleep recordings is the application's extension.
+  scope_ru: Описание двух работ в самом тексте (строка 10) говорит о восприятии наяву и фМРТ и не упоминает сон; перенос на
+    записи сна - расширение, сделанное заявкой.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: k10cl-shen2019
+    locator: knowledge/texts/b03-k10-claims/content.txt:17
+    quote: Данные анализируются нейронными сетями с целью реконструкции визуального опыта, как это описано в работах Shen
+      G. и Nishimoto S.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Recording polysomnography from sleeping people and checking whether reconstructed images match independently
+    collected dream reports better than chance; no match would show the sleep stage cannot reconstruct visual experience.
+  falsifiable_by_ru: Запись полисомнографии у спящих и проверка, совпадают ли восстановленные образы с независимо собранными
+    отчётами о снах лучше случая; отсутствие совпадения показало бы, что этап сна не восстанавливает зрительный опыт.
+  alternatives_en:
+  - The cited reconstructions used fMRI on perceived images; EEG-type recordings during sleep may not carry that information.
+  - Matches could come from the person's own reports and expectations.
+  alternatives_ru:
+  - Цитируемые реконструкции использовали фМРТ на воспринимаемых образах; записи типа ЭЭГ во сне могут не нести такой информации.
+  - Совпадения могут идти от собственных отчётов и ожиданий человека.
+  assumptions_en:
+  - That methods built on waking fMRI carry over to sleep recordings.
+  - That dream imagery is recorded in the signals the claim lists.
+  assumptions_ru:
+  - Что методы, построенные на бодрствующей фМРТ, переносятся на записи сна.
+  - Что образы сна записаны в сигналах, перечисленных в формуле.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-existing-works
+  claim_en: 'For works that already exist the text describes an adapted protocol: only viewers are recorded, the lack of author
+    neurodata is compensated by correlation and clustering, and an audience ''neuroprofile'' can be put into an NFT.'
+  claim_ru: 'Для уже существующих произведений текст описывает адаптированный протокол: регистрируются только зрители, отсутствие
+    нейроданных автора компенсируется корреляцией и кластеризацией, а «аудиторный нейропрофиль» можно включить в NFT.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:24
+    quote: Отсутствие авторских нейроданных компенсируется применением алгоритмов корреляции и кластеризации, выявляющих устойчивые
+      эмоционально-когнитивные паттерны реакции аудитории.
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:26
+    quote: что позволяет токенизировать даже объекты, созданные задолго до внедрения системы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-applications-cross-species
+  claim_en: The text lists applications including museums, research on consciousness and 'transmission of states between different
+    biological forms, including plants, animals and humans', psychotherapy, education, certification of authenticity and legal
+    examination of authorship.
+  claim_ru: Текст перечисляет применения, среди них музеи, исследования сознания и «передача состояний между различными биологическими
+    формами, включая растения, животных и человека», психотерапия, образование, сертификация подлинности и правовая экспертиза
+    авторства.
+  type: hypothesis
+  polarity: positive
+  scope_en: Applicability statements; no data or reference supports transmission of states between plants, animals and humans,
+    or confirmation of authorship by a neurophysiological profile.
+  scope_ru: Заявления о применимости; ни данных, ни ссылок в поддержку передачи состояний между растениями, животными и человеком
+    или подтверждения авторства нейрофизиологическим профилем нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:28
+    quote: передачи состояний между различными биологическими формами, включая растения, животных и человека
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:28
+    quote: как дополнительный способ подтверждения авторства произведений на основании нейрофизиологического профиля их создания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-feasibility-claim
+  claim_en: The text states the system has a high degree of technological feasibility because it uses available hardware and
+    open software platforms.
+  claim_ru: Текст утверждает, что система обладает высокой степенью технологической реализуемости благодаря доступному оборудованию
+    и открытым программным платформам.
+  type: opinion
+  polarity: positive
+  scope_en: Feasibility of the parts is asserted; no prototype, test or result of the whole system is shown in this file.
+  scope_ru: Реализуемость частей заявлена; прототипа, испытания или результата всей системы в этом файле нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:29
+    quote: Система обладает высокой степенью технологической реализуемости за счёт использования доступных аппаратных решений
+      и открытых программных платформ.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k10cl-literature-list
+  claim_en: 'The file ends with a literature list of three items: two articles with DOI or PMCID and the Natural Scenes Dataset
+    address.'
+  claim_ru: 'Файл заканчивается списком литературы из трёх пунктов: две статьи с DOI или PMCID и адрес Natural Scenes Dataset.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:32
+    quote: 'DOI: 10.1371/journal.pcbi.1006633'
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k10-claims/content.txt:33
+    quote: 'PMCID: PMC3326357'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

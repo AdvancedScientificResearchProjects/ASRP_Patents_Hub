@@ -1,0 +1,135 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-hfs-claims
+  path: knowledge/texts/b02-hfs-claims
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1095-1-fbhfs-application-files
+    part: 2
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Claims of the FBHFS application files (system for generating and modulating hyperbolic fields), file HFS_CLAIMS_V1.docx
+    in patents/kazpatent/documents/2025_1095.1
+  title_ru: Формула файлов заявки ФБСГП (система генерации и модуляции гиперболических полей), файл HFS_CLAIMS_V1.docx в patents/kazpatent/documents/2025_1095.1
+  thesis_en: The claims text sets out one claim for a five-module system (geometric concentrator, excitation system, biosignal
+    modulation module, control and synchronisation module, focusing module) said to produce a controllable hyperbolic field
+    with a selective non-invasive action on cells. It states the effects and the size of the field's action without data,
+    and appends a technical-solution section and a mixed bibliography.
+  thesis_ru: Формула излагает один пункт для системы из пяти модулей (геометрический концентратор, система возбуждения, модуль
+    модуляции биосигналом, модуль управления и синхронизации, модуль фокусировки), якобы создающей управляемое гиперболическое
+    поле с селективным неинвазивным действием на клетки. Эффекты и масштаб действия поля заявлены без данных; в конце добавлены
+    раздел технического решения и смешанная библиография.
+  rests_on:
+  - finding: f-hfscl-one-claim
+    relation: supports
+  - finding: f-hfscl-result-in-claim
+    relation: supports
+  - finding: f-hfscl-not-known-energy
+    relation: supports
+  - finding: f-hfscl-indirect
+    relation: qualifies
+  - finding: f-hfscl-magnitudes
+    relation: supports
+  - finding: f-hfscl-bib-mixed
+    relation: qualifies
+  - finding: f-hfscl-identity
+    relation: qualifies
+  source_base_en: Own description of the invention plus a 23-entry bibliography. Most entries are bare links (journal and
+    news pages, a Wikipedia page, a video); seven are books or papers by author and year. None is tied to a sentence of the
+    text, and no source reports the field itself. The claim covers the five modules; the description of the same application
+    also describes a metrology module that the claim paragraph does not list. An application, not a granted patent.
+  source_base_ru: Собственное описание изобретения плюс библиография из 23 записей. Большинство - голые ссылки (страницы журналов
+    и новостей, Википедия, видео); семь - книги или статьи с автором и годом. Ни одна не привязана к предложению текста, и
+    ни один источник не сообщает о самом поле. Формула охватывает пять модулей; описание той же заявки описывает ещё метрологический
+    модуль, которого в абзаце формулы нет. Заявка, а не выданный патент.
+  links_internal:
+  - document: knowledge/texts/b02-hfs-abstract
+    relation: part_of_series
+    note_en: Another file of the same application folder (abstract). It repeats the five modules of the claim in a technical-solution
+      section and adds a metrology module.
+    note_ru: Другой файл той же папки заявки (abstract). Оно повторяет пять модулей формулы в разделе технического решения
+      и добавляет метрологический модуль.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). It repeats the five modules of the claim in a technical-solution
+      section and adds a metrology module.
+    note_ru: Другой файл той же папки заявки (description). Оно повторяет пять модулей формулы в разделе технического решения
+      и добавляет метрологический модуль.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-figure
+    relation: part_of_series
+    note_en: Another file of the same application folder (figure). It repeats the five modules of the claim in a technical-solution
+      section and adds a metrology module.
+    note_ru: Другой файл той же папки заявки (figure). Оно повторяет пять модулей формулы в разделе технического решения и
+      добавляет метрологический модуль.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+    relation: hypothesis_source
+    strength: thematic
+    note_en: The file states that a hyperbolic field changes cell processes; the studies of the emitter on yeast, plasma and
+      plants later test related effects (dates by the cabinet snapshot, not by this file).
+    note_ru: Файл утверждает, что гиперболическое поле меняет клеточные процессы; исследования эмиттера на дрожжах, плазме
+      и растениях позже проверяют связанные эффекты (даты - по снимку кабинета, не по этому файлу).
+  - target: research-hub:c-no-direct-primary-endpoint-measured
+    relation: same_topic
+    strength: thematic
+    note_en: The file describes a metrology module (quartz resonators, gravimeters, attosecond spectrometers) as confirming
+      the field; the hub claim records that no hyperbolic-field study measured its direct endpoint.
+    note_ru: 'Файл описывает метрологический модуль (кварцевые резонаторы, гравиметры, аттосекундные спектрометры) как подтверждающий
+      поле; утверждение хаба: ни одно исследование гиперболического поля не измерило свой прямой конечный показатель.'
+  - target: hyperbolic-emitter-programs:p-emitter-intent
+    relation: same_topic
+    strength: thematic
+    note_en: The emitter-programs study ties its programs to the application named KZ 2025/1095.1; this file is from that
+      application's folder but prints no number itself.
+    note_ru: Исследование программ эмиттера связывает свои программы с заявкой KZ 2025/1095.1; этот файл из папки этой заявки,
+      но номера сам не печатает.
+  - target: research-hub:c-patent-exam-stage-substantive-examination
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says application 2025/1095.1 is in substantive examination; this file states no status (the cabinet
+      snapshot does).
+    note_ru: 'Утверждение хаба: заявка 2025/1095.1 в экспертизе по существу; этот файл статуса не указывает (его указывает
+      снимок кабинета).'
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says every ASRP ecosystem patent item is a pending or lapsed application, not a granted patent;
+      this file is part of an application and says nothing about a grant.
+    note_ru: 'Утверждение хаба: каждый патентный объект экосистемы ASRP - заявка (в работе или прекращена), а не выданный
+      патент; этот файл - часть заявки и о выдаче не говорит.'
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: A filing is an intellectual-property claim, not validation; the file states effects and a metrology module but
+      shows no measurement.
+    note_ru: Подача заявки - притязание на интеллектуальную собственность, а не подтверждение; файл заявляет эффекты и метрологический
+      модуль, но не показывает измерений.
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1095.1 (FBHFS), the title and the examination stage this file does
+      not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1095.1 (FBHFS), название и стадию экспертизы, которых этот файл не печатает.
+  open_questions_en:
+  - Does the claim paragraph cover the metrology module that the description says confirms the field (the claim lists five
+    modules, the description seven items)?
+  - Were the bibliography entries meant to support particular statements? The file does not say.
+  - The Nelson et al. entry prints 'Nature 2005'; a later run should check the work against the printed title.
+  open_questions_ru:
+  - Охватывает ли абзац формулы метрологический модуль, который, по описанию, подтверждает поле (в формуле пять модулей, в
+    описании семь позиций)?
+  - Должны ли записи библиографии подтверждать конкретные утверждения? Файл этого не говорит.
+  - Запись Nelson et al. печатает «Nature 2005»; позже стоит сверить работу с напечатанным названием.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

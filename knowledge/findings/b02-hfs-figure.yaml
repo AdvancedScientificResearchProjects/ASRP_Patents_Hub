@@ -1,0 +1,173 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-hfsfi-identity
+  claim_en: The figure file (PDF text layer) prints no application number, filing date, receiving office or examination status;
+    only the folder name patents/kazpatent/documents/2025_1095.1 and the Kazpatent cabinet snapshot tie it to application
+    2025/1095.1, and nothing in the text says the application was granted.
+  claim_ru: Файл рисунков (текстовый слой PDF) не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы;
+    с заявкой 2025/1095.1 его связывают только имя папки patents/kazpatent/documents/2025_1095.1 и снимок кабинета Казпатента,
+    а о выдаче в тексте ничего не сказано.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, office, number and date; the
+    .docx/.pdf carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», ведомство, номер и дата; в .docx/.pdf
+    нет колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-figure/content.txt:2
+    quote: ФБСГП Фрактальная Биомедицинская
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsfi-fig1
+  claim_en: 'Figure 1 is captioned as the conventional approach: classical energy carriers (chemistry, photon, EM, ultrasound),
+    standard lenses, coils and emitters, an object of action with a weakly selective biological response with side effects
+    and no control of time and micro-gravity, and control of the effect by ordinary methods.'
+  claim_ru: 'Рисунок 1 подписан как обычный подход: классические носители энергии (химия, фотон, ЭМ, УЗ), стандартные линзы,
+    катушки и излучатели, объект воздействия с малоселективным биологическим откликом с побочными эффектами без управления
+    временем и микрогравитацией и контроль эффекта обычными методами.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-figure/content.txt:4
+    quote: Фиг. 1. 1 — источники классических носителей энергии(химия/фотон/ЭМ/УЗ)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsfi-fig1-limits
+  claim_en: The caption of Figure 1 states the limits of conventional methods as no controllable deviations of time or micro-gravity
+    and an action that is mostly non-specific.
+  claim_ru: 'Подпись к рисунку 1 формулирует ограничения обычных методов: нет управляемых девиаций времени и микрогравитации,
+    воздействие преимущественно неспецифическое.'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-figure/content.txt:7
+    quote: 'Ограничения: нет управляемых девиаций времени/микрогравитации; воздействие — преимущественно'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-hfsfi-fig2
+  claim_en: Figure 2 is captioned as the structural scheme of the system (FBHFS). The text layer of the PDF carries only the
+    caption; the diagram boxes carry numbers without words.
+  claim_ru: Рисунок 2 подписан как структурная схема системы (ФБСГП). Текстовый слой PDF содержит только подпись; блоки диаграммы
+    содержат цифры без слов.
+  type: definition
+  polarity: null
+  scope_en: Reading limited to the text layer; the diagrams were not interpreted.
+  scope_ru: Чтение ограничено текстовым слоем; диаграммы не расшифровывались.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-hfs-figure/content.txt:12
+    quote: Фиг.2. Структурная схема ФБСГП — Фрактальной Биомедицинской Системы Гиперболических
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

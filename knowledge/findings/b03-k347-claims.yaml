@@ -1,0 +1,678 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-k347cl-no-identifiers
+  claim_en: The claims file is headed 'Формула изобретения' and gives no application number, office, date or status.
+  claim_ru: Файл формулы озаглавлен «Формула изобретения» и не даёт номера заявки, ведомства, даты или статуса.
+  type: observation
+  polarity: negative
+  scope_en: The document text carries no application number, filing office, filing date or procedural status; the only identifier
+    near it is the folder name in the repository, which is not part of the document.
+  scope_ru: Текст документа не содержит номера заявки, ведомства, даты подачи или процессуального статуса; единственный идентификатор
+    рядом - имя папки в репозитории, оно не часть документа.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:1
+    quote: Формула изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-single-claim
+  claim_en: The claims file holds one claim paragraph; after it a 'Техническое решение' section follows with description-style
+    text.
+  claim_ru: Файл формулы содержит один абзац формулы; после него идёт раздел «Техническое решение» с текстом описательного
+    характера.
+  type: observation
+  polarity: positive
+  scope_en: The claim paragraph is not numbered and no dependent claims are shown; what the claims text covers is the single
+    paragraph.
+  scope_ru: Абзац формулы не пронумерован, зависимых пунктов нет; объём формулы определяет единственный абзац.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:7
+    quote: Техническое решение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-preamble
+  claim_en: The claim opens with a multilevel system of collective neuro-synchronisation and oneiro-cognitive forecasting
+    including wearable sensors for human biosignals, devices for pre-processing, transfer and storage, and display and interaction
+    means.
+  claim_ru: Формула начинается с многоуровневой системы коллективной нейросинхронизации и онейро-когнитивного прогнозирования,
+    включающей носимые сенсоры биосигналов человека, устройства предобработки, передачи и хранения данных и средства отображения
+    и взаимодействия.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:5
+    quote: Многоуровневая система коллективной нейросинхронизации и онейро-когнитивного прогнозирования, включающая носимые
+      сенсоры для регистрации биосигналов человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-characterising
+  claim_en: The characterising part says the system is a hardware-software complex with a wearable multimodal biosignal subsystem
+    (EEG, optical, pneumographic, accelerometric, acoustic) and a local gateway with an autonomous mode and encryption.
+  claim_ru: Отличительная часть говорит, что система - аппаратно-программный комплекс с носимой подсистемой съёма многомодальных
+    биосигналов (ЭЭГ, оптические, пневмографические, акселерометрические, акустические) и локальным шлюзом с автономным режимом
+    и шифрованием.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:5
+    quote: носимую подсистему съёма многомодальных биосигналов (электроэнцефалографических, оптических, пневмографических,
+      акселерометрических и акустических), локальный шлюз с функцией автономного режима и шифрования данных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-server-gfs
+  claim_en: The claim includes a server forecasting subsystem (GFS) with machine-learning modules, NLP analysis of oneirological
+    records and biomarker extraction.
+  claim_ru: Формула включает серверную подсистему прогнозирования (GFS) с модулями машинного обучения, NLP-анализа онейрологических
+    записей и выделения биомаркеров.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:5
+    quote: серверную подсистему прогнозирования (GFS) с модулями машинного обучения, NLP-анализа онейрологических записей
+      и выделения биомаркеров
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-stimulation
+  claim_en: The claim includes a reverse non-invasive stimulation module giving audio, visual, tactile and limited electromodulation
+    actions under an embedded safety system.
+  claim_ru: Формула включает модуль обратной неинвазивной стимуляции, обеспечивающий аудио-, визуальные, тактильные и ограниченные
+    электромодуляционные воздействия под контролем встроенной системы безопасности.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:5
+    quote: модуль обратной неинвазивной стимуляции, обеспечивающий аудио-, визуальные, тактильные и ограниченные электромодуляционные
+      воздействия под контролем встроенной системы безопасности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-autonomous-module
+  claim_en: The claim includes a software module of autonomous behaviour that activates standardised procedural algorithms
+    for coordinating actions when connection is lost, and an external-integration interface to video recorders, fixed and
+    satellite sources.
+  claim_ru: Формула включает программный модуль автономного поведения, активирующий стандартизированные процедурные алгоритмы
+    координации действий при утрате связи, и интерфейс внешней интеграции с видеорегистраторами, стационарными и спутниковыми
+    источниками.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:5
+    quote: программный модуль автономного поведения, активирующий стандартизированные процедурные алгоритмы координации действий
+      при утрате связи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-effect
+  claim_en: The claim states that the system works in network and autonomous modes and increases consistency, stability and
+    predictability of collective cognitive and physiological states.
+  claim_ru: Формула утверждает, что система работает в сетевом и автономном режимах и повышает согласованность, устойчивость
+    и предсказуемость коллективных когнитивных и физиологических состояний.
+  type: hypothesis
+  polarity: positive
+  scope_en: An effect stated in the claim; no measurement, trial or reference is given in this file.
+  scope_ru: Эффект заявлен в формуле; измерений, испытаний или ссылок в этом файле нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:5
+    quote: обеспечивая повышение согласованности, устойчивости и предсказуемости коллективных когнитивных и физиологических
+      состояний
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled trial in which groups using the system show no higher measured consistency, stability or
+    predictability than control groups would show the stated effect false.
+  falsifiable_by_ru: Контролируемое испытание, где группы с системой не показывают более высокой измеренной согласованности,
+    устойчивости или предсказуемости, чем контрольные, показало бы, что заявленный эффект неверен.
+  alternatives_en:
+  - Any gain may come from practice or group cohesion, not from stimulation or forecasting.
+  - The terms consistency and predictability are not defined, so any change may be read as a gain.
+  alternatives_ru:
+  - Любой выигрыш может идти от тренировки или сплочённости группы, а не от стимуляции и прогноза.
+  - Термины согласованность и предсказуемость не определены, и любое изменение можно прочесть как выигрыш.
+  assumptions_en:
+  - That collective cognitive and physiological states can be measured on a common scale.
+  - That the stimulation changes them in the intended direction.
+  assumptions_ru:
+  - Что коллективные когнитивные и физиологические состояния можно измерить по общей шкале.
+  - Что стимуляция меняет их в нужную сторону.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-closed-loop
+  claim_en: The technical solution says the system realises a closed loop of registration, analysis, forecasting and correction
+    of participants' physiological and cognitive states, with the ability to work without connection.
+  claim_ru: Техническое решение говорит, что система реализует замкнутый цикл регистрации, анализа, прогнозирования и коррекции
+    физиологических и когнитивных состояний участников с возможностью работы без связи.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:8
+    quote: Система реализует замкнутый цикл регистрации, анализа, прогнозирования и коррекции физиологических и когнитивных
+      состояний участников с возможностью автономного функционирования при отсутствии связи.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-sensor-hardware
+  claim_en: The technical solution says each sensor has non-volatile memory, a microcontroller for local filtering and a wireless
+    interface, and signals go to a gateway, a mobile computing device that pre-processes, synchronises, encrypts and buffers
+    them.
+  claim_ru: Техническое решение говорит, что каждый сенсор имеет энергонезависимую память, микроконтроллер для локальной фильтрации
+    и беспроводной интерфейс, а сигналы идут в шлюз - мобильное вычислительное устройство, выполняющее предобработку, синхронизацию,
+    шифрование и буферизацию.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:9
+    quote: Каждый сенсор снабжён энергонезависимой памятью, микроконтроллером для локальной фильтрации и беспроводным интерфейсом
+      передачи данных.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-safety
+  claim_en: The technical solution states that safety is guaranteed by embedded power limiters, electrode-surface temperature
+    control, automatic shutdown on adverse physiological reactions and constant monitoring of skin conductance and heart rate.
+  claim_ru: Техническое решение утверждает, что безопасность гарантируется встроенными ограничителями мощности, контролем
+    температуры поверхности электродов, автоматическим отключением при неблагоприятных физиологических реакциях и постоянным
+    мониторингом проводимости кожи и пульса.
+  type: claim-check
+  polarity: positive
+  scope_en: '''Guaranteed'' is the text''s word; no safety test, standard or approval is cited, and the stimulation is described
+    only by type and ''strictly limited power and duration''.'
+  scope_ru: «Гарантируется» - слово текста; испытаний безопасности, стандартов или разрешений не приводится, стимуляция описана
+    лишь по типу и «строго ограниченной мощности и длительности».
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:10
+    quote: Безопасность гарантируется встроенными ограничителями мощности, контролем температуры поверхности электродов, автоматическим
+      отключением при обнаружении неблагоприятных физиологических реакций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-autonomous-patterns
+  claim_en: The technical solution says in autonomous mode a procedural-algorithm module holds standardised patterns of breathing
+    and motor exercises, synchronous gestures, phrase rhythms and visual triggers rehearsed by participants in a training
+    cycle.
+  claim_ru: Техническое решение говорит, что в автономном режиме модуль процедурных алгоритмов хранит стандартизированные
+    паттерны дыхательных и моторных упражнений, синхронных жестов, фразовых ритмов и визуальных триггеров, отрепетированных
+    участниками в тренировочном цикле.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:11
+    quote: хранящего стандартизированные паттерны дыхательных и моторных упражнений, синхронных жестов, фразовых ритмов и
+      визуальных триггеров, репетированных участниками в тренировочном цикле
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-processing
+  claim_en: The technical solution names digital filters, wavelet decomposition and adaptive artefact suppression for processing,
+    and ensembles of neural networks and recurrent architectures for forecasting temporal dynamics of collective states.
+  claim_ru: Техническое решение называет цифровые фильтры, вейвлет-разложение и адаптивное подавление артефактов для обработки
+    и ансамбли нейросетей и рекуррентные архитектуры для прогнозирования временной динамики коллективных состояний.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:12
+    quote: прогнозирование основано на ансамблях нейронных сетей и рекуррентных архитектурах, способных моделировать временную
+      динамику коллективных состояний
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-encryption
+  claim_en: The technical solution says communications are protected by AES-256 and RSA-2048 cryptographic protocols, which
+    it says excludes unauthorised access to personal and medical data.
+  claim_ru: Техническое решение говорит, что коммуникации защищены криптографическими протоколами AES-256 и RSA-2048, что,
+    по его словам, исключает несанкционированный доступ к персональным и медицинским данным.
+  type: claim-check
+  polarity: positive
+  scope_en: Naming standard ciphers does not by itself show the stated absolute exclusion of unauthorised access.
+  scope_ru: Названия стандартных шифров сами по себе не показывают заявленного полного исключения несанкционированного доступа.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:12
+    quote: Все коммуникации защищены криптографическими протоколами AES-256 и RSA-2048, что исключает несанкционированный
+      доступ к персональным и медицинским данным.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-technical-result
+  claim_en: The technical result is stated as higher efficiency of joint activity, lower stress, optimised attention distribution
+    and lasting functional unity of the group even when communication is lacking.
+  claim_ru: Технический результат заявлен как повышение эффективности совместной деятельности, снижение стресса, оптимизация
+    распределения внимания и устойчивое сохранение функционального единства группы даже при дефиците связи.
+  type: hypothesis
+  polarity: positive
+  scope_en: No data, trial or cited study in this file supports the stated results.
+  scope_ru: В этом файле ни данных, ни испытаний, ни цитируемых исследований в подтверждение заявленных результатов нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:13
+    quote: Технический результат выражается в повышении эффективности совместной деятельности, снижении уровня стресса, оптимизации
+      распределения внимания и устойчивом сохранении функционального единства группы даже в условиях дефицита коммуникаций.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measured stress, attention distribution and joint performance in groups with and without the system under
+    lost communication; no advantage for the system would show the stated result false.
+  falsifiable_by_ru: Измеренные стресс, распределение внимания и совместная результативность в группах с системой и без неё
+    при потере связи; отсутствие преимущества у системы показало бы, что заявленный результат неверен.
+  alternatives_en:
+  - Rehearsed procedures alone may explain any benefit under lost communication.
+  - Lower stress may reflect the measurement setting.
+  alternatives_ru:
+  - Одни отрепетированные процедуры могут объяснять любую пользу при потере связи.
+  - Снижение стресса может отражать условия измерения.
+  assumptions_en:
+  - That the listed outcomes can be measured reliably.
+  - That the system, not other factors, causes the change.
+  assumptions_ru:
+  - Что перечисленные исходы можно надёжно измерить.
+  - Что изменение вызывает система, а не иные факторы.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347cl-two-names
+  claim_en: 'The claim file calls the system by two names: the title ''ПНИРдрифт'' (platform of neuro-integration isomorphic
+    resonance) and, in the text, ''МСМКНиОКП'' (multilevel system of collective neuro-synchronisation and oneiro-cognitive
+    forecasting).'
+  claim_ru: 'Файл формулы называет систему двумя именами: в заголовке «ПНИРдрифт» (платформа нейроинтеграционного изоморфного
+    резонанса) и в тексте «МСМКНиОКП» (многоуровневая система коллективной нейросинхронизации и онейро-когнитивного прогнозирования).'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The two names may denote one system; the text does not say so.
+  scope_ru: Два имени могут обозначать одну систему; текст этого не говорит.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:4
+    quote: ПНИРдрифт
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:8
+    quote: (МСМКНиОКП)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

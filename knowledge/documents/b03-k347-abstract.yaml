@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b03-k347-abstract
+  path: knowledge/texts/b03-k347-abstract
+  title_en: 'Abstract of the second application: neuro-integration platform ''ПНИРдрифт'' (file ReferatSynchroV1.docx)'
+  title_ru: 'Реферат второй заявки: платформа нейроинтеграционного изоморфного резонанса «ПНИРдрифт» (файл ReferatSynchroV1.docx)'
+  genre: reference
+  topic: patents
+  thesis_en: The abstract presents a wearable-sensor, gateway and server system with a forecasting subsystem called GFS, non-invasive
+    stimulation and an autonomous mode, for synchronising and predicting collective states from biosignals and dream data;
+    it shows no data and gives no identifiers of the application.
+  thesis_ru: Реферат представляет систему из носимых сенсоров, шлюза и сервера с подсистемой прогнозирования GFS, неинвазивной
+    стимуляцией и автономным режимом для синхронизации и прогнозирования коллективных состояний по биосигналам и данным о
+    сновидениях; данных нет, идентификаторов заявки нет.
+  author_en: null
+  series:
+    id: kazpatent-2026-0347-documents
+    part: 1
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-k347abs-purpose
+    relation: supports
+  - finding: f-k347abs-composition
+    relation: supports
+  - finding: f-k347abs-stimulation-autonomy
+    relation: supports
+  - finding: f-k347abs-applicability
+    relation: qualifies
+  source_base_en: The abstract rests on its own statements; it cites no work. The abbreviation GFS is not explained. It describes
+    a proposal; it is not a grant.
+  source_base_ru: Реферат опирается на собственные утверждения и не цитирует работ. Аббревиатура GFS не расшифрована. Это
+    описание предложения, а не выдачи.
+  links_internal:
+  - document: knowledge/texts/b03-k347-claims
+    relation: part_of_series
+    note_en: 'Same application: the claims file.'
+    note_ru: 'Та же заявка: файл формулы.'
+    evidence: thematic
+  - document: knowledge/texts/b03-k347-description
+    relation: part_of_series
+    note_en: 'Same application: the description file.'
+    note_ru: 'Та же заявка: файл описания.'
+    evidence: thematic
+  - document: knowledge/texts/b03-k347-figure
+    relation: part_of_series
+    note_en: 'Same application: the figure file.'
+    note_ru: 'Та же заявка: файл фигуры.'
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: The abstract summarises an application; a filing is not a granted patent and not validation.
+    note_ru: Реферат резюмирует заявку; подача не есть выданный патент и не есть подтверждение.
+  - target: research-hub:c-biosensor-input-to-gfs-not-implemented
+    relation: qualifies
+    strength: thematic
+    note_en: The abstract places a forecasting subsystem called GFS in a chain fed by wearable biosensors; that hub claim
+      says no study documents an implementation of biosensor input to GFS, which accepts free text only. An application describes
+      a design, not an implementation.
+    note_ru: Реферат помещает подсистему прогнозирования GFS в цепочку, питаемую носимыми биосенсорами; то утверждение хаба
+      говорит, что ни одно исследование не документирует реализацию подачи биосенсорных данных в GFS, принимающую только свободный
+      текст. Заявка описывает проект, а не реализацию.
+  links_other_hubs: []
+  open_questions_en:
+  - Does 'GFS' here mean the same system as the forecasting system of the research hub?
+  - Which application number, office, date and status belong to this abstract?
+  open_questions_ru:
+  - Означает ли «GFS» здесь ту же систему, что система прогнозирования хаба исследований?
+  - Какие номер заявки, ведомство, дата и статус относятся к этому реферату?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

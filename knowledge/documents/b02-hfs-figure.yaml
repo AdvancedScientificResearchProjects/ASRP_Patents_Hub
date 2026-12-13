@@ -1,0 +1,84 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-hfs-figure
+  path: knowledge/texts/b02-hfs-figure
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1095-1-fbhfs-application-files
+    part: 4
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Figures of the FBHFS application files (Fig. 1 conventional approach, Fig. 2 structural scheme), file HFS_FIGURE.pdf
+    in patents/kazpatent/documents/2025_1095.1
+  title_ru: Рисунки файлов заявки ФБСГП (Фиг. 1 обычный подход, Фиг. 2 структурная схема), файл HFS_FIGURE.pdf в patents/kazpatent/documents/2025_1095.1
+  thesis_en: 'The figure file has two pages: Figure 1 contrasts conventional energy-carrier methods (weakly selective, no
+    control of time or micro-gravity) with the invention, and Figure 2 is the structural scheme of the system. Its text layer
+    holds captions only.'
+  thesis_ru: 'Файл рисунков состоит из двух страниц: Фиг. 1 противопоставляет обычные методы с носителями энергии (малоселективные,
+    без управления временем и микрогравитацией) изобретению, Фиг. 2 - структурная схема системы. Текстовый слой содержит только
+    подписи.'
+  rests_on:
+  - finding: f-hfsfi-fig1
+    relation: supports
+  - finding: f-hfsfi-fig2
+    relation: supports
+  - finding: f-hfsfi-identity
+    relation: qualifies
+  source_base_en: Own captions only. No source is cited and no data is shown; the figures illustrate the description's own
+    account. An application file, not a granted patent.
+  source_base_ru: Только собственные подписи. Источники не названы, данных нет; рисунки иллюстрируют собственное изложение
+    описания. Файл заявки, а не выданный патент.
+  links_internal:
+  - document: knowledge/texts/b02-hfs-abstract
+    relation: part_of_series
+    note_en: Another file of the same application folder (abstract). The description refers to these figures as Fig. 1 and
+      Fig. 2.
+    note_ru: Другой файл той же папки заявки (abstract). Описание ссылается на эти рисунки как на Фиг. 1 и Фиг. 2.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-claims
+    relation: part_of_series
+    note_en: Another file of the same application folder (claims). The description refers to these figures as Fig. 1 and Fig.
+      2.
+    note_ru: Другой файл той же папки заявки (claims). Описание ссылается на эти рисунки как на Фиг. 1 и Фиг. 2.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). The description refers to these figures as Fig. 1
+      and Fig. 2.
+    note_ru: Другой файл той же папки заявки (description). Описание ссылается на эти рисунки как на Фиг. 1 и Фиг. 2.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+    relation: hypothesis_source
+    strength: thematic
+    note_en: The file states that a hyperbolic field changes cell processes; the studies of the emitter on yeast, plasma and
+      plants later test related effects (dates by the cabinet snapshot, not by this file).
+    note_ru: Файл утверждает, что гиперболическое поле меняет клеточные процессы; исследования эмиттера на дрожжах, плазме
+      и растениях позже проверяют связанные эффекты (даты - по снимку кабинета, не по этому файлу).
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says every ASRP ecosystem patent item is a pending or lapsed application, not a granted patent;
+      this file is part of an application and says nothing about a grant.
+    note_ru: 'Утверждение хаба: каждый патентный объект экосистемы ASRP - заявка (в работе или прекращена), а не выданный
+      патент; этот файл - часть заявки и о выдаче не говорит.'
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1095.1 (FBHFS), the title and the examination stage this file does
+      not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1095.1 (FBHFS), название и стадию экспертизы, которых этот файл не печатает.
+  open_questions_en:
+  - What the numbered boxes of Figure 2 show; the diagram content needs a human or image reading.
+  open_questions_ru:
+  - Что показывают пронумерованные блоки Фиг. 2; содержание диаграммы требует чтения человеком или по изображению.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

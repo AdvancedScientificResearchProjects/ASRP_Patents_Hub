@@ -1,0 +1,75 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-eeg-figure
+  path: knowledge/texts/b02-eeg-figure
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1097-1-biophotonic-application-files
+    part: 4
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Figures of the biophotonic optical neurodiagnostic system application files (Fig. 1 structural scheme, Fig. 2
+    signal-processing scheme), file Figure_OptichEEGV1.pdf in patents/kazpatent/documents/2025_1097.1
+  title_ru: Рисунки файлов заявки на биофотонную оптическую нейродиагностическую систему (Фиг. 1 структурная схема, Фиг. 2
+    схема обработки сигналов), файл Figure_OptichEEGV1.pdf в patents/kazpatent/documents/2025_1097.1
+  thesis_en: 'The figure file has two pages: Figure 1 is the structural scheme of the device and Figure 2 the functional scheme
+    of signal processing. Its text layer holds titles and captions only.'
+  thesis_ru: 'Файл рисунков состоит из двух страниц: Фиг. 1 - структурная схема устройства, Фиг. 2 - функциональная схема
+    обработки сигналов. Текстовый слой содержит только названия и подписи.'
+  rests_on:
+  - finding: f-eegfi-fig1
+    relation: supports
+  - finding: f-eegfi-fig2
+    relation: supports
+  - finding: f-eegfi-identity
+    relation: qualifies
+  source_base_en: Own captions only. No source is cited and no data is shown. An application file, not a granted patent.
+  source_base_ru: Только собственные подписи. Источники не названы, данных нет. Файл заявки, а не выданный патент.
+  links_internal:
+  - document: knowledge/texts/b02-eeg-abstract
+    relation: part_of_series
+    note_en: Another file of the same application folder (abstract). The description refers to these figures as Fig. 1 and
+      Fig. 2.
+    note_ru: Другой файл той же папки заявки (abstract). Описание ссылается на эти рисунки как на Фиг. 1 и Фиг. 2.
+    evidence: thematic
+  - document: knowledge/texts/b02-eeg-claims
+    relation: part_of_series
+    note_en: Another file of the same application folder (claims). The description refers to these figures as Fig. 1 and Fig.
+      2.
+    note_ru: Другой файл той же папки заявки (claims). Описание ссылается на эти рисунки как на Фиг. 1 и Фиг. 2.
+    evidence: thematic
+  - document: knowledge/texts/b02-eeg-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). The description refers to these figures as Fig. 1
+      and Fig. 2.
+    note_ru: Другой файл той же папки заявки (description). Описание ссылается на эти рисунки как на Фиг. 1 и Фиг. 2.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim lists the biophotonic item among ecosystem patent items that are pending or lapsed applications,
+      not granted patents; this file is part of an application and says nothing about a grant.
+    note_ru: Утверждение хаба относит биофотонный объект к патентным объектам экосистемы, которые являются заявками (в работе
+      или прекращены), а не выданными патентами; этот файл - часть заявки и о выдаче не говорит.
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1097.1 (Biophotonic Optical Neurodiagnostic System), its filing date
+      and examination stage, which this file does not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1097.1 (Биофотонная оптическая нейродиагностическая система), дату подачи
+      и стадию экспертизы, которых этот файл не печатает.
+  open_questions_en:
+  - What the blocks of both schemes show; the diagram content needs a human or image reading.
+  open_questions_ru:
+  - Что показывают блоки обеих схем; содержание диаграмм требует чтения человеком или по изображению.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

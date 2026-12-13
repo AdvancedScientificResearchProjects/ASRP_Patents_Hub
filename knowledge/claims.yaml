@@ -1,0 +1,1165 @@
+# Hub claims registry of the patents hub (ASRP knowledge standard 1.2, §12 claim registry, §13 D6).
+# Statements ABOUT THE HUB'S DOCUMENTS, each carried by findings of at least two documents. Writer: agent:opus:run-patents-hub-claims.
+# Each claim was checked against its member findings (and, where it says so, the extracted text) by a second pass of the same
+# run (agent:opus:run-patents-hub-claims-check): not an independent verifier. Failed claims are open (verification.semantic: fail).
+# Fields the registry schema has no slot for (kind, strength, basis, counter, record_status, evidence level) are in notes_en/ru.
+# Every patent item here is an APPLICATION, not a granted patent. Applicants are natural persons and are not named.
+standard: asrp-knowledge/1.2
+corner: patents-hub
+claims:
+- id: c-five-applications-none-granted
+  claim_en: 'The two status records of the hub (the prose snapshot and the machine-readable export of the same 2026-07-14
+    pull from the authenticated Kazpatent cabinet) list the same five applications: KZ 2025/1095.1 (FBHFS), 2025/1096.1 (GFS)
+    and 2025/1097.1 (biophotonic neurodiagnostic system) in substantive (''full'') examination, 2026/000010 (art-reaction
+    platform) at registration, and 2026/0347.1 (neurointegration platform) in formal examination. Neither record shows a grant
+    stage for any of them: every item is an application, not a granted patent.'
+  claim_ru: 'Две записи о статусе в хабе (текстовый снимок и машиночитаемая выгрузка одного и того же снятия 2026-07-14 из
+    авторизованного кабинета Казпатента) перечисляют одни и те же пять заявок: KZ 2025/1095.1 (ФБСГП), 2025/1096.1 (GFS) и
+    2025/1097.1 (биофотонная нейродиагностическая система) на экспертизе по существу («полной»), 2026/000010 (платформа реакций
+    на искусство) на регистрации и 2026/0347.1 (платформа нейроинтеграции) на формальной экспертизе. Ни одна запись не показывает
+    стадии выдачи: каждая позиция — заявка, а не выданный патент.'
+  members:
+  - finding: patents-hub:f-cabinet-app-1095
+    relation: same
+  - finding: patents-hub:f-appsjson-app-1095
+    relation: same
+  - finding: patents-hub:f-cabinet-app-1096
+    relation: same
+  - finding: patents-hub:f-appsjson-app-1096
+    relation: same
+  - finding: patents-hub:f-cabinet-app-1097
+    relation: same
+  - finding: patents-hub:f-appsjson-app-1097
+    relation: same
+  - finding: patents-hub:f-cabinet-app-000010
+    relation: same
+  - finding: patents-hub:f-appsjson-app-000010
+    relation: same
+  - finding: patents-hub:f-cabinet-app-0347
+    relation: same
+  - finding: patents-hub:f-appsjson-app-0347
+    relation: same
+  - finding: patents-hub:f-cabinet-no-grant-stage
+    relation: supports
+  - finding: patents-hub:f-appsjson-no-grant-record
+    relation: supports
+  - finding: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same
+    note_en: 'Research hub: every ecosystem patent item is a pending or lapsed application.'
+    note_ru: 'Хаб исследований: каждый патентный объект экосистемы — заявка в работе или прекращённая.'
+  - finding: research-hub:c-patent-exam-stage-substantive-examination
+    relation: supports
+    note_en: Research hub claim for 2025/1095.1 only; the cabinet records agree.
+    note_ru: Утверждение хаба исследований только о 2025/1095.1; записи кабинета согласуются.
+  - finding: inspira-x:f-p3-ecosystem-guide-patent-1097-cabinet-corroborated
+    relation: supports
+    note_en: Inspira-X study reads 2025/1097.1 as corroborated by the cabinet (substantive examination).
+    note_ru: Исследование Inspira-X читает 2025/1097.1 как подтверждённую кабинетом (экспертиза по существу).
+  notes_en: 'kind: status · documents: 2 · strength: 2 documents of one pull, 10 matched records, plus 2 absence statements;
+    the strongest-sourced statement of the hub (an organisation-run export of the office cabinet). · basis: Office cabinet
+    as harvested by the organisation''s tool (study-text: the hub retells the cabinet); not checked against the public register,
+    which the snapshot says does not list the filings yet. · counter: none in the corpus · record_status: stated (claim check
+    pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: status · документов: 2 · сила: 2 документа одного снятия, 10 совпадающих записей и 2 утверждения об отсутствии;
+    наиболее обоснованное утверждение хаба (выгрузка кабинета ведомства силами организации). · основание: Кабинет ведомства
+    в выгрузке инструмента организации (study-text: хаб пересказывает кабинет); с публичным реестром не сверено — по снимку,
+    заявки там ещё не опубликованы. · против: в корпусе нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Each of the ten app findings gives the same number, title and stage family; the two no-grant findings state the
+      absence for all five. Holds as worded.
+    notes_ru: Десять записей о заявках дают одинаковые номера, названия и стадии; две записи об отсутствии выдачи охватывают
+      все пять. Держится в этой формулировке.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-stage-dates-are-sync-dates
+  claim_en: Both status records warn, in nearly the same words, that the stage dates in the cabinet are the moment of synchronisation
+    (2026-07-14), not the dates the applications moved between stages; only the filing date is authoritative, and the real
+    stage dates lie in official correspondence that was not exported.
+  claim_ru: Обе записи о статусе почти одними словами предупреждают, что даты стадий в кабинете — момент синхронизации (2026-07-14),
+    а не даты перехода заявок между стадиями; достоверна только дата подачи, а настоящие даты стадий — в официальной переписке,
+    которая не выгружалась.
+  members:
+  - finding: patents-hub:f-cabinet-stage-date-caveat
+    relation: same
+  - finding: patents-hub:f-appsjson-stage-date-caveat
+    relation: same
+  notes_en: 'kind: epistemic-stance · documents: 2 · strength: 2 documents, direct; a careful limit the hub sets on its own
+    data. · basis: The documents'' own words (own-text). · counter: none · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: epistemic-stance · документов: 2 · сила: 2 документа, прямо; аккуратное ограничение, которое хаб сам ставит
+    своим данным. · основание: Собственные слова документов (own-text). · против: нет · record_status: stated (проверка пройдена,
+    agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Both quotes say stage dates equal the sync capture and only the filing date is authoritative; the 'official correspondence'
+      part is in the snapshot finding. Holds.
+    notes_ru: Обе цитаты говорят, что даты стадий — момент синхронизации, а достоверна только дата подачи; «официальная переписка»
+      — в записи снимка. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-status-words-differ-within-one-pull
+  claim_en: 'The two records of the same pull word the status differently: the export says ''Полная экспертиза'' (full examination)
+    where the snapshot says substantive examination for the three 2025 applications, and ''Ожидаем ответ'' (awaiting a response)
+    for 2026/0347.1 where the snapshot says formal examination in progress. The stage family agrees; the wording does not.'
+  claim_ru: 'Две записи одного снятия формулируют статус по-разному: выгрузка пишет «Полная экспертиза», где снимок говорит
+    об экспертизе по существу для трёх заявок 2025 года, и «Ожидаем ответ» для 2026/0347.1, где снимок говорит о формальной
+    экспертизе в работе. Стадии совпадают, формулировки — нет.'
+  members:
+  - finding: patents-hub:f-appsjson-status-wording-differs
+    relation: same
+  - finding: patents-hub:f-cabinet-app-1095
+    relation: qualifies
+    note_en: 'Snapshot wording: substantive examination (in progress).'
+    note_ru: 'Формулировка снимка: экспертиза по существу (в работе).'
+  - finding: patents-hub:f-appsjson-app-1096
+    relation: supports
+  - finding: patents-hub:f-appsjson-app-1097
+    relation: supports
+  - finding: patents-hub:f-cabinet-app-1096
+    relation: qualifies
+  - finding: patents-hub:f-cabinet-app-1097
+    relation: qualifies
+  - finding: patents-hub:f-appsjson-app-0347
+    relation: supports
+  - finding: patents-hub:f-cabinet-app-0347
+    relation: qualifies
+    note_en: 'Snapshot wording: formal examination (in progress).'
+    note_ru: 'Формулировка снимка: формальная экспертиза (в работе).'
+  notes_en: 'kind: tension · documents: 2 · strength: 2 documents, direct quotes of both wordings. · basis: Retold cabinet
+    fields. · counter: The stage histories agree (f-cabinet-stages-three, f-appsjson-stages-three). · record_status: stated
+    (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: tension · документов: 2 · сила: 2 документа, прямые цитаты обеих формулировок. · основание: Пересказ полей
+    кабинета. · против: Истории стадий совпадают (f-cabinet-stages-three, f-appsjson-stages-three). · record_status: stated
+    (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: The export finding quotes both wordings; the app findings confirm 'Full examination' and 'awaiting a response'
+      against 'Substantive' and 'Formal examination (in progress)'. Holds.
+    notes_ru: Запись выгрузки цитирует обе формулировки; записи о заявках подтверждают «полную экспертизу» и «ожидаем ответ»
+      против «по существу» и «формальной (в работе)». Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-application-files-carry-no-identity
+  claim_en: None of the 19 application text files in the hub (abstracts, claims, descriptions and figures of the five application
+    folders) prints an application number, filing date, receiving office or examination status; which application a file belongs
+    to rests only on its folder name and the cabinet snapshot. Nothing in any of them says a patent was granted.
+  claim_ru: Ни один из 19 текстовых файлов заявок в хабе (рефераты, формулы, описания и фигуры пяти папок заявок) не печатает
+    номер заявки, дату подачи, ведомство или статус экспертизы; принадлежность файла заявке держится только на имени папки
+    и снимке кабинета. Ни в одном не сказано, что патент выдан.
+  members:
+  - finding: patents-hub:f-hfsab-identity
+    relation: same
+  - finding: patents-hub:f-hfscl-identity
+    relation: same
+  - finding: patents-hub:f-hfsde-identity
+    relation: same
+  - finding: patents-hub:f-hfsfi-identity
+    relation: same
+  - finding: patents-hub:f-gfsab-identity
+    relation: same
+  - finding: patents-hub:f-gfscl-identity
+    relation: same
+  - finding: patents-hub:f-gfsde-identity
+    relation: same
+  - finding: patents-hub:f-gfsfi-identity
+    relation: same
+  - finding: patents-hub:f-eegab-identity
+    relation: same
+  - finding: patents-hub:f-eegcl-identity
+    relation: same
+  - finding: patents-hub:f-eegde-identity
+    relation: same
+  - finding: patents-hub:f-eegfi-identity
+    relation: same
+  - finding: patents-hub:f-k10abs-no-identifiers
+    relation: same
+  - finding: patents-hub:f-k10cl-no-identifiers
+    relation: same
+  - finding: patents-hub:f-k10de-no-identifiers
+    relation: same
+  - finding: patents-hub:f-k347abs-no-identifiers
+    relation: same
+  - finding: patents-hub:f-k347cl-no-identifiers
+    relation: same
+  - finding: patents-hub:f-k347de-no-identifiers
+    relation: same
+  - finding: patents-hub:f-k347fig-no-identifiers
+    relation: same
+  notes_en: 'kind: gap · documents: 19 · strength: 19 documents, each checked by search of its extracted text. · basis: Absence
+    in the documents'' own text. · counter: none · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: gap · документов: 19 · сила: 19 документов, каждый проверен поиском по извлечённому тексту. · основание:
+    Отсутствие в собственном тексте документов. · против: нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: All 19 members state the absence of number, date, office and status; the 2026 folders' findings do not repeat the
+      folder-tie sentence, but the claim's tie statement rests on the b02 members and the folder layout. Holds.
+    notes_ru: Все 19 членов фиксируют отсутствие номера, даты, ведомства и статуса; записи папок 2026 года не повторяют фразу
+      о привязке к папке, но привязка опирается на члены b02 и раскладку папок. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-hub-prose-says-patents
+  claim_en: The hub's own prose speaks of 'patents', a 'patent portfolio' and 'key patents of ASRP', and heads its table column
+    'Патент' (patent), without separating applications from grants; the same hub's status records show five applications and
+    no grant. The wording is looser than the records.
+  claim_ru: Собственный текст хаба говорит о «патентах», «патентном портфеле» и «ключевых патентах ASRP» и озаглавливает столбец
+    таблицы «Патент», не разделяя заявки и выданные патенты; записи о статусе того же хаба показывают пять заявок и ни одной
+    выдачи. Формулировки свободнее, чем записи.
+  members:
+  - finding: patents-hub:f-kazreadme-wording-mix
+    relation: same
+  - finding: patents-hub:f-hubreadme-no-status
+    relation: supports
+  - finding: patents-hub:f-hubmeta-description
+    relation: supports
+  - finding: patents-hub:f-kazreadme-reason-governance
+    relation: supports
+  - finding: patents-hub:f-cabinet-no-grant-stage
+    relation: supports
+  - finding: patents-hub:f-appsjson-no-grant-record
+    relation: supports
+  - finding: hyperbolic-emitter-programs:f-part-1-overview-ip-patent-wording-protected
+    relation: supports
+    note_en: 'Same pattern elsewhere: a licence says emitters are ''protected by patent'' KZ 2025/1095.1.'
+    note_ru: 'Тот же приём в другом месте: лицензия называет эмиттеры «защищёнными патентом» KZ 2025/1095.1.'
+  - finding: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    note_en: An application is an IP claim, not a grant and not validation.
+    note_ru: Заявка — притязание на ИС, не выдача и не подтверждение.
+  notes_en: 'kind: tension · documents: 5 · strength: 5 hub documents (2 READMEs, passport, snapshot, export); direct quotes.
+    · basis: Own text of the READMEs and passport against the retold cabinet. · counter: The kazpatent README opens with ''patent
+    applications'' (f-kazreadme-wording-mix quotes both); the snapshot itself never says ''granted''. · record_status: stated
+    (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: tension · документов: 5 · сила: 5 документов хаба (2 README, паспорт, снимок, выгрузка); прямые цитаты.
+    · основание: Собственный текст README и паспорта против пересказа кабинета. · против: README kazpatent начинается словами
+    «патентные заявки» (f-kazreadme-wording-mix цитирует оба места); сам снимок нигде не говорит «выдан». · record_status:
+    stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший уровень членов —
+    E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: The wording-mix finding quotes 'patent applications' and 'key patents of ASRP'/'Patent'; the hub README and passport
+      use 'patent portfolio'; the status records show no grant. Holds; 'looser' is a reading, not an error claim.
+    notes_ru: Запись о смешении цитирует «патентные заявки» и «ключевые патенты ASRP»/«Патент»; README и паспорт хаба говорят
+      «патентный портфель»; записи статуса выдачи не показывают. Держится; «свободнее» — прочтение, а не утверждение об ошибке.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-claims-text-scope-per-application
+  claim_en: 'What each claims text covers: one claim paragraph per application. 2025/1095.1 claims a field-generating system
+    of five modules (geometric concentrator, excitation system, biosignal modulation, control and synchronisation, focusing);
+    2025/1096.1 a forecasting system of dream app, AI cameras on animals, polysomnographs and neurointerfaces, open-data module,
+    software, group dream synchronisation and a prognostic module; 2025/1097.1 a device that reads the eye''s biophoton emission
+    with a photon sensor, a 450-650 nm filter and a processing unit; 2026/000010 an art-evaluation system with EEG, skin-response,
+    heart-rate and polysomnography sensors, ML processing, a data-transfer (NFT) and a standardisation module; 2026/0347.1
+    a collective neuro-synchronisation system with wearable multimodal sensors, a local gateway, a server forecasting subsystem
+    (GFS), a stimulation module and an autonomous module.'
+  claim_ru: 'Что охватывает каждая формула: один абзац формулы на заявку. 2025/1095.1 — система генерации поля из пяти модулей
+    (геометрический концентратор, система возбуждения, модуляция биосигналом, управление и синхронизация, фокусировка); 2025/1096.1
+    — система прогнозирования из приложения для снов, ИИ-камер наблюдения за животными, полисомнографов и нейроинтерфейсов,
+    модуля открытых данных, ПО, синхронизации снов группы и прогностического модуля; 2025/1097.1 — устройство, считывающее
+    биофотонное излучение глаза фотонным сенсором, фильтром 450-650 нм и блоком обработки; 2026/000010 — система оценки искусства
+    с датчиками ЭЭГ, КГР, пульса и полисомнографии, обработкой ML, модулем передачи (NFT) и модулем стандартизации; 2026/0347.1
+    — система коллективной нейросинхронизации с носимыми мультимодальными датчиками, локальным шлюзом, серверной прогностической
+    подсистемой (GFS), модулем стимуляции и автономным модулем.'
+  members:
+  - finding: patents-hub:f-hfscl-one-claim
+    relation: same
+  - finding: patents-hub:f-gfscl-one-claim
+    relation: same
+  - finding: patents-hub:f-eegcl-one-claim
+    relation: same
+  - finding: patents-hub:f-eegcl-claim-features
+    relation: same
+  - finding: patents-hub:f-k10cl-claim-preamble
+    relation: same
+  - finding: patents-hub:f-k10cl-characterising-sync
+    relation: same
+  - finding: patents-hub:f-k10cl-nft-standardisation
+    relation: same
+  - finding: patents-hub:f-k347cl-preamble
+    relation: same
+  - finding: patents-hub:f-k347cl-characterising
+    relation: same
+  - finding: patents-hub:f-k347cl-server-gfs
+    relation: same
+  - finding: patents-hub:f-k347cl-stimulation
+    relation: same
+  - finding: patents-hub:f-k347cl-autonomous-module
+    relation: same
+  notes_en: 'kind: scope · documents: 5 · strength: 5 claims files; the claim paragraphs quoted directly. · basis: The claims
+    texts themselves (own-text). · counter: none · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: scope · документов: 5 · сила: 5 файлов формул; абзацы формулы процитированы прямо. · основание: Сами тексты
+    формул (own-text). · против: нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Each element of the claim is in a member's quote. For 2026/000010 no finding counts the claim paragraphs; the claim
+      says 'one claim paragraph' for it on the file's layout (claim, then 'Техническое решение', f-k10cl-file-holds-description).
+      Holds.
+    notes_ru: Каждый элемент утверждения есть в цитате члена. Для 2026/000010 ни одна запись не считает абзацы формулы; «один
+      абзац» опирается на раскладку файла (формула, затем «Техническое решение», f-k10cl-file-holds-description). Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-claims-files-mix-claim-and-description
+  claim_en: All five claims files continue after the claim paragraph with a section headed 'Техническое решение' (technical
+    solution) in description style, sometimes with a bibliography; the extracted texts show no numbered dependent claims.
+    The legally relevant scope is the claim paragraph; the rest is explanatory text inside the same file.
+  claim_ru: Все пять файлов формулы после абзаца формулы продолжаются разделом «Техническое решение» в стиле описания, иногда
+    с библиографией; в извлечённых текстах нет нумерованных зависимых пунктов. Объём притязаний задаёт абзац формулы; остальное
+    — пояснительный текст в том же файле.
+  members:
+  - finding: patents-hub:f-hfscl-structure
+    relation: same
+  - finding: patents-hub:f-eegcl-structure
+    relation: same
+  - finding: patents-hub:f-k10cl-file-holds-description
+    relation: same
+  - finding: patents-hub:f-k347cl-single-claim
+    relation: same
+  - finding: patents-hub:f-hfscl-one-claim
+    relation: supports
+  - finding: patents-hub:f-eegcl-one-claim
+    relation: supports
+  - finding: patents-hub:f-gfscl-claim-vs-description
+    relation: supports
+    note_en: The GFS claims file also has a technical-solution section (quoted in this finding).
+    note_ru: Файл формулы GFS тоже содержит раздел технического решения (цитируется в этой записи).
+  notes_en: 'kind: structure · documents: 5 · strength: 5 claims files. · basis: File layout as extracted. · counter: none
+    · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (highest member
+    level is E0)'
+  notes_ru: 'вид: structure · документов: 5 · сила: 5 файлов формул. · основание: Раскладка файлов по извлечённому тексту.
+    · против: нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E0
+    (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: HFS, EEG, 000010 and 0347.1 structure findings name the 'Техническое решение' section; the GFS inconsistency finding
+      quotes that file's technical-solution section. 'No numbered dependent claims' rests on the one-claim findings of HFS,
+      EEG, GFS and 0347.1; for 000010 on the file layout. Holds.
+    notes_ru: Записи о структуре HFS, EEG, 000010 и 0347.1 называют раздел «Техническое решение»; запись о противоречии GFS
+      цитирует такой раздел в файле GFS. «Нет нумерованных зависимых пунктов» — по записям об одном пункте у HFS, EEG, GFS
+      и 0347.1; для 000010 — по раскладке файла. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-effects-stated-without-data
+  claim_en: 'Across the applications the technical results are stated, not shown: action of a field on cells (2025/1095.1),
+    higher forecast accuracy and lead time (2025/1096.1), objective evaluation of the transfer of states from artist to viewer
+    (2026/000010) and higher consistency of collective states (2026/0347.1) come with no data, figure or comparison. The one
+    experimental statement recorded is in the 2025/1097.1 claims file (modulations in phase with the EEG alpha rhythm, correlation
+    0.85-0.9 at 500 lux), with no protocol, participants or device build. Stating a technical result is normal claim drafting;
+    it is not evidence that the result occurs.'
+  claim_ru: 'Во всех заявках технические результаты заявлены, а не показаны: действие поля на клетки (2025/1095.1), рост точности
+    и заблаговременности прогнозов (2025/1096.1), объективная оценка передачи состояний от автора к зрителю (2026/000010)
+    и рост согласованности коллективных состояний (2026/0347.1) приводятся без данных, цифр или сравнения. Единственное записанное
+    экспериментальное утверждение — в файле формулы 2025/1097.1 (модуляции в фазе с альфа-ритмом ЭЭГ, корреляция 0,85-0,9
+    при 500 лк), без протокола, участников и описания устройства. Формулировать технический результат — обычная практика составления
+    формулы; это не доказательство, что результат наступает.'
+  members:
+  - finding: patents-hub:f-hfscl-result-in-claim
+    relation: same
+  - finding: patents-hub:f-hfsde-result
+    relation: same
+  - finding: patents-hub:f-gfscl-result
+    relation: same
+  - finding: patents-hub:f-gfsde-accuracy-claim
+    relation: same
+  - finding: patents-hub:f-k10de-essence
+    relation: same
+  - finding: patents-hub:f-k347cl-technical-result
+    relation: same
+  - finding: patents-hub:f-k347de-coherence-result
+    relation: same
+  - finding: patents-hub:f-eegcl-experiment
+    relation: qualifies
+    note_en: The only experimental number; no protocol or data.
+    note_ru: Единственная экспериментальная цифра; без протокола и данных.
+  - finding: research-hub:c-patent-application-is-not-validation
+    relation: same
+    note_en: A filing is an IP claim, not validation of the described effect.
+    note_ru: Подача — притязание на ИС, а не подтверждение описанного эффекта.
+  notes_en: 'kind: gap · documents: 8 · strength: 7 documents across 4 applications plus the EEG claims file. · basis: Own
+    text; absence of data noted by the verified findings. · counter: f-eegcl-experiment states an experiment (weak support,
+    unshown). · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest
+    member level is E1)'
+  notes_ru: 'вид: gap · документов: 8 · сила: 7 документов по 4 заявкам и файл формулы EEG. · основание: Собственный текст;
+    отсутствие данных отмечено проверенными записями. · против: f-eegcl-experiment заявляет эксперимент (слабая, не показанная
+    опора). · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший
+    уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Each member says the result is stated with no data/figure; f-k10de-essence states the 'objective evaluation' as
+      what the system allows, without data. 'The one experimental statement recorded' is scoped to the recorded findings.
+      Holds.
+    notes_ru: Каждый член говорит, что результат заявлен без данных или цифр; f-k10de-essence формулирует «объективную оценку»
+      как возможность системы, без данных. «Единственное записанное» ограничено записями. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-hfs-field-defined-only-indirectly
+  claim_en: The 2025/1095.1 files define the 'hyperbolic field' as a new kind of radiation, not any known energy, that shows
+    itself as a local deviation of the space-time metric, detectable only indirectly (quartz-resonator frequency shifts, micro-gravity
+    of about 10^-12 g, attosecond time shifts); the description adds a metrology module said to confirm the field. None of
+    the files reports a measurement of these quantities.
+  claim_ru: Файлы 2025/1095.1 определяют «гиперболическое поле» как новый вид излучения, не являющийся никакой известной энергией,
+    который проявляется как локальное отклонение метрики пространства-времени и регистрируется только косвенно (сдвиги частоты
+    кварцевых резонаторов, микрогравитация порядка 10^-12 g, аттосекундные сдвиги времени); описание добавляет метрологический
+    модуль, якобы подтверждающий поле. Ни один файл не сообщает об измерении этих величин.
+  members:
+  - finding: patents-hub:f-hfsab-field
+    relation: same
+  - finding: patents-hub:f-hfscl-not-known-energy
+    relation: same
+  - finding: patents-hub:f-hfscl-indirect
+    relation: same
+  - finding: patents-hub:f-hfscl-magnitudes
+    relation: same
+  - finding: patents-hub:f-hfsde-indirect
+    relation: same
+  - finding: patents-hub:f-hfsde-magnitudes
+    relation: same
+  - finding: patents-hub:f-hfsde-metrology
+    relation: same
+  - finding: patents-hub:f-hfsde-result
+    relation: supports
+  - finding: research-hub:c-no-direct-primary-endpoint-measured
+    relation: supports
+    note_en: No hyperbolic-field study measured its direct endpoint under the emitter.
+    note_ru: Ни одно исследование гиперболического поля не измерило прямой конечный показатель под эмиттером.
+  notes_en: 'kind: premise · documents: 3 · strength: 3 documents of one application; direct. · basis: Own text; one 2012
+    ''H-field'' paper in the reference list (f-hfsde-ref-h-field) is the only entry close in subject and is not tied to a
+    sentence. · counter: none in the corpus · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: premise · документов: 3 · сила: 3 документа одной заявки; прямо. · основание: Собственный текст; единственная
+    близкая по теме запись списка литературы — статья 2012 года о «H-поле» (f-hfsde-ref-h-field), не привязанная к фразе.
+    · против: в корпусе нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level:
+    E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Members quote 'not any known energy', 'only indirectly', the magnitudes and the metrology module; the findings
+      state no measurement is given. Holds.
+    notes_ru: Члены цитируют «не является известной энергией», «только косвенно», величины и метрологический модуль; записи
+      фиксируют, что измерений нет. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-hfs-claim-lists-five-description-seven
+  claim_en: The 2025/1095.1 claim paragraph lists five modules; the description of the same application describes seven functional
+    items, adding the biological object and a metrology module that is said to confirm the field. The metrology module is
+    not part of what the claim text covers.
+  claim_ru: Абзац формулы 2025/1095.1 перечисляет пять модулей; описание той же заявки описывает семь функциональных позиций,
+    добавляя биологический объект и метрологический модуль, который якобы подтверждает поле. Метрологический модуль не входит
+    в то, что охватывает формула.
+  members:
+  - finding: patents-hub:f-hfscl-one-claim
+    relation: same
+  - finding: patents-hub:f-hfsde-seven-modules
+    relation: same
+  - finding: patents-hub:f-hfsde-metrology
+    relation: supports
+  - finding: patents-hub:f-hfsab-components
+    relation: qualifies
+    note_en: The abstract lists three parts.
+    note_ru: Реферат перечисляет три части.
+  notes_en: 'kind: tension · documents: 3 · strength: 3 documents of one application. · basis: Own text. · counter: none ·
+    record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (highest member
+    level is E0)'
+  notes_ru: 'вид: tension · документов: 3 · сила: 3 документа одной заявки. · основание: Собственный текст. · против: нет
+    · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (наибольший
+    уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: 'Claim: five modules; description: seven items including the metrology module (7); abstract: three parts. Holds.'
+    notes_ru: Формула — пять модулей; описание — семь позиций с метрологическим модулем (7); реферат — три части. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-gfs-hypothesis-hardened-in-claim
+  claim_en: The 2025/1096.1 abstract and description present the brain-hyperbolic-field link carefully, as a hypothesis or
+    an assumption, and the technical-solution section of the claims file says the prognostic module uses such hypotheses 'optionally';
+    the claim paragraph of the same application says the prognostic module is 'based on' quantum effects of brain interaction
+    with hyperbolic fields and on a 'theory of hyperbolic fields'. The careful wording and the firm wording stand in one application.
+  claim_ru: Реферат и описание 2025/1096.1 подают связь мозга с гиперболическими полями осторожно — как гипотезу или допущение,
+    а раздел технического решения в файле формулы говорит, что прогностический модуль использует такие гипотезы «опционально»;
+    абзац формулы той же заявки говорит, что прогностический модуль «основан» на квантовых эффектах взаимодействия мозга с
+    гиперболическими полями и на «теории гиперболических полей». Осторожная и твёрдая формулировки стоят в одной заявке.
+  members:
+  - finding: patents-hub:f-gfsab-hypothesis-stance
+    relation: same
+  - finding: patents-hub:f-gfsde-assumption-stance
+    relation: same
+  - finding: patents-hub:f-gfsde-prognostic-module
+    relation: same
+  - finding: patents-hub:f-gfscl-claim-basis
+    relation: qualifies
+    note_en: Firm wording in the claim paragraph.
+    note_ru: Твёрдая формулировка в абзаце формулы.
+  - finding: patents-hub:f-gfscl-claim-vs-description
+    relation: same
+  notes_en: 'kind: tension · documents: 3 · strength: 3 documents of one application; direct quotes. · basis: Own text; no
+    work is named for the ''theory'' or the effects. · counter: none · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: tension · документов: 3 · сила: 3 документа одной заявки; прямые цитаты. · основание: Собственный текст;
+    для «теории» и эффектов ни одна работа не названа. · против: нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: 'Abstract: ''hypothesis''; description: ''assumption'', module ''based on the hypothesis''; claims file technical
+      section: ''optionally uses hypotheses''; claim: ''based on quantum effects'', ''theory''. Holds.'
+    notes_ru: Реферат — «гипотеза»; описание — «предположение», модуль «на основе гипотезы»; техническое решение в файле формулы
+      — «опционально использует гипотезы»; формула — «основан на квантовых эффектах», «теория». Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-gfs-reward-and-matching-described-not-shown
+  claim_en: The 2025/1096.1 files describe a reward in tokens or cryptocurrency called 'Kapusta' for users whose forecasts
+    match events, and a named algorithm that extracts dream markers and computes a similarity index with events; no procedure,
+    parameter, accuracy or test is given for either.
+  claim_ru: Файлы 2025/1096.1 описывают вознаграждение токенами или криптовалютой «Капуста» для пользователей, чьи прогнозы
+    совпали с событиями, и именованный алгоритм, который извлекает маркеры снов и вычисляет индекс сходства с событиями; ни
+    для того, ни для другого не дано процедуры, параметров, точности или проверки.
+  members:
+  - finding: patents-hub:f-gfsab-token
+    relation: same
+  - finding: patents-hub:f-gfscl-verify-reward
+    relation: same
+  - finding: patents-hub:f-gfsde-ten-modules
+    relation: same
+  - finding: patents-hub:f-gfscl-algorithm
+    relation: same
+  - finding: research-hub:c-kapusta-rating-substrate-not-implemented
+    relation: supports
+    note_en: In code Kapusta is an integer points balance unrelated to accuracy.
+    note_ru: В коде «Капуста» — целочисленный баланс очков, не связанный с точностью.
+  - finding: research-hub:c-ai-dream-matching-unpublished
+    relation: supports
+    note_en: The dream-matching model's code, data and hold-out check are unpublished.
+    note_ru: Код, данные и отложенная проверка модели сопоставления снов не опубликованы.
+  notes_en: 'kind: gap · documents: 3 · strength: 3 documents of one application. · basis: Own text. · counter: none · record_status:
+    stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: gap · документов: 3 · сила: 3 документа одной заявки. · основание: Собственный текст. · против: нет · record_status:
+    stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (наибольший уровень членов —
+    E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Token in abstract, claims technical section and module 10; algorithm finding says no procedure, parameter or test.
+      That the named algorithm is the research hub's model is not stated in the files (relation kept as supports for the gap,
+      not identity). Holds.
+    notes_ru: Токен — в реферате, техническом решении и модуле 10; запись об алгоритме говорит, что нет процедуры, параметров
+      и проверки. Что именованный алгоритм — та же модель, что в хабе исследований, файлы не говорят (связь — опора для пробела,
+      не тождество). Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-gfs-reappears-inside-0347
+  claim_en: 'Application 2026/0347.1 builds on another application of the hub: its abstract, claim and description include
+    a server forecasting subsystem named ''GFS'', the short name of application 2025/1096.1, with machine learning and NLP
+    analysis of dream records. The 0347.1 files do not cite 2025/1096.1 by number.'
+  claim_ru: 'Заявка 2026/0347.1 опирается на другую заявку хаба: её реферат, формула и описание включают серверную прогностическую
+    подсистему «GFS» — краткое имя заявки 2025/1096.1 — с машинным обучением и NLP-анализом записей снов. По номеру файлы
+    0347.1 на 2025/1096.1 не ссылаются.'
+  members:
+  - finding: patents-hub:f-k347abs-composition
+    relation: same
+  - finding: patents-hub:f-k347cl-server-gfs
+    relation: same
+  - finding: patents-hub:f-k347de-block-server-gfs
+    relation: same
+  - finding: patents-hub:f-gfsfi-fig1
+    relation: supports
+    note_en: The GFS figure prints the abbreviation GFS for the 1096.1 system.
+    note_ru: Фигура GFS печатает аббревиатуру GFS для системы 1096.1.
+  - finding: patents-hub:f-k347de-no-identifiers
+    relation: qualifies
+    note_en: 0347.1 prints no application numbers.
+    note_ru: 0347.1 не печатает номеров заявок.
+  notes_en: 'kind: link · documents: 4 · strength: 4 documents across 2 applications; name match, no number cited. · basis:
+    Own text. · counter: none · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level:
+    E0 (highest member level is E0)'
+  notes_ru: 'вид: link · документов: 4 · сила: 4 документа двух заявок; совпадение имени, номер не приводится. · основание:
+    Собственный текст. · против: нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Three 0347.1 findings name the GFS subsystem; the GFS figure caption prints 'GFS'; the 0347.1 description prints
+      no number. The claim says 'builds on' as a reading of the shared name. Holds.
+    notes_ru: Три записи 0347.1 называют подсистему GFS; подпись фигуры GFS печатает «GFS»; описание 0347.1 номера не печатает.
+      «Опирается» — прочтение по общему имени. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-novelty-asserted-not-searched
+  claim_en: 'The descriptions assert novelty or a gap in the prior art in their own voice (no known solution, no direct analogue,
+    existing approaches do not integrate the data) and cite no search report. They do review prior art: the 2025/1097.1 and
+    2025/1096.1 descriptions list known methods and named platforms with their limits, and the 2026/000010 description names
+    a specific closest analogue, US 2023/0191073 A1. Whether the inventions are new is for the examination to decide.'
+  claim_ru: 'Описания своим голосом утверждают новизну или пробел в уровне техники (известного решения нет, прямого аналога
+    нет, существующие подходы не объединяют данные) и не ссылаются на отчёт о поиске. Уровень техники они при этом разбирают:
+    описания 2025/1097.1 и 2025/1096.1 перечисляют известные методы и названные платформы с их ограничениями, а описание 2026/000010
+    называет конкретный ближайший аналог — US 2023/0191073 A1. Новы ли изобретения, решает экспертиза.'
+  members:
+  - finding: patents-hub:f-eegde-novelty
+    relation: same
+  - finding: patents-hub:f-gfsde-novelty
+    relation: same
+  - finding: patents-hub:f-hfsde-novelty
+    relation: same
+  - finding: patents-hub:f-k10de-prior-conclusion
+    relation: same
+  - finding: patents-hub:f-k347de-prior-conclusion
+    relation: same
+  - finding: patents-hub:f-eegde-prior-main
+    relation: qualifies
+    note_en: Prior art reviewed (EEG, MEG, fMRI, optical).
+    note_ru: Уровень техники разобран (ЭЭГ, МЭГ, фМРТ, оптика).
+  - finding: patents-hub:f-gfsde-prior-analytics
+    relation: qualifies
+    note_en: Named platforms reviewed.
+    note_ru: Разобраны названные платформы.
+  - finding: patents-hub:f-k10de-closest-analogue
+    relation: qualifies
+    note_en: A specific prior publication is named.
+    note_ru: Названа конкретная ранняя публикация.
+  notes_en: 'kind: basis · documents: 5 · strength: 5 descriptions; direct. · basis: Own text (novelty) and retold prior art
+    (study-text). · counter: The prior-art sections (qualifying members). · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: basis · документов: 5 · сила: 5 описаний; прямо. · основание: Собственный текст (новизна) и пересказ уровня
+    техники (study-text). · против: Разделы уровня техники (уточняющие члены). · record_status: stated (проверка пройдена,
+    agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Each novelty member says no search report is cited; k10 and k347 'prior-conclusion' findings state the gap; the
+      qualifying members show real prior-art review. Holds.
+    notes_ru: Каждая запись о новизне говорит, что отчёт о поиске не приводится; записи k10 и k347 о выводе фиксируют пробел;
+      уточняющие члены показывают реальный разбор уровня техники. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-feasibility-argued-from-parts
+  claim_en: Several applications argue technical feasibility from existing components and standard methods (2025/1097.1 names
+    commercial photon sensors, EMCCD cameras, filters and microcontrollers; 2025/1096.1 and 2026/000010 cite available hardware
+    and open software platforms), and no application describes a built prototype or a test of one.
+  claim_ru: Несколько заявок обосновывают техническую реализуемость существующими компонентами и стандартными методами (2025/1097.1
+    называет серийные фотонные сенсоры, EMCCD-камеры, фильтры и микроконтроллеры; 2025/1096.1 и 2026/000010 ссылаются на доступное
+    оборудование и открытые программные платформы), и ни одна заявка не описывает собранного прототипа или его испытания.
+  members:
+  - finding: patents-hub:f-eegcl-components
+    relation: same
+  - finding: patents-hub:f-eegcl-feasible
+    relation: same
+  - finding: patents-hub:f-eegde-feasibility
+    relation: same
+  - finding: patents-hub:f-gfscl-feasible
+    relation: same
+  - finding: patents-hub:f-k10cl-feasibility-claim
+    relation: same
+  - finding: patents-hub:f-eegcl-experiment
+    relation: undermines
+    note_en: The EEG claims file says the device registered modulations 'in experimental conditions'.
+    note_ru: Файл формулы EEG говорит, что устройство регистрировало модуляции «в экспериментальных условиях».
+  - finding: patents-hub:f-hfscl-indirect
+    relation: supports
+    note_en: HFS names no measurement made with a built device.
+    note_ru: HFS не называет ни одного измерения на собранном устройстве.
+  notes_en: 'kind: basis · documents: 5 · strength: 5 documents across 4 applications. · basis: Own text; parts named without
+    datasheets. · counter: f-eegcl-experiment · record_status: open (claim check fail; narrower wording in verification.notes,
+    agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: basis · документов: 5 · сила: 5 документов четырёх заявок. · основание: Собственный текст; компоненты названы
+    без паспортов. · против: f-eegcl-experiment · record_status: open (проверка не пройдена; узкая формулировка в verification.notes,
+    agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: fail
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: 'Fails as worded: ''no application describes a built prototype or a test of one'' is contradicted by the EEG claims
+      file, which states that ''in experimental conditions'' the device registers modulations with a correlation of 0.85-0.9
+      (unshown, but described); for GFS, 000010 and 0347.1 no member checks the absence. Narrower wording that holds: feasibility
+      is argued from available components and standard methods in the EEG, GFS and 000010 files; the HFS files name no measurement
+      with a built device, and the EEG experimental statement gives no device build, protocol or data.'
+    notes_ru: 'Не держится в этой формулировке: «ни одна заявка не описывает прототипа или испытания» опровергается файлом
+      формулы EEG, где сказано, что «в экспериментальных условиях» устройство регистрирует модуляции с корреляцией 0,85-0,9
+      (не показано, но описано); для GFS, 000010 и 0347.1 отсутствие ни одним членом не проверено. Узкая формулировка: реализуемость
+      обоснована доступными компонентами и стандартными методами в файлах EEG, GFS и 000010; файлы HFS не называют измерений
+      на собранном устройстве, а экспериментальное утверждение EEG не даёт ни устройства, ни протокола, ни данных.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-eeg-premise-and-its-literature
+  claim_en: 'The 2025/1097.1 application rests on one premise: the human eye emits ultra-weak biophotons whose modulations
+    follow brain rhythms. The abstract and description state it as the principle of the device; the claims file calls it an
+    ''identified property'' and supports the spectral range and intensity with two named papers (Kobayashi et al. 2009, Rahnama
+    et al. 2019) and unnamed Russian experiments; the description''s nine references on ultra-weak emission are not tied to
+    statements and none is said to show eye-region emission modulated by brain rhythms.'
+  claim_ru: 'Заявка 2025/1097.1 держится на одной посылке: глаз человека испускает сверхслабые биофотоны, модуляции которых
+    следуют ритмам мозга. Реферат и описание излагают её как принцип устройства; файл формулы называет её «выявленным свойством»
+    и подкрепляет спектральный диапазон и интенсивность двумя названными статьями (Kobayashi et al. 2009, Rahnama et al. 2019)
+    и неназванными российскими опытами; девять ссылок описания о сверхслабом излучении не привязаны к утверждениям, и ни про
+    одну не сказано, что она показывает модулированное ритмами мозга излучение области глаз.'
+  members:
+  - finding: patents-hub:f-eegab-principle
+    relation: same
+  - finding: patents-hub:f-eegde-core-hypothesis
+    relation: same
+  - finding: patents-hub:f-eegcl-premise
+    relation: same
+  - finding: patents-hub:f-eegcl-spectral-density
+    relation: supports
+  - finding: patents-hub:f-eegde-refs
+    relation: qualifies
+  - finding: patents-hub:f-eegcl-experiment
+    relation: supports
+    note_en: Unshown experimental statement.
+    note_ru: Не показанное экспериментальное утверждение.
+  notes_en: 'kind: premise · documents: 3 · strength: 3 documents of one application. · basis: Named literature on ultra-weak
+    photon emission (real, retold, not opened here) plus own text. · counter: none · record_status: stated (claim check pass,
+    agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: premise · документов: 3 · сила: 3 документа одной заявки. · основание: Названная литература о сверхслабом
+    излучении (реальная, пересказана, здесь не открыта) и собственный текст. · против: нет · record_status: stated (проверка
+    пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Abstract and description state the principle; the claims file's premise and spectral-density findings carry the
+      'identified property' and the two named papers; the refs finding says no reference is tied to a statement. Holds.
+    notes_ru: Реферат и описание излагают принцип; записи о посылке и спектральной плотности несут «выявленное свойство» и
+      две названные статьи; запись о ссылках говорит, что ни одна ссылка не привязана к утверждению. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-k10-feasibility-from-fmri-studies
+  claim_en: The 2026/000010 application argues that extracting mental content from neural data is feasible by citing two fMRI
+    image-reconstruction studies (Shen et al. 2019, Nishimoto et al. 2011), while its claimed sensors are EEG, skin response,
+    heart rate and polysomnography, and it proposes to reconstruct the artist's visual experience in sleep 'as described'
+    in those works. The cited results are from a different measurement than the one claimed.
+  claim_ru: Заявка 2026/000010 обосновывает реализуемость извлечения ментального содержания из нейроданных двумя работами
+    по реконструкции изображений по фМРТ (Shen et al. 2019, Nishimoto et al. 2011), тогда как в формуле заявлены датчики ЭЭГ,
+    КГР, пульса и полисомнографии, и предлагает реконструировать зрительный опыт художника во сне «как описано» в этих работах.
+    Приведённые результаты получены другим методом измерения, чем заявленный.
+  members:
+  - finding: patents-hub:f-k10cl-shen
+    relation: supports
+  - finding: patents-hub:f-k10cl-nishimoto
+    relation: supports
+  - finding: patents-hub:f-k10cl-feasibility-inference
+    relation: same
+  - finding: patents-hub:f-k10cl-sleep-reconstruction
+    relation: same
+  - finding: patents-hub:f-k10cl-claim-preamble
+    relation: qualifies
+    note_en: 'Claimed sensors: EEG, GSR, heart rate, polysomnography.'
+    note_ru: 'Заявленные датчики: ЭЭГ, КГР, пульс, полисомнография.'
+  - finding: patents-hub:f-k10de-sleep-images-claim
+    relation: same
+  - finding: patents-hub:f-k10de-kiu
+    relation: qualifies
+    note_en: The description itself says fMRI needs expensive equipment.
+    note_ru: Описание само говорит, что фМРТ требует дорогого оборудования.
+  notes_en: 'kind: chain-stronger-than-study · documents: 2 · strength: 2 documents of one application; direct. · basis: Two
+    named, real fMRI studies (retold, not opened) and own text. · counter: none · record_status: stated (claim check pass,
+    agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: chain-stronger-than-study · документов: 2 · сила: 2 документа одной заявки; прямо. · основание: Две названные
+    реальные работы по фМРТ (пересказаны, не открыты) и собственный текст. · против: нет · record_status: stated (проверка
+    пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: 'Shen: fMRI and deep CNNs; Nishimoto: fMRI and linear decoders; the claim paragraph lists EEG, GSR, heart rate,
+      polysomnography (text line 4 re-read, no fMRI). Holds.'
+    notes_ru: Shen — фМРТ и глубокие свёрточные сети; Nishimoto — фМРТ и линейные декодеры; абзац формулы перечисляет ЭЭГ,
+      КГР, пульс, полисомнографию (строка 4 перечитана, фМРТ нет). Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-dream-sync-retold-in-two-applications
+  claim_en: 'Group dream synchronisation enters two applications: 2025/1096.1 claims a method that raises the weight of forecasts
+    when the dreams of several users coincide (a coherence index), and the 2026/0347.1 description retells a 2024 ASRP dream-synchronisation
+    paper as demonstrating interpersonal coordination in sleep and a change in dream content, while noting that such dream
+    methods are not yet engineering protocols.'
+  claim_ru: 'Групповая синхронизация снов входит в две заявки: 2025/1096.1 заявляет способ, повышающий вес прогнозов при совпадении
+    снов нескольких пользователей (индекс когерентности), а описание 2026/0347.1 пересказывает статью ASRP 2024 года о синхронизации
+    снов как показавшую межличностную согласованность во сне и изменение содержания снов, оговаривая, что такие методы пока
+    не инженерные протоколы.'
+  members:
+  - finding: patents-hub:f-gfscl-group-coherence
+    relation: same
+  - finding: patents-hub:f-k347de-prior-dream-sync
+    relation: explains
+    note_en: 'Retells ASRP research (asrp_ref banchenko-dream-research): not evidence.'
+    note_ru: 'Пересказ исследования ASRP: не доказательство.'
+  - finding: patents-hub:f-k347de-prior-dream-sync-limit
+    relation: explains
+    note_en: Same source; the application's own caveat.
+    note_ru: Тот же источник; оговорка самой заявки.
+  - finding: research-hub:c-dream-sync-changes-dream-content
+    relation: same
+    note_en: The pilot (8 persons) recorded more group-featuring dreams.
+    note_ru: Пилот (8 человек) зафиксировал больше снов с группой.
+  - finding: research-hub:c-dream-sync-pilot-confounded-no-control
+    relation: qualifies
+    note_en: No control group; causation not shown.
+    note_ru: Контрольной группы нет; причинность не показана.
+  notes_en: 'kind: chain · documents: 2 · strength: 2 documents of 2 applications; ASRP research retold as ''demonstrates''.
+    · basis: One ASRP paper (asrp-affiliated) and own text. · counter: research-hub:c-dream-sync-pilot-confounded-no-control
+    · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member
+    level is E1)'
+  notes_ru: 'вид: chain · документов: 2 · сила: 2 документа двух заявок; исследование ASRP пересказано как «демонстрирует».
+    · основание: Одна статья ASRP (аффилированная) и собственный текст. · против: research-hub:c-dream-sync-pilot-confounded-no-control
+    · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший
+    уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: 'GFS claims finding: coherence index raises forecast weight; k347 findings: 2024 ResearchGate paper ''demonstrates''
+      coordination and changed dream structure, plus the limit sentence. The member relations follow K22 (explains). Holds.'
+    notes_ru: 'Запись формулы GFS: индекс когерентности повышает вес прогноза; записи k347: статья 2024 года на ResearchGate
+      «демонстрирует» согласованность и изменение структуры снов, плюс фраза-оговорка. Отношения членов по K22 (explains).
+      Держится.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-bibliographies-loosely-tied
+  claim_en: 'The reference lists of the application files are loosely tied to their texts: entries are not linked to sentences
+    (2025/1095.1 claims, 2025/1097.1 description), lists are longer than the in-text citations (2026/000010), DOIs printed
+    in the text are missing from the list and uncited items are called ''used and cited'' (2026/0347.1), a drafting note ''(ваша
+    публикация)'' is left in, and years of the same work differ between files (Nishimoto 2011/2012, Kiu 2023/2024). Many entries
+    are nonetheless real, identifiable works.'
+  claim_ru: 'Списки литературы файлов заявок слабо связаны с текстом: записи не привязаны к фразам (формула 2025/1095.1, описание
+    2025/1097.1), список длиннее ссылок в тексте (2026/000010), DOI из текста отсутствуют в списке, а неупомянутые пункты
+    названы «использованными и цитируемыми» (2026/0347.1), оставлена рабочая пометка «(ваша публикация)», а годы одной и той
+    же работы расходятся между файлами (Nishimoto 2011/2012, Kiu 2023/2024). При этом многие записи — реальные, опознаваемые
+    работы.'
+  members:
+  - finding: patents-hub:f-hfscl-bib-mixed
+    relation: same
+  - finding: patents-hub:f-eegde-refs
+    relation: same
+  - finding: patents-hub:f-k10de-list-longer-than-citations
+    relation: same
+  - finding: patents-hub:f-k347de-doi-not-in-list
+    relation: same
+  - finding: patents-hub:f-k347de-bibliography-not-all-cited
+    relation: same
+  - finding: patents-hub:f-k347de-drafting-note
+    relation: same
+  - finding: patents-hub:f-k10de-year-nishimoto
+    relation: same
+  - finding: patents-hub:f-k10de-year-kiu
+    relation: same
+  - finding: patents-hub:f-k10cl-literature-list
+    relation: qualifies
+    note_en: The 000010 claims list gives two articles with DOI or PMCID.
+    note_ru: Список формулы 000010 даёт две статьи с DOI или PMCID.
+  notes_en: 'kind: basis · documents: 5 · strength: 5 documents across 4 applications. · basis: File text (own-text and retold
+    lists). · counter: Identifiable entries (e.g. f-k10cl-literature-list, f-eegcl-spectral-density). · record_status: stated
+    (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: basis · документов: 5 · сила: 5 документов четырёх заявок. · основание: Текст файлов (собственный текст
+    и пересказанные списки). · против: Опознаваемые записи (например, f-k10cl-literature-list, f-eegcl-spectral-density).
+    · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший
+    уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Every listed defect is a member's own statement; the Nishimoto years differ between the claims file and the description
+      (two documents). Holds.
+    notes_ru: Каждый названный дефект — утверждение члена; годы Nishimoto расходятся между формулой и описанием (два документа).
+      Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-one-filing-several-names
+  claim_en: 'One filing often carries more than one name inside the hub: the snapshot gives 2026/000010 two titles (a noogenetic
+    art-reaction platform in the table, a system of analysis and transfer of states through works of art in the reconciliation);
+    2026/0347.1 is titled ''ПНИРдрифт'' in the abstract and claims but named ''МСМКНиОКП'' in the claim text and ''system
+    and method'' on its figure; GFS is ''Forecasting'' in the application and ''Foresight'' in a US copyright record.'
+  claim_ru: 'Одна подача в хабе часто носит не одно имя: снимок даёт 2026/000010 два названия (платформа ноогенетического
+    измерения реакций на искусство в таблице, система анализа и передачи состояний через произведения искусства в сверке);
+    2026/0347.1 названа «ПНИРдрифт» в реферате и формуле, но «МСМКНиОКП» в тексте формулы и «система и способ» на фигуре;
+    GFS — «Forecasting» в заявке и «Foresight» в записи об авторском праве США.'
+  members:
+  - finding: patents-hub:f-cabinet-title-two-versions
+    relation: same
+  - finding: patents-hub:f-k347abs-title
+    relation: supports
+  - finding: patents-hub:f-k347cl-two-names
+    relation: same
+  - finding: patents-hub:f-k347fig-system-and-method
+    relation: same
+  - finding: patents-hub:f-cabinet-title-forecasting-foresight
+    relation: same
+  notes_en: 'kind: tension · documents: 4 · strength: 4 documents. · basis: Own text. · counter: The snapshot says both GFS
+    titles are right for their own registrations. · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: tension · документов: 4 · сила: 4 документа. · основание: Собственный текст. · против: Снимок говорит, что
+    оба названия GFS верны для своих регистраций. · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: All four facts are in the members' quotes. Holds.
+    notes_ru: Все четыре факта — в цитатах членов. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-renumbering-rests-on-title-match
+  claim_en: 'The hub reconciles its older seven-item table with the cabinet: three numbers match (2025/1095.1, 1096.1, 1097.1),
+    two items are read as renumbered (Axionetic art 2025/0592.1 with PCT 412362 as 2026/000010; ASRP.drift KZ 413554 as 2026/0347.1),
+    and two are not in this cabinet (Inspira-X 2025/0914.1, Body Food System). The README reports the renumbering as a change;
+    the snapshot shows its basis: matching by title, and for 0347.1 also by the ''Synchro'' file names.'
+  claim_ru: 'Хаб сверяет свою старую таблицу из семи позиций с кабинетом: три номера совпадают (2025/1095.1, 1096.1, 1097.1),
+    две позиции прочитаны как перенумерованные (Axionetic art 2025/0592.1 с PCT 412362 как 2026/000010; ASRP.drift KZ 413554
+    как 2026/0347.1), двух нет в этом кабинете (Inspira-X 2025/0914.1, Body Food System). README сообщает о перенумерации
+    как о смене; снимок показывает её основание: совпадение названий, а для 0347.1 ещё и имён файлов «Synchro».'
+  members:
+  - finding: patents-hub:f-kazreadme-reconciliation
+    relation: same
+  - finding: patents-hub:f-cabinet-numbers-match
+    relation: same
+  - finding: patents-hub:f-cabinet-art-number-change
+    relation: same
+  - finding: patents-hub:f-cabinet-drift-number-change
+    relation: same
+  - finding: patents-hub:f-kazreadme-row-axionetic
+    relation: supports
+  - finding: patents-hub:f-kazreadme-row-drift
+    relation: supports
+  - finding: asrp-drift:f-p1-master-cards-patent-application-number
+    relation: qualifies
+    note_en: The drift study still records KZ 413554.
+    note_ru: Исследование drift всё ещё записывает KZ 413554.
+  - finding: gms:f-p2-ecosystem-asrp-art-patent-number-mismatch
+    relation: qualifies
+    note_en: Another number (327274) is cited elsewhere for the art filing.
+    note_ru: Для подачи по искусству в другом месте приводится ещё один номер (327274).
+  notes_en: 'kind: reconciliation · documents: 2 · strength: 2 documents; the match is an inference by title. · basis: Own
+    reconciliation (hypothesis-typed findings for the two renumberings). · counter: Research corners still use the old numbers
+    (qualifying members). · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level:
+    E1 (highest member level is E1)'
+  notes_ru: 'вид: reconciliation · документов: 2 · сила: 2 документа; совпадение — вывод по названию. · основание: Собственная
+    сверка (записи о двух перенумерациях — типа hypothesis). · против: Исследовательские уголки ещё используют старые номера
+    (уточняющие члены). · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level:
+    E1 (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: README finding gives 3 matched, 2 changed, 2 absent; the snapshot findings give title matching and, for drift,
+      file names. The two-absent statement is from the README finding (the snapshot's own 'two absent' record is open and
+      not used). Holds.
+    notes_ru: 'Запись README: 3 совпали, 2 сменились, 2 отсутствуют; записи снимка — сопоставление по названию и, для drift,
+      по именам файлов. «Две отсутствуют» — из записи README (собственная запись снимка об этом open и не использована). Держится.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-filings-numbered-2026-filed-2025
+  claim_en: All five applications were filed within six days, 7 to 12 November 2025, by both status records; two of them carry
+    2026-series numbers (2026/000010, 2026/0347.1) although their filing dates are in November 2025. The hub does not explain
+    the numbering.
+  claim_ru: По обеим записям о статусе все пять заявок поданы в пределах шести дней, 7-12 ноября 2025 года; две из них имеют
+    номера серии 2026 (2026/000010, 2026/0347.1), хотя их даты подачи — ноябрь 2025 года. Хаб нумерацию не объясняет.
+  members:
+  - finding: patents-hub:f-cabinet-app-000010
+    relation: same
+  - finding: patents-hub:f-appsjson-app-000010
+    relation: same
+  - finding: patents-hub:f-cabinet-app-0347
+    relation: same
+  - finding: patents-hub:f-appsjson-app-0347
+    relation: same
+  - finding: patents-hub:f-cabinet-app-1095
+    relation: supports
+  - finding: patents-hub:f-appsjson-app-1097
+    relation: supports
+  - finding: patents-hub:f-appsjson-pct-type
+    relation: qualifies
+    note_en: 2026/000010 is the one 'PCT' type record.
+    note_ru: 2026/000010 — единственная запись типа «PCT».
+  notes_en: 'kind: gap · documents: 2 · strength: 2 documents. · basis: Retold cabinet fields. · counter: none · record_status:
+    stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (highest member level is E1)'
+  notes_ru: 'вид: gap · документов: 2 · сила: 2 документа. · основание: Пересказ полей кабинета. · против: нет · record_status:
+    stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1 (наибольший уровень членов —
+    E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: Dates 07.11.2025 to 12.11.2025 in the app findings; 2026 numbers with 2025 filing dates for 000010 (08.11.2025)
+      and 0347.1 (12.11.2025). 'The hub does not explain' is a statement about the corpus that no member contradicts; the
+      PCT type is a possible reason not stated by the hub. Holds.
+    notes_ru: Даты 07.11.2025-12.11.2025 в записях о заявках; номера 2026 при датах подачи 2025 года у 000010 (08.11.2025)
+      и 0347.1 (12.11.2025). «Хаб не объясняет» — утверждение о корпусе, которому ни один член не противоречит; тип PCT —
+      возможная причина, хабом не названная. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-documentation-under-personal-account
+  claim_en: Three hub texts (the hub README, its archived earlier version and the kazpatent README) say the full documentation
+    of the applications (official correspondence, examination stages, legal documents) lives in seven repositories under one
+    individual's personal account, not the organisation's, and call this a single point of failure for key IP; the owner is
+    to decide on transfer or mirroring. Since 2026-07-14 an organisation-run snapshot of the office cabinet gives the status
+    without that dependency, but the correspondence stays outside.
+  claim_ru: Три текста хаба (README хаба, его архивная прежняя версия и README kazpatent) говорят, что полная документация
+    заявок (официальная переписка, стадии экспертизы, юридические документы) лежит в семи репозиториях под личным аккаунтом
+    одного человека, а не организации, и называют это единой точкой отказа для ключевой ИС; решение о переносе или зеркалировании
+    — за владельцем. С 2026-07-14 снимок кабинета ведомства силами организации даёт статус без этой зависимости, но переписка
+    остаётся вне хаба.
+  members:
+  - finding: patents-hub:f-hubreadme-personal-account
+    relation: same
+  - finding: patents-hub:f-archreadme-governance
+    relation: same
+  - finding: patents-hub:f-kazreadme-scope
+    relation: same
+  - finding: patents-hub:f-kazreadme-reason-governance
+    relation: same
+  - finding: patents-hub:f-hubreadme-single-point
+    relation: same
+  - finding: patents-hub:f-archreadme-single-point
+    relation: same
+  - finding: patents-hub:f-kazreadme-cabinet-access
+    relation: qualifies
+  - finding: patents-hub:f-kazreadme-trust-tier
+    relation: qualifies
+  - finding: patents-hub:f-cabinet-stage-date-caveat
+    relation: supports
+    note_en: Real stage dates lie in correspondence that was not exported.
+    note_ru: Настоящие даты стадий — в переписке, которая не выгружалась.
+  notes_en: 'kind: governance · documents: 4 · strength: 3 documents plus the snapshot; direct. · basis: Own text of the READMEs.
+    · counter: none · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level:
+    E1 (highest member level is E1)'
+  notes_ru: 'вид: governance · документов: 4 · сила: 3 документа и снимок; прямо. · основание: Собственный текст README. ·
+    против: нет · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E1
+    (наибольший уровень членов — E1)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: All three READMEs carry the personal-account and single-point statements; the kazpatent README gives the owner
+      decision and the cabinet access; the snapshot caveat names unexported correspondence. Holds.
+    notes_ru: Все три README содержат утверждения о личном аккаунте и единой точке отказа; README kazpatent — решение владельца
+      и доступ к кабинету; оговорка снимка называет невыгруженную переписку. Держится.
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-personal-data-left-out-by-design
+  claim_en: 'The hub''s status files say they leave out personal data by design: the snapshot and the export state that applicants''
+    names, identity numbers and contacts are excluded, and the kazpatent README says applicant statements, payment receipts
+    and a priority-restoration letter were not copied. The GFS application files name no applicant; the title of 2026/000010
+    does carry a personal surname, replaced by a placeholder in this corner''s text copies.'
+  claim_ru: 'Файлы статуса хаба говорят, что персональные данные исключены намеренно: снимок и выгрузка указывают, что имена,
+    ИИН и контакты заявителей исключены, а README kazpatent — что заявления заявителей, квитанции об оплате и письмо о восстановлении
+    приоритета не копировались. Файлы заявки GFS заявителей не называют; название 2026/000010 содержит личную фамилию, заменённую
+    в текстовых копиях этого уголка.'
+  members:
+  - finding: patents-hub:f-cabinet-pii-excluded
+    relation: same
+  - finding: patents-hub:f-appsjson-pii-note
+    relation: same
+  - finding: patents-hub:f-kazreadme-pii-excluded
+    relation: same
+  - finding: patents-hub:f-gfscl-identity
+    relation: supports
+  - finding: patents-hub:f-gfsab-identity
+    relation: supports
+  notes_en: 'kind: practice · documents: 5 · strength: 3 status documents plus 2 GFS files. · basis: Own text. · counter:
+    The 2026/000010 title surname (texts/README-b03.md; not a finding). · record_status: stated (claim check pass, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: practice · документов: 5 · сила: 3 документа статуса и 2 файла GFS. · основание: Собственный текст. · против:
+    Фамилия в названии 2026/000010 (texts/README-b03.md; не запись). · record_status: stated (проверка пройдена, agent:opus:run-patents-hub-claims-check)
+    · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: 'Snapshot: names of applicants and authors excluded; export: applicant names, identity numbers, phone, e-mail excluded;
+      README: applicant statements (identity number, contacts), receipts, restoration letter. The 000010 surname statement
+      rests on the corner''s extraction note, not on a finding: kept as context. Holds.'
+    notes_ru: 'Снимок: имена заявителей и авторов исключены; выгрузка: имена, ИИН, телефон, e-mail исключены; README: заявления
+      (ИИН, контакты), квитанции, письмо о восстановлении. Фраза о фамилии в 000010 опирается на заметку об извлечении, не
+      на запись: оставлена как контекст. Держится.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims
+- id: c-hyperbolic-fields-thread
+  claim_en: 'Hyperbolic fields run through three of the five applications: they are the subject of 2025/1095.1, the stated
+    basis (claim) or hypothesis (abstract, description) of the prognostic module of 2025/1096.1, and one of the sensor kinds
+    listed in the 2026/000010 abstract. The 2025/1097.1 and 2026/0347.1 files do not rest on them.'
+  claim_ru: 'Гиперболические поля проходят через три из пяти заявок: они — предмет 2025/1095.1, заявленная основа (формула)
+    или гипотеза (реферат, описание) прогностического модуля 2025/1096.1 и один из видов датчиков в реферате 2026/000010.
+    Файлы 2025/1097.1 и 2026/0347.1 на них не опираются.'
+  members:
+  - finding: patents-hub:f-hfsab-field
+    relation: same
+  - finding: patents-hub:f-gfscl-claim-basis
+    relation: same
+  - finding: patents-hub:f-gfsab-hypothesis-stance
+    relation: same
+  - finding: patents-hub:f-k10abs-complex
+    relation: same
+  - finding: patents-hub:f-eegab-principle
+    relation: qualifies
+    note_en: The EEG device rests on biophotons, not hyperbolic fields.
+    note_ru: Устройство EEG опирается на биофотоны, а не на гиперболические поля.
+  - finding: patents-hub:f-k347de-essence-integration
+    relation: qualifies
+    note_en: 0347.1's essence is biosignals plus dream records.
+    note_ru: Суть 0347.1 — биосигналы плюс записи снов.
+  notes_en: 'kind: recurring-idea · documents: 6 · strength: 4 documents across 3 applications carry it; 2 qualifying documents;
+    absence in the other two checked on their extracted texts. · basis: Own text. · counter: none · record_status: stated
+    (claim check pass, agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (highest member level is E0)'
+  notes_ru: 'вид: recurring-idea · документов: 6 · сила: 4 документа трёх заявок несут его; 2 уточняющих документа; отсутствие
+    у двух других проверено по извлечённым текстам. · основание: Собственный текст. · против: нет · record_status: stated
+    (проверка пройдена, agent:opus:run-patents-hub-claims-check) · evidence_level: E0 (наибольший уровень членов — E0)'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-patents-hub-claims-check
+    verified_at: '2026-12-13'
+    notes: 'Members give HFS subject, GFS claim and abstract, the k10 abstract''s sensor list (''hyperbolic''); the EEG and
+      0347.1 members state other principles. ''Do not rest on them'' re-checked on the extracted texts: the word appears only
+      in the HFS, GFS and 000010-abstract files. Holds.'
+    notes_ru: 'Члены: предмет HFS, формула и реферат GFS, перечень датчиков в реферате k10 («гиперболические»); члены EEG
+      и 0347.1 дают другие принципы. «Не опираются» перепроверено по извлечённым текстам: слово встречается только в файлах
+      HFS, GFS и реферате 000010. Держится.'
+  as_of: '2026-12-13'
+  origin: agent:opus:run-patents-hub-claims

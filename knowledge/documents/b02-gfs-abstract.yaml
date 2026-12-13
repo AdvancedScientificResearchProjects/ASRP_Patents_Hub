@@ -1,0 +1,118 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-gfs-abstract
+  path: knowledge/texts/b02-gfs-abstract
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1096-1-gfs-application-files
+    part: 1
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Abstract of the GFS application files (system for forecasting social, geopolitical and economic events), file
+    GFS_ABSTRACT_V1.docx.docx in patents/kazpatent/documents/2025_1096.1
+  title_ru: Реферат файлов заявки GFS (система прогнозирования социальных, геополитических и экономических событий), файл
+    GFS_ABSTRACT_V1.docx.docx в patents/kazpatent/documents/2025_1096.1
+  thesis_en: The abstract presents a hardware-software complex that combines dream descriptions, neurophysiological signals,
+    animal-behaviour observations and open data to produce probability forecasts of natural, economic, social and geopolitical
+    events, with token rewards for users; it calls the brain-and-hyperbolic-field basis of its prognostic module a hypothesis.
+    No application number, date, office, status or applicant is printed, and no accuracy is shown.
+  thesis_ru: Реферат представляет аппаратно-программный комплекс, объединяющий описания снов, нейрофизиологические сигналы,
+    наблюдения за поведением животных и открытые данные для вероятностных прогнозов природных, экономических, социальных и
+    геополитических событий, с вознаграждением пользователей токенами; основу прогностического модуля о мозге и гиперболических
+    полях он сам называет гипотезой. Номер заявки, дата, ведомство, статус и заявитель не напечатаны, точность не показана.
+  rests_on:
+  - finding: f-gfsab-field
+    relation: supports
+  - finding: f-gfsab-inputs
+    relation: supports
+  - finding: f-gfsab-hypothesis-stance
+    relation: qualifies
+  - finding: f-gfsab-outputs
+    relation: supports
+  - finding: f-gfsab-identity
+    relation: qualifies
+  source_base_en: No source is cited. The abstract is the document's own summary; its one self-limiting statement is that
+    the prognostic module rests on a hypothesis. The abstract names an algorithm after natural persons, which this record
+    does not repeat. An application, not a granted patent.
+  source_base_ru: Источники не названы. Реферат - собственное резюме документа; его единственное самоограничение - что прогностический
+    модуль опирается на гипотезу. Реферат называет алгоритм по именам физических лиц, эта запись имён не повторяет. Заявка,
+    а не выданный патент.
+  links_internal:
+  - document: knowledge/texts/b02-gfs-claims
+    relation: part_of_series
+    note_en: Another file of the same application folder (claims). It summarises what the claims and the description set out.
+    note_ru: Другой файл той же папки заявки (claims). Он резюмирует то, что излагают формула и описание.
+    evidence: thematic
+  - document: knowledge/texts/b02-gfs-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). It summarises what the claims and the description
+      set out.
+    note_ru: Другой файл той же папки заявки (description). Он резюмирует то, что излагают формула и описание.
+    evidence: thematic
+  - document: knowledge/texts/b02-gfs-figure
+    relation: part_of_series
+    note_en: Another file of the same application folder (figure). It summarises what the claims and the description set out.
+    note_ru: Другой файл той же папки заявки (figure). Он резюмирует то, что излагают формула и описание.
+    evidence: thematic
+  links_research:
+  - target: global-forecasting-system:p-mechanisms-speculative
+    relation: supports
+    strength: thematic
+    note_en: The brain-and-hyperbolic-field basis is called a hypothesis or assumption by the file itself, with no test; the
+      study treats such mechanism hypotheses as speculative.
+    note_ru: Основу о взаимодействии мозга и гиперболических полей сам файл называет гипотезой или предположением, без проверки;
+      исследование считает такие гипотезы механизма спекулятивными.
+  - target: research-hub:c-dreams-forecast-events-unproven
+    relation: same_topic
+    strength: thematic
+    note_en: The file's premise is that dreams carry information about future events; the hub claim records that the data
+      shown for it are tiny or null.
+    note_ru: 'Исходная посылка файла: сны несут информацию о будущих событиях; утверждение хаба фиксирует, что показанные
+      для этого данные малы или нулевые.'
+  - target: research-hub:c-kapusta-rating-substrate-not-implemented
+    relation: same_topic
+    strength: thematic
+    note_en: The file has users rewarded in a token called Kapusta for confirmed matches; the hub claim records that in code
+      Kapusta is an unrelated points balance.
+    note_ru: В файле пользователи вознаграждаются токеном «Капуста» за подтверждённые совпадения; утверждение хаба фиксирует,
+      что в коде «Капуста» - несвязанный баланс очков.
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says every ASRP ecosystem patent item, GFS included, is a pending or lapsed application, not a
+      granted patent; this file is part of an application and says nothing about a grant.
+    note_ru: 'Утверждение хаба: каждый патентный объект экосистемы ASRP, включая GFS, - заявка (в работе или прекращена),
+      а не выданный патент; этот файл - часть заявки и о выдаче не говорит.'
+  - target: research-hub:c-gfs-patent-applicants-individuals-not-llp
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim records the applicants of 2025/1096.1 as individuals, not the LLP; this file names no applicant,
+      so it neither supports nor disputes that.
+    note_ru: Утверждение хаба фиксирует заявителей 2025/1096.1 как физических лиц, а не ТОО; этот файл заявителей не называет,
+      поэтому ни подтверждает, ни оспаривает это.
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1096.1 (GFS), its title and examination stage, which this file does
+      not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1096.1 (GFS), её название и стадию экспертизы, которых этот файл не печатает.
+  - target: 'product: token ''Kapusta'' (Капуста)'
+    relation: mentions
+    note_en: The file names a token for rewarding users.
+    note_ru: Файл называет токен для вознаграждения пользователей.
+  open_questions_en:
+  - 'Which examination stage and filing date apply to this file set: the file prints none, the cabinet snapshot of 2026-07-14
+    gives one.'
+  open_questions_ru:
+  - 'Какие стадия экспертизы и дата подачи относятся к этому набору файлов: сам файл их не печатает, их даёт снимок кабинета
+    2026-07-14.'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b03-k10-claims
+  path: knowledge/texts/b03-k10-claims
+  title_en: 'Claims file of the first application: system for analysing and transmitting states through works of art (file
+    ''Формула изобретения'', .doc)'
+  title_ru: 'Файл формулы первой заявки: система анализа и передачи состояний через произведения искусства (файл «Формула
+    изобретения», .doc)'
+  genre: reference
+  topic: patents
+  thesis_en: The claim covers a system with neurophysiological sensors, machine-learning software and a digital-token module
+    for objectively evaluating art by recording author and viewer states; the file adds a technical-solution text that leans
+    on two fMRI studies and shows no data from the claimed system.
+  thesis_ru: Формула охватывает систему с нейрофизиологическими сенсорами, программой машинного обучения и модулем цифрового
+    токена для объективной оценки искусства по записи состояний автора и зрителя; файл добавляет текст технического решения,
+    опирающийся на два исследования фМРТ и не показывающий данных заявляемой системы.
+  author_en: null
+  series:
+    id: kazpatent-2026-000010-documents
+    part: 2
+    of: 3
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-k10cl-claim-preamble
+    relation: supports
+  - finding: f-k10cl-characterising-sync
+    relation: supports
+  - finding: f-k10cl-ml-correlation
+    relation: supports
+  - finding: f-k10cl-nft-standardisation
+    relation: supports
+  - finding: f-k10cl-feasibility-inference
+    relation: qualifies
+  - finding: f-k10cl-sleep-reconstruction
+    relation: qualifies
+  - finding: f-k10cl-feasibility-claim
+    relation: qualifies
+  source_base_en: The claim paragraph is the application's own wording. The technical-solution part leans on two named fMRI
+    studies and one open dataset (cited with DOI, PMCID or address) and on product names; the claims about sleep, lucid dreams
+    and cross-species transmission carry no source. Applicants are natural persons and are not named here.
+  source_base_ru: Абзац формулы - собственная формулировка заявки. Часть о техническом решении опирается на два названных
+    исследования фМРТ и один открытый набор данных (с DOI, PMCID или адресом) и на названия продуктов; утверждения о сне,
+    осознанных сновидениях и межвидовой передаче источников не имеют. Заявители - физические лица, здесь не названы.
+  links_internal:
+  - document: knowledge/texts/b03-k10-abstract
+    relation: part_of_series
+    note_en: 'Same application: the abstract.'
+    note_ru: 'Та же заявка: реферат.'
+    evidence: thematic
+  - document: knowledge/texts/b03-k10-description
+    relation: repeats_idea
+    note_en: The description file states the same system and cites the same two fMRI studies in its own prior-art and source
+      sections.
+    note_ru: Файл описания излагает ту же систему и цитирует те же два исследования фМРТ.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: The claim is an intellectual-property claim in an application; it is not a granted patent and not validation
+      of the described effect.
+    note_ru: Формула - заявка на правовую охрану; это не выданный патент и не подтверждение описанного эффекта.
+  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    relation: same_topic
+    strength: thematic
+    note_en: The claim treats EEG-based signals as a record of a 'state of consciousness'; that hub claim notes the EEG-methods
+      literature does not say EEG alone directly measures consciousness.
+    note_ru: Формула считает сигналы ЭЭГ записью «состояния сознания»; в том утверждении хаба отмечено, что литература по
+      методам ЭЭГ не говорит, что ЭЭГ сама по себе напрямую измеряет сознание.
+  - target: axionetic-art:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: Same idea as that study's hypothesis (creator state recorded at creation, viewer state at viewing), which the
+      study records as not validated.
+    note_ru: Та же идея, что гипотеза того исследования (состояние создателя при создании, зрителя при просмотре), которое
+      фиксирует её как не подтверждённую.
+  links_other_hubs: []
+  open_questions_en:
+  - Where does the claim end and the description begin in this file?
+  - Do fMRI reconstruction results carry over to EEG, skin response and polysomnography as the text implies?
+  open_questions_ru:
+  - Где в этом файле кончается формула и начинается описание?
+  - Переносятся ли результаты реконструкции по фМРТ на ЭЭГ, кожную реакцию и полисомнографию, как подразумевает текст?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

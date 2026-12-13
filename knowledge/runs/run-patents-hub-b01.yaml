@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.2
+run_id: run-patents-hub-b01
+date: '2026-12-13'
+corner: patents-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: patents/kazpatent/data/applications-2026-07-14.json
+  sha256: null
+- path: archive/README_2026-11-20_pre-wording.md
+  sha256: null
+- path: patents/kazpatent/cabinet-status-2026-07-14.md
+  sha256: null
+- path: metadata.yaml
+  sha256: null
+- path: README.md
+  sha256: null
+- path: patents/kazpatent/README.md
+  sha256: null
+outputs:
+- path: knowledge/findings/b01-applications-json.yaml
+  sha256: null
+- path: knowledge/findings/b01-archive-readme.yaml
+  sha256: null
+- path: knowledge/findings/b01-cabinet-status.yaml
+  sha256: null
+- path: knowledge/findings/b01-hub-metadata.yaml
+  sha256: null
+- path: knowledge/findings/b01-hub-readme.yaml
+  sha256: null
+- path: knowledge/findings/b01-kazpatent-readme.yaml
+  sha256: null
+counts:
+  findings: 75
+notes: Writer run; the model is not recorded in `origin`.

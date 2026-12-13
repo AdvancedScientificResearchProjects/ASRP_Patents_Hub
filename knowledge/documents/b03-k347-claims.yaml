@@ -1,0 +1,90 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b03-k347-claims
+  path: knowledge/texts/b03-k347-claims
+  title_en: 'Claims file of the second application: neuro-integration platform ''ПНИРдрифт'' (file FormulaSynchroV1.docx)'
+  title_ru: 'Файл формулы второй заявки: платформа нейроинтеграционного изоморфного резонанса «ПНИРдрифт» (файл FormulaSynchroV1.docx)'
+  genre: reference
+  topic: patents
+  thesis_en: The claim covers a multilevel system of wearable biosensors, a gateway, a server forecasting subsystem called
+    GFS, a non-invasive stimulation module and an autonomous-behaviour module, said to raise consistency and predictability
+    of collective states; the file shows no data and cites no work.
+  thesis_ru: Формула охватывает многоуровневую систему из носимых биосенсоров, шлюза, серверной подсистемы прогнозирования
+    GFS, модуля неинвазивной стимуляции и модуля автономного поведения, якобы повышающую согласованность и предсказуемость
+    коллективных состояний; файл не показывает данных и не цитирует работ.
+  author_en: null
+  series:
+    id: kazpatent-2026-0347-documents
+    part: 2
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-k347cl-preamble
+    relation: supports
+  - finding: f-k347cl-characterising
+    relation: supports
+  - finding: f-k347cl-server-gfs
+    relation: supports
+  - finding: f-k347cl-stimulation
+    relation: supports
+  - finding: f-k347cl-autonomous-module
+    relation: supports
+  - finding: f-k347cl-effect
+    relation: qualifies
+  - finding: f-k347cl-technical-result
+    relation: qualifies
+  source_base_en: The claim and the technical solution are the application's own text. No work is cited in this file; effects,
+    safety and security are stated absolutely and without test, standard or reference.
+  source_base_ru: Формула и техническое решение - собственный текст заявки. В этом файле работы не цитируются; эффекты, безопасность
+    и защищённость заявлены безусловно, без испытаний, стандартов и ссылок.
+  links_internal:
+  - document: knowledge/texts/b03-k347-abstract
+    relation: part_of_series
+    note_en: 'Same application: the abstract.'
+    note_ru: 'Та же заявка: реферат.'
+    evidence: thematic
+  - document: knowledge/texts/b03-k347-description
+    relation: part_of_series
+    note_en: 'Same application: the description, which lists the same blocks.'
+    note_ru: 'Та же заявка: описание, перечисляющее те же блоки.'
+    evidence: thematic
+  - document: knowledge/texts/b03-k347-figure
+    relation: part_of_series
+    note_en: 'Same application: the figure file, captioned with the МСМКНиОКП name.'
+    note_ru: 'Та же заявка: файл фигуры с подписью под именем МСМКНиОКП.'
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: The claim is an IP claim in an application; it is not a granted patent and not validation of the stated effects.
+    note_ru: Формула - правовое притязание в заявке; это не выданный патент и не подтверждение заявленных эффектов.
+  - target: research-hub:c-biosensor-input-to-gfs-not-implemented
+    relation: qualifies
+    strength: thematic
+    note_en: The claim includes a GFS forecasting subsystem fed by biosignals; that hub claim says the biosensor-to-GFS flow
+      has no implementation. A claim describes a design.
+    note_ru: Формула включает подсистему прогнозирования GFS, питаемую биосигналами; то утверждение хаба говорит, что поток
+      от биосенсоров к GFS не реализован. Формула описывает проект.
+  - target: research-hub:c-asrp-names-reused-for-different-things
+    relation: qualifies
+    strength: thematic
+    note_en: The claim uses 'GFS' for a server forecasting subsystem of a biosignal platform; that hub claim records that
+      ASRP studies reuse names for different things.
+    note_ru: Формула использует «GFS» для серверной подсистемы прогнозирования платформы биосигналов; то утверждение хаба
+      фиксирует, что исследования ASRP используют одни имена для разных вещей.
+  links_other_hubs: []
+  open_questions_en:
+  - Where does the claim end and the description begin in this file?
+  - Are 'ПНИРдрифт' and 'МСМКНиОКП' one system?
+  open_questions_ru:
+  - Где в этом файле кончается формула и начинается описание?
+  - «ПНИРдрифт» и «МСМКНиОКП» - одна система?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

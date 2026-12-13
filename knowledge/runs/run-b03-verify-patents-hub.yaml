@@ -1,0 +1,150 @@
+standard: asrp-knowledge/1.2
+run_id: run-b03-verify-patents-hub
+date: '2026-12-13'
+corner: patents-hub
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: knowledge/texts/b03-k10-abstract
+  sha256: null
+- path: knowledge/texts/b03-k10-claims
+  sha256: null
+- path: knowledge/texts/b03-k10-description
+  sha256: null
+- path: knowledge/texts/b03-k347-abstract
+  sha256: null
+- path: knowledge/texts/b03-k347-claims
+  sha256: null
+- path: knowledge/texts/b03-k347-description
+  sha256: null
+- path: knowledge/texts/b03-k347-figure
+  sha256: null
+outputs:
+- path: knowledge/findings/b03-k10-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b03-k10-claims.yaml
+  sha256: null
+- path: knowledge/findings/b03-k10-description.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-claims.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-description.yaml
+  sha256: null
+- path: knowledge/findings/b03-k347-figure.yaml
+  sha256: null
+counts:
+  findings_checked: 101
+  passed: 101
+  failed: 0
+  promoted_core: 37
+documents:
+- path: knowledge/texts/b03-k10-abstract
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  promoted_core: 4
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the text extraction and found verbatim
+    (quote_check 0 errors); each claim compared with the text around it; proven set only on own-text findings (the document
+    says this), study-text findings stay stated. No applicant or personal names, contacts, prices or contract terms recorded;
+    the claims say nothing of grant, office, number or date and the findings say so. Some claims are wider than their quote
+    but the same paragraph carries the rest.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check
+    0 ошибок); утверждение сверено с окружающим текстом; proven только у own-text (документ так говорит), study-text остаются
+    stated. Имён заявителей и личных данных, контактов, цен и условий договоров нет; документ не говорит о выдаче, ведомстве,
+    номере или дате, и находки это отмечают. Часть утверждений шире цитаты, но остальное стоит в том же абзаце.
+- path: knowledge/texts/b03-k10-claims
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the text extraction and found verbatim
+    (quote_check 0 errors); each claim compared with the text around it; proven set only on own-text findings (the document
+    says this), study-text findings stay stated. No applicant or personal names, contacts, prices or contract terms recorded;
+    the claims say nothing of grant, office, number or date and the findings say so. Some claims are wider than their quote
+    but the same paragraph carries the rest.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check
+    0 ошибок); утверждение сверено с окружающим текстом; proven только у own-text (документ так говорит), study-text остаются
+    stated. Имён заявителей и личных данных, контактов, цен и условий договоров нет; документ не говорит о выдаче, ведомстве,
+    номере или дате, и находки это отмечают. Часть утверждений шире цитаты, но остальное стоит в том же абзаце.
+- path: knowledge/texts/b03-k10-description
+  findings_checked: 29
+  passed: 29
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the text extraction and found verbatim
+    (quote_check 0 errors); each claim compared with the text around it; proven set only on own-text findings (the document
+    says this), study-text findings stay stated. No applicant or personal names, contacts, prices or contract terms recorded;
+    the claims say nothing of grant, office, number or date and the findings say so. Some claims are wider than their quote
+    but the same paragraph carries the rest.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check
+    0 ошибок); утверждение сверено с окружающим текстом; proven только у own-text (документ так говорит), study-text остаются
+    stated. Имён заявителей и личных данных, контактов, цен и условий договоров нет; документ не говорит о выдаче, ведомстве,
+    номере или дате, и находки это отмечают. Часть утверждений шире цитаты, но остальное стоит в том же абзаце.
+- path: knowledge/texts/b03-k347-abstract
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  promoted_core: 4
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the text extraction and found verbatim
+    (quote_check 0 errors); each claim compared with the text around it; proven set only on own-text findings (the document
+    says this), study-text findings stay stated. No applicant or personal names, contacts, prices or contract terms recorded;
+    the claims say nothing of grant, office, number or date and the findings say so. Some claims are wider than their quote
+    but the same paragraph carries the rest.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check
+    0 ошибок); утверждение сверено с окружающим текстом; proven только у own-text (документ так говорит), study-text остаются
+    stated. Имён заявителей и личных данных, контактов, цен и условий договоров нет; документ не говорит о выдаче, ведомстве,
+    номере или дате, и находки это отмечают. Часть утверждений шире цитаты, но остальное стоит в том же абзаце.
+- path: knowledge/texts/b03-k347-claims
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the text extraction and found verbatim
+    (quote_check 0 errors); each claim compared with the text around it; proven set only on own-text findings (the document
+    says this), study-text findings stay stated. No applicant or personal names, contacts, prices or contract terms recorded;
+    the claims say nothing of grant, office, number or date and the findings say so. Some claims are wider than their quote
+    but the same paragraph carries the rest.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check
+    0 ошибок); утверждение сверено с окружающим текстом; proven только у own-text (документ так говорит), study-text остаются
+    stated. Имён заявителей и личных данных, контактов, цен и условий договоров нет; документ не говорит о выдаче, ведомстве,
+    номере или дате, и находки это отмечают. Часть утверждений шире цитаты, но остальное стоит в том же абзаце.
+- path: knowledge/texts/b03-k347-description
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the text extraction and found verbatim
+    (quote_check 0 errors); each claim compared with the text around it; proven set only on own-text findings (the document
+    says this), study-text findings stay stated. No applicant or personal names, contacts, prices or contract terms recorded;
+    the claims say nothing of grant, office, number or date and the findings say so. Some claims are wider than their quote
+    but the same paragraph carries the rest.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check
+    0 ошибок); утверждение сверено с окружающим текстом; proven только у own-text (документ так говорит), study-text остаются
+    stated. Имён заявителей и личных данных, контактов, цен и условий договоров нет; документ не говорит о выдаче, ведомстве,
+    номере или дате, и находки это отмечают. Часть утверждений шире цитаты, но остальное стоит в том же абзаце.
+- path: knowledge/texts/b03-k347-figure
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  failed_ids: []
+  promoted_core: 3
+  notes_en: Strict verifier (not the writer). Every quote opened at its locator in the text extraction and found verbatim
+    (quote_check 0 errors); each claim compared with the text around it; proven set only on own-text findings (the document
+    says this), study-text findings stay stated. No applicant or personal names, contacts, prices or contract terms recorded;
+    the claims say nothing of grant, office, number or date and the findings say so. Some claims are wider than their quote
+    but the same paragraph carries the rest.
+  notes_ru: Строгая проверка (не автор). Каждая цитата открыта по локатору в извлечённом тексте и найдена дословно (quote_check
+    0 ошибок); утверждение сверено с окружающим текстом; proven только у own-text (документ так говорит), study-text остаются
+    stated. Имён заявителей и личных данных, контактов, цен и условий договоров нет; документ не говорит о выдаче, ведомстве,
+    номере или дате, и находки это отмечают. Часть утверждений шире цитаты, но остальное стоит в том же абзаце.
+notes: Strict default-reject semantic verifier; not the writer of the records.

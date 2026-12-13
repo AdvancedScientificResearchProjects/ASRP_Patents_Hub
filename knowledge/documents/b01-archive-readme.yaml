@@ -1,0 +1,47 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-patents-hub-archive-readme
+  path: archive/README_2026-11-20_pre-wording.md
+  title_en: Archived README of the hub (copy before the 2026-11 wording fix)
+  title_ru: Архивная копия README хаба (до правки формулировок 2026-11)
+  genre: reference
+  topic: patents
+  thesis_en: The archive keeps the earlier README, identical to the current one except that it calls the kazpatent folder
+    a stub; it shows how the hub's own description of what it holds changed once the cabinet snapshot and document copies
+    were added.
+  thesis_ru: Архив хранит прежний README, идентичный текущему, кроме того, что папка kazpatent названа заглушкой; он показывает,
+    как менялось описание содержимого хаба после добавления снимка кабинета и копий документов.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-archreadme-changed-line
+    relation: supports
+  - finding: f-archreadme-stub-line
+    relation: supports
+  - finding: f-archreadme-governance
+    relation: supports
+  source_base_en: A preserved earlier copy of the hub README; it rests on the same own description and the same pointer to
+    repositories under a personal account as the current README. It adds no data of its own.
+  source_base_ru: Сохранённая прежняя копия README хаба; опирается на то же собственное описание и тот же указатель на репозитории
+    под личным аккаунтом, что и текущий README. Собственных данных не добавляет.
+  links_internal:
+  - document: README.md
+    relation: related
+    note_en: Current version; differs only in the kazpatent line of the structure block.
+    note_ru: Текущая версия; отличается только строкой kazpatent блока структуры.
+    evidence: archive/README_2026-11-20_pre-wording.md:17
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - What did the 'wording' fix change beyond the kazpatent line, and who requested it?
+  open_questions_ru:
+  - Что ещё изменила правка формулировок, кроме строки kazpatent, и кто её запросил?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

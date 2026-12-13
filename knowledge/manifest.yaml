@@ -1,0 +1,27 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+type: content-hub
+counts:
+  documents: 25
+  findings: 300
+  sources: 111
+  sources_before_dedup: 112
+  sources_identified: 0
+  core: 130
+  runs: 6
+  record_status_proven: 199
+  record_status_stated: 96
+  record_status_open: 5
+  record_status_refuted: 0
+assembled:
+  at: '2026-12-13'
+  by: agent:2026-12-13:assemble
+  tool: run/assemble.py
+not_extracted:
+- path: patents/atlant
+  reason: 'submodule Atlant_Patents (pinned 74dabaa): two binary 3D model files (STL, about 28 MB and 41 MB), no text of record'
+source_aliases:
+  b03-k10-description:
+    k10de-shen2019: k10cl-shen2019
+notes_en: null
+notes_ru: null

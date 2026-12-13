@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-patents-applications-json
+  path: patents/kazpatent/data/applications-2026-07-14.json
+  title_en: Kazpatent applications export (2026-07-14, non-personal data)
+  title_ru: Экспорт заявок Kazpatent (2026-07-14, без персональных данных)
+  genre: reference
+  topic: patents
+  thesis_en: A machine-readable, non-personal export of five Kazpatent applications (number, title, status, application type,
+    filing date of 7-12 November 2025), 17 stage records and five figure-file records, with an explicit warning that stage
+    dates are sync times and only filing dates are authoritative.
+  thesis_ru: Машиночитаемый экспорт без персональных данных по пяти заявкам Kazpatent (номер, название, статус, тип заявки,
+    дата подачи 7-12 ноября 2025), 17 записей стадий и пять записей файлов с фигурами с явным предупреждением, что даты стадий
+    - время синка, а авторитетны лишь даты подачи.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-appsjson-app-1095
+    relation: supports
+  - finding: f-appsjson-app-1096
+    relation: supports
+  - finding: f-appsjson-app-1097
+    relation: supports
+  - finding: f-appsjson-app-000010
+    relation: supports
+  - finding: f-appsjson-app-0347
+    relation: supports
+  - finding: f-appsjson-stage-date-caveat
+    relation: qualifies
+  - finding: f-appsjson-status-wording-differs
+    relation: qualifies
+  source_base_en: The authenticated Kazpatent cabinet read through the organisation's tool (login-only, not opened here);
+    the file is the tool's export. It states what it leaves out (people, contacts) and that stage dates are not real. No statement
+    leans on anything outside the export.
+  source_base_ru: Аутентифицированный кабинет Kazpatent, считанный тулом организации (только по входу, здесь не открывался);
+    файл - экспорт тула. Он сам называет, что исключено (люди, контакты) и что даты стадий не реальны. Ни одно утверждение
+    не опирается на что-либо вне экспорта.
+  links_internal:
+  - document: patents/kazpatent/cabinet-status-2026-07-14.md
+    relation: related
+    note_en: Prose snapshot of the same pull; numbers and filing dates agree, status wording differs.
+    note_ru: Текстовый снимок той же выгрузки; номера и даты подачи совпадают, формулировки статусов различаются.
+    evidence: patents/kazpatent/data/applications-2026-07-14.json:3
+  - document: patents/kazpatent/README.md
+    relation: related
+    note_en: Names this export among the items added on 2026-07-14.
+    note_ru: Называет этот экспорт среди добавленного 2026-07-14.
+    evidence: patents/kazpatent/README.md:54
+  links_research:
+  - target: research-hub:c-patent-exam-stage-substantive-examination
+    relation: qualifies
+    strength: direct
+    finding: f-appsjson-app-1095
+    note_en: The export says 'full examination' for KZ 2025/1095.1 and the stage list says substantive examination in work;
+      the wording differs from the claim.
+    note_ru: Экспорт говорит «полная экспертиза» для KZ 2025/1095.1, а список стадий - экспертиза по существу в работе; формулировка
+      отличается от утверждения.
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: supports
+    strength: direct
+    finding: f-appsjson-no-grant-record
+    note_en: No grant status in any record.
+    note_ru: Статуса выдачи нет ни в одной записи.
+  links_other_hubs:
+  - target: 'repo: kazpatent (organisation tool)'
+    relation: cites
+    note_en: Produced the export.
+    note_ru: Создал экспорт.
+  open_questions_en:
+  - Do 'Полная экспертиза' and 'Экспертиза по существу' name the same stage?
+  - What does the PCT type label on 2026/000010 mean for that filing?
+  - From whom is a response awaited on 2026/0347.1?
+  open_questions_ru:
+  - Называют ли «Полная экспертиза» и «Экспертиза по существу» одну стадию?
+  - Что означает метка типа PCT у 2026/000010 для этой подачи?
+  - От кого ожидается ответ по 2026/0347.1?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

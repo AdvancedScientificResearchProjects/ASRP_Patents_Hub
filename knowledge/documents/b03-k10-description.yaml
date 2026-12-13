@@ -1,0 +1,98 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b03-k10-description
+  path: knowledge/texts/b03-k10-description
+  title_en: 'Description of the first application: system for analysing and transmitting states through works of art (file
+    ''Описание изобретения'', .doc)'
+  title_ru: 'Описание первой заявки: система анализа и передачи состояний через произведения искусства (файл «Описание изобретения»,
+    .doc)'
+  genre: reference
+  topic: patents
+  thesis_en: The description argues that existing evaluation of art is subjective and that no cited approach joins the artist's
+    state at creation with viewers' reactions, and proposes a sensor, machine-learning and NFT system for that; it cites six
+    published works for prior art, shows no data from the proposed system, and states no application identifiers.
+  thesis_ru: Описание утверждает, что существующая оценка искусства субъективна и что ни один из цитируемых подходов не соединяет
+    состояние художника при создании с реакциями зрителей, и предлагает для этого систему из сенсоров, машинного обучения
+    и NFT; для уровня техники оно цитирует шесть опубликованных работ, не показывает данных предлагаемой системы и не называет
+    идентификаторов заявки.
+  author_en: null
+  series:
+    id: kazpatent-2026-000010-documents
+    part: 3
+    of: 3
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-k10de-prior-subjective
+    relation: supports
+  - finding: f-k10de-prior-conclusion
+    relation: supports
+  - finding: f-k10de-essence
+    relation: hypothesis_source
+  - finding: f-k10de-technical-result
+    relation: supports
+  - finding: f-k10de-general-principle
+    relation: qualifies
+  - finding: f-k10de-sleep-images-claim
+    relation: qualifies
+  source_base_en: Prior-art statements retell six named published works (DOI, PMCID or PMID printed; none opened) and one
+    patent-application publication the text calls a patent; hyperscanning and dream-problem-solving sentences lean on unnamed
+    research. The system description, the sleep, cross-species and energy-parameter statements and the feasibility statements
+    are the application's own and show no data. Two year inconsistencies and an over-long source list are recorded. Applicants
+    are natural persons and are not named here.
+  source_base_ru: Утверждения об уровне техники пересказывают шесть названных опубликованных работ (DOI, PMCID или PMID напечатаны;
+    ни одна не открывалась) и одну публикацию заявки, которую текст называет патентом; предложения о гиперсканировании и решении
+    задач во сне опираются на неназванные исследования. Описание системы, утверждения о сне, межвидовом применении и «энергетических
+    параметрах» и о реализуемости - собственные заявки, данных нет. Записаны два расхождения годов и слишком длинный список
+    источников. Заявители - физические лица, здесь не названы.
+  links_internal:
+  - document: knowledge/texts/b03-k10-claims
+    relation: part_of_series
+    note_en: 'Same application: the claims file, which repeats the two fMRI studies.'
+    note_ru: 'Та же заявка: файл формулы, повторяющий два исследования фМРТ.'
+    evidence: thematic
+  - document: knowledge/texts/b03-k10-abstract
+    relation: part_of_series
+    note_en: 'Same application: the abstract.'
+    note_ru: 'Та же заявка: реферат.'
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: thematic
+    note_en: The description is application text; a patent application is an IP claim, not a granted patent and not scientific
+      validation.
+    note_ru: Описание - текст заявки; заявка есть правовое притязание, а не выданный патент и не научное подтверждение.
+  - target: axionetic-art:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: The essence statement (author state recorded at creation, viewer response measured, transfer of state through
+      the artwork) is the hypothesis that study records as not validated.
+    note_ru: Сущность изобретения (состояние автора при создании, измеренная реакция зрителя, передача состояния через произведение)
+      - гипотеза, которую то исследование фиксирует как не подтверждённую.
+  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    relation: same_topic
+    strength: thematic
+    note_en: The description records 'states of consciousness' with EEG and polysomnography; the hub claim says EEG-methods
+      literature does not say EEG alone directly measures consciousness.
+    note_ru: Описание фиксирует «состояния сознания» по ЭЭГ и полисомнографии; в утверждении хаба сказано, что литература
+      по методам ЭЭГ не утверждает прямого измерения сознания только по ЭЭГ.
+  links_other_hubs: []
+  open_questions_en:
+  - Are the application number, office, date and status recorded anywhere outside this document?
+  - Is the cited US item a granted patent or an application publication, and does its title match the text's description of
+    it?
+  - Which work does 'Johnson et al. 2020' denote?
+  - Which published work stands behind the hyperscanning sentence?
+  open_questions_ru:
+  - Записаны ли номер заявки, ведомство, дата и статус где-либо вне этого документа?
+  - Цитируемый документ США - выданный патент или публикация заявки, и соответствует ли его название описанию в тексте?
+  - Какую работу обозначает «Johnson et al. 2020»?
+  - Какая опубликованная работа стоит за предложением о гиперсканировании?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

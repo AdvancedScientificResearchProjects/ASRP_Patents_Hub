@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-patents-kazpatent-readme
+  path: patents/kazpatent/README.md
+  title_en: Kazpatent portfolio README (why the seven repositories are not attached, their list, and the 2026-07-14 cabinet
+    snapshot)
+  title_ru: README портфеля Kazpatent (почему семь репозиториев не подключены, их список и снимок кабинета 2026-07-14)
+  genre: reference
+  topic: patents
+  thesis_en: The README lists seven Kazpatent items held in repositories under an individual's personal account, gives three
+    governance reasons for not attaching them, and records that a 2026-07-14 cabinet snapshot matched three numbers, changed
+    two and found two absent; it uses 'patent' for items it also calls applications.
+  thesis_ru: README перечисляет семь объектов Kazpatent в репозиториях под личным аккаунтом физического лица, даёт три причины
+    их не подключать и фиксирует, что снимок кабинета 2026-07-14 совпал по трём номерам, изменил два и не нашёл два; слово
+    «патент» используется для объектов, названных также заявками.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-kazreadme-reconciliation
+    relation: supports
+  - finding: f-kazreadme-cabinet-access
+    relation: supports
+  - finding: f-kazreadme-reason-governance
+    relation: supports
+  - finding: f-kazreadme-reason-url
+    relation: supports
+  - finding: f-kazreadme-wording-mix
+    relation: qualifies
+  - finding: f-kazreadme-row-fbhfs
+    relation: supports
+  source_base_en: Mostly the README's own reasoning plus pointers to asrp.memory documents (inventory, identifiers file, architecture
+    rules) that were not opened here; the table rows rest on those pointers. The 2026-07-14 section rests on the authenticated
+    Kazpatent cabinet, read by the organisation's tool, whose own snapshot file is a separate document. Applications and 'patents'
+    are used interchangeably.
+  source_base_ru: В основном собственные рассуждения README плюс указатели на документы asrp.memory (инвентарь, файл идентификаторов,
+    правила архитектуры), здесь не открывавшиеся; строки таблицы опираются на эти указатели. Раздел 2026-07-14 опирается на
+    аутентифицированный кабинет Kazpatent, считанный тулом организации; сам файл снимка - отдельный документ. Заявки и «патенты»
+    употребляются как взаимозаменяемые.
+  links_internal:
+  - document: patents/kazpatent/cabinet-status-2026-07-14.md
+    relation: cites
+    note_en: Names the snapshot file and summarises its reconciliation.
+    note_ru: Называет файл снимка и пересказывает его сверку.
+    evidence: patents/kazpatent/README.md:53
+  - document: patents/kazpatent/data/applications-2026-07-14.json
+    relation: cites
+    note_en: Names the machine-readable export.
+    note_ru: Называет машиночитаемый экспорт.
+    evidence: patents/kazpatent/README.md:54
+  - document: README.md
+    relation: continues
+    note_en: The hub README sends the reader here for the list of seven repositories and the transfer plan.
+    note_ru: README хаба отсылает сюда за списком семи репозиториев и планом переноса.
+    evidence: README.md:30
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The README mixes 'patent' and 'application'; the hub claim records that the ecosystem items are applications,
+      not granted patents.
+    note_ru: README смешивает «патент» и «заявка»; утверждение хаба фиксирует, что объекты экосистемы - заявки, а не выданные
+      патенты.
+  - target: asrp-drift:p-two-primary-documents
+    relation: qualifies
+    strength: direct
+    finding: f-kazreadme-row-drift
+    note_en: The README prints KZ 413554 for ASRP.drift (the number the study uses) and itself later says the cabinet shows
+      another number.
+    note_ru: README печатает KZ 413554 для ASRP.drift (номер, который использует исследование) и сам далее говорит, что кабинет
+      показывает другой номер.
+  - target: hyperbolic-emitter-programs:p-emitter-intent
+    relation: same_topic
+    strength: direct
+    finding: f-kazreadme-row-fbhfs
+    note_en: The README lists KZ 2025/1095.1 (FBHFS) among the application numbers; it states no grant.
+    note_ru: README включает KZ 2025/1095.1 (FBHFS) в список номеров заявок; выдачи не заявляет.
+  - target: inspira-x:p-4
+    relation: supports
+    strength: direct
+    finding: f-kazreadme-reconciliation
+    note_en: The README says the Inspira-X number 2025/0914.1 is absent from the cabinet, so its status is not confirmed there.
+    note_ru: README говорит, что номер Inspira-X 2025/0914.1 в кабинете отсутствует, то есть статус там не подтверждён.
+  links_other_hubs:
+  - target: 'repo: kazpatent (organisation tool)'
+    relation: cites
+    note_en: Used to read the authenticated cabinet.
+    note_ru: Использован для чтения аутентифицированного кабинета.
+  - target: 'copyright: US TXu002116250'
+    relation: mentions
+    note_en: Linked to the Body Food System item.
+    note_ru: Связан с объектом Body Food System.
+  open_questions_en:
+  - What do the second numbers 'No. 399693' and 'PCT 412362' denote, and are they application or grant identifiers?
+  - Are the 'changed' numbers the same applications as the table's repositories or different filings (see the PCT label in
+    the export)?
+  - Have the seven repositories been transferred or mirrored since the snapshot?
+  open_questions_ru:
+  - Что обозначают вторые номера «№ 399693» и «PCT 412362» и являются ли они идентификаторами заявки или выдачи?
+  - Являются ли «изменённые» номера теми же заявками, что репозитории таблицы, или другими подачами (см. метку PCT в экспорте)?
+  - Перенесены ли семь репозиториев после снимка?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

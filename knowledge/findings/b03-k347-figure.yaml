@@ -1,0 +1,124 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-k347fig-no-identifiers
+  claim_en: The figure file's text layer holds a page marker, a title and a caption only; it gives no application number,
+    office, date or status.
+  claim_ru: Текстовый слой файла фигуры содержит только маркер страницы, название и подпись; номера заявки, ведомства, даты
+    и статуса нет.
+  type: observation
+  polarity: negative
+  scope_en: The document text carries no application number, filing office, filing date or procedural status; the only identifier
+    near it is the folder name in the repository, which is not part of the document.
+  scope_ru: Текст документа не содержит номера заявки, ведомства, даты подачи или процессуального статуса; единственный идентификатор
+    рядом - имя папки в репозитории, оно не часть документа.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-figure/content.txt:1
+    quote: '[page 1]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347fig-caption
+  claim_en: The figure is captioned 'Фиг.1. Структурная схема МСМКНиОКП', a structural diagram.
+  claim_ru: Фигура подписана «Фиг.1. Структурная схема МСМКНиОКП» - структурная схема.
+  type: definition
+  polarity: positive
+  scope_en: Only the text layer of the PDF was read; the diagram's boxes and arrows are graphics and were not extracted.
+  scope_ru: Прочитан только текстовый слой PDF; блоки и стрелки схемы - графика и не извлекались.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-figure/content.txt:5
+    quote: Фиг.1. Структурная схема МСМКНиОКП
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03
+- id: f-k347fig-system-and-method
+  claim_en: The figure title calls the object a multilevel system 'and method' of collective neuro-synchronisation and oneiro-cognitive
+    forecasting, while the claims file titles it only a system.
+  claim_ru: Название фигуры называет объект многоуровневой системой «и методом» коллективной нейросинхронизации и онейро-когнитивного
+    прогнозирования, тогда как файл формулы называет его только системой.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: A small wording difference; the claim paragraph claims a system only.
+  scope_ru: Небольшое различие формулировок; абзац формулы заявляет только систему.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b03-k347-figure/content.txt:2
+    quote: Многоуровневая система и метод коллективной нейросинхронизации и онейро-когнитивного прогнозирования (МСМКНиОКП)
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b03-k347-claims/content.txt:8
+    quote: Многоуровневая система коллективной нейросинхронизации и онейро-когнитивного прогнозирования (МСМКНиОКП)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-b03-verify-patents-hub
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b03

@@ -1,0 +1,60 @@
+standard: asrp-knowledge/1.2
+run_id: run-patents-hub-b02
+date: '2026-12-13'
+corner: patents-hub
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: knowledge/texts/b02-eeg-abstract
+  sha256: null
+- path: knowledge/texts/b02-eeg-claims
+  sha256: null
+- path: knowledge/texts/b02-eeg-description
+  sha256: null
+- path: knowledge/texts/b02-eeg-figure
+  sha256: null
+- path: knowledge/texts/b02-gfs-abstract
+  sha256: null
+- path: knowledge/texts/b02-gfs-claims
+  sha256: null
+- path: knowledge/texts/b02-gfs-description
+  sha256: null
+- path: knowledge/texts/b02-gfs-figure
+  sha256: null
+- path: knowledge/texts/b02-hfs-abstract
+  sha256: null
+- path: knowledge/texts/b02-hfs-claims
+  sha256: null
+- path: knowledge/texts/b02-hfs-description
+  sha256: null
+- path: knowledge/texts/b02-hfs-figure
+  sha256: null
+outputs:
+- path: knowledge/findings/b02-eeg-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b02-eeg-claims.yaml
+  sha256: null
+- path: knowledge/findings/b02-eeg-description.yaml
+  sha256: null
+- path: knowledge/findings/b02-eeg-figure.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-claims.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-description.yaml
+  sha256: null
+- path: knowledge/findings/b02-gfs-figure.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-abstract.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-claims.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-description.yaml
+  sha256: null
+- path: knowledge/findings/b02-hfs-figure.yaml
+  sha256: null
+counts:
+  findings: 124
+notes: Writer run; the model is not recorded in `origin`.

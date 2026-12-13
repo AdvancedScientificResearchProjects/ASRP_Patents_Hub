@@ -1,0 +1,210 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-hubmeta-passport
+  claim_en: The passport gives the hub id 'asrp.patents-hub', type 'hub', status 'active' and data classification 'INTERNAL',
+    under the organisation AdvancedScientificResearchProjects.
+  claim_ru: Паспорт даёт хабу id «asrp.patents-hub», тип «hub», статус «active» и классификацию данных «INTERNAL» в организации
+    AdvancedScientificResearchProjects.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:2
+    quote: 'id: asrp.patents-hub'
+    relation: supports
+  - source: self
+    locator: metadata.yaml:6
+    quote: 'type: hub'
+    relation: supports
+  - source: self
+    locator: metadata.yaml:7
+    quote: 'status: active'
+    relation: supports
+  - source: self
+    locator: metadata.yaml:8
+    quote: 'data_classification: INTERNAL'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+    notes: 'Passed: organisation is at metadata.yaml:5 (not among the quotes).'
+  external: 'no'
+  as_of: '2026-11-19'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubmeta-description
+  claim_en: The passport describes the hub as a patent portfolio hub holding a Kazpatent cabinet status snapshot and documents,
+    with Atlant patents as a nested submodule.
+  claim_ru: Паспорт описывает хаб как хаб патентного портфеля со снимком статуса кабинета Kazpatent и документами и патентами
+    Atlant во вложенном субмодуле.
+  type: definition
+  polarity: positive
+  scope_en: Calls the Atlant items 'patents' and the whole 'portfolio' without saying whether applications or grants.
+  scope_ru: Называет объекты Atlant «патентами», а всё вместе «портфелем», не говоря, заявки это или выдача.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:9
+    quote: 'description: "Patent portfolio hub: Kazpatent cabinet status snapshot and documents; Atlant patents (nested submodule)."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-11-19'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubmeta-mount
+  claim_en: The passport gives memory_path sources/legal/patents-hub, the place where asrp.memory mounts the hub.
+  claim_ru: Паспорт указывает memory_path sources/legal/patents-hub - место, где asrp.memory монтирует хаб.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:12
+    quote: 'memory_path: sources/legal/patents-hub'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-11-19'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubmeta-last-updated
+  claim_en: The passport gives last_updated 2026-11-19; it does not say what changed on that date.
+  claim_ru: Паспорт указывает last_updated 2026-11-19; что изменилось в эту дату, он не говорит.
+  type: observation
+  polarity: positive
+  scope_en: The archived README copy carries the date 2026-11-20 in its file name, one day later than this field.
+  scope_ru: У архивной копии README в имени файла дата 2026-11-20, на день позже этого поля.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:13
+    quote: 'last_updated: "2026-11-19"'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-11-19'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01
+- id: f-hubmeta-languages
+  claim_en: The passport declares the hub languages as English and Russian and supplies Russian twins of title and description.
+  claim_ru: Паспорт объявляет языки хаба английский и русский и даёт русские дубли названия и описания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: metadata.yaml:11
+    quote: 'language: [en, ru]'
+    relation: supports
+  - source: self
+    locator: metadata.yaml:10
+    quote: 'description_ru: "Хаб патентного портфеля: снимок статуса кабинета Kazpatent и документы; патенты Atlant (вложенный
+      субмодуль)."'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v01-check
+    verified_at: '2026-12-13'
+  external: 'no'
+  as_of: '2026-11-19'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b01

@@ -1,0 +1,845 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-eegde-identity
+  claim_en: The description file prints no application number, filing date, receiving office or examination status; only the
+    folder name patents/kazpatent/documents/2025_1097.1 and the Kazpatent cabinet snapshot tie it to application 2025/1097.1,
+    and nothing in the text says the application was granted.
+  claim_ru: Файл описания не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы; с заявкой 2025/1097.1
+    его связывают только имя папки patents/kazpatent/documents/2025_1097.1 и снимок кабинета Казпатента, а о выдаче в тексте
+    ничего не сказано.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, office, number and date; the
+    file carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», ведомство, номер и дата; в файле нет
+    колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:1
+    quote: Описание изобретения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-field
+  claim_en: 'The description places the invention in biophysics, neurointerfaces and medical diagnostics: non-invasive methods
+    and devices for recording brain activity, close to EEG, functional neuroimaging and recording of ultra-weak photon emission
+    (UPE) of living tissue.'
+  claim_ru: 'Описание относит изобретение к биофизике, нейроинтерфейсам и медицинской диагностике: неинвазивные способы и
+    устройства регистрации активности мозга, близкие к ЭЭГ, функциональной нейровизуализации и регистрации ультраслабого фотонного
+    излучения (UPE) живых тканей.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:6
+    quote: Изобретение относится к области биофизики, нейроинтерфейсов и медицинской диагностики, в частности к неинвазивным
+      способам и устройствам регистрации активности головного мозга.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-prior-main
+  claim_en: The prior art lists drawbacks of EEG (contact electrodes, artefacts, limited mobility), MEG (cost, cryogenics,
+    shielded rooms), fMRI/BOLD (bulky, low time resolution for EEG-range rhythms) and optical haemodynamic methods (need external
+    light and optical contact, limited depth). No document is cited for these statements.
+  claim_ru: Уровень техники перечисляет недостатки ЭЭГ (контактные электроды, артефакты, ограниченная мобильность), МЭГ (стоимость,
+    криогеника, экранированные помещения), фМРТ/BOLD (громоздкость, низкое временное разрешение для ритмов диапазона ЭЭГ)
+    и оптических гемодинамических методов (нужны внешний свет и оптический контакт, ограниченная глубина). Документов для
+    этих утверждений не приведено.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: eegde-literature-implicit
+    locator: knowledge/texts/b02-eeg-description/content.txt:12
+    quote: 'Недостатки: необходимость контактных электродов и подготовки кожи'
+    relation: supports
+  - source: eegde-literature-implicit
+    locator: knowledge/texts/b02-eeg-description/content.txt:13
+    quote: 'Недостатки: крайне высокая стоимость, криогеника, экранированные помещения'
+    relation: supports
+  - source: eegde-literature-implicit
+    locator: knowledge/texts/b02-eeg-description/content.txt:14
+    quote: 'Недостатки: громоздкое оборудование, высокая стоимость, низкая временная разрешающая способность для ритмов ЭЭГ-диапазона'
+    relation: supports
+  - source: eegde-literature-implicit
+    locator: knowledge/texts/b02-eeg-description/content.txt:15
+    quote: 'Недостатки: необходимость внешних источников света и оптического контакта'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-prior-eye-upe
+  claim_en: The prior art says EOG/ERG/VEP record the electrical activity of the eyes and retina mostly reflecting local eye
+    processes, not cortical rhythms, and that laboratory UPE systems with photomultipliers or cooled EMCCD cameras work only
+    in a dark chamber, cannot separate EEG rhythms from optical noise, and are stationary and costly.
+  claim_ru: Уровень техники говорит, что ЭОГ/ЭРГ/ВП регистрируют электрическую активность глаз и сетчатки, отражая в основном
+    локальные глазные процессы, а не корковые ритмы, а лабораторные системы UPE с фотоумножителями или охлаждёнными EMCCD
+    работают только в тёмной камере, не выделяют ритмы ЭЭГ из оптического шума, стационарны и дороги.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: eegde-literature-implicit
+    locator: knowledge/texts/b02-eeg-description/content.txt:16
+    quote: метод отражает в первую очередь локальные глазные/ретинальные процессы, а не прямые корковые ритмы
+    relation: supports
+  - source: eegde-literature-implicit
+    locator: knowledge/texts/b02-eeg-description/content.txt:17
+    quote: 'Недостатки: работа только в тёмной камере'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-prior-prototype
+  claim_en: The prototype is described generically as a device with photomultipliers, optical fibres and a processing unit
+    for recording brain biophoton emission under functional load, with the drawbacks of needing full darkness, stationary
+    build, no wearable form, no eye-area pick-up and no real-time extraction of delta, theta, alpha and beta components. No
+    named device or document is given.
+  claim_ru: 'Прототип описан обобщённо как устройство с фотоумножителями, оптическими волокнами и блоком обработки для регистрации
+    биофотонного излучения мозга при функциональных нагрузках, с недостатками: нужна полная темнота, стационарность, нет носимого
+    исполнения, нет съёма из области глаз и нет выделения компонент дельта, тета, альфа и бета в реальном времени. Названного
+    устройства или документа не приведено.'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: eegde-literature-implicit
+    locator: knowledge/texts/b02-eeg-description/content.txt:18
+    quote: отсутствие целенаправленного съёма из области глаз как оптического канала
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-novelty
+  claim_en: The description asserts that no technical solution exists for recording brain activity from modulations of the
+    eye's own biophoton emission without electrodes or external light and in natural illumination, calls the device a new
+    category ('passive optical neurointerface') with no direct analogue, and says the prior art 'has not revealed' such a
+    solution. No search report is cited.
+  claim_ru: Описание утверждает, что нет технических решений для регистрации мозговой активности по модуляциям собственного
+    биофотонного излучения глаза без электродов и внешнего света и при естественном освещении, называет устройство новой категорией
+    («пассивный оптический нейроинтерфейс») без прямых аналогов и говорит, что в уровне техники такое решение «не выявлено».
+    Отчёта о поиске не приведено.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:8
+    quote: до настоящего времени отсутствуют технические решения, позволяющие регистрировать мозговую активность по модуляциям
+      собственного биофотонного излучения глаза без применения электродов, без внешних источников света и при естественной
+      освещённости
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:9
+    quote: Такое решение не имеет прямых аналогов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-core-hypothesis
+  claim_en: The essence of the invention is passive recording of ultra-weak biophoton emission from the human eye area and
+    extraction of its time modulations which are said to correlate with the electrical activity of the brain. The description
+    shows no data for the correlation.
+  claim_ru: Суть изобретения - пассивная регистрация ультраслабого биофотонного излучения из области глаз человека и выделение
+    его временных модуляций, которые, как сказано, коррелируют с электрической активностью головного мозга. Данных по корреляции
+    описание не показывает.
+  type: hypothesis
+  polarity: null
+  scope_en: The central scientific claim of the application; the sibling claims file states a correlation of 0.85-0.9 and
+    this description reports no experiment.
+  scope_ru: Центральное научное утверждение заявки; файл формулы той же заявки заявляет корреляцию 0,85-0,9, а это описание
+    эксперимента не сообщает.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:20
+    quote: выделения из этого излучения временных модуляций, коррелирующих с электрической активностью головного мозга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-units
+  claim_en: 'Fig. 1 is described as eleven units in series: optical window, light trap, optical block with a 450-650 nm interference
+    filter (suppression at least 10^7) and IR/UV cut filters, photon sensor (APD, EMCCD/EBCCD or SPAD array), pre-amplifier
+    and ADC, timing unit, digital processing unit, adaptive stabilisation loop, memory and logger, communication interface
+    and an external computing module.'
+  claim_ru: 'Фиг. 1 описана как одиннадцать последовательных узлов: оптическое окно, светолов, оптический блок с интерференционным
+    фильтром 450-650 нм (подавление не менее 10^7) и отсечными ИК/УФ фильтрами, фотонный сенсор (APD, EMCCD/EBCCD или массив
+    SPAD), предусилитель и АЦП, блок синхронизации, цифровой блок обработки, адаптивный контур стабилизации, память и логгер,
+    интерфейс связи и внешний вычислительный модуль.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:22
+    quote: Устройство включает последовательно соединённые узлы
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:22
+    quote: узкополосный интерференционный фильтр с полосой пропускания 450–650 нм и коэффициентом подавления вне полосы не
+      менее 10⁷
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-open-ranges
+  claim_en: 'The unit list widens its own terms: the optical window passes 400-700 nm ''or any other range available for technical
+    registration''; the sensor may be an APD, EMCCD/EBCCD, SPAD array ''or other highly sensitive devices, including on new
+    principles, for example artificial biological optically sensitive neurons, retina analogues''; sampling is at least 100
+    Hz ''or other necessary frequencies''. The claim file fixes the filter at 450-650 nm.'
+  claim_ru: 'Перечень узлов расширяет собственные термины: оптическое окно пропускает 400-700 нм «или в любом другом диапазоне,
+    доступном для технической регистрации»; сенсор может быть APD, EMCCD/EBCCD, массивом SPAD «либо другими высокочувствительными
+    приборами, в том числе на новых принципах, например искусственными биологическими оптически чувствительными нейронами,
+    аналогами сетчатки»; дискретизация не менее 100 Гц «либо других необходимых частот». Файл формулы фиксирует фильтр на
+    450-650 нм.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:22
+    quote: или в любом другом диапазоне доступным для технической регистрации
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:22
+    quote: частотой дискретизации не менее 100 Гц либо других необходимых частот
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-modes
+  claim_en: Operation is by continuous monitoring with analysis windows of 2-8 s, series of short recordings to assess alpha
+    stability, dark-level calibration and self-diagnostics, filtering of 50/60 Hz interference, exclusion of data during head
+    or eye movement by an accelerometer, and adaptive gain control.
+  claim_ru: Работа - непрерывный мониторинг с окнами анализа 2-8 с, серии коротких записей для оценки стабильности альфа-ритма,
+    калибровка по тёмному уровню и самодиагностика, фильтрация помех 50/60 Гц, исключение данных при движениях головы и глаз
+    по акселерометру и адаптивное управление усилением.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:24
+    quote: Устройство функционирует в режимах непрерывного мониторинга с временными окнами анализа 2–8 с
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-calibration
+  claim_en: Calibration is described as recording the dark level with a closed shutter, determining the temperature dependence
+    of dark current and building a sensitivity correction table for illumination levels of 100-1000 lux.
+  claim_ru: Калибровка описана как регистрация тёмного уровня при закрытой шторке, определение температурной зависимости тёмного
+    тока и построение таблицы коррекции чувствительности по уровням освещённости 100-1000 лк.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:25
+    quote: построение таблицы коррекции чувствительности по уровням освещённости 100–1000 лк
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-designs
+  claim_en: 'Designs: a glasses frame with two photon channels and a wireless interface, a VR-headset module with wired synchronisation,
+    and a medical version with up to eight recording channels.'
+  claim_ru: 'Исполнения: очковая рамка с двумя фотонными каналами и беспроводным интерфейсом, модуль для VR-гарнитуры с проводной
+    синхронизацией и медицинская версия до восьми каналов регистрации.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:26
+    quote: очковая рамка с двумя фотонными каналами и беспроводным интерфейсом, модуль для VR-гарнитуры с проводной синхронизацией
+      и медицинская версия с до восьми каналов регистрации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-safety
+  claim_en: The optical part is said to be fully passive, with no radiation towards the eye, biocompatible materials, no corneal
+    contact and electrical safety class BF. No test or certificate is cited.
+  claim_ru: Оптическая часть, как сказано, полностью пассивна, излучения в сторону глаза нет, материалы биосовместимы, контакт
+    с роговицей исключён, класс электробезопасности BF. Испытаний или сертификата не приведено.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:27
+    quote: Оптическая часть устройства полностью пассивна, излучение в сторону глаза отсутствует.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-feasibility
+  claim_en: Feasibility is said to be confirmed by the use of serial photon sensors and filters, standard spectral-analysis
+    methods and digital filtering, giving industrial feasibility without a dark chamber; the description also rates its own
+    novelty and inventive level as high.
+  claim_ru: Осуществимость, как сказано, подтверждается применением серийных фотонных сенсоров и фильтров, стандартных методов
+    спектрального анализа и цифровой фильтрации, что даёт промышленную реализуемость без затемнённой камеры; описание также
+    оценивает собственную новизну и изобретательский уровень как высокие.
+  type: opinion
+  polarity: null
+  scope_en: The argument is from the availability of components and methods, not from a recording of the eye emission.
+  scope_ru: Аргумент - от наличия компонентов и методов, а не от записи излучения глаза.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:29
+    quote: Осуществимость подтверждается применением серийных фотонных сенсоров и фильтров, стандартных методов спектрального
+      анализа и цифровой фильтрации
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:28
+    quote: что в совокупности обеспечивает новизну и высокий изобретательский уровень
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-processing
+  claim_en: 'The processing scheme (Fig. 2) has five blocks: dark-level correction, drift removal, mains filtering and illumination
+    normalisation; spectral-temporal analysis by FFT, Welch power spectral density and Morlet wavelets; rhythm detection and
+    relative band powers; a reliability estimate by signal-to-noise ratio, bootstrap and false-discovery-rate correction,
+    with an autoregressive adaptive loop; and output tables with reliability indices and timestamps.'
+  claim_ru: 'Схема обработки (Фиг. 2) состоит из пяти блоков: коррекция тёмного уровня, удаление дрейфа, фильтрация сетевой
+    помехи и нормировка по освещённости; спектрально-временной анализ по FFT, оценке спектральной плотности Уэлча и вейвлетам
+    Морле; детекция ритмов и относительные мощности диапазонов; оценка достоверности по отношению сигнал/шум, бутстрепу и
+    поправке на частоту ложных открытий с авторегрессионным адаптивным контуром; выходные таблицы с индексами достоверности
+    и метками времени.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:30
+    quote: спектрально-временной анализ с использованием быстрого преобразования Фурье и оценки плотности спектральной мощности
+      (PSD) по методу Уэлча
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:31
+    quote: Блок 4 обеспечивает оценку достоверности обнаруженных компонент путём расчёта отношения сигнал/шум (SNR), применения
+      бутстреп-методов и поправки на множественные сравнения (FDR).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-noise-claim
+  claim_en: The closing paragraph says the functional scheme gives extraction and recording of brain-activity rhythms from
+    biophoton-signal modulations with high noise immunity in natural light, which it says confirms the uniqueness and novelty
+    of the operating principle. No result is shown.
+  claim_ru: Заключительный абзац говорит, что функциональная схема обеспечивает выделение и регистрацию ритмов мозговой активности
+    по модуляциям биофотонного сигнала с высокой помехоустойчивостью при естественном освещении, что, по его словам, подтверждает
+    уникальность и новизну принципа работы. Результат не показан.
+  type: causal
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:33
+    quote: с высокой помехоустойчивостью при естественной освещённости, что подтверждает уникальность и новизну принципа работы
+      устройства
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-refs
+  claim_en: The description ends with nine references on ultra-weak photon emission and biophotons, including papers and reviews
+    (years 2018 to 2025 where printed) and two Russian popular-press items (1970 and 1979). No reference is tied to a statement
+    in the text; the text does not say which, if any, reports eye-region emission modulated by brain rhythms.
+  claim_ru: Описание завершается девятью ссылками об ультраслабом фотонном излучении и биофотонах, включая статьи и обзоры
+    (годы 2018-2025, где напечатаны) и две российские публикации популярной прессы (1970 и 1979). Ни одна ссылка не привязана
+    к утверждению текста; текст не говорит, какая из них, если какая-то, сообщает об излучении области глаз, модулированном
+    ритмами мозга.
+  type: observation
+  polarity: null
+  scope_en: References not opened; the list is read from the printed titles only.
+  scope_ru: Ссылки не открывались; список читается только по напечатанным названиям.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: eegde-ref-1
+    locator: knowledge/texts/b02-eeg-description/content.txt:35
+    quote: Exploring ultraweak photon emissions as optical markers of brain activity.
+    relation: supports
+  - source: eegde-ref-2
+    locator: knowledge/texts/b02-eeg-description/content.txt:36
+    quote: Ultraweak photon emission in the brain.
+    relation: supports
+  - source: eegde-ref-8
+    locator: knowledge/texts/b02-eeg-description/content.txt:42
+    quote: «Зри наоборот». // Техника — молодёжи. – 1970.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-eegde-ref-not-found
+  claim_en: The last reference carries the description's own note that no link to it was found in open access.
+  claim_ru: Последняя ссылка сопровождается собственной пометкой описания, что ссылка на неё в открытом доступе не найдена.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-eeg-description/content.txt:43
+    quote: (Ссылка не найдена в открытом доступе.)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

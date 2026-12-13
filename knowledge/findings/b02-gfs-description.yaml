@@ -1,0 +1,708 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+findings:
+- id: f-gfsde-identity
+  claim_en: The description file prints no application number, filing date, receiving office or examination status; only the
+    folder name patents/kazpatent/documents/2025_1096.1 and the Kazpatent cabinet snapshot tie it to application 2025/1096.1,
+    and nothing in the text says the application was granted. It also names no applicant.
+  claim_ru: Файл описания не печатает ни номера заявки, ни даты подачи, ни ведомства, ни статуса экспертизы; с заявкой 2025/1096.1
+    его связывают только имя папки patents/kazpatent/documents/2025_1096.1 и снимок кабинета Казпатента, а о выдаче в тексте
+    ничего не сказано. Заявителей он тоже не называет.
+  type: observation
+  polarity: null
+  scope_en: Absence checked by searching the extracted text for words for application, patent, applicant, office, number and
+    date; the file carries no header or footer text.
+  scope_ru: Отсутствие проверено поиском в извлечённом тексте слов «заявка», «патент», «заявитель», ведомство, номер и дата;
+    в файле нет колонтитулов.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:1
+    quote: Система прогнозирования социальных, геополитических и экономических событий на основе анализа сновидений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-field
+  claim_en: The description places the invention among intelligent analysis and forecasting systems that use AI, biometric
+    monitoring and cognitive modelling, applicable to predicting natural cataclysms, socio-economic and political processes
+    and to research on interactions of the brain with external fields.
+  claim_ru: Описание относит изобретение к интеллектуальным системам анализа и прогнозирования, использующим ИИ, биометрический
+    мониторинг и когнитивное моделирование, применимым для предсказания природных катаклизмов, социально-экономических и политических
+    процессов и для исследований взаимодействия мозга с внешними полями.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:3
+    quote: может применяться для предсказания природных катаклизмов, социально-экономических и политических процессов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-prior-analytics
+  claim_en: The prior art names analytical platforms Palantir, DataRobot and similar as processing macro-economic and behavioural
+    data, and says they do not include cognitive and biophysiological data such as sleep parameters, dreams, neurophysiological
+    signals and abnormal animal behaviour.
+  claim_ru: 'Уровень техники называет аналитические платформы Palantir, DataRobot и подобные как обрабатывающие макроэкономические
+    и поведенческие данные и говорит, что они не включают когнитивные и биофизиологические данные: параметры сна, сновидения,
+    нейрофизиологические сигналы и аномальное поведение животных.'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfsde-prior-analytics-platforms
+    locator: knowledge/texts/b02-gfs-description/content.txt:6
+    quote: Известны решения, основанные на статистическом моделировании и машинном обучении, например аналитические платформы
+      Palantir, DataRobot и аналогичные системы
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-prior-finance
+  claim_en: The prior art names BlackRock Aladdin, Bloomberg Analytics and other risk-management platforms as predicting trends
+    from statistical correlations and machine learning, and says they include no cognitive or neurophysiological sources.
+  claim_ru: Уровень техники называет BlackRock Aladdin, Bloomberg Analytics и другие платформы управления рисками как предсказывающие
+    тенденции по статистическим корреляциям и машинному обучению и говорит, что они не включают когнитивных или нейрофизиологических
+    источников.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfsde-prior-finance-platforms
+    locator: knowledge/texts/b02-gfs-description/content.txt:7
+    quote: платформ BlackRock Aladdin, Bloomberg Analytics и других корпоративных комплексов управления рисками
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-prior-open
+  claim_en: The prior art names Google Trends, Dataminr and Bloomberg Terminal as forecasting services on social networks
+    and open sources, limited to textual and numeric inputs with no biomonitoring or cognitive indicators.
+  claim_ru: Уровень техники называет Google Trends, Dataminr и Bloomberg Terminal как сервисы прогнозирования по социальным
+    сетям и открытым источникам, ограниченные текстовыми и числовыми входами без биомониторинга и когнитивных показателей.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfsde-prior-open-source-services
+    locator: knowledge/texts/b02-gfs-description/content.txt:8
+    quote: такие как Google Trends, Dataminr и Bloomberg Terminal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-prior-neuro
+  claim_en: The prior art names NeuroSky, Emotiv and other commercial EEG complexes as recording brain activity but not matching
+    it with information flows of society or nature, and not using hypotheses of brain interaction with hyperbolic fields.
+  claim_ru: Уровень техники называет NeuroSky, Emotiv и другие коммерческие комплексы ЭЭГ как регистрирующие активность мозга,
+    но не сопоставляющие её с информационными потоками общества или природы и не применяющие гипотезы о взаимодействии мозга
+    с гиперболическими полями.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfsde-prior-neurointerfaces
+    locator: knowledge/texts/b02-gfs-description/content.txt:9
+    quote: например NeuroSky, Emotiv и иные коммерческие комплексы регистрации ЭЭГ-сигналов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-novelty
+  claim_en: The description asserts that none of the known solutions integrates cognitive, biological and informational-social
+    data in one forecasting loop. No prior-art search is cited.
+  claim_ru: Описание утверждает, что ни одно из известных решений не объединяет когнитивные, биологические и информационно-социальные
+    данные в одном прогнозирующем контуре. Поиска по уровню техники не приведено.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:10
+    quote: ни одно из известных решений не обеспечивает мультифакторную интеграцию данных различной природы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-prototype
+  claim_en: The nearest analogue (prototype) is described generically as an AI system for forecasting events from big data
+    using neural correlation algorithms and time series; no named system or document is given.
+  claim_ru: Ближайший аналог (прототип) описан обобщённо как система ИИ для прогнозирования событий на основе больших данных
+    с нейросетевыми алгоритмами корреляции и временными рядами; ни названной системы, ни документа не приведено.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfsde-prototype-ai-forecasting
+    locator: knowledge/texts/b02-gfs-description/content.txt:11
+    quote: может рассматриваться система искусственного интеллекта для прогнозирования событий на основе больших данных
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-assumption-stance
+  claim_en: The description says the difference of the invention rests on an 'assumption' of a link between consciousness
+    and hyperbolic fields and quantum effects of the brain; it does not present the link as shown.
+  claim_ru: Описание говорит, что отличие изобретения основано на «предположении» о взаимосвязи сознания с гиперболическими
+    полями и квантовыми эффектами мозга; связь оно не подаёт как показанную.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfsde-brain-field-hypothesis
+    locator: knowledge/texts/b02-gfs-description/content.txt:12
+    quote: вводит принцип когнитивно-физической интеграции, основанный на предположении о взаимосвязи сознания с гиперболическими
+      полями и квантовыми эффектами мозга
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-differences
+  claim_en: 'Stated differences from known systems: it joins sources of different nature (dream descriptions, biosignals,
+    animal behaviour, open flows), synchronises data on individual, group and global levels, and treats each participant as
+    an element of a distributed neural network of planetary scale carrying signals of collective consciousness.'
+  claim_ru: 'Заявленные отличия от известных систем: объединяет источники разной природы (описания снов, биосигналы, поведение
+    животных, открытые потоки), синхронизирует данные индивидуального, группового и глобального уровней и рассматривает каждого
+    участника как элемент распределённой нейросети планетарного масштаба, передающей сигналы коллективного сознания.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:12
+    quote: обеспечивает синхронизацию данных разных уровней — индивидуальных, групповых и глобальных — по временным и содержательным
+      маркерам
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:12
+    quote: каждый участник информационного контура рассматривается как элемент распределённой нейронной сети планетарного
+      масштаба, обеспечивающей передачу и обработку сигналов коллективного сознания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-accuracy-claim
+  claim_en: The description states a new level of accuracy and adaptivity of forecasts from including biological and cognitive
+    correlates, and an increase in accuracy, lead time and explainability. It gives no figure or comparison.
+  claim_ru: Описание заявляет новый уровень точности и адаптивности прогнозов за счёт включения биологических и когнитивных
+    коррелятов, а также повышение точности, заблаговременности и объяснимости. Цифр или сравнения не приводится.
+  type: causal
+  polarity: null
+  scope_en: No hit rate, error score or comparison with another method appears in the extracted text.
+  scope_ru: Ни доли попаданий, ни оценки ошибки, ни сравнения с другим методом в извлечённом тексте нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:13
+    quote: обеспечивает новый уровень точности и адаптивности прогнозов за счёт включения биологических и когнитивных коррелятов
+      в процесс машинного моделирования
+    relation: supports
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:16
+    quote: повышении точности, заблаговременности и объяснимости прогнозов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-task
+  claim_en: The stated task is a hardware-software complex that integrates cognitive, biological and informational data in
+    one architectural loop to produce statistically and cognitively consistent forecasts of future events.
+  claim_ru: 'Заявленная задача: аппаратно-программный комплекс, объединяющий когнитивные, биологические и информационные данные
+    в едином архитектурном контуре для формирования статистически и когнитивно согласованных прогнозов будущих событий.'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:16
+    quote: для формирования статистически и когнитивно согласованных прогнозов будущих событий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-ten-modules
+  claim_en: 'The architecture lists ten modules (Fig. 1): dream registration, animal observation, open-data collection, physiological
+    and neurophysiological registration, pre-processing and synchronisation, an analytical module (the named algorithm), a
+    neural-network module, a prognostic module, visualisation and reporting, and a reward module with ''Kapusta'' tokens.'
+  claim_ru: 'Архитектура перечисляет десять модулей (Фиг. 1): регистрация снов, наблюдение за животными, сбор открытых данных,
+    физиологическая и нейрофизиологическая регистрация, предобработка и синхронизация, аналитический модуль (названный алгоритм),
+    нейросетевой модуль, прогностический модуль, визуализация и отчётность, модуль вознаграждений токенами «Капуста».'
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:21
+    quote: модуль вознаграждений, реализующий систему стимулирования пользователей посредством цифровых токенов «Капуста»
+      за предоставление данных и подтверждённые совпадения прогнозов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-prognostic-module
+  claim_en: Module 8, the prognostic module, is said to use computational methods based on the hypothesis of brain interaction
+    with hyperbolic fields and on quantum effects to re-weight features and refine probability models.
+  claim_ru: Модуль 8, прогностический, как сказано, использует вычислительные методы, основанные на гипотезе взаимодействия
+    мозга с гиперболическими полями и учёте квантовых эффектов, для перераспределения весов признаков и уточнения вероятностных
+    моделей.
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gfsde-brain-field-hypothesis
+    locator: knowledge/texts/b02-gfs-description/content.txt:21
+    quote: прогностический модуль, использующий вычислительные методы, основанные на гипотезе взаимодействия мозга с гиперболическими
+      полями и учёте квантовых эффектов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-stages
+  claim_en: 'The system is said to work in stages: collection, pre-processing, synchronisation, correlation analysis, hypothesis
+    formation, forecasting, verification, reward; processing uses an ensemble of NLP models, graph algorithms and time-series
+    networks.'
+  claim_ru: 'Система, как сказано, работает поэтапно: сбор, предобработка, синхронизация, корреляционный анализ, формирование
+    гипотез, прогнозирование, верификация, вознаграждение; обработка использует ансамбль NLP-моделей, графовых алгоритмов
+    и сетей временных рядов.'
+  type: method
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:22
+    quote: 'Система функционирует поэтапно: сбор → предобработка → синхронизация → корреляционный анализ → формирование гипотез
+      → прогнозирование → верификация → вознаграждение.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
+- id: f-gfsde-planetary-net
+  claim_en: The description treats each user as an element of a planetary-scale distributed neural network whose clusters
+    are likened to synapses, and says that synchronising the clusters identifies global patterns and raises forecast reliability.
+    No test is described.
+  claim_ru: Описание рассматривает каждого пользователя как элемент распределённой нейросети планетарного масштаба, кластеры
+    которой уподобляются синапсам, и говорит, что синхронизация кластеров выявляет глобальные паттерны и повышает достоверность
+    прогнозов. Проверки не описано.
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: knowledge/texts/b02-gfs-description/content.txt:23
+    quote: Синхронизация этих кластеров позволяет идентифицировать глобальные паттерны и повышает достоверность прогнозов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the cited passage did not make this statement, or if the document itself
+    reported data for it that the record says is absent.
+  falsifiable_by_ru: Запись была бы неверной, если бы процитированное место не содержало этого утверждения или если бы сам
+    документ приводил для него данные, отсутствие которых записано.
+  alternatives_en:
+  - The passage is claim-drafting or description style and states an aim or expectation, not a finding by the applicant(s).
+  alternatives_ru:
+  - Место написано в стиле формулы или описания и выражает цель или ожидание, а не результат, полученный заявителями.
+  assumptions_en:
+  - The extracted text matches the source file; the statement is read as the document's own wording, not as shown fact.
+  assumptions_ru:
+  - Извлечённый текст соответствует исходному файлу; утверждение читается как собственная формулировка документа, а не как
+    показанный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-patents-hub-v02-check
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02

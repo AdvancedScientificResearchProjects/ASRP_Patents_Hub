@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+corner: patents-hub
+document:
+  id: d-b02-hfs-abstract
+  path: knowledge/texts/b02-hfs-abstract
+  genre: reference
+  topic: patents
+  author_en: null
+  series:
+    id: kz-2025-1095-1-fbhfs-application-files
+    part: 1
+    of: 4
+  shielding_en: null
+  shielding_ru: null
+  title_en: Abstract of the FBHFS application files (system for generating and modulating hyperbolic fields), file HFS_ABSTRACT_V1.docx
+    in patents/kazpatent/documents/2025_1095.1
+  title_ru: Реферат файлов заявки ФБСГП (система генерации и модуляции гиперболических полей), файл HFS_ABSTRACT_V1.docx в
+    patents/kazpatent/documents/2025_1095.1
+  thesis_en: The abstract presents a system of geometric concentrators, an excitation system and a biosignal-modulation module
+    that is said to produce a new class of radiation (hyperbolic fields) which non-invasively and selectively changes cell
+    processes. It prints no application number, date, office or status and shows no data.
+  thesis_ru: Реферат представляет систему из геометрических концентраторов, системы возбуждения и модуля модуляции биосигналами,
+    которая, как сказано, создаёт новый класс излучения (гиперболические поля), неинвазивно и селективно меняющий клеточные
+    процессы. Номера заявки, даты, ведомства и статуса он не печатает и данных не показывает.
+  rests_on:
+  - finding: f-hfsab-cell-effect
+    relation: supports
+  - finding: f-hfsab-field
+    relation: supports
+  - finding: f-hfsab-components
+    relation: supports
+  - finding: f-hfsab-selective
+    relation: supports
+  - finding: f-hfsab-identity
+    relation: qualifies
+  source_base_en: No source is cited in the abstract. Everything in it is the document's own description of the invention;
+    the effects are stated, not shown. The application is not a granted patent and the file says nothing about a grant; the
+    applicants are natural persons and are not named here.
+  source_base_ru: Реферат не ссылается ни на один источник. Всё в нём - собственное описание изобретения; эффекты заявлены,
+    а не показаны. Заявка не является выданным патентом, и файл о выдаче ничего не говорит; заявители - физические лица и
+    здесь не названы.
+  links_internal:
+  - document: knowledge/texts/b02-hfs-claims
+    relation: part_of_series
+    note_en: Another file of the same application folder (claims). It summarises what the claims and the description set out.
+    note_ru: Другой файл той же папки заявки (claims). Он резюмирует то, что излагают формула и описание.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-description
+    relation: part_of_series
+    note_en: Another file of the same application folder (description). It summarises what the claims and the description
+      set out.
+    note_ru: Другой файл той же папки заявки (description). Он резюмирует то, что излагают формула и описание.
+    evidence: thematic
+  - document: knowledge/texts/b02-hfs-figure
+    relation: part_of_series
+    note_en: Another file of the same application folder (figure). It summarises what the claims and the description set out.
+    note_ru: Другой файл той же папки заявки (figure). Он резюмирует то, что излагают формула и описание.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+    relation: hypothesis_source
+    strength: thematic
+    note_en: The file states that a hyperbolic field changes cell processes; the studies of the emitter on yeast, plasma and
+      plants later test related effects (dates by the cabinet snapshot, not by this file).
+    note_ru: Файл утверждает, что гиперболическое поле меняет клеточные процессы; исследования эмиттера на дрожжах, плазме
+      и растениях позже проверяют связанные эффекты (даты - по снимку кабинета, не по этому файлу).
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says every ASRP ecosystem patent item is a pending or lapsed application, not a granted patent;
+      this file is part of an application and says nothing about a grant.
+    note_ru: 'Утверждение хаба: каждый патентный объект экосистемы ASRP - заявка (в работе или прекращена), а не выданный
+      патент; этот файл - часть заявки и о выдаче не говорит.'
+  links_other_hubs:
+  - target: 'document: patents/kazpatent/cabinet-status-2026-07-14.md'
+    relation: same_topic
+    note_en: The cabinet snapshot lists application 2025/1095.1 (FBHFS), the title and the examination stage this file does
+      not print.
+    note_ru: Снимок кабинета перечисляет заявку 2025/1095.1 (FBHFS), название и стадию экспертизы, которых этот файл не печатает.
+  open_questions_en:
+  - 'Which examination stage and filing date apply to this file set: the file prints none, the cabinet snapshot of 2026-07-14
+    gives one.'
+  open_questions_ru:
+  - 'Какие стадия экспертизы и дата подачи относятся к этому набору файлов: сам файл их не печатает, их даёт снимок кабинета
+    2026-07-14.'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-patents-hub-b02
