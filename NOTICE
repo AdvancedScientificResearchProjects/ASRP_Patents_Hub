@@ -14,7 +14,10 @@ The following is NOT covered by that grant:
    identification only.
 3. Records of the U.S. Copyright Office and of the patent offices are linked, not copied; they
    keep their own terms.
-4. tools/theme/asrp-dark.json is vendored from ASRP_Research_Hub under that repository's terms.
-5. Names, logos and trademarks are not licensed.
+4. The works registered with the U.S. Copyright Office (TXu002114560, TXu002116250, VAu001586295)
+   are not in this repository and are not licensed here; their claimants keep all rights.
+5. tools/theme/asrp-dark.json is vendored byte for byte from ASRP_Research_Hub tools/theme/, where
+   it is licensed under MIT (that repository's LICENSE-CODE); same rights holder.
+6. Names, logos and trademarks are not licensed.
 
 Where a file or folder carries its own licence statement, that statement prevails for that item.

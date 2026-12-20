@@ -89,6 +89,21 @@ class RegistryTest(unittest.TestCase):
             self.assertNotIn(ROR, json.dumps(n), n["@id"])
 
 
+class LicenceSourceTest(unittest.TestCase):
+    """The licence and keywords come from metadata.yaml; CITATION.cff and the JSON-LD must agree with it."""
+
+    def test_citation_and_jsonld_follow_metadata(self):
+        import yaml
+        hub = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))["hub"]
+        cff = yaml.safe_load(read(os.path.join(ROOT, "CITATION.cff")))
+        self.assertEqual(cff["license"], hub["license"])
+        self.assertEqual(cff["keywords"], hub["keywords_en"])
+        graph = json.loads(read(os.path.join(ROOT, "docs/data/registry.jsonld")))["@graph"]
+        with_licence = [n["@id"] for n in graph if "license" in n]
+        self.assertEqual(with_licence, [n["@id"] for n in graph if n.get("@type") == "Dataset"])
+        self.assertEqual(next(n for n in graph if n.get("@type") == "Dataset")["license"], hub["license_url"])
+
+
 class WordingTest(unittest.TestCase):
     BANNED = [r"patented", r"запатентован\w*", r"granted patent", r"\bproven\b", r"доказан\w*"]
 

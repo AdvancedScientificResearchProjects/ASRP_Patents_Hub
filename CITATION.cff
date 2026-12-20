@@ -9,10 +9,21 @@ authors:
 repository-code: "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub"
 url: "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub"
 license: CC-BY-4.0
+keywords:
+  - patent applications
+  - Kazpatent
+  - PCT
+  - US Copyright registrations
+  - registry
+  - ASRP
+contact:
+  - name: "Advanced Scientific Research Projects LLC"
+    email: info@asrp.tech
 version: "2026.12"
 date-released: 2026-12-19
 abstract: >-
-  A registry of patent applications filed by ASRP researchers as individuals (Kazpatent national
-  applications and one PCT application) and of related US copyright registrations: number, title,
-  filing date, office and stage with the date of its source. These are applications, not granted
-  patents; no application text is included.
+  A registry of patent applications filed by ASRP researchers as individuals with the Kazakhstan
+  patent office (Kazpatent national applications and one PCT application) and of related US copyright
+  registrations: number, title, filing date, office and stage with the date of its source. These are
+  applications, not granted patents; no application text is included. The registry is published by
+  ASRP; the applications are filed by researchers as individuals.
