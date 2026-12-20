@@ -31,7 +31,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1095-1-filed
@@ -61,12 +61,12 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1095-1-stage
-  claim_en: 'KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — per Kazpatent cabinet 2026-07-14;
-    formal-examination result per office letter 2026-03-18 as of 2026-07-14; not confirmed after.'
+  claim_en: 'KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — Per the Kazpatent cabinet as
+    of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06).'
   claim_ru: 'KZ 2025/1095.1: Экспертиза по существу (формальная экспертиза пройдена 2026-03-18) — По кабинету Казпатента на
     2026-07-14; после этой даты не подтверждено. Уведомления ведомства от 2026-05-18 не задокументированы как закрытые (на
     2026-06-06).'
@@ -94,12 +94,13 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1095-1-not-granted
-  claim_en: KZ 2025/1095.1 is an application, not a granted patent; no grant is documented.
-  claim_ru: KZ 2025/1095.1 — заявка, а не выданный патент; выдача не задокументирована.
+  claim_en: KZ 2025/1095.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed
+    after).
+  claim_ru: KZ 2025/1095.1 — заявка, а не выданный патент; выдача не задокументирована (на 2026-07-14; позже не подтверждено).
   type: observation
   polarity: positive
   tier: raw
@@ -110,6 +111,38 @@ findings:
   - source: self
     locator: docs/applications/kz-2025-1095-1.md:19
     quote: This is a patent application, not a granted patent; no grant is documented (as of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'yes'
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-07-14'
+  checked: '2026-12-19'
+  origin: agent:2026-12-19:run-patents-hub-public-0001
+- id: f-kz-2025-1095-1-study-link
+  claim_en: 'KZ 2025/1095.1: the link to 5 ASRP_Research_Hub studies is the applicants'' own statement; per ASRP_Research_Hub
+    no effect is established in any of them (as of 2026-12-19).'
+  claim_ru: 'KZ 2025/1095.1: связь с 5 исследованиями ASRP_Research_Hub — утверждение самих заявителей; по ASRP_Research_Hub
+    ни в одном из них эффект не установлен (на 2026-12-19).'
+  type: hypothesis
+  polarity: positive
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  evidence:
+  - source: self
+    locator: docs/applications/kz-2025-1095-1.md:49
+    quote: No effect is established in any of these studies
     relation: supports
   independence:
     independent_sources: 0

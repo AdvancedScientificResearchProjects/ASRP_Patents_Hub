@@ -372,6 +372,9 @@ applications:
       По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) — отдельные подачи.
       Заявка PCT подана 2026-03-07 и считается отозванной с 2026-05-12.
     # source: facts axionetic-patent.c1-national, axionetic-patent.pct-filed-2026-03-07, axionetic-patent.pct-withdrawn
+    open_question_en: An internal record differs on whether the national and the PCT filing are one filing; under review (as of 2026-07-14).
+    open_question_ru: Внутренняя запись расходится с документами в вопросе, одна ли это подача (национальная и PCT); на рассмотрении (на 2026-07-14).
+    # source: fact axionetic-patent.renumbering-ruling-contradicted (open)
     links:
       research_hub_patent: kz-2025-0592-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_studies: [axionetic-art]   # source: asrp.research-hub/metadata.yaml:651
@@ -416,6 +419,9 @@ applications:
     number_history_en: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings.
     number_history_ru: По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) — отдельные подачи.
     # source: facts axionetic-patent.c1-national, axionetic-patent.pct-withdrawn
+    open_question_en: An internal record differs on whether the national and the PCT filing are one filing; under review (as of 2026-07-14).
+    open_question_ru: Внутренняя запись расходится с документами в вопросе, одна ли это подача (национальная и PCT); на рассмотрении (на 2026-07-14).
+    # source: fact axionetic-patent.renumbering-ruling-contradicted (open)
     links:
       research_hub_patent: kz-2025-0592-1   # the research hub shows this PCT only as a note on the national entry
       research_hub_studies: [axionetic-art]   # the research hub carries this PCT only as a note on kz-2025-0592-1 (metadata.yaml:648)
@@ -455,8 +461,8 @@ applications:
     not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. The 2026-08-18 reply deadline has passed; its outcome is not documented.
     not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Срок ответа 2026-08-18 истёк; его итог не задокументирован.
     official_url: null
-    number_history_en: One application. KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
-    number_history_ru: Одна заявка. KZ 413554 — её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.
+    number_history_en: Treated as one application (inferred). KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
+    number_history_ru: Рассматривается как одна заявка (вывод). KZ 413554 — её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.
     # source: fact drift-patent.renumbering-413554
     medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
     medical_disclaimer_ru: Не сертифицированное и не зарегистрированное медицинское изделие; регуляторное одобрение и клиническая валидация не задокументированы. Ничто здесь не является медицинской рекомендацией.

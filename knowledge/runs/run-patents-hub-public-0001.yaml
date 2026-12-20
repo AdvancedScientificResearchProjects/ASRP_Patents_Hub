@@ -8,7 +8,7 @@ models:
 prompt_version: patents-hub-public/1.0
 inputs:
 - path: metadata.yaml
-  sha256: 73a9c12a65280ed499b79a3508709f2e69d294f887d834a9c0bc15b8773f7878
+  sha256: 70f75fc19def849a730d1b884f0ae2bf9913658a1997e84efc3de7fa54c71dea
 - path: docs/applications/kz-2025-1095-1.md
   sha256: 23ceac007b8c0a42e06e29ca9227592f2d738a32c525d336000e0ee1bde6ea08
 - path: docs/applications/kz-2025-1096-1.md
@@ -16,48 +16,48 @@ inputs:
 - path: docs/applications/kz-2025-1097-1.md
   sha256: 61df1e0d28f9a02ecbbb5f6b583835fd63dcce22f305cdc36bcd6ba35c2b24dc
 - path: docs/applications/kz-2025-0592-1.md
-  sha256: 0e15c65df7c0ccee9d3ed8abded332728c6ae5dc9538f4eca7a9542180b73ff1
+  sha256: 69aa7200e7914612fbf51a5b5c4f6f9c10cb00d4d3bcad03c929b312f20ad163
 - path: docs/applications/pct-kz2026-000010.md
-  sha256: 0f87d2bce9ef822e327f0d19443d4592df3d95c4e1e938f62d1386f2be203b4a
+  sha256: 98aaff08cf15e2dd213b13a49d68d06eaa2a01c4bdd9c5bc686ff66d159ba7ea
 - path: docs/applications/kz-2026-0347-1.md
-  sha256: 09d52c6ce11ed404afb7858478ae94c19c2db9f82386afc5f67d4db5ae142ead
+  sha256: 9ab28c7642e78b0ba3e122ef1220da78e4485676cd06440e7213014d8013ec7d
 - path: docs/applications/kz-2025-0914-1.md
   sha256: 963637bb91accd0792876f630e1b660dba591e16fa195f535c850d42d15d9cac
 outputs:
 - path: knowledge/claims.yaml
-  sha256: 9c8e7fb78a13ef8e89460b0f9d9b6e02198a17a6064c65c28a1bf24026057757
+  sha256: dfa46b0acfaee0b2ee390514dd003cf80e8c5777b18377aff4d0846dde39ef52
 - path: knowledge/documents/kz-2025-0592-1.yaml
-  sha256: b4ae27bbe478b8f4328883e3b33265b60fc5cf0eb4bf2bd855e724b8d6a57f78
+  sha256: ed21ba7fb5d0d2d94d12e1cc7793010afc564f53f73d796c7cb7665d99c5fe32
 - path: knowledge/documents/kz-2025-0914-1.yaml
-  sha256: 61f25319c48baaf29008153f98b97975eebb18b9367d30b387600bf6237a30cc
+  sha256: cf0a9d47accc148d631fc8f1240ae1e3f960746d1ea234a8a7fdc2e43fdde510
 - path: knowledge/documents/kz-2025-1095-1.yaml
-  sha256: efbcef8cebbdd4738984665bca6a21cc2dc64d8e1f0a720f52abbbeda0ff6d41
+  sha256: a94fb331493a6232bae278ebaf2cafc565e63adbca86e746e96163286a5ceef7
 - path: knowledge/documents/kz-2025-1096-1.yaml
-  sha256: 57e1ce92690d9b47d60745ed34017b3ce7e9c70814b6533c6be67603fdb830e5
+  sha256: ebba1a3928dd60c1b4b448a42a9b3fa627f7b59fd3818005a7dc42d93d40ac0d
 - path: knowledge/documents/kz-2025-1097-1.yaml
-  sha256: 8dab9e80eb6b8277bfce569f16b65e53273513094a1847165d568d65d51d64aa
+  sha256: 6c2f22a974df222989105990e8527b57a2d081369625d8d7b312cc1d68f1e787
 - path: knowledge/documents/kz-2026-0347-1.yaml
-  sha256: a1e2484a5fe0ab25f40fdbe4afe3ec2335217c665cb9ef5af15ed14a7b6791a4
+  sha256: ac82a03068605c5a0cca8662cf6e581c7aa296d0bcfa8f25313c7eca7fc9be97
 - path: knowledge/documents/pct-kz2026-000010.yaml
-  sha256: 612d077535ea0377b24f41665d2332fb7cceefda4a3043f1ebce583605de7b64
+  sha256: 7c72b6d0f02099002a5bf4998e6982d607f9270f5e827434990f159a8d22770e
 - path: knowledge/findings/kz-2025-0592-1.yaml
-  sha256: 719c298ce9025e32627b52d19d84f018dce0c84bdc687b71a4f3e0b5a023a30c
+  sha256: cec7a4d01deed6fa2abedad5cbf5a8e08a1dbed21386b7cea82bc9123ab69e6c
 - path: knowledge/findings/kz-2025-0914-1.yaml
-  sha256: a940af49c3ae610569e8a6d6bd5d6e6cb30c0621a1e42fea4634b9ad30e4ff8b
+  sha256: a27ca798d28737e0d38487abbe7ad80d50f8dcc4b6e425e3b67f8704ca80feb8
 - path: knowledge/findings/kz-2025-1095-1.yaml
-  sha256: eacd0e44bc3d83276effee60956a961379f6cf238b214d086181428e126920e8
+  sha256: 88688b60f04f44933e54419813742bd4f325a3c0069601f8e68c2f7e54d330c8
 - path: knowledge/findings/kz-2025-1096-1.yaml
-  sha256: af4db0c519981bb55680fea125529f115b943f31f41e88447a4d84c3cf9a7116
+  sha256: 522531adb6ae880066a01978f285cefe42d1efd05b0c785c3dc70165ef297e96
 - path: knowledge/findings/kz-2025-1097-1.yaml
-  sha256: a865d03fb03f9fc77ae9cfc6c069a22c7a22da9c246be47ab12b2dc423ed3e16
+  sha256: 7a6a35d68d635f534402273fdfff07c12132986d68831ec2c5b174a3d943b9af
 - path: knowledge/findings/kz-2026-0347-1.yaml
-  sha256: e9d2f6092f2772c96736dde2f4c3934b316924e2f6a840d5080b3cb3b4bc5f0d
+  sha256: ccd710ea83f304b87bb490cbd25f6419767c6ba469ab39be185a43a35b405c24
 - path: knowledge/findings/pct-kz2026-000010.yaml
-  sha256: cc608a30b75480b259a20d487d996b2c461d3920839a447110ae5a807d895603
+  sha256: ae937933b17a7f4e61c744a8a93746ff4c1a316b056f7ad40a61f77347aeb600
 - path: knowledge/sources.yaml
   sha256: c173ae0a6db18755364f6a412dd94a124032c06c961ba06428333d0bbad4aa70
 counts:
   sources: 0
-  findings: 32
+  findings: 33
 notes: 'Public corner: registry facts quoted from the generated cards; no application text. Mechanical check is done by the
   generator (quote found at the locator); semantic check pending (verifier ≠ writer).'

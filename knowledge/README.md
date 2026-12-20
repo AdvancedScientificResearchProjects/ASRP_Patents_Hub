@@ -10,7 +10,7 @@ Public knowledge corner of the ASRP Patents Hub under the ASRP knowledge standar
 |---|---|
 | `manifest.yaml` | type and counts (a summary, never a second truth) |
 | `documents/<id>.yaml` | one record per public application card |
-| `findings/<id>.yaml` | public registry facts, each quoted from its card (own-text, E1, `stated`) |
+| `findings/<id>.yaml` | public registry facts, each quoted from its card (own-text, E0–E1, `stated`) |
 | `claims.yaml` | claims that span several applications |
 | `runs/run-patents-hub-public-0001.yaml` | the generating run, with input and output hashes |
 

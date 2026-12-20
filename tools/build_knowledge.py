@@ -92,6 +92,7 @@ def build(root: Path, pages: dict[str, str]):
            "spot_checked": "no"}
     indep = {"independent_sources": 0, "shared_authors": "unknown", "asrp_affiliated": "yes", "circular": "yes"}
     files, docs, by_app, claims_src = {}, [], {}, {"not-granted": [], "stage": [], "history": {}}
+    dates = {}   # finding id -> its own as_of; a claim is dated by its newest member
 
     for a in m["apps"]:
         path = f"docs/applications/{a['id']}.md"
@@ -99,12 +100,14 @@ def build(root: Path, pages: dict[str, str]):
         sid = a["id"]
         fs = []
 
-        def f(kind, typ, level, claim_en, claim_ru, needle):
+        asof = a["stage_as_of"].isoformat()   # each finding is dated by its own source, not by the corner run
+
+        def f(kind, typ, level, claim_en, claim_ru, needle, as_of=None):
             loc, quote = locate(card, needle, path)
             rec = {"id": f"f-{sid}-{kind}", "claim_en": claim_en, "claim_ru": claim_ru, "type": typ, "polarity": "positive",
                    "tier": "raw", "basis": "own-text", "record_status": "stated", "evidence_level": level,
                    "evidence": [{"source": "self", "locator": loc, "quote": quote, "relation": "supports"}],
-                   "independence": indep, "verification": ver, "external": "no", "as_of": day, "checked": day,
+                   "independence": indep, "verification": ver, "external": "no", "as_of": as_of or asof, "checked": day,
                    "origin": origin}
             fs.append(rec)
             return rec["id"]
@@ -118,18 +121,30 @@ def build(root: Path, pages: dict[str, str]):
           f"{a['number']} подана {a['filing_date'].isoformat()}.",
           f"Filing date | {a['filing_date'].isoformat()}")
         claims_src["stage"].append(f("stage", "observation", "E1",
-          f"{a['number']}: {bp.flat(a['stage_en'])} — per {a['stage_source']} as of {a['stage_as_of'].isoformat()}; not confirmed after.",
+          f"{a['number']}: {bp.flat(a['stage_en'])} — {bp.flat(a['not_confirmed_after_en'])}",
           f"{a['number']}: {bp.flat(a['stage_ru'])} — {bp.flat(a['not_confirmed_after_ru'])}",
           f"Stage | {bp.flat(a['stage_en'])}"))
         claims_src["not-granted"].append(f("not-granted", "observation", "E1",
-          f"{a['number']} is an application, not a granted patent; no grant is documented.",
-          f"{a['number']} — заявка, а не выданный патент; выдача не задокументирована.",
+          f"{a['number']} is an application, not a granted patent; no grant is documented (as of {asof}; not confirmed after).",
+          f"{a['number']} — заявка, а не выданный патент; выдача не задокументирована (на {asof}; позже не подтверждено).",
           "This is a patent application, not a granted patent; no grant is documented (as of"))
         if a.get("number_history_en"):
-            first = bp.flat(a["number_history_en"]).split(". ")[0].rstrip(".")
-            claims_src["history"][sid] = f("number-history", "observation", "E1",
-              f"{a['number']}: {bp.flat(a['number_history_en'])}", f"{a['number']}: {bp.flat(a['number_history_ru'])}",
-              first)
+            hist = bp.flat(a["number_history_en"])
+            if "inferred" in hist:   # an inferred identity is a hypothesis (E0); quote enough to carry the claim
+                typ, lvl, quote = "hypothesis", "E0", ". ".join(hist.split(". ")[:2]).rstrip(".")
+            else:
+                typ, lvl, quote = "observation", "E1", hist.split(". ")[0].rstrip(".")
+            claims_src["history"][sid] = f("number-history", typ, lvl,
+              f"{a['number']}: {hist}", f"{a['number']}: {bp.flat(a['number_history_ru'])}", quote)
+        studies = a["links"].get("research_hub_studies") or []
+        if studies and a.get("note_en"):   # the applicants' link to studies: claimed only (E0), with the hub's caveat
+            rh_day = m["rh"]["as_of"].isoformat()
+            f("study-link", "hypothesis", "E0",
+              (f"{a['number']}: the link to {len(studies)} ASRP_Research_Hub studies is the applicants' own statement; "
+               f"per ASRP_Research_Hub no effect is established in any of them (as of {rh_day})."),
+              (f"{a['number']}: связь с {len(studies)} исследованиями ASRP_Research_Hub — утверждение самих заявителей; "
+               f"по ASRP_Research_Hub ни в одном из них эффект не установлен (на {rh_day})."),
+              bp.flat(a["note_en"]).split("; ")[0], as_of=rh_day)
         files[f"knowledge/findings/{sid}.yaml"] = dump({"standard": STD, "corner": corner, "findings": fs})
         doc = {"id": f"d-{sid}", "path": path, "title_en": f"Registry card {a['number']}",
                "title_ru": f"Карточка реестра {a['number']}", "genre": "reference", "topic": a["family"],
@@ -141,24 +156,29 @@ def build(root: Path, pages: dict[str, str]):
                "source_base_ru": ("Собственный текст реестра хаба; опирается на документы ведомства и выгрузку кабинета "
                                   "Казпатента, которые хранятся в закрытом модуле и здесь не показаны."),
                "links_internal": [], "links_research": [], "links_other_hubs": [],
-               "open_questions_en": [bp.flat(a["not_confirmed_after_en"])],
-               "open_questions_ru": [bp.flat(a["not_confirmed_after_ru"])],
+               "open_questions_en": [bp.flat(a["not_confirmed_after_en"])] + ([bp.flat(a["open_question_en"])] if a.get("open_question_en") else []),
+               "open_questions_ru": [bp.flat(a["not_confirmed_after_ru"])] + ([bp.flat(a["open_question_ru"])] if a.get("open_question_ru") else []),
                "verification": {"semantic": "pending", "verified_by": None, "verified_at": None},
-               "as_of": day, "origin": origin}
+               "as_of": asof, "origin": origin}
         files[f"knowledge/documents/{sid}.yaml"] = dump({"standard": STD, "corner": corner, "document": doc})
         docs.append(doc)
         by_app[sid] = (a, fs)
+        for x in fs:
+            dates[x["id"]] = x["as_of"]
 
     g = lambda x: f"{corner}:{x}"  # noqa: E731
+    newest = lambda ids: max(dates[x] for x in ids)  # noqa: E731
     claims = [
         {"id": "c-no-application-granted",
          "claim_en": "None of the public applications is documented as a granted patent (as of the dates on their cards).",
          "claim_ru": "Ни одна из публичных заявок не задокументирована как выданный патент (на даты в их карточках).",
-         "members": [{"finding": g(x), "relation": "same"} for x in claims_src["not-granted"]], "as_of": day, "origin": origin},
+         "members": [{"finding": g(x), "relation": "same"} for x in claims_src["not-granted"]],
+         "as_of": newest(claims_src["not-granted"]), "origin": origin},
         {"id": "c-every-stage-dated",
-         "claim_en": "Every stage in the registry is given with the date of its source and is not confirmed after that date.",
-         "claim_ru": "Каждая стадия в реестре указана с датой источника и после этой даты не подтверждена.",
-         "members": [{"finding": g(x), "relation": "supports"} for x in claims_src["stage"]], "as_of": day, "origin": origin},
+         "claim_en": "Every stage in the registry is given with the date of its source (as of the card's source date) and is not confirmed after that date.",
+         "claim_ru": "Каждая стадия в реестре указана с датой источника (на дату источника карточки) и после этой даты не подтверждена.",
+         "members": [{"finding": g(x), "relation": "supports"} for x in claims_src["stage"]],
+         "as_of": newest(claims_src["stage"]), "origin": origin},
     ]
     h = claims_src["history"]
     if "kz-2025-0592-1" in h and "pct-kz2026-000010" in h:
@@ -170,7 +190,8 @@ def build(root: Path, pages: dict[str, str]):
                        "members": [{"finding": g(h["kz-2025-0592-1"]), "relation": "same"},
                                    {"finding": g(h["pct-kz2026-000010"]), "relation": "same"},
                                    {"finding": g("f-pct-kz2026-000010-stage"), "relation": "supports"}],
-                       "as_of": day, "origin": origin})
+                       "as_of": newest([h["kz-2025-0592-1"], h["pct-kz2026-000010"], "f-pct-kz2026-000010-stage"]),
+                       "origin": origin})
     files["knowledge/claims.yaml"] = dump({"standard": STD, "corner": corner, "claims": claims})
 
     nf = sum(len(fs) for _, fs in by_app.values())
@@ -230,7 +251,7 @@ def build(root: Path, pages: dict[str, str]):
                     "| File | Holds |", "|---|---|",
                     "| `manifest.yaml` | type and counts (a summary, never a second truth) |",
                     "| `documents/<id>.yaml` | one record per public application card |",
-                    "| `findings/<id>.yaml` | public registry facts, each quoted from its card (own-text, E1, `stated`) |",
+                    "| `findings/<id>.yaml` | public registry facts, each quoted from its card (own-text, E0–E1, `stated`) |",
                     "| `claims.yaml` | claims that span several applications |",
                     f"| `runs/{run}.yaml` | the generating run, with input and output hashes |", "",
                     "**Not here:** application texts, claims, abstracts, descriptions, figures and any finding drawn from "
@@ -243,7 +264,7 @@ def build(root: Path, pages: dict[str, str]):
                     "| Файл | Что в нём |", "|---|---|",
                     "| `manifest.yaml` | тип и счётчики (сводка, а не вторая правда) |",
                     "| `documents/<id>.yaml` | одна запись на публичную карточку заявки |",
-                    "| `findings/<id>.yaml` | публичные факты реестра, каждый с цитатой из карточки (own-text, E1, `stated`) |",
+                    "| `findings/<id>.yaml` | публичные факты реестра, каждый с цитатой из карточки (own-text, E0–E1, `stated`) |",
                     "| `claims.yaml` | утверждения, охватывающие несколько заявок |",
                     f"| `runs/{run}.yaml` | прогон генерации с хешами входов и выходов |", "",
                     "**Здесь нет:** текстов заявок, формул, рефератов, описаний, чертежей и выводов из них. Они — Sensitive "

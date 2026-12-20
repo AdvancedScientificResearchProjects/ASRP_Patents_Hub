@@ -70,7 +70,7 @@ L = {
                          "documented (as of {d}; not confirmed after). An application is an intellectual-property claim, "
                          "not scientific validation of the effects it describes."),
         age=("Stage source is older than {n} days (measured against the build date {b}); later events are not known"),
-        medical="Medical disclaimer", scope="What is not claimed", note="Note",
+        open_q="Open question", medical="Medical disclaimer", scope="What is not claimed", note="Note",
         not_patent=("**Application ≠ patent.** This is a patent application, not a granted patent; no grant is "
                     "documented. An application is an intellectual-property claim, not scientific validation of the "
                     "effects it describes."),
@@ -128,7 +128,7 @@ L = {
                          "(на {d}; позже не подтверждено). Заявка — это заявление права на изобретение, а не научное "
                          "подтверждение описанных в ней эффектов."),
         age=("Источник стадии старше {n} дней (по дате сборки {b}); более поздние события неизвестны"),
-        medical="Медицинская оговорка", scope="Что не утверждается", note="Примечание",
+        open_q="Открытый вопрос", medical="Медицинская оговорка", scope="Что не утверждается", note="Примечание",
         not_patent=("**Заявка ≠ патент.** Это патентная заявка, а не выданный патент; выдача не задокументирована. "
                     "Заявка — это заявление права на изобретение, а не научное подтверждение описанных в ней эффектов."),
         individuals=("Подана исследователями ASRP как физическими лицами; передача прав компании не задокументирована "
@@ -409,6 +409,8 @@ def app_page(m, root, a, lang, prev, nxt):
         o += [f"## {t['hist']}", ""]
         if a.get("number_history_" + lang):
             o += [flat(a["number_history_" + lang]), ""]
+        if a.get("open_question_" + lang):
+            o += [f"*{t['open_q']}:* {flat(a['open_question_' + lang])}", ""]
         for x in a.get("aliases_public") or []:
             o += [f"- {t['aliases']}: `{x}` — {t['aliases_note']}"]
         o += [""] if a.get("aliases_public") else []

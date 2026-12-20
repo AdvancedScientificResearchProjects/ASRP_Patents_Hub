@@ -31,7 +31,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2025-12-17'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-0914-1-filed
@@ -61,13 +61,12 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2025-12-17'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-0914-1-stage
   claim_en: 'KZ 2025/0914.1: Formal examination passed 2025-12-11; the start of substantive examination is not documented
-    — per office formal-examination result 2025-12-11; later document 2025-12-17 (no start of substantive examination documented)
-    as of 2025-12-17; not confirmed after.'
+    — Per office documents as of 2025-12-17; not confirmed after. Not in the Kazpatent cabinet snapshot of 2026-07-14.'
   claim_ru: 'KZ 2025/0914.1: Формальная экспертиза пройдена 2025-12-11; начало экспертизы по существу не задокументировано
     — По документам ведомства на 2025-12-17; позже не подтверждено. В снимке кабинета Казпатента от 2026-07-14 отсутствует.'
   type: observation
@@ -94,12 +93,13 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2025-12-17'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-0914-1-not-granted
-  claim_en: KZ 2025/0914.1 is an application, not a granted patent; no grant is documented.
-  claim_ru: KZ 2025/0914.1 — заявка, а не выданный патент; выдача не задокументирована.
+  claim_en: KZ 2025/0914.1 is an application, not a granted patent; no grant is documented (as of 2025-12-17; not confirmed
+    after).
+  claim_ru: KZ 2025/0914.1 — заявка, а не выданный патент; выдача не задокументирована (на 2025-12-17; позже не подтверждено).
   type: observation
   polarity: positive
   tier: raw
@@ -124,6 +124,6 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2025-12-17'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001

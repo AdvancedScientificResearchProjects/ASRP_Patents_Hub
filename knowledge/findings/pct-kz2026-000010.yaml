@@ -29,7 +29,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-05-12'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-pct-kz2026-000010-filed
@@ -59,13 +59,12 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-05-12'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-pct-kz2026-000010-stage
   claim_en: 'PCT/KZ2026/000010: Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed
-    "Registration" — per office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14) as of 2026-05-12; not
-    confirmed after.'
+    "Registration" — Per the office notice of 2026-05-12; no later document. Not confirmed after.'
   claim_ru: 'PCT/KZ2026/000010: Считается отозванной с 2026-05-12 (ст. 14(3) PCT); кабинет на 2026-07-14 всё ещё показывал
     «Регистрация» — По уведомлению ведомства от 2026-05-12; более поздних документов нет. Позже не подтверждено.'
   type: observation
@@ -92,12 +91,13 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-05-12'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-pct-kz2026-000010-not-granted
-  claim_en: PCT/KZ2026/000010 is an application, not a granted patent; no grant is documented.
-  claim_ru: PCT/KZ2026/000010 — заявка, а не выданный патент; выдача не задокументирована.
+  claim_en: PCT/KZ2026/000010 is an application, not a granted patent; no grant is documented (as of 2026-05-12; not confirmed
+    after).
+  claim_ru: PCT/KZ2026/000010 — заявка, а не выданный патент; выдача не задокументирована (на 2026-05-12; позже не подтверждено).
   type: observation
   polarity: positive
   tier: raw
@@ -122,7 +122,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-05-12'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-pct-kz2026-000010-number-history
@@ -154,6 +154,6 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-05-12'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001

@@ -31,7 +31,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1096-1-filed
@@ -61,12 +61,12 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1096-1-stage
-  claim_en: 'KZ 2025/1096.1: Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among
-    the documents) as of 2026-07-14; not confirmed after.'
+  claim_en: 'KZ 2025/1096.1: Substantive examination — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that
+    date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06).'
   claim_ru: 'KZ 2025/1096.1: Экспертиза по существу — По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     Уведомления ведомства от 2026-05-18 не задокументированы как закрытые (на 2026-06-06).'
   type: observation
@@ -93,12 +93,13 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1096-1-not-granted
-  claim_en: KZ 2025/1096.1 is an application, not a granted patent; no grant is documented.
-  claim_ru: KZ 2025/1096.1 — заявка, а не выданный патент; выдача не задокументирована.
+  claim_en: KZ 2025/1096.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed
+    after).
+  claim_ru: KZ 2025/1096.1 — заявка, а не выданный патент; выдача не задокументирована (на 2026-07-14; позже не подтверждено).
   type: observation
   polarity: positive
   tier: raw
@@ -123,7 +124,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1096-1-number-history
@@ -159,6 +160,6 @@ findings:
     signed_by: []
     spot_checked: 'no'
   external: 'no'
-  as_of: '2026-12-19'
+  as_of: '2026-07-14'
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001

@@ -12,7 +12,7 @@ The public knowledge corner of this hub ([ASRP knowledge standard 1.2](../../kno
 
 **Evidence levels.** E0 — claimed only; E1 — a document exists, data not shown. Every finding here is the hub's own statement resting on office documents and a cabinet pull that are not public, so none is above **E1**. Record status `stated`: no independent semantic check has been run yet.
 
-7 documents · 32 findings · 3 claims · max level E1
+7 documents · 33 findings · 3 claims · max level E1
 
 ## Claims across applications
 
@@ -24,7 +24,7 @@ Findings: `f-kz-2025-1095-1-not-granted` (same), `f-kz-2025-1096-1-not-granted` 
 
 <a id="c-every-stage-dated"></a>
 
-**Every stage in the registry is given with the date of its source and is not confirmed after that date.**
+**Every stage in the registry is given with the date of its source (as of the card's source date) and is not confirmed after that date.**
 
 Findings: `f-kz-2025-1095-1-stage` (supports), `f-kz-2025-1096-1-stage` (supports), `f-kz-2025-1097-1-stage` (supports), `f-kz-2025-0592-1-stage` (supports), `f-pct-kz2026-000010-stage` (supports), `f-kz-2026-0347-1-stage` (supports), `f-kz-2025-0914-1-stage` (supports)
 
@@ -44,8 +44,9 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/1095.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1095.1, line 27](../applications/kz-2025-1095-1.md) |
 | KZ 2025/1095.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1095.1, line 33](../applications/kz-2025-1095-1.md) |
-| KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — per Kazpatent cabinet 2026-07-14; formal-examination result per office letter 2026-03-18 as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2025/1095.1, line 34](../applications/kz-2025-1095-1.md) |
-| KZ 2025/1095.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/1095.1, line 19](../applications/kz-2025-1095-1.md) |
+| KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06). | E1 | stated | [KZ 2025/1095.1, line 34](../applications/kz-2025-1095-1.md) |
+| KZ 2025/1095.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2025/1095.1, line 19](../applications/kz-2025-1095-1.md) |
+| KZ 2025/1095.1: the link to 5 ASRP_Research_Hub studies is the applicants' own statement; per ASRP_Research_Hub no effect is established in any of them (as of 2026-12-19). | E0 | stated | [KZ 2025/1095.1, line 49](../applications/kz-2025-1095-1.md) |
 
 <a id="kz-2025-1096-1"></a>
 
@@ -55,8 +56,8 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/1096.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1096.1, line 27](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1096.1, line 33](../applications/kz-2025-1096-1.md) |
-| KZ 2025/1096.1: Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among the documents) as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2025/1096.1, line 34](../applications/kz-2025-1096-1.md) |
-| KZ 2025/1096.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/1096.1, line 19](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1: Substantive examination — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06). | E1 | stated | [KZ 2025/1096.1, line 34](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2025/1096.1, line 19](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting". The registration covers a 2018 text work, not the system or method claimed in the application; the two names are used by the applicants for the same subject (applicants' statement, as of 2026-04-04). | E1 | stated | [KZ 2025/1096.1, line 40](../applications/kz-2025-1096-1.md) |
 
 <a id="kz-2025-1097-1"></a>
@@ -67,8 +68,8 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/1097.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1097.1, line 27](../applications/kz-2025-1097-1.md) |
 | KZ 2025/1097.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1097.1, line 33](../applications/kz-2025-1097-1.md) |
-| KZ 2025/1097.1: Substantive examination — per Kazpatent cabinet 2026-07-14 as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2025/1097.1, line 34](../applications/kz-2025-1097-1.md) |
-| KZ 2025/1097.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/1097.1, line 19](../applications/kz-2025-1097-1.md) |
+| KZ 2025/1097.1: Substantive examination — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06). | E1 | stated | [KZ 2025/1097.1, line 34](../applications/kz-2025-1097-1.md) |
+| KZ 2025/1097.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2025/1097.1, line 19](../applications/kz-2025-1097-1.md) |
 
 <a id="kz-2025-0592-1"></a>
 
@@ -78,8 +79,8 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/0592.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/0592.1, line 27](../applications/kz-2025-0592-1.md) |
 | KZ 2025/0592.1 was filed on 2025-06-20. | E1 | stated | [KZ 2025/0592.1, line 33](../applications/kz-2025-0592-1.md) |
-| KZ 2025/0592.1: Formal examination passed 2025-09-17; later stage not confirmed — per office documents to 2025-09-24 (formal-examination result 2025-09-17) as of 2025-09-24; not confirmed after. | E1 | stated | [KZ 2025/0592.1, line 34](../applications/kz-2025-0592-1.md) |
-| KZ 2025/0592.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/0592.1, line 19](../applications/kz-2025-0592-1.md) |
+| KZ 2025/0592.1: Formal examination passed 2025-09-17; later stage not confirmed — Per office documents as of 2025-09-24; not confirmed after. | E1 | stated | [KZ 2025/0592.1, line 34](../applications/kz-2025-0592-1.md) |
+| KZ 2025/0592.1 is an application, not a granted patent; no grant is documented (as of 2025-09-24; not confirmed after). | E1 | stated | [KZ 2025/0592.1, line 19](../applications/kz-2025-0592-1.md) |
 | KZ 2025/0592.1: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. The PCT application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12. | E1 | stated | [KZ 2025/0592.1, line 40](../applications/kz-2025-0592-1.md) |
 
 <a id="pct-kz2026-000010"></a>
@@ -90,8 +91,8 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | PCT/KZ2026/000010 is a patent application filed with Kazpatent as PCT receiving office (RO/KZ). | E1 | stated | [PCT/KZ2026/000010, line 27](../applications/pct-kz2026-000010.md) |
 | PCT/KZ2026/000010 was filed on 2026-03-07. | E1 | stated | [PCT/KZ2026/000010, line 33](../applications/pct-kz2026-000010.md) |
-| PCT/KZ2026/000010: Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration" — per office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14) as of 2026-05-12; not confirmed after. | E1 | stated | [PCT/KZ2026/000010, line 34](../applications/pct-kz2026-000010.md) |
-| PCT/KZ2026/000010 is an application, not a granted patent; no grant is documented. | E1 | stated | [PCT/KZ2026/000010, line 19](../applications/pct-kz2026-000010.md) |
+| PCT/KZ2026/000010: Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration" — Per the office notice of 2026-05-12; no later document. Not confirmed after. | E1 | stated | [PCT/KZ2026/000010, line 34](../applications/pct-kz2026-000010.md) |
+| PCT/KZ2026/000010 is an application, not a granted patent; no grant is documented (as of 2026-05-12; not confirmed after). | E1 | stated | [PCT/KZ2026/000010, line 19](../applications/pct-kz2026-000010.md) |
 | PCT/KZ2026/000010: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. | E1 | stated | [PCT/KZ2026/000010, line 40](../applications/pct-kz2026-000010.md) |
 
 <a id="kz-2026-0347-1"></a>
@@ -102,9 +103,9 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2026/0347.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2026/0347.1, line 29](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1 was filed on 2026-03-24. | E1 | stated | [KZ 2026/0347.1, line 35](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2026/0347.1, line 36](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2026/0347.1, line 19](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1: One application. KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers. | E1 | stated | [KZ 2026/0347.1, line 42](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. The 2026-08-18 reply deadline has passed; its outcome is not documented. | E1 | stated | [KZ 2026/0347.1, line 36](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2026/0347.1, line 19](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1: Treated as one application (inferred). KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers. | E0 | stated | [KZ 2026/0347.1, line 42](../applications/kz-2026-0347-1.md) |
 
 <a id="kz-2025-0914-1"></a>
 
@@ -114,8 +115,8 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/0914.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/0914.1, line 27](../applications/kz-2025-0914-1.md) |
 | KZ 2025/0914.1 was filed on 2025-09-20. | E1 | stated | [KZ 2025/0914.1, line 33](../applications/kz-2025-0914-1.md) |
-| KZ 2025/0914.1: Formal examination passed 2025-12-11; the start of substantive examination is not documented — per office formal-examination result 2025-12-11; later document 2025-12-17 (no start of substantive examination documented) as of 2025-12-17; not confirmed after. | E1 | stated | [KZ 2025/0914.1, line 34](../applications/kz-2025-0914-1.md) |
-| KZ 2025/0914.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/0914.1, line 19](../applications/kz-2025-0914-1.md) |
+| KZ 2025/0914.1: Formal examination passed 2025-12-11; the start of substantive examination is not documented — Per office documents as of 2025-12-17; not confirmed after. Not in the Kazpatent cabinet snapshot of 2026-07-14. | E1 | stated | [KZ 2025/0914.1, line 34](../applications/kz-2025-0914-1.md) |
+| KZ 2025/0914.1 is an application, not a granted patent; no grant is documented (as of 2025-12-17; not confirmed after). | E1 | stated | [KZ 2025/0914.1, line 19](../applications/kz-2025-0914-1.md) |
 
 
 ---
