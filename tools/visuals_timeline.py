@@ -46,7 +46,7 @@ T = {
         deadline_note="Reply deadline {d}: passed, outcome not documented",
         deadline_open="Reply deadline {d}: outcome not documented",
         key=dict(filed="filed", formal="formal exam passed", asof="last dated stage source", wd="deemed withdrawn",
-                 deadline="? office reply deadline", dash="not confirmed after", check="registry check date"),
+                 deadline="office reply deadline", q="next step not documented", dash="not confirmed after", check="registry check date"),
         ev=dict(filed="filed {d}", formal="formal examination passed {d}", asof="stage per last dated source {d}: {s}",
                 wd="deemed withdrawn {d}", deadline="office reply deadline {d} (passed, outcome not documented)",
                 deadline_open="office reply deadline {d} (outcome not documented)"),
@@ -64,7 +64,7 @@ T = {
         deadline_note="Срок ответа {d}: истёк, итог не задокументирован",
         deadline_open="Срок ответа {d}: итог не задокументирован",
         key=dict(filed="подана", formal="формальная экспертиза пройдена", asof="последний датированный источник стадии",
-                 wd="считается отозванной", deadline="? срок ответа ведомству", dash="позже не подтверждено",
+                 wd="считается отозванной", deadline="срок ответа ведомству", q="следующий шаг не задокументирован", dash="позже не подтверждено",
                  check="дата проверки реестра"),
         ev=dict(filed="подана {d}", formal="формальная экспертиза пройдена {d}",
                 asof="стадия по последнему датированному источнику {d}: {s}", wd="считается отозванной с {d}",
@@ -137,6 +137,8 @@ class Axis:
 def label_text(lang, kind, d) -> list[tuple[str, bool]]:
     """Segments (text, mono) of a mark's label: always its date; the withdrawal and the deadline also say what they are."""
     t = T[lang]
+    if kind == "pair":   # two marks a few days apart (phone): one label "2025-09-17 / 2025-09-24" (both dates whole)
+        return [(f"{d[0].isoformat()} / {d[1].isoformat()}", True)]
     segs = [(d.isoformat(), True)]
     if kind == "wd":
         segs.append((t["wd"], False))
@@ -145,11 +147,26 @@ def label_text(lang, kind, d) -> list[tuple[str, bool]]:
     return segs
 
 
+def merge_close(evs, days=7) -> list:
+    """Phone labels: 'formal exam passed' and 'last dated stage source' at most `days` apart get one label (the two
+    marks stay), so three dates no longer staircase round one point (visual-review-3 D8)."""
+    out, i = [], 0
+    while i < len(evs):
+        if (i + 1 < len(evs) and {evs[i][0], evs[i + 1][0]} == {"formal", "asof"}
+                and (evs[i + 1][1] - evs[i][1]).days <= days):
+            out.append(("pair", (evs[i][1], evs[i + 1][1])))
+            i += 2
+        else:
+            out.append(evs[i])
+            i += 1
+    return out
+
+
 def seg_width(bv, segs, size) -> float:
     return sum(bv.width(s, size, False, bv.cyr(s, m)) for s, m in segs) + 5 * (len(segs) - 1)
 
 
-def place(bv, cv, lang, axis, y, evs, size, check, halo=None) -> tuple[float, float]:
+def place(bv, cv, lang, axis, y, evs, size, check, halo=None, left=None) -> tuple[float, float]:
     """Labels of one row's marks. Each label sits above or below its mark (centred, or ending / starting at it), on
     lane 0 or, with a leader line, on a further lane; a leader may not cross a nearer-lane label. A depth-first search
     takes the first collision-free set in that order of preference. Returns (top, bottom) of the drawn labels."""
@@ -157,10 +174,10 @@ def place(bv, cv, lang, axis, y, evs, size, check, halo=None) -> tuple[float, fl
     lh = size + 5
     lanes = [(side, k) for k in range(3) for side in ("a", "b")]
     base = {(side, k): (y - 11 - k * lh if side == "a" else y + size + 9 + k * lh) for side, k in lanes}
-    lo, hi = bv.PAD + 2, axis.x(check) - 6   # labels stay left of the check line
+    lo, hi = (bv.PAD + 2 if left is None else left), axis.x(check) - 6   # labels stay left of the check line
     items = []
     for kind, d in evs:
-        x = axis.x(d)
+        x = axis.x(d[0]) if kind == "pair" else axis.x(d)
         segs = label_text(lang, kind, d)
         w = seg_width(bv, segs, size)
         cands = []
@@ -254,12 +271,15 @@ def key(bv, cv, lang, x0, y, maxx, size) -> float:
     k = T[lang]["key"]
     C = bv.C
     x = x0
-    for kind in ("filed", "formal", "asof", "wd", "deadline", "dash", "check"):
+    for kind in ("filed", "formal", "asof", "wd", "deadline", "q", "dash", "check"):
         label = k[kind]
         wd = 22 + bv.width(label, size)
         if x > x0 and x + wd > maxx:
             x, y = x0, y + size + 9
-        cv.raw(glyph(bv, kind, x + 8, y - size * 0.32))
+        if kind == "q":   # the glyph itself: same "?" as at each active row's check-line end
+            cv.text(x + 8, y, "?", size + 1, "middle", 700, C["planned"])
+        else:
+            cv.raw(glyph(bv, kind, x + 8, y - size * 0.32))
         cv.text(x + 22, y, label, size, fill=C["muted"])
         x += wd + 16
     return y
@@ -342,10 +362,11 @@ def mobile(bv, lang, apps, check, build) -> str:
         y = cv.block(P + 6, y + 22, a["short_" + lang], 13, MW - 2 * P - 12, 18,
                      fill=C["planned"] if a["wd"] else C["text"])
         scratch = bv.Canvas(MW, cv.name)
-        t0, b0 = place(bv, scratch, lang, axis, 0, evs, 12, check)
+        lab = merge_close(evs)
+        t0, b0 = place(bv, scratch, lang, axis, 0, lab, 12, check, left=P + 6)   # not left of the row text (D8)
         ly = y - t0   # label band top = y: one clear line under the row title (it touched at - 14)
         row_line(bv, cv, axis, ly, a, evs, check)
-        place(bv, cv, lang, axis, ly, evs, 12, check, halo=C["bg"])
+        place(bv, cv, lang, axis, ly, lab, 12, check, halo=C["bg"], left=P + 6)
         if not a["wd"]:
             cv.text(axis.x(check) + 7, ly + 5, "?", 13, weight=700, fill=C["planned"])
         y = ly + b0 + 10
