@@ -12,6 +12,14 @@ an application is a triangle on the station it has reached. Marks (shape + word,
     triangle = application (current position)   dot = stage passed   dashed ring = not reached
     dashed segment + "?" = not confirmed after the last documented step   x = withdrawn (row muted, number struck)
 
+Semantic colour map (theme tokens; a status colour is never reused as decoration):
+    accent2 (violet)   application: triangle, invention box, "applications" chip
+    accent (blue)      stage passed (dot); records and links that are not applications (press, US Copyright boxes)
+    planned (grey)     not reached (dashed ring), not confirmed after (dashes + "?"), words of a withdrawn filing
+    blocked (red)      withdrawn: the x mark only (the hero summary chip is the one place its text takes the colour)
+    implemented (gold) dates, the check line, caution (disclaimer icon, amber lead, "no effect established")
+    verified (green)   banned: reads as "granted" (guard() fails the build)
+
 Writes docs/assets/visuals/:
     hero-banner[-mobile].<lang>.svg      portfolio-map[-mobile].<lang>.svg
     app-<id>[-mobile].<lang>.svg         icons/<name>.svg
@@ -88,7 +96,7 @@ S = {
                  wd="withdrawn", wd_app="withdrawn application"),
         st_wd_short="+{w} withdrawn",
         st_count="{i} {s}: {n}", st_count_wd="{i} {s}: {n} (+{w} withdrawn)",
-        map_kicker="ASRP PATENTS HUB", map_title="Applications by stage",
+        map_title="Applications by stage",
         map_asof="Stage date per filing (right column; latest {d}); not confirmed after",
         map_note="Application ≠ patent. No decision to grant is documented for any filing. None is a certified medical device.",
         col_app="Application", col_date="Stage as of", stations_key="Stations",
@@ -119,7 +127,7 @@ S = {
                  wd="отозвана", wd_app="отозванная заявка"),
         st_wd_short="+{w} отозвана",
         st_count="{i} {s}: {n}", st_count_wd="{i} {s}: {n} (+{w} отозвана)",
-        map_kicker="ПАТЕНТНЫЙ ХАБ ASRP", map_title="Заявки по стадиям",
+        map_title="Заявки по стадиям",
         map_asof="Дата стадии у каждой подачи (правая колонка; последняя {d}); позже не подтверждено",
         map_note="Заявка ≠ патент. Решение о выдаче ни по одной заявке не задокументировано. Ни одна не является сертифицированным медицинским изделием.",
         col_app="Заявка", col_date="Стадия на", stations_key="Станции",
@@ -168,7 +176,12 @@ def width(s: str, size: float, bold=False, mono=False, ls=0.0) -> float:
     return (w * (1.08 if bold else 1.0) * size + ls * len(s)) * 1.03
 
 
+RU_SHORT = re.compile(r"(?:(?<=[\s(«])|^)(в|во|с|со|к|о|об|и|а|у|по|на|не|ни|от|из|до|за)\s", re.I)
+
+
 def wrap(s: str, size: float, max_w: float, bold=False, mono=False, ls=0.0) -> list[str]:
+    if CYR.search(s):   # a Russian line never ends on a short preposition / particle: glue it to the next word
+        s = RU_SHORT.sub(lambda m: m[1] + "\u00a0", s)
     lines, cur = [], ""
     for word in (w for w in s.split(" ") if w):   # split on plain spaces only: NBSP keeps "3 Formal" together
         cand = f"{cur} {word}".strip()
@@ -193,7 +206,9 @@ class Canvas:
     def raw(self, s: str):
         self.o.append(s)
 
-    def text(self, x, y, s, size, anchor="start", weight=400, fill=None, mono=False, ls=0.0) -> float:
+    def text(self, x, y, s, size, anchor="start", weight=400, fill=None, mono=False, ls=0.0, halo=None) -> float:
+        """halo = a token colour drawn as a stroke behind the glyphs (paint-order), so a grid line never runs through
+        the text."""
         s = str(s)
         mono = cyr(s, mono)
         if size < FLOOR[self.w]:
@@ -205,19 +220,22 @@ class Canvas:
         self.boxes.append((x0, y - size * 0.76, x0 + wd, y + size * 0.2, s))
         fam = MONO if mono else FONTS["sans"]
         extra = f' letter-spacing="{ls}"' if ls else ""
+        if halo:
+            extra += f' paint-order="stroke" stroke="{halo}" stroke-width="4" stroke-linejoin="round"'
         self.o.append(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" font-weight="{weight}" '
                       f'text-anchor="{anchor}" font-family="{escape(fam)}" fill="{fill or C["text"]}"{extra}>'
                       f'{escape(s, quote=False)}</text>')
         return wd
 
-    def block(self, x, y, s, size, max_w, lh, weight=400, fill=None, mono=False, ls=0.0, max_lines=None) -> float:
+    def block(self, x, y, s, size, max_w, lh, weight=400, fill=None, mono=False, ls=0.0, max_lines=None,
+              halo=None) -> float:
         """Wrapped text from baseline y; returns the baseline after the last line + lh."""
         mono = cyr(s, mono)   # decided for the whole block, so a wrapped Latin tail does not switch font
         lines = wrap(s, size, max_w, weight >= 600, mono, ls)
         if max_lines and len(lines) > max_lines:
             fail(f"{self.name}: '{s[:40]}…' needs {len(lines)} lines, budget {max_lines}")
         for ln in lines:
-            self.text(x, y, ln, size, "start", weight, fill, mono, ls)
+            self.text(x, y, ln, size, "start", weight, fill, mono, ls, halo)
             y += lh
         return y
 
@@ -319,7 +337,7 @@ def chip(cv: Canvas, x, yc, label, col, size, glyph=None, mono=False, rect=False
     wd = width(label, size, bold, mono) * (1.0 if mono else CHIP_FIT) + 16 + gx + (1 if glyph else 0)   # mono estimate (0.61 em) is exact
     rx = 6 if rect else h / 2
     cv.raw(f'<rect x="{x:.1f}" y="{yc - h / 2:.1f}" width="{wd:.1f}" height="{h}" rx="{rx}" fill="{C["bg"]}" '
-           f'stroke="{col}" stroke-opacity="{1 if rect else .7}" stroke-width="1.4"/>')
+           f'stroke="{col}" stroke-width="{1.4 if rect else 1.2}"/>')   # full-opacity token edge, no blended colour
     if glyph:
         cv.raw(glyph(x + 16, yc))
     cv.text(x + 9 + gx, yc + size * 0.36, label, size, weight=700 if bold else 400,
@@ -525,7 +543,7 @@ def number(cv: Canvas, x, y, a, size) -> float:
     col = C["planned"] if a["wd"] else C["text"]
     wd = cv.text(x, y, a["number"], size, weight=700, fill=col, mono=True)
     if a["wd"]:
-        cv.raw(f'<path d="M{x - 2:.1f} {y - size * 0.32:.1f}H{x + wd + 2:.1f}" stroke="{C["planned"]}" stroke-width="1.5"/>')
+        cv.raw(f'<path d="M{x - 2:.1f} {y - size * 0.30:.1f}H{x + wd + 2:.1f}" stroke="{C["planned"]}" stroke-width="1"/>')
     return wd
 
 
@@ -542,6 +560,24 @@ def station_header(cv: Canvas, lang, x0, dx, y, size) -> float:
             yy += size + 3
         end = max(end, yy)
     return end
+
+
+# ------------------------------------------------------------------ figure header (one for every data figure)
+KICKER = {"en": "ASRP PATENTS HUB", "ru": "ПАТЕНТНЫЙ ХАБ ASRP"}
+LEAD_MAX = 760      # desktop lead measure: ~85 characters at 15 units
+
+
+def fig_header(cv: Canvas, x, w, title, lead, mobile=False) -> float:
+    """Kicker, title, amber lead: the same header on the portfolio map, timeline, link map and status panel.
+    Returns the baseline after the lead + its line height."""
+    k = KICKER[cv.lang]
+    if mobile:
+        y = cv.block(x, 32, k, 12, w, 17, weight=700, fill=C["accent2"], ls=1.2)
+        y = cv.block(x, y + 14, title, 22, w, 28, weight=700)
+        return cv.block(x, y, lead, 13, w, 18, weight=700, fill=C["implemented"])
+    cv.text(x, 38, k, 14, weight=700, fill=C["accent2"], ls=1.5)
+    cv.text(x, 72, title, 26, weight=700)
+    return cv.block(x, 98, lead, 15, min(w, LEAD_MAX), 20, weight=700, fill=C["implemented"])
 
 
 # ------------------------------------------------------------------ portfolio map
@@ -583,9 +619,7 @@ def family_notes(lang, f) -> list[str]:
 def portfolio(lang, apps, fams, asof):
     t = S[lang]
     cv = Canvas(W, f"portfolio-map.{lang}")
-    cv.text(28, 38, t["map_kicker"], 14, weight=700, fill=C["accent2"], ls=1.5)
-    cv.text(28, 72, t["map_title"], 26, weight=700)
-    y = cv.block(28, 98, t["map_asof"].format(d=asof), 15, W - 56, 20, weight=700, fill=C["implemented"])
+    y = fig_header(cv, 28, W - 56, t["map_title"], t["map_asof"].format(d=asof))
     y = note_strip(cv, lang, 28, y - 6, W - 56, 14, 20) + 34
     x0, dx = 366, 114
     cv.text(28, y, t["col_app"], 14, weight=700, fill=C["muted"])
@@ -618,9 +652,7 @@ def portfolio_mobile(lang, apps, fams, asof):
     t = S[lang]
     cv = Canvas(MW, f"portfolio-map-mobile.{lang}")
     P = 16
-    y = cv.block(P, 32, t["map_kicker"], 12, MW - 2 * P, 17, weight=700, fill=C["accent2"], ls=1.2)
-    y = cv.block(P, y + 14, t["map_title"], 22, MW - 2 * P, 28, weight=700)
-    y = cv.block(P, y, t["map_asof"].format(d=asof), 13, MW - 2 * P, 18, weight=700, fill=C["implemented"])
+    y = fig_header(cv, P, MW - 2 * P, t["map_title"], t["map_asof"].format(d=asof), mobile=True)
     y = note_strip(cv, lang, P, y - 4, MW - 2 * P, 13, 18) + 26
     key = f"{t['stations_key']}: " + " · ".join(f"{i + 1}\u00a0{s}" for i, s in enumerate(t["stations"]))
     y = cv.block(P, y, key, 12, MW - 2 * P, 17, fill=C["muted"])
@@ -780,10 +812,10 @@ ICON_BODY = {
                           f'<path d="M37 31 A7 7 0 1 0 37 41" stroke="{C["text"]}" {SW}/>'),
     "overview": lambda: (_frame(C["accent"]) +
                          f'<circle cx="32" cy="32" r="17" stroke="{C["accent"]}" {SW}/>'
-                         f'<path d="M32 18 L36 32 L32 46 L28 32 Z" fill="{C["implemented"]}"/>'
+                         f'<path d="M32 18 L36 32 L32 46 L28 32 Z" fill="{C["accent2"]}"/>'
                          f'<circle cx="32" cy="32" r="3" fill="{C["text"]}"/>'),
-    "structure": lambda: (_frame(C["implemented"]) +
-                          f'<path d="M14 18 H25 L28 22 H40 V30 H14 Z" stroke="{C["implemented"]}" {SW}/>'
+    "structure": lambda: (_frame(C["accent"]) +
+                          f'<path d="M14 18 H25 L28 22 H40 V30 H14 Z" stroke="{C["accent"]}" {SW}/>'
                           f'<path d="M20 30 V48 M20 38 H30 M20 48 H30" stroke="{C["muted"]}" {SW}/>'
                           f'<rect x="31" y="34" width="16" height="8" rx="2" stroke="{C["accent"]}" {SW}/>'
                           f'<rect x="31" y="44" width="16" height="8" rx="2" stroke="{C["accent"]}" {SW}/>'),
