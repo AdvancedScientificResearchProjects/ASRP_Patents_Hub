@@ -152,6 +152,21 @@ class CardsTest(unittest.TestCase):
                 self.assertRegex(t, r"(?i)not confirmed after|не подтвержден\w*")
 
 
+class CardGeometryTest(unittest.TestCase):
+    """visual-review-5 W2: the family name wraps in the left column and never runs under the STAGE column."""
+    def test_name_lines_stay_left_of_stage_column(self):
+        import yaml
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_visuals as bv
+        m = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        sx = 590
+        for f in m["families"]:
+            for lang in ("en", "ru"):
+                for ln in bv.wrap(f["name_" + lang], 16, sx - 68):
+                    with self.subTest(f=f["id"], l=lang):
+                        self.assertLessEqual(44 + bv.width(ln, 16), sx - 16, ln)
+
+
 class SvgTest(unittest.TestCase):
     def test_svgs_exist(self):
         self.assertTrue(svgs())
@@ -376,6 +391,10 @@ class VisualReview4Test(unittest.TestCase):
                 self.assertTrue(boxes, name)
                 for num, (rect, lines, attrs) in boxes.items():
                     with self.subTest(f=name, cp=num):
+                        note = ("search link only", "ссылка на поиск")   # W1 note: a fifth line of the VAu box only
+                        keep = [i for i, x in enumerate(lines) if x not in note]
+                        lines, attrs_all = [lines[i] for i in keep], attrs
+                        attrs = [attrs[i] for i in keep]
                         title = self.cps[num]["title_official"]
                         n, acc = 0, ""
                         while acc != title:
@@ -546,8 +565,25 @@ class StatusPanelTest(unittest.TestCase):
         for a in wd:
             self.assertIn(a["stage_as_of"].isoformat(), d)
         self.assertIn(f"older than {hub['stale_after_days']} days: {old} of {len(act)}", d)
-        self.assertIn(f"{us} US Copyright", d)
+        self.assertIn(f"US Copyright: {us} registrations found in the register", d)
         self.assertIn(f"Last registry check: {hub['check_date'].isoformat()}", d)
+
+    def test_found_vs_linked_count(self):
+        """visual-review-5 W1: a registration without a record control number is 'found', but has no per-record link."""
+        import yaml
+        m = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        cps = [c for c in m["copyrights"] if c.get("publish") is True]
+        linked = sum(1 for c in cps if c.get("official_record"))
+        self.assertLess(linked, len(cps))
+        for n, word in (("status-panel.en.svg", f"per-record link for {linked}"),
+                        ("status-panel-mobile.en.svg", f"per-record link for {linked}"),
+                        ("status-panel.ru.svg", f"для {linked}"), ("status-panel-mobile.ru.svg", f"для {linked}")):
+            t = read(os.path.join(ROOT, "docs/assets/visuals", n))
+            body = " ".join(re.findall(r">([^<]+)</t(?:ext|span)>", t.split("</desc>", 1)[1]))
+            with self.subTest(f=n):
+                self.assertIn(word, body)
+        for n in ("link-map.en.svg", "link-map-mobile.en.svg"):
+            self.assertIn("search link only", read(os.path.join(ROOT, "docs/assets/visuals", n)), n)
 
     def test_readme_status_section_after_applications(self):
         """Art direction P1: the landing goes hero -> passport -> Read this first; the panel has its own section

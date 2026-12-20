@@ -591,8 +591,8 @@ copyrights:
     official_url: https://publicrecords.copyright.gov/
     official_record: null
     verified: 2026-12-19
-    verified_note_en: listed per the corporate registry (as of 2026-11-20); the register search on 2026-12-19 returned no control number
-    verified_note_ru: указана по корпоративному реестру (на 2026-11-20); поиск в реестре 2026-12-19 контрольного номера не дал
+    verified_note_en: Found in the US Copyright Office public records search on 2026-12-19; record control number not captured, so only the register search is linked.
+    verified_note_ru: Найдена в поиске по публичным записям US Copyright Office 2026-12-19; контрольный номер записи не зафиксирован, поэтому дана ссылка только на поиск по реестру.
     # source: fact us-copyrights.carried-as-is-note (as of 2026-11-20)
     note_en: Registered by the company as a work; it is not a patent application. The related applications were filed by ASRP researchers as individuals.
     note_ru: Зарегистрирована компанией как произведение; это не патентная заявка. Связанные заявки поданы исследователями ASRP как физическими лицами.

@@ -50,7 +50,7 @@ Registrations with the U.S. Copyright Office related to the application families
 | Registration date | 2026-01-04 |
 | Claimant | Advanced Scientific Research Projects LLC |
 | Related application family | [ASRP.art (Axionetic Sensing Reactions Platform in Art)](../applications/README.md#axionetic-art) |
-| Official record | [U.S. Copyright Public Records: search the register for VAu001586295](https://publicrecords.copyright.gov/) — listed per the corporate registry (as of 2026-11-20); the register search on 2026-12-19 returned no control number |
+| Official record | [U.S. Copyright Public Records: search the register for VAu001586295](https://publicrecords.copyright.gov/) — Found in the US Copyright Office public records search on 2026-12-19; record control number not captured, so only the register search is linked. |
 | Note | Registered by the company as a work; it is not a patent application. The related applications were filed by ASRP researchers as individuals. |
 
 

@@ -742,12 +742,12 @@ def card(lang, a, fam):
     cv = Canvas(W, f"app-{a['id']}.{lang}")
     nw = number(cv, 44, 62, a, 20)
     y = card_chips(cv, lang, a, 44 + nw + 16, 55, W - 40, 14)
-    y = cv.block(44, y + 38, fam["name_" + lang], 16, W - 88, 21)
+    sx = 590
+    y = cv.block(44, y + 38, fam["name_" + lang], 16, sx - 68, 21)   # left column only: never under STAGE (visual-review-5 W2)
     x0, dx = 76, 110
     ry = y + 24
     track(cv, lang, a, x0, dx, ry, r=7, words=False)   # the stage text beside it says "withdrawn"
     ly = station_header(cv, lang, x0, dx, ry + 34, 14)
-    sx = 590
     cv.text(sx, y + 2, t["stage"], 14, weight=700, fill=C["muted"], ls=1.2)
     sy = cv.block(sx, y + 24, flat(a["stage_" + lang]), 14, W - sx - 44, 19, max_lines=5)
     # as-of pill + "not confirmed after" under the stage text (right column), not in a band below both columns

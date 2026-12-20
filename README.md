@@ -73,7 +73,7 @@ Every stage is given with the date of its source and is **not confirmed after th
 
 <details><summary>Figure description: ASRP Patents Hub — registry status</summary>
 
-Registry status panel of the ASRP Patents Hub. Each value carries its own date and is not confirmed after it; applications, not patents. Filings by stage: Substantive exam: 3, stage as of 2026-07-14; Formal exam: 3, stage as of 2025-09-24 – 2026-07-14; Registration: 0 (+1 withdrawn), stage as of 2026-05-12. Grants documented: 0 (latest stage date 2026-07-14). Withdrawn: 1 (PCT/KZ2026/000010 (PCT): deemed withdrawn 2026-05-12). Stage data older than 150 days: 6 of 6 active filings, measured against the fixed build date 2026-12-20. Official public records linked: 0 Kazpatent, 3 US Copyright; 1 without a control number found; checked 2026-12-19. Last registry check: 2026-12-19.
+Registry status panel of the ASRP Patents Hub. Each value carries its own date and is not confirmed after it; applications, not patents. Filings by stage: Substantive exam: 3, stage as of 2026-07-14; Formal exam: 3, stage as of 2025-09-24 – 2026-07-14; Registration: 0 (+1 withdrawn), stage as of 2026-05-12. Grants documented: 0 (latest stage date 2026-07-14). Withdrawn: 1 (PCT/KZ2026/000010 (PCT): deemed withdrawn 2026-05-12). Stage data older than 150 days: 6 of 6 active filings, measured against the fixed build date 2026-12-20. Official public records: 0 Kazpatent linked; US Copyright: 3 registrations found in the register, per-record link for 2; checked 2026-12-19. Last registry check: 2026-12-19.
 
 </details>
 
