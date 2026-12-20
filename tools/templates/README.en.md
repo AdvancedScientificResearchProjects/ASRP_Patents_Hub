@@ -69,13 +69,13 @@ Every link is navigation, not evidence: a linked study does not validate an appl
 
 {{DESCRIPTION}}
 
-```
+```text
 asrp.patents-hub/
-├── README.md, README.ru.md   this landing page (generated from tools/templates/)
-├── metadata.yaml             source of truth: families, applications, copyright registrations, passport
-├── docs/                     generated pages: applications/, copyrights/, knowledge/, agents/, data/
-├── knowledge/                public knowledge corner (ASRP knowledge standard 1.2): public registry facts only
-└── tools/                    generators: build_pages.py, build_knowledge.py, build_visuals.py, check_links.py
+├── README.md     this page (+ README.ru.md), from tools/templates/
+├── metadata.yaml source of truth: applications, copyrights
+├── docs/         generated pages: applications, copyrights, …
+├── knowledge/    knowledge corner 1.2: public registry facts
+└── tools/        generators: build_*.py, check_links.py
 ```
 
 Every page under `docs/`, both READMEs, `llms.txt` and `knowledge/` are generated from `metadata.yaml`; never edit them by hand. Application texts, claims, abstracts, descriptions, figures and office correspondence are not in this repository.

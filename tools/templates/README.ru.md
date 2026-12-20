@@ -69,13 +69,13 @@
 
 {{DESCRIPTION}}
 
-```
+```text
 asrp.patents-hub/
-├── README.md, README.ru.md   эта страница (генерируется из tools/templates/)
-├── metadata.yaml             источник истины: семейства, заявки, регистрации, паспорт
-├── docs/                     сгенерированные страницы: applications/, copyrights/, knowledge/, agents/, data/
-├── knowledge/                публичный уголок знаний (стандарт знаний ASRP 1.2): только публичные факты реестра
-└── tools/                    генераторы: build_pages.py, build_knowledge.py, build_visuals.py, check_links.py
+├── README.md     эта страница (+ README.ru.md), из tools/templates/
+├── metadata.yaml источник истины: заявки, регистрации
+├── docs/         сгенерированные страницы: заявки, регистрации, …
+├── knowledge/    уголок знаний 1.2: публичные факты реестра
+└── tools/        генераторы: build_*.py, check_links.py
 ```
 
 Все страницы в `docs/`, оба README, `llms.txt` и `knowledge/` генерируются из `metadata.yaml`; вручную их не правят. Тексты заявок, формулы, рефераты, описания, чертежи и переписка с ведомством в этом репозитории не хранятся.
