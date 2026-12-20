@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+.DS_Store
+# closed material never enters this repository
+*.docx
+*.doc
+*.pdf
+tools/closed-repos.local.txt

@@ -1,0 +1,51 @@
+schema: asrp.project_bootstrap.v1
+# Machine-independent: no absolute paths, no generation time. Paths are relative to the repository
+# root of a checkout at <workspace>/asrp.patents-hub, with the control-plane repositories as siblings.
+project:
+  name: asrp.patents-hub
+  proposed_name: ASRP_Patents_Hub   # proposed name; not adopted
+  path: .
+  repository_name: asrp.patents-hub
+  repository_id: asrp.patents-hub
+  github: https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub
+  visibility: private               # 2026-12-19: stays private for now
+  level: legal
+  role: registry hub — patent applications by ASRP researchers (filed as individuals) and related US copyright registrations; holds no application texts
+control_plane:
+  agent_hierarchy:
+    status: FOUND
+    path: ../ASRP_Agents_Hierarchy
+    github: null
+    visibility: private
+    policy: used in place, never copied
+  model_vault:
+    status: FOUND
+    path: ../ASRP_Open_AI_Models_Vault
+    github: null
+    visibility: private
+    policy: models are used in place from the Vault, never copied
+    configured_binding: NOT_CONFIGURED
+    verified_binding: NOT_VERIFIED
+    runtime_readiness: NOT_PROBED
+repository_standard:
+  adopted: true
+  version: 1.0.0
+  reference_standard_doc: ../ASRP_Agents_Hierarchy/docs/standards/ASRP_REPOSITORY_STANDARD.md
+  adopted_on: '2026-12-19'
+  open_gaps:
+    - official KZ/PCT public records not linked (official_url null; registers not searched automatically)
+project_agent_profile:
+  status: NOT_BOUND
+  path: null
+  schema: null
+  central_source: null
+  central_available: false
+related:
+  memory: {github: null, visibility: private}
+  research_hub: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
+  registry_metadata: metadata.yaml
+  knowledge_corner: knowledge/
+runtime_bootstrap_files:
+  AGENTS.md: true
+  CLAUDE.md: true
+  opencode_config: false

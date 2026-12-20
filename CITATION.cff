@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this registry, please cite it as below."
+title: "ASRP Patents Hub: registry of patent applications by ASRP researchers and related US copyright registrations"
+type: dataset
+authors:
+  - name: "Advanced Scientific Research Projects LLC"
+    alias: "Advanced Scientific Research Projects (ASRP)"
+    website: "https://asrp.tech"
+repository-code: "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub"
+url: "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: 2026-12-19
+abstract: >-
+  A registry of patent applications filed by ASRP researchers as individuals (Kazpatent national
+  applications and one PCT application) and of related US copyright registrations: number, title,
+  filing date, office and stage with the date of its source. These are applications, not granted
+  patents; no application text is included.

@@ -1,0 +1,549 @@
+# metadata.yaml — asrp.patents-hub (2026-12-19)
+# Machine-readable source of truth / Машиночитаемый источник истины.
+# Every page under docs/, both READMEs, llms.txt, docs/data/registry.jsonld and knowledge/ are generated from this file
+# by tools/build_pages.py and tools/build_knowledge.py; never edit them by hand.
+schema: asrp.patents_hub/1
+# Schema v1, modelled on asrp.research_hub/2 (ASRP_Research_Hub metadata.yaml).
+# One entry per FILING (national and PCT are separate entries joined by `family`). The application NUMBER is the primary
+# key. Incoming (вх.) numbers are office-internal and are not published here; the one exception is KZ 413554, which
+# ASRP_Research_Hub already shows as an anchor (`aliases_public`).
+# Every fact carries `# source:` = a dated office document, the Kazpatent cabinet record of 2026-07-14, a plain fact id
+# of the ASRP fact base, or a public registry file:line.
+#   "cabinet" = the Kazpatent applicant-cabinet record as of 2026-07-14; its stage dates are sync dates and its "filing
+#   date" column is partly fee/sync dates (facts kazpatent.cabinet-stage-dates-are-sync-dates,
+#   kazpatent.filing-dates-cabinet-vs-office). Where the cabinet and an office letter differ, the office letter is used
+#   and both are recorded.
+# PUBLIC fields: number, title, filing date, stage + check date, office, link to an OFFICIAL public source.
+#   Application texts, claims, abstracts, descriptions, figures, correspondence = Sensitive, NOT here.
+# No inventor / applicant names, identity numbers, addresses, payments, receipts or barcodes anywhere in this file.
+# `publish:` per entry — only `yes` entries are rendered.
+
+hub:
+  name: asrp.patents-hub           # current repository name
+  proposed_name: ASRP_Patents_Hub  # proposed name; not adopted
+  title_en: ASRP Patents Hub
+  title_ru: Патентный хаб ASRP
+  type: registry-hub               # navigation index of filings, not a store of application texts
+  status: Active
+  visibility: private              # real GitHub visibility of THIS repo (2026-12-19: stays private for now)
+  version: "2026.12"
+  check_date: 2026-12-19           # date of the last registry check (official copyright records, links)
+  organization: Advanced Scientific Research Projects LLC
+  organization_alternate: ASRP
+  organization_ror: https://ror.org/03v7hjb52
+  website: https://asrp.tech
+  email: info@asrp.tech
+  # ASRP ecosystem (same block as ASRP_Research_Hub). `public` = real GitHub visibility, checked 2026-12-19.
+  # Only public: true entries are rendered.
+  ecosystem:
+    - repo: ASRP_Research_Hub
+      public: true
+      role_en: "the ASRP research registry: studies, publications and reports, with the applications each study is linked to"
+      role_ru: "научный реестр ASRP: исследования, публикации и отчёты, со ссылками на связанные заявки"
+    - repo: ASRP_Ecosystem_Marketing
+      public: true
+      role_en: "the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support"
+      role_ru: "хаб экосистемы ASRP — что построено, чем это подкреплено, как стать партнёром или поддержать"
+    - repo: ASRP_ASRP.media_Documents
+      public: true
+      role_en: "media catalogue, interviews, articles and research pieces about ASRP"
+      role_ru: "медиакаталог: интервью, статьи и материалы об ASRP"
+    - repo: ASRP_ASRP.press_Documents
+      public: true
+      role_en: "press and publication documents"
+      role_ru: "документы прессы и публикаций"
+    - repo: ASRP_Arcanum12th_Documents
+      public: true
+      role_en: "Arcanum 12th documents"
+      role_ru: "документы Arcanum 12th"
+    - repo: asrp.courses-hub       # PRIVATE (checked 2026-12-19) — not rendered until public
+      public: false
+      role_en: "ASRP courses hub"
+      role_ru: "хаб курсов ASRP"
+  # Framing lines — shown on the landing page, every application card and llms.txt.
+  framing_en:
+    - "These are patent APPLICATIONS, not patents. No grant is documented (as of each card's source date; not confirmed after)."
+    - "Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06)."
+    - "An application is an intellectual-property claim; it is not scientific validation of the effects it describes."
+    - "None of the described systems is a medical device; nothing here is medical advice."
+    - "Every status carries the date of the source it rests on and is not confirmed after that date."
+  framing_ru:
+    - "Это патентные ЗАЯВКИ, а не патенты. Выдача не задокументирована (на дату источника в каждой карточке; позже не подтверждено)."
+    - "Поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована (на 2026-06-06)."
+    - "Заявка — это заявление права на изобретение, а не научное подтверждение описанных в ней эффектов."
+    - "Ни одна из описанных систем не является медицинским изделием; ничто здесь не является медицинской рекомендацией."
+    - "Каждый статус указан с датой источника и после этой даты не подтверждён."
+  # source (framing): facts kazpatent.no-granted-patents, patent-portfolio.individual-applicants-rule,
+  #   asrp-too-pnir-kazakhstan.no-assignment-document (as of 2026-06-06), research-hub.kc-patent-application-is-not-validation
+  description_en: >-
+    A registry of the patent applications filed by ASRP researchers (as individuals) with the Kazakhstan patent office
+    (Kazpatent: national applications and one PCT application through the receiving office), and of related US Copyright
+    registrations. It records number, official title, filing date, stage with its check date, and links to official
+    public records where they exist and to ASRP studies. It does not publish application texts.
+  description_ru: >-
+    Реестр патентных заявок, поданных исследователями ASRP (как физическими лицами) в патентное ведомство Казахстана
+    (Казпатент: национальные заявки и одна заявка PCT через получающее ведомство), и связанных регистраций US Copyright.
+    Фиксирует номер, официальное название, дату подачи, стадию с датой проверки и ссылки на официальные публичные записи
+    (если они есть) и на исследования ASRP. Тексты заявок не публикуются.
+
+# ASRP_Research_Hub studies the applications are linked to (titles copied from its metadata.yaml, 2026-12-19).
+research_hub:
+  repo: ASRP_Research_Hub
+  studies:
+    hyperbolic-agricultural: {title_en: "Hyperbolic Field — Agricultural", title_ru: "Hyperbolic Field — сельскохозяйственное"}
+    hyperbolic-blood-plasma: {title_en: "Hyperbolic Field — Blood Plasma", title_ru: "Hyperbolic Field — плазма крови"}
+    hyperbolic-saccharomyces: {title_en: "Hyperbolic Field — Saccharomyces cerevisiae", title_ru: "Hyperbolic Field — дрожжи Saccharomyces cerevisiae"}
+    hyperbolic-daat-crystal: {title_en: "Hyperbolic Field — DAAT Crystal", title_ru: "Hyperbolic Field — кристалл DAAT"}
+    hyperbolic-platform: {title_en: "Hyperbolic Field — Platform (theoretical umbrella)", title_ru: "Hyperbolic Field — платформа (теоретический зонтик)"}
+    global-forecasting-system: {title_en: "Global Forecasting System (GFS)", title_ru: "Глобальная система прогнозирования (GFS)"}
+    axionetic-art: {title_en: "Axionetic Sensing Reactions Platform in Art (ASRP.art)", title_ru: "Искусство и сознание (ASRP.art)"}
+    asrp-drift: {title_en: "ASRP.drift (neurointegration core)", title_ru: "ASRP.drift (ядро нейроинтеграции)"}
+    inspira-x: {title_en: "Inspira-X (respiratory analysis)", title_ru: "Inspira-X (респираторный анализ)"}
+  # source: asrp.research-hub/metadata.yaml:181-451 (studies[].title_en/ru); patents[] at :626-679
+
+# Offices / Ведомства
+offices:
+  - id: kazpatent
+    name_en: National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan
+    name_ru: Национальный институт интеллектуальной собственности (Казпатент), Республика Казахстан
+    public_register_url: null   # bulletin and register not searched automatically (2026-12-19)
+  - id: kazpatent-ro
+    name_en: Kazpatent as PCT receiving office (RO/KZ)
+    name_ru: Казпатент как получающее ведомство PCT (RO/KZ)
+    public_register_url: null   # WIPO Patentscope not searched automatically (2026-12-19)
+  - id: us-copyright-office
+    name_en: U.S. Copyright Office
+    name_ru: Бюро авторского права США (U.S. Copyright Office)
+    public_register_url: https://publicrecords.copyright.gov/
+    note_en: A copyright registration registers a work (text, painting, course); it is not a patent and not a patent application.
+    note_ru: Регистрация авторского права регистрирует произведение (текст, картину, курс); это не патент и не патентная заявка.
+    # source: fact us-copyrights.not-a-patent
+
+# Families / Семейства — one invention line, possibly several filings.
+families:
+  # names: ASRP_Research_Hub metadata.yaml patents[] (:629-677) and studies[] titles
+  - id: fbhfs
+    name_en: Fractal Biomedical Hyperbolic Field System (FBHFS)
+    name_ru: Фрактальная биомедицинская система гиперболических полей (ФБСГП)
+  - id: gfs
+    name_en: Global Forecasting System (GFS)
+    name_ru: Глобальная система прогнозирования (GFS)
+  - id: biophotonic
+    name_en: Biophotonic Neurodiagnostic System
+    name_ru: Биофотонная нейродиагностическая система
+  - id: axionetic-art
+    name_en: ASRP.art (Axionetic Sensing Reactions Platform in Art)
+    name_ru: ПНИР.искусство (ASRP.art)
+  - id: drift
+    name_en: ASRP.drift (Advanced Synchro-Resonance Platform)
+    name_ru: ПНИР.дрифт (ASRP.drift)
+  - id: inspira-x
+    name_en: Inspira-X (respiratory analysis)
+    name_ru: Inspira-X (анализ дыхания)
+  - id: body-food-system
+    name_en: Body Food System (BFS)
+    name_ru: Body Food System (BFS)
+
+# Applications / Заявки — one entry per filing.
+# state: pending | withdrawn | unconfirmed — drives the publication line on the card (no promise for withdrawn filings).
+# stage_as_of + not_confirmed_after_*: every stage is shown with its date and "not confirmed after".
+# track: {step: registration|formal|substantive, state: current|passed_then_unknown|withdrawn, passed: {<step>: <date>},
+#   deadline: <office reply deadline>} — the stage as the figures draw it (tools/build_visuals.py). "decision" is never a step.
+applications:
+
+  # ---------------------------------------------------------------- FBHFS
+  - id: kz-2025-1095-1
+    family: fbhfs
+    publish: yes
+    number: KZ 2025/1095.1
+    aliases_public: []
+    office: kazpatent
+    kind: national
+    state: pending
+    title_official_ru: ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS)
+    # source: cabinet 2026-07-14
+    title_en: Fractal biomedical system of hyperbolic fields (FBHFS)   # faithful translation, not an official title
+    short_en: FBHFS
+    short_ru: ФБСГП
+    filing_date: 2025-11-08
+    filing_date_source: office letter (notice of 2026-05-18)   # source: fact fbhfs-patent.filed-2025-11-08
+    filing_date_cabinet: 2025-11-07                             # source: cabinet 2026-07-14; fact kazpatent.filing-dates-cabinet-vs-office
+    stage_en: Substantive examination (formal examination passed 2026-03-18)
+    stage_ru: Экспертиза по существу (формальная экспертиза пройдена 2026-03-18)
+    stage_as_of: 2026-07-14
+    stage_source: Kazpatent cabinet 2026-07-14; formal-examination result per office letter 2026-03-18
+    track: {step: substantive, state: current, passed: {formal: 2026-03-18}}   # figures; mirrors stage_* above
+    stage_source_ru: кабинет Казпатента 2026-07-14; результат формальной экспертизы по письму ведомства 2026-03-18
+    # source: facts fbhfs-patent.stage, fbhfs-patent.formal-exam-positive-2026-03-18; cabinet 2026-07-14
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
+    official_url: null               # no official public record linked yet (registers not searched automatically, 2026-12-19)
+    number_history_en: null
+    number_history_ru: null
+    medical_disclaimer_en: Not a medical device and not a medical treatment; nothing here is medical advice.
+    medical_disclaimer_ru: Не медицинское изделие и не метод лечения; ничто здесь не является медицинской рекомендацией.
+    note_en: The link to the hyperbolic-field studies is the applicants' own statement.
+    note_ru: Связь с исследованиями гиперболического поля — утверждение самих заявителей.
+    # source: fact fbhfs-patent.plasma-crystal-link-claimed; asrp.research-hub/metadata.yaml:658-666
+    links:
+      research_hub_patent: kz-2025-1095-1   # anchor on ASRP_Research_Hub docs/patents/README.md
+      research_hub_studies: [hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces, hyperbolic-daat-crystal, hyperbolic-platform]
+      # source: asrp.research-hub/metadata.yaml:671
+      courses: []
+      press:
+        - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
+          anchor: patent-portfolio--патентный-портфель
+          label_en: cross-reference in the ASRP press archive
+          label_ru: перекрёстная ссылка в архиве прессы ASRP
+      # provenance (fact ids): fbhfs-patent.number-and-filing, fbhfs-patent.stage, fbhfs-patent.filed-2025-11-08,
+      #   fbhfs-patent.formal-exam-positive-2026-03-18, fbhfs-patent.plasma-crystal-link-claimed, kazpatent.filing-dates-cabinet-vs-office
+      us_copyrights: []
+
+  # ---------------------------------------------------------------- GFS
+
+  - id: kz-2025-1096-1
+    family: gfs
+    publish: yes
+    number: KZ 2025/1096.1
+    aliases_public: []
+    office: kazpatent
+    kind: national
+    state: pending
+    title_official_ru: ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)
+    # source: cabinet 2026-07-14
+    title_en: Global forecasting system (GFS)
+    short_en: GFS
+    short_ru: ГСП (GFS)              # as ASRP_Research_Hub patents.name_ru
+    filing_date: 2025-11-08
+    filing_date_source: office letters and applicant correspondence   # source: fact gfs-patent.refiled-2025-11-08
+    filing_date_cabinet: 2025-11-07                                   # source: cabinet 2026-07-14
+    stage_en: Substantive examination
+    stage_ru: Экспертиза по существу
+    stage_as_of: 2026-07-14
+    stage_source: Kazpatent cabinet 2026-07-14 (no formal-examination notice among the documents)
+    track: {step: substantive, state: current}   # figures; mirrors stage_* above
+    stage_source_ru: кабинет Казпатента 2026-07-14 (уведомления о формальной экспертизе среди документов нет)
+    # source: fact gfs-patent.stage; cabinet 2026-07-14
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
+    official_url: null
+    number_history_en: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting".
+    number_history_ru: Новая подача, а не перенумерация. Связанная регистрация US Copyright (TXu002114560) называется «Global Foresight System»; в заявке — «Прогнозирования».
+    # source: facts gfs-patent.c13-withdrawn, copyright-txu002114560.official-title-foresight
+    links:
+      research_hub_patent: kz-2025-1096-1   # anchor on ASRP_Research_Hub docs/patents/README.md
+      research_hub_studies: [global-forecasting-system]   # source: asrp.research-hub/metadata.yaml:643
+      courses: []
+      press:
+        - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
+          anchor: patent-portfolio--патентный-портфель
+          label_en: cross-reference in the ASRP press archive
+          label_ru: перекрёстная ссылка в архиве прессы ASRP
+      # provenance (fact ids): gfs-patent.number-and-filing, gfs-patent.stage, gfs-patent.refiled-2025-11-08,
+      #   research-hub.kc-gfs-patent-applicants-individuals-not-llp
+      us_copyrights: [TXu002114560]
+
+  # ---------------------------------------------------------------- Biophotonic
+  - id: kz-2025-1097-1
+    family: biophotonic
+    publish: yes
+    number: KZ 2025/1097.1
+    aliases_public: []
+    office: kazpatent
+    kind: national
+    state: pending
+    title_official_ru: БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
+    # source: cabinet 2026-07-14
+    title_en: Biophotonic optical neurodiagnostic system
+    short_en: Biophotonic
+    short_ru: Биофотонная система
+    filing_date: 2025-11-08
+    filing_date_source: applicant document and cabinet agree   # source: fact biophotonic-patent.filed-2025-11-08; cabinet 2026-07-14
+    stage_en: Substantive examination
+    stage_ru: Экспертиза по существу
+    stage_as_of: 2026-07-14
+    stage_source: Kazpatent cabinet 2026-07-14
+    track: {step: substantive, state: current}   # figures; mirrors stage_* above
+    stage_source_ru: кабинет Казпатента 2026-07-14
+    # source: fact biophotonic-patent.stage; cabinet 2026-07-14
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
+    official_url: null
+    number_history_en: null
+    number_history_ru: null
+    medical_disclaimer_en: Not a medical device and not a diagnostic tool; the application describes a proposed system.
+    medical_disclaimer_ru: Не медицинское изделие и не диагностический инструмент; заявка описывает предлагаемую систему.
+    links:
+      research_hub_patent: kz-2025-1097-1   # anchor on ASRP_Research_Hub docs/patents/README.md
+      research_hub_studies: []
+      research_hub_line_en: BCI / neural-interface and EEG diagnostics line   # source: asrp.research-hub/metadata.yaml:678
+      research_hub_line_ru: Линия BCI / ЭЭГ-диагностики
+      courses: []
+      press:
+        - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
+          anchor: patent-portfolio--патентный-портфель
+          label_en: cross-reference in the ASRP press archive
+          label_ru: перекрёстная ссылка в архиве прессы ASRP
+      # provenance (fact ids): biophotonic-patent.number-and-filing, biophotonic-patent.stage, biophotonic-patent.filed-2025-11-08
+      us_copyrights: []
+
+  # ---------------------------------------------------------------- Axionetic / ASRP.art
+
+  - id: kz-2025-0592-1
+    family: axionetic-art
+    publish: yes
+    number: KZ 2025/0592.1
+    aliases_public: []
+    office: kazpatent
+    kind: national
+    state: unconfirmed
+    title_official_ru: ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
+    title_official_note_en: Russian title as in the family's cabinet record, PCT/KZ2026/000010
+    title_official_note_ru: русское название — как в записи кабинета по семейству, PCT/KZ2026/000010
+    # source: cabinet 2026-07-14 (record of the PCT filing of this family); the English title of this application is
+    #   in fact axionetic-patent.number-and-filing (2025-09-15 reply); no 0592.1 document with the Russian title is cited
+    title_en: Platform for noogenetic measurement of reactions to art
+    short_en: ASRP.art                # kind (national/PCT) is shown next to every number
+    short_ru: ПНИР.искусство (ASRP.art)  # as ASRP_Research_Hub patents.name_ru
+    filing_date: 2025-06-20
+    filing_date_source: applicant document   # source: facts axionetic-patent.national-application-filed-2025-06-20, axionetic-patent.c1-national
+    stage_en: Formal examination passed 2025-09-17; later stage not confirmed
+    stage_ru: Формальная экспертиза пройдена 2025-09-17; дальнейшая стадия не подтверждена
+    stage_as_of: 2025-09-24
+    stage_source: office documents to 2025-09-24 (formal-examination result 2025-09-17)
+    track: {step: formal, state: passed_then_unknown, passed: {formal: 2025-09-17}}   # figures; mirrors stage_* above
+    stage_source_ru: документы ведомства по 2025-09-24 (результат формальной экспертизы 2025-09-17)
+    # source: facts axionetic-patent.stage (as_of 2025-09-24), axionetic-patent.formal-exam-positive-2025-09-17
+    not_confirmed_after_en: Per office documents as of 2025-09-24; not confirmed after.
+    not_confirmed_after_ru: По документам ведомства на 2025-09-24; позже не подтверждено.
+    official_url: null
+    number_history_en: >-
+      Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. The PCT
+      application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12.
+    number_history_ru: >-
+      По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) — отдельные подачи.
+      Заявка PCT подана 2026-03-07 и считается отозванной с 2026-05-12.
+    # source: facts axionetic-patent.c1-national, axionetic-patent.pct-filed-2026-03-07, axionetic-patent.pct-withdrawn
+    links:
+      research_hub_patent: kz-2025-0592-1   # anchor on ASRP_Research_Hub docs/patents/README.md
+      research_hub_studies: [axionetic-art]   # source: asrp.research-hub/metadata.yaml:651
+      courses: []
+      press:
+        - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
+          anchor: patent-portfolio--патентный-портфель
+          label_en: cross-reference in the ASRP press archive
+          label_ru: перекрёстная ссылка в архиве прессы ASRP
+      # provenance (fact ids): axionetic-patent.number-and-filing, axionetic-patent.stage, axionetic-patent.c1-national
+      us_copyrights: [VAu001586295]   # painting of project ASRP.art; a work, not the invention   # source: fact copyright-vau001586295.registration
+
+  - id: pct-kz2026-000010
+    family: axionetic-art
+    publish: yes
+    number: PCT/KZ2026/000010
+    aliases_public: []
+    office: kazpatent-ro
+    kind: PCT
+    state: withdrawn
+    title_official_ru: ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
+    # source: cabinet 2026-07-14 (title of the cabinet record of this filing)
+    title_en: Platform for noogenetic measurement of reactions to art
+    short_en: ASRP.art
+    short_ru: ПНИР.искусство (ASRP.art)
+    filing_date: 2026-03-07
+    filing_date_source: office withdrawal notice 2026-05-12   # source: fact axionetic-patent.pct-filed-2026-03-07
+    filing_date_cabinet: 2025-11-08   # NOT a filing date (nearest event is a fee payment)   # source: fact axionetic-patent.cabinet-date-2025-11-08-not-a-filing
+    stage_en: Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration"
+    stage_ru: Считается отозванной с 2026-05-12 (ст. 14(3) PCT); кабинет на 2026-07-14 всё ещё показывал «Регистрация»
+    stage_as_of: 2026-05-12
+    stage_source: office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14)
+    track: {step: registration, state: withdrawn}   # figures; mirrors stage_* above
+    stage_source_ru: уведомление ведомства от 2026-05-12 (имеет приоритет над стадией кабинета от 2026-07-14)
+    # source: facts axionetic-patent.pct-withdrawn, axionetic-patent.pct-withdrawn-2026-05-12, axionetic-patent.c1-pct; cabinet 2026-07-14
+    not_confirmed_after_en: Per the office notice of 2026-05-12; no later document. Not confirmed after.
+    not_confirmed_after_ru: По уведомлению ведомства от 2026-05-12; более поздних документов нет. Позже не подтверждено.
+    official_url: null
+    number_history_en: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings.
+    number_history_ru: По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) — отдельные подачи.
+    # source: facts axionetic-patent.c1-national, axionetic-patent.pct-withdrawn
+    links:
+      research_hub_patent: kz-2025-0592-1   # the research hub shows this PCT only as a note on the national entry
+      research_hub_studies: [axionetic-art]   # the research hub carries this PCT only as a note on kz-2025-0592-1 (metadata.yaml:648)
+      courses: []
+      press: []   # the press archive table does not list the PCT filing (checked 2026-12-20)
+      # provenance (fact ids): axionetic-patent.pct-filed-2026-03-07, axionetic-patent.pct-withdrawn-2026-05-12,
+      #   axionetic-patent.pct-withdrawn, axionetic-patent.cabinet-date-2025-11-08-not-a-filing
+      us_copyrights: [VAu001586295]
+
+  # ---------------------------------------------------------------- Drift
+  - id: kz-2026-0347-1
+    family: drift
+    publish: yes
+    number: KZ 2026/0347.1
+    aliases_public: [KZ 413554]      # incoming number already public on ASRP_Research_Hub (anchor kz-413554)
+    # source: facts drift-patent.c1-413554, drift-patent.renumbering-413554; asrp.research-hub/metadata.yaml:628-632
+    office: kazpatent
+    kind: national
+    state: unconfirmed
+    title_official_ru: ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ
+    # source: cabinet 2026-07-14 (spelling "ТРАНСКОМУНИКАЦИИ" as in the cabinet; do not correct)
+    title_en: Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication
+    short_en: ASRP.drift
+    short_ru: ПНИР.дрифт (ASRP.drift)  # as ASRP_Research_Hub patents.name_ru
+    filing_date: 2026-03-24
+    filing_date_source: office query of 2026-05-18   # source: facts drift-patent.number-and-filing, drift-patent.filed-2026-03-24
+    filing_date_cabinet: 2025-11-12  # NOT a filing date: filing-fee payment date   # source: fact drift-patent.cabinet-date-is-fee-payment
+    stage_en: Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented
+    stage_ru: Формальная экспертиза; ведомство установило срок ответа до 2026-08-18, итог не задокументирован
+    stage_as_of: 2026-07-14
+    stage_source: Kazpatent cabinet 2026-07-14; office query 2026-05-18
+    track: {step: formal, state: current, deadline: 2026-08-18}   # figures; mirrors stage_* above
+    stage_source_ru: кабинет Казпатента 2026-07-14; запрос ведомства 2026-05-18
+    # source: facts drift-patent.stage-and-deadline (open), drift-patent.reply-deadline-2026-08-18 (open); cabinet 2026-07-14
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. The 2026-08-18 reply deadline has passed; its outcome is not documented.
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Срок ответа 2026-08-18 истёк; его итог не задокументирован.
+    official_url: null
+    number_history_en: One application. KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
+    number_history_ru: Одна заявка. KZ 413554 — её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.
+    # source: fact drift-patent.renumbering-413554
+    medical_disclaimer_en: Not a medical device; nothing here is medical advice.
+    medical_disclaimer_ru: Не медицинское изделие; ничто здесь не является медицинской рекомендацией.
+    links:
+      research_hub_patent: kz-2026-0347-1   # anchor on ASRP_Research_Hub docs/patents/README.md
+      research_hub_aliases: [kz-413554]     # extra anchor of the same entry on that page (hub metadata patents.aliases)
+      research_hub_studies: [asrp-drift]   # source: asrp.research-hub/metadata.yaml:637
+      courses: []
+      press:
+        - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
+          anchor: patent-portfolio--патентный-портфель
+          label_en: cross-reference in the ASRP press archive
+          label_ru: перекрёстная ссылка в архиве прессы ASRP
+      # provenance (fact ids): drift-patent.number-and-filing, drift-patent.stage-and-deadline, drift-patent.renumbering-413554,
+      #   drift-patent.c1-413554, drift-patent.cabinet-date-is-fee-payment
+      us_copyrights: []
+
+  # ---------------------------------------------------------------- Inspira-X
+  - id: kz-2025-0914-1
+    family: inspira-x
+    publish: yes
+    number: KZ 2025/0914.1
+    aliases_public: []
+    office: kazpatent
+    kind: national
+    state: unconfirmed
+    title_official_ru: null          # official title not found in the documents
+    title_en: Inspira-X, neural-network respiratory analysis tool   # working title, not official
+    title_ru_working: Inspira-X, инструмент анализа дыхания на основе нейросети   # рабочее название, не официальное
+    # source: fact inspira-x-patent.number-and-filing
+    short_en: Inspira-X
+    short_ru: Inspira-X
+    filing_date: 2025-09-20
+    filing_date_source: applicant document   # source: fact inspira-x-patent.filed-2025-09-20
+    stage_en: Formal examination passed 2025-12-11; the start of substantive examination is not documented
+    stage_ru: Формальная экспертиза пройдена 2025-12-11; начало экспертизы по существу не задокументировано
+    stage_as_of: 2025-12-11
+    stage_source: office formal-examination result 2025-12-11
+    track: {step: formal, state: passed_then_unknown, passed: {formal: 2025-12-11}}   # figures; mirrors stage_* above
+    stage_source_ru: результат формальной экспертизы ведомства 2025-12-11
+    # source: facts inspira-x-patent.stage, inspira-x-patent.not-in-cabinet-snapshot
+    not_confirmed_after_en: Per office documents as of 2025-12-11; not confirmed after.
+    not_confirmed_after_ru: По документам ведомства на 2025-12-11; позже не подтверждено.
+    official_url: null
+    number_history_en: null
+    number_history_ru: null
+    medical_disclaimer_en: Not a medical device and not a clinical validation in the regulatory sense; nothing here is medical advice.
+    medical_disclaimer_ru: Не медицинское изделие и не клиническая валидация в регуляторном смысле; ничто здесь не является медицинской рекомендацией.
+    # source: asrp.research-hub/metadata.yaml:146-151 (respiratory family caveat)
+    links:
+      research_hub_patent: kz-2025-0914-1   # anchor on ASRP_Research_Hub docs/patents/README.md
+      research_hub_studies: [inspira-x]   # source: asrp.research-hub/metadata.yaml:657
+      courses: []
+      press:
+        - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
+          anchor: patent-portfolio--патентный-портфель
+          label_en: cross-reference in the ASRP press archive
+          label_ru: перекрёстная ссылка в архиве прессы ASRP
+      # provenance (fact ids): inspira-x-patent.number-and-filing, inspira-x-patent.stage, inspira-x-patent.not-in-cabinet-snapshot
+      us_copyrights: []
+
+# US Copyright registrations / Регистрации US Copyright — a copyright registration, NOT a patent.
+# Individual claimant names and addresses are not copied, even though the official record prints them.
+# official_url = the official public register's search page: a per-record URL (/detailed-record/<control>) serves only a
+# script shell without the record (checked 2026-12-19), so the card says "search the register for <number>".
+# `official_record` = the register's control number.
+copyrights:
+  - id: txu002114560
+    publish: yes
+    number: TXu002114560
+    title_official: Global Foresight System
+    title_gloss_ru: Глобальная система предвидения   # перевод, не регистрационное название
+    work_type_en: text
+    work_type_ru: текст
+    date: 2018-08-27
+    claimant: individual
+    related_family: gfs
+    official_url: https://publicrecords.copyright.gov/
+    official_record: "30414706"
+    verified: 2026-12-19
+    # source: U.S. Copyright Public Records (search, 2026-12-19); facts copyright-txu002114560.registration, copyright-txu002114560.official-title-foresight
+  - id: txu002116250
+    publish: yes
+    number: TXu002116250
+    title_official: Body Food System
+    work_type_en: text
+    work_type_ru: текст
+    date: 2018-09-08
+    claimant: individual
+    related_family: body-food-system
+    official_url: https://publicrecords.copyright.gov/
+    official_record: "30445851"
+    verified: 2026-12-19
+    # source: U.S. Copyright Public Records (search, 2026-12-19); facts copyright-txu002116250.registration,
+    #   body-food-system.public-record-30445851; no patent application is documented: fact body-food-system.no-filing-documented
+  - id: vau001586295
+    publish: yes
+    number: VAu001586295
+    title_official: Bearer of Souls
+    work_type_en: painting (project ASRP.art)
+    work_type_ru: картина (проект ASRP.art)
+    date: 2026-01-04
+    claimant: organization
+    related_family: axionetic-art
+    official_url: https://publicrecords.copyright.gov/
+    official_record: null
+    verified: 2026-12-19
+    note_en: Registered by the company as a work; it is not a patent application. The related applications were filed by ASRP researchers as individuals.
+    note_ru: Зарегистрирована компанией как произведение; это не патентная заявка. Связанные заявки поданы исследователями ASRP как физическими лицами.
+    # source: U.S. Copyright Public Records (search, 2026-12-19); fact copyright-vau001586295.registration
+
+# Knowledge corner / Уголок знаний (ASRP knowledge standard 1.2, ADR-0008).
+# The PUBLIC corner in knowledge/ holds only claims about public registry facts (numbers, dates, stages, number history,
+# the withdrawn PCT), quoted from the generated application cards; it is generated by tools/build_knowledge.py.
+# Nothing drawn from application texts is here.
+knowledge_corner:
+  standard: asrp-knowledge/1.2
+  corner: patents-hub
+  path: knowledge/
+  max_level: E1
+  run: run-patents-hub-public-0001
+  as_of: 2026-12-19
+
+# Not in the registry / Не в реестре
+excluded:
+  - what: GMS and the "Technology Set" entity
+    reason_en: Listed as "patent" in older ecosystem material but have no application number; none is invented here.
+    # source: facts gms-patent.no-number and the technology-set entity's no-number fact (its id is not copied here)
+
+# --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
+id: asrp.patents-hub                 # proposed new name ASRP_Patents_Hub (hub.proposed_name), not adopted
+title: "ASRP Patents Hub"
+title_ru: "Патентный хаб ASRP"
+organization: Advanced Scientific Research Projects LLC
+github_org: AdvancedScientificResearchProjects
+type: hub
+status: active
+data_classification: INTERNAL      # PUBLIC only after a decision to open the repository
+description: "Registry of patent applications by ASRP researchers (filed as individuals; no grant is documented as of each card's source date) and related US Copyright registrations: number, title, filing date, dated stage, official links."
+description_ru: "Реестр патентных заявок исследователей ASRP (поданы физлицами; выдача не задокументирована на дату источника в каждой карточке) и связанных регистраций US Copyright: номер, название, дата подачи, стадия с датой, официальные ссылки."
+language: [en, ru]
+memory_path: sources/legal/patents-hub
+last_updated: "2026-12-19"

@@ -1,0 +1,37 @@
+# ASRP Patents Hub
+
+> A registry of the patent applications filed by ASRP researchers (as individuals) with the Kazakhstan patent office (Kazpatent: national applications and one PCT application through the receiving office), and of related US Copyright registrations. It records number, official title, filing date, stage with its check date, and links to official public records where they exist and to ASRP studies. It does not publish application texts. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/data/registry.jsonld.
+
+## Read first
+- [README](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/README.md): overview and the list of applications (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/README.ru.md))
+- [Patent applications](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/README.md): one card per application
+- [US copyright registrations](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/copyrights/README.md): related registrations (not patents)
+- [Knowledge corner](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/knowledge/README.md): claims about public registry facts, E0–E1
+- [Registry as JSON-LD](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/data/registry.jsonld): machine-readable registry
+- [Registry source](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/metadata.yaml): wins over prose when they disagree
+- [How to read this repository](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/agents/READING.md)
+
+## Applications
+- [KZ 2025/1095.1](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/kz-2025-1095-1.md): FBHFS; filed 2025-11-08; Substantive examination (formal examination passed 2026-03-18) (as of 2026-07-14, not confirmed after)
+- [KZ 2025/1096.1](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/kz-2025-1096-1.md): GFS; filed 2025-11-08; Substantive examination (as of 2026-07-14, not confirmed after)
+- [KZ 2025/1097.1](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/kz-2025-1097-1.md): Biophotonic; filed 2025-11-08; Substantive examination (as of 2026-07-14, not confirmed after)
+- [KZ 2025/0592.1](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/kz-2025-0592-1.md): ASRP.art; filed 2025-06-20; Formal examination passed 2025-09-17; later stage not confirmed (as of 2025-09-24, not confirmed after)
+- [PCT/KZ2026/000010](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/pct-kz2026-000010.md): ASRP.art; filed 2026-03-07; Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration" (as of 2026-05-12, not confirmed after)
+- [KZ 2026/0347.1](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/kz-2026-0347-1.md): ASRP.drift; filed 2026-03-24; Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented (as of 2026-07-14, not confirmed after)
+- [KZ 2025/0914.1](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/kz-2025-0914-1.md): Inspira-X; filed 2025-09-20; Formal examination passed 2025-12-11; the start of substantive examination is not documented (as of 2025-12-11, not confirmed after)
+
+## ASRP ecosystem
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): the ASRP research registry: studies, publications and reports, with the applications each study is linked to
+- [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support
+- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue, interviews, articles and research pieces about ASRP
+- [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press and publication documents
+- [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): Arcanum 12th documents
+
+## Caveats
+- These are patent APPLICATIONS, not patents. No grant is documented (as of each card's source date; not confirmed after).
+- Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06).
+- An application is an intellectual-property claim; it is not scientific validation of the effects it describes.
+- None of the described systems is a medical device; nothing here is medical advice.
+- Every status carries the date of the source it rests on and is not confirmed after that date.
+- Application texts, claims and descriptions are not in this repository and are not covered by its licence.
+- Licence: CC BY 4.0 for text, MIT for code in tools/; see LICENSE, LICENSE-CODE, NOTICE.

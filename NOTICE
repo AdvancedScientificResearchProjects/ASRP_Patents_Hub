@@ -1,0 +1,20 @@
+asrp.patents-hub - material outside the licence grant
+
+The original content of this repository is by Advanced Scientific Research Projects LLC
+(Florida, USA), the single rights holder named in LICENSE and LICENSE-CODE, and is licensed under
+CC BY 4.0 (see LICENSE); code in tools/ is licensed under MIT (see LICENSE-CODE).
+
+The following is NOT covered by that grant:
+
+1. Patent application texts (descriptions, claims, abstracts, figures) and office correspondence.
+   They are not in this repository. The applications were filed by ASRP researchers as
+   individuals; their texts belong to the applicants and are not licensed here. This registry
+   lists only numbers, titles, dates and stages for identification.
+2. Official titles of applications and registrations are quoted as filed or registered, for
+   identification only.
+3. Records of the U.S. Copyright Office and of the patent offices are linked, not copied; they
+   keep their own terms.
+4. tools/theme/asrp-dark.json is vendored from ASRP_Research_Hub under that repository's terms.
+5. Names, logos and trademarks are not licensed.
+
+Where a file or folder carries its own licence statement, that statement prevails for that item.

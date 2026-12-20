@@ -1,0 +1,88 @@
+**English | [Русский](README.ru.md)**
+
+# ASRP Patents Hub
+
+{{GEN}}
+
+**ASRP Patents Hub is the registry of patent applications filed by ASRP researchers as individuals.** It lists {{NAPP}} applications in {{NFAM}} families and {{NCP}} related US copyright registrations, with one card per application. No assignment of the applications to the company is documented (as of 2026-06-06), and this hub holds no application texts.
+
+<div align="center">
+{{HERO}}
+</div>
+
+<!-- asrp.memory:passport -->
+{{PASSPORT}}
+
+## Read this first
+
+{{FRAMING}}
+
+**Application ≠ patent.** Nothing here may be described as "patented" or "proven".
+
+## Start here
+
+| Section | What it holds |
+|---|---|
+| **[Patent applications](docs/applications/README.md)** | One card per application: number, title, filing date, office, dated stage, number history, official record |
+| **[US copyright registrations](docs/copyrights/README.md)** | Related registrations of works (not patents), linked to the official register |
+| **[Knowledge corner](docs/knowledge/README.md)** | Claims about the public registry facts, with evidence levels E0–E1 |
+| **[Site map](docs/README.md)** | Every page of the hub; machine-readable registry |
+| **[For agents and maintainers](docs/agents/READING.md)** | How to read the registry and how to change it; agents start at <code>AGENTS.md</code> |
+
+{{COUNTS}}
+
+## Applications
+
+<a id="applications"></a>
+
+{{MAP}}
+
+{{TABLE}}
+
+Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
+
+## What this repository is
+
+{{DESCRIPTION}}
+
+```
+asrp.patents-hub/
+├── README.md, README.ru.md   this landing page (generated from tools/templates/)
+├── metadata.yaml             source of truth: families, applications, copyright registrations, passport
+├── docs/                     generated pages: applications/, copyrights/, knowledge/, agents/, data/
+├── knowledge/                public knowledge corner (ASRP knowledge standard 1.2): public registry facts only
+└── tools/                    generators: build_pages.py, build_knowledge.py, build_visuals.py, check_links.py
+```
+
+Every page under `docs/`, both READMEs, `llms.txt` and `knowledge/` are generated from `metadata.yaml`; never edit them by hand. Application texts, claims, abstracts, descriptions, figures and office correspondence are not in this repository.
+
+## ASRP ecosystem
+
+Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml). Public ASRP repositories:
+
+{{ECOSYSTEM}}
+
+## License
+
+Text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · application texts and third-party material are not covered: [`NOTICE`](NOTICE). How to cite: [`CITATION.cff`](CITATION.cff). Changes: [`CHANGELOG.md`](CHANGELOG.md).
+
+## Contact information
+
+<a id="contact-information"></a>
+
+| Field | Value |
+|---|---|
+| **Organization** | Advanced Scientific Research Projects LLC (ASRP LLC), Florida, USA |
+| **In Kazakhstan** | ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР) (contact only; not an applicant) |
+| **Website** | [asrp.tech](https://asrp.tech) |
+| **E-mail** | info@asrp.tech |
+
+## Disclaimer
+
+<a id="disclaimer"></a>
+
+This repository is a **registry of patent applications**, not a patent register and not legal advice: it lists filings and their documented stages and does not assess them. **An application is not a patent**; no grant is documented for any filing listed here. None of the described systems is a medical device, and **nothing here is medical advice**. The applications were filed by ASRP researchers as individuals; **no assignment to the company is documented** (as of 2026-06-06). Every stage is given as of the date of its source and is not confirmed after that date. Registry checked on {{CHECK_DATE}}.
+
+---
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
