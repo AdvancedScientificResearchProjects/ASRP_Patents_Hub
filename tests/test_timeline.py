@@ -23,7 +23,7 @@ def meta():
 
 
 def texts(svg):
-    return " ".join(re.findall(r"<text[^>]*>([^<]*)</text>", svg))
+    return " ".join(re.findall(r"<text[^>]*>([^<]*)</text>", svg)).replace("\u00a0", " ")   # RU NBSP glue
 
 
 class TimelineTest(unittest.TestCase):
@@ -72,6 +72,18 @@ class TimelineTest(unittest.TestCase):
              "track": {"step": "formal", "state": "current"}}
         with self.assertRaises(SystemExit):
             vt.events(a, dt.date(2026, 12, 19), bv)
+
+    def test_axis_starts_at_first_event(self):
+        """Art direction P4: no empty months before the first event (axis start = first event - 45 days, 1st)."""
+        import visuals_timeline as vt
+        apps = [a for a in meta()["applications"] if a.get("publish") is True]
+        first = min(d for a in apps for d in vt.raw_dates(a))
+        start = vt.axis_start(apps)
+        self.assertEqual(start.day, 1)
+        self.assertLessEqual(start, first)
+        self.assertLess((first - start).days, 80)
+        en = read(os.path.join(VIS, FILES[0]))
+        self.assertIn(f"Filing timeline, {start:%Y-%m} to", en)
 
     def test_readme_shows_timeline(self):
         for f, head in (("README.md", "## Timeline"), ("README.ru.md", "## Хронология")):

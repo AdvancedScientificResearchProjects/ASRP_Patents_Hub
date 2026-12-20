@@ -216,7 +216,7 @@ class VisualReview2Test(unittest.TestCase):
     def test_drift_card_says_outcome_twice_not_three_times(self):
         for lang, pat in (("en", r"not documented|outcome unknown"), ("ru", r"не задокументирован|итог неизвестен")):
             t = read(os.path.join(ROOT, f"docs/assets/visuals/app-kz-2026-0347-1.{lang}.svg"))
-            body = " ".join(re.findall(r">([^<]+)</text>", t))
+            body = " ".join(re.findall(r">([^<]+)</text>", t)).replace("\u00a0", " ")   # RU glues short words (NBSP)
             with self.subTest(lang=lang):
                 self.assertEqual(len(re.findall(pat, body)), 2, body)
 class LinkMapTest(unittest.TestCase):
@@ -265,7 +265,7 @@ class LinkMapTest(unittest.TestCase):
         self.assertGreater(n_ne, 0)
         for f in self.FILES:
             t = read(os.path.join(ROOT, f))
-            body = t.split("</desc>", 1)[1]
+            body = t.split("</desc>", 1)[1].replace("\u00a0", " ")   # RU glues short words to the next (NBSP)
             with self.subTest(f=f):
                 word = "applicants" if ".en." in f else "утверждение"   # a label may wrap after this word
                 self.assertEqual(len(re.findall(r">[^<]*" + word, body)), n_stmt + 1)   # + the key
@@ -312,12 +312,57 @@ class StatusPanelTest(unittest.TestCase):
         self.assertIn(f"{us} US Copyright", d)
         self.assertIn(f"Last registry check: {hub['check_date'].isoformat()}", d)
 
-    def test_readme_under_passport(self):
-        for f, lang in (("README.md", "en"), ("README.ru.md", "ru")):
-            lines = [x for x in read(os.path.join(ROOT, f)).split("\n") if x.strip()]
+    def test_readme_status_section_after_applications(self):
+        """Art direction P1: the landing goes hero -> passport -> Read this first; the panel has its own section
+        after the Applications table (it repeats the hero's numbers, so it never sits under the hero)."""
+        for f, lang, apps, status, first in (("README.md", "en", "## Applications", "## Status", "## Read this first"),
+                                             ("README.ru.md", "ru", "## Заявки", "## Статус", "## Сначала прочтите")):
+            t = read(os.path.join(ROOT, f))
+            lines = [x for x in t.split("\n") if x.strip()]
             i = next(k for k, x in enumerate(lines) if x.startswith("> **"))
             with self.subTest(f=f):
-                self.assertIn(f"status-panel.{lang}.svg", lines[i + 1])
+                self.assertEqual(lines[i + 1], first)
+                sec = t[t.index("\n" + status + "\n"):].split("\n## ", 2)[1]
+                self.assertIn(f"status-panel.{lang}.svg", sec)
+                self.assertLess(t.index("\n" + apps + "\n"), t.index("\n" + status + "\n"))
+                self.assertEqual(t.count("status-panel."), 1)
+
+
+class DesignFixes3Test(unittest.TestCase):
+    """reports/check-*.md 2026-12-20: one warning strip, one kicker, link table folded, colour semantics."""
+    VIS = os.path.join(ROOT, "docs/assets/visuals")
+
+    def test_warning_strip_only_in_portfolio_map(self):
+        for n in sorted(os.listdir(self.VIS)):
+            if not n.endswith(".svg"):
+                continue
+            t = read(os.path.join(self.VIS, n)).split("</desc>", 1)[-1]
+            with self.subTest(f=n):
+                has = "Application ≠ patent. No decision" in t or "Заявка ≠ патент. Решение" in t
+                self.assertEqual(has, n.startswith("portfolio-map"))
+
+    def test_one_kicker(self):
+        for stem in ("portfolio-map", "filing-timeline", "link-map", "status-panel"):
+            for m in ("", "-mobile"):
+                for lang, k in (("en", ">ASRP PATENTS HUB<"), ("ru", ">ПАТЕНТНЫЙ ХАБ ASRP<")):
+                    with self.subTest(f=f"{stem}{m}.{lang}"):
+                        self.assertIn(k, read(os.path.join(self.VIS, f"{stem}{m}.{lang}.svg")))
+
+    def test_link_map_copyright_not_violet_and_press_once(self):
+        for m in ("", "-mobile"):
+            for lang in ("en", "ru"):
+                t = read(os.path.join(self.VIS, f"link-map{m}.{lang}.svg"))
+                with self.subTest(f=f"link-map{m}.{lang}"):
+                    self.assertNotRegex(t, r'stroke="#818CF8"[^>]*/><text[^>]*>(TXu|VAu)')
+                    self.assertLessEqual(len(re.findall(r">(ASRP press archive|Архив прессы ASRP)<", t)), 0)
+
+    def test_link_table_folded(self):
+        for f, summ in (("README.md", "Links as a table"), ("README.ru.md", "Связи таблицей")):
+            t = read(os.path.join(ROOT, f))
+            with self.subTest(f=f):
+                i = t.index(f"<details><summary>{summ}</summary>")
+                self.assertLess(i, t.index("#fbhfs)**"))
+                self.assertLess(t.index("#fbhfs)**"), t.index("</details>", i))
 
 
 class ForbiddenPathsTest(unittest.TestCase):
