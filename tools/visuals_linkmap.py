@@ -58,7 +58,7 @@ S = {
                       "позже не подтверждено. Заявка ≠ патент."),
         press_all="Все изобретения ({n}) упомянуты перекрёстной ссылкой в архиве прессы ASRP (проверено {d}).",
         note="Связь — это навигация, а не доказательство; регистрация авторского права охватывает произведение, а не изобретение.",
-        cols=("Исследования ASRP_Research_Hub", "Изобретения (заявки)", "Пресса ·\u00a0US\u00a0Copyright"),
+        cols=("Исследования ASRP_Research_Hub (названия как в хабе)", "Изобретения (заявки)", "Пресса ·\u00a0US\u00a0Copyright"),
         col_cp="US\u00a0Copyright",
         e_rh="связь в ASRP_Research_Hub", e_press="перекрёстная ссылка в\u00a0прессе",
         e_cp="связанное произведение (не\u00a0патент)", stmt="утверждение заявителей",
@@ -239,20 +239,18 @@ def fit(bv, cv, s, size, max_w, bold=False):
 
 
 # ------------------------------------------------------------------ desktop
-LX0, LX1 = 28, 392          # studies (wide: one line per title where it fits)
-CX0, CX1 = 536, 722         # inventions
-RX0, RX1 = 856, 976         # press (only an entry not shared by all), copyright
+LX0, LX1 = 28, 384          # studies
+CX0, CX1 = 520, 704         # inventions; the gaps either side fit the edge labels (fit() aborts otherwise)
+RX0, RX1 = 836, 976         # press (only an entry not shared by all), copyright: 140 wide (was 120, D4)
 SPINE = LX1 + 8
 FS, LH = 14, 18
 
 
 def item_lines(bv, cv, lang, r):
-    """Left column items: [(lines, dashed)]; a line = [(text, fill, weight)] segments: title, then "Status: …"."""
+    """Left column items: [(lines, dashed)]; a line = [(text, fill, weight)] segments: title lines, then "Status: …"."""
     C, t, w = bv.C, S[lang], LX1 - LX0 - 20
 
-    def item(title, st):
-        if bv.width(f"{title} · {st}", FS) <= w:   # one line: title, then " · status" in muted (a <tspan>)
-            return [[(title, C["text"], 400), (" · " + st, C["muted"], 400)]]
+    def item(title, st):   # always title, then "Status: …" on its own line (one format per box, visual-review-3 D6)
         ls = [[(x, C["text"], 400)] for x in fit(bv, cv, title, FS, w)]
         return ls + [[(x, C["muted"], 400)] for x in fit(bv, cv, t["status"].format(s=st), FS, w)]
 
