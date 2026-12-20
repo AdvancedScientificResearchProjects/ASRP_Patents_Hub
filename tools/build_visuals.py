@@ -10,12 +10,12 @@ is not yes are never drawn and never counted.
 Motif: the filing rail. Five stations (preparation, registration, formal exam, substantive exam, decision);
 an application is a triangle on the station it has reached. Marks (shape + word, colour never alone):
     triangle = application (current position)   dot = stage passed   dashed ring = not reached
-    dashed segment + "?" = not confirmed after the last documented step   x = withdrawn (row muted, number struck)
+    dashed segment + "?" = next step not documented (every active filing)   x = withdrawn (row muted, number struck)
 
 Semantic colour map (theme tokens; a status colour is never reused as decoration):
     accent2 (violet)   application: triangle, invention box, "applications" chip
     accent (blue)      stage passed (dot); records and links that are not applications (press, US Copyright boxes)
-    planned (grey)     not reached (dashed ring), not confirmed after (dashes + "?"), words of a withdrawn filing
+    planned (grey)     not reached (dashed ring), next step not documented (dashes + "?"), words of a withdrawn filing
     blocked (red)      withdrawn: the x mark only (the hero summary chip is the one place its text takes the colour)
     implemented (gold) dates, the check line, caution (disclaimer icon, amber lead, "no effect established")
     verified (green)   banned: reads as "granted" (guard() fails the build)
@@ -92,7 +92,7 @@ S = {
         rail_cap="Where each application stands",
         chip_apps="{n} applications · {f} families", chip_sub="{n} in substantive exam",
         chip_wd=lambda n: f"{n} withdrawn", asof="As of {d}", hero_asof="Latest stage date {d}",
-        key=dict(app="application", passed="stage passed", ring="not reached", q="not confirmed after",
+        key=dict(app="application", passed="stage passed", ring="not reached", q="next step not documented",
                  wd="withdrawn", wd_app="withdrawn application"),
         st_wd_short="+{w} withdrawn",
         st_count="{i} {s}: {n}", st_count_wd="{i} {s}: {n} (+{w} withdrawn)",
@@ -123,13 +123,13 @@ S = {
         chip_apps="заявок: {n} · семейств: {f}", chip_sub="на экспертизе по существу: {n}",
         chip_wd=lambda n: f"отозвана: {n}" if n == 1 else f"отозваны: {n}", asof="На {d}",
         hero_asof="Последняя дата стадии {d}",
-        key=dict(app="заявка", passed="стадия пройдена", ring="не достигнута", q="позже не подтверждено",
+        key=dict(app="заявка", passed="стадия пройдена", ring="не достигнута", q="следующий шаг не задокументирован",
                  wd="отозвана", wd_app="отозванная заявка"),
         st_wd_short="+{w} отозвана",
         st_count="{i} {s}: {n}", st_count_wd="{i} {s}: {n} (+{w} отозвана)",
         map_title="Заявки по стадиям",
         map_asof="Дата стадии у каждой подачи (правая колонка; последняя {d}); позже не подтверждено",
-        map_note="Заявка ≠ патент. Решение о выдаче ни по одной заявке не задокументировано. Ни одна не является сертифицированным медицинским изделием.",
+        map_note="Заявка ≠ патент. Решение о выдаче не задокументировано ни по одной заявке. Ни одна не является сертифицированным медизделием.",   # 4 even lines on a phone (D10)
         col_app="Заявка", col_date="Стадия на", stations_key="Станции",
         wd_words="Считается отозванной с {d}", studies="Связанных исследований ASRP: {n} (ASRP_Research_Hub)", studies_ne="Связанных исследований ASRP: {n} (ни одно не устанавливает эффект)", studies_none="Связанных исследований ASRP: нет",
         two_filings="{n} отдельные подачи по документам ведомства",
@@ -367,7 +367,6 @@ def model():
             fail(f"{a['id']}: track {tr} outside the schema")
         a["k"] = STEPS.index(tr["step"])
         a["wd"] = tr["state"] == "withdrawn"
-        a["unknown"] = tr["state"] == "passed_then_unknown" or bool(tr.get("deadline"))
         sl = a["links"].get("research_hub_studies") or []
         a["no_effect"] = bool(sl) and all(no_effect(rh.get(x) or {}) for x in sl)
     fams = []
@@ -421,9 +420,9 @@ def rail(cv: Canvas, lang, apps, x0, dx, y, r, pitch, label_size, numbers_only) 
         for j, a in enumerate(a for a in act if a["k"] == i):
             ty = y - 26 - j * pitch
             cv.raw(tri(x, ty, r))
-            if a["unknown"]:
-                cv.raw(seg(x + r + 5, x + dx * 0.48, ty, True))
-                cv.text(x + dx * 0.48 + 9, ty + 5, "?", 15, "middle", 700, C["planned"])
+            # "?" = next step not documented: true of every active filing (visual-review-3 D2)
+            cv.raw(seg(x + r + 5, x + dx * 0.48, ty, True))
+            cv.text(x + dx * 0.48 + 9, ty + 5, "?", 15, "middle", 700, C["planned"])
         for a in (a for a in apps if a["wd"] and a["k"] == i):
             cv.raw(tri(x - 10, y + 24, r - 1, hollow=True) + cross(x + 11, y + 24, 5.5))
     ly = y + 56
@@ -516,7 +515,7 @@ def hero_mobile(lang, apps, fams, asof):
 
 # ------------------------------------------------------------------ one application on its own track
 def track(cv: Canvas, lang, a, x0, dx, y, r=6, words=True, qsize=15, qdy=-7):
-    """Stations passed (dot), current (triangle) or withdrawn (x), not reached (dashed ring); '?' = not confirmed after."""
+    """Stations passed (dot), current (triangle) or withdrawn (x), not reached (dashed ring); '?' = next step not documented."""
     k = a["k"]
     for i in range(4):
         xa, xb = x0 + i * dx, x0 + (i + 1) * dx
@@ -524,7 +523,7 @@ def track(cv: Canvas, lang, a, x0, dx, y, r=6, words=True, qsize=15, qdy=-7):
             cv.raw(seg(xa, xb, y, col=C["planned"] if a["wd"] else None))
         elif not a["wd"]:
             cv.raw(seg(xa + r + 3, xb - r - 3, y, True))   # `planned`: a meaningful mark, never `border`
-    if a["unknown"] and not a["wd"]:
+    if not a["wd"]:   # "?" = next step not documented: true of every active filing (visual-review-3 D2)
         cv.text(x0 + (k + 0.5) * dx, y + qdy, "?", qsize, "middle", 700, C["planned"])
     for i in range(5):
         x = x0 + i * dx
@@ -688,6 +687,15 @@ def deadline_text(t, a) -> str:
     return t["deadline_passed" if d < BUILD_DATE else "after_deadline"].format(d=d.isoformat())
 
 
+def card_deadline(lang, a):
+    """The deadline line of a card, or None when the stage sentence already states that deadline (said once per card,
+    visual-review-3 D7)."""
+    d = a["track"].get("deadline")
+    if not d or d.isoformat() in flat(a["stage_" + lang]):
+        return None
+    return deadline_text(S[lang], a)
+
+
 def card_desc(lang, a, fam):
     t = S[lang]
     d = t["card_desc"].format(num=a["number"], short=a["short_" + lang], fam=fam["name_" + lang],
@@ -696,8 +704,8 @@ def card_desc(lang, a, fam):
     for k in ("medical_disclaimer_", "scope_note_"):
         if a.get(k + lang):
             d += " " + flat(a[k + lang])
-    if a["track"].get("deadline"):
-        d += " " + deadline_text(t, a) + "."
+    if card_deadline(lang, a):
+        d += " " + card_deadline(lang, a) + "."
     for x in a.get("aliases_public") or []:
         d += " " + t["alias"].format(x=x) + "."
     n = len(a["links"].get("research_hub_studies") or [])
@@ -742,8 +750,10 @@ def card(lang, a, fam):
     sy = cv.block(sx, sy + 40, flat(a["not_confirmed_after_" + lang]), 14, W - sx - 44, 19, fill=C["muted"])
     y = ly + 4   # deadline / other number: under the track (left column), beside the stage column
     lw = sx - 44 - 32
-    if a["track"].get("deadline"):
-        y = cv.block(44, y + 22, deadline_text(t, a), 14, lw, 19,
+    if not a["wd"]:   # the card's "?" says the same as on the hero, map and timeline keys (visual-review-3 D2)
+        y = cv.block(44, y + 22, "? " + t["key"]["q"], 14, lw, 19, fill=C["muted"]) - 19
+    if card_deadline(lang, a):
+        y = cv.block(44, y + 22, card_deadline(lang, a), 14, lw, 19,
                      weight=700, fill=C["planned"]) - 19
     for x in a.get("aliases_public") or []:
         y = cv.block(44, y + 22, t["alias"].format(x=x), 14, lw, 19, fill=C["muted"]) - 19
@@ -766,14 +776,16 @@ def card_mobile(lang, a, fam):
         if not (a["wd"] and i > a["k"]):   # a withdrawn filing has no stations ahead: no number without a mark
             cv.text(x0 + i * dx, ry + 30, str(i + 1), 12, "middle", 700, C["muted"])
     key = " · ".join(f"{i + 1}\u00a0{s}" for i, s in enumerate(t["stations"]))
+    if not a["wd"]:
+        key += " · ?\u00a0" + t["key"]["q"]   # same meaning of "?" as on every other figure (D2)
     y = cv.block(P, ry + 54, key, 12, MW - 2 * P, 17, fill=C["muted"])
     cv.text(P, y + 10, t["stage"], 12, weight=700, fill=C["muted"], ls=1.2)
     y = cv.block(P, y + 30, flat(a["stage_" + lang]), 13, MW - 2 * P, 18, max_lines=7)
     chip(cv, P, y + 10, t["asof"].format(d=a["stage_as_of"].isoformat()), C["implemented"], 12, mono=True, rect=True,
          text_col=C["text"])
     y = cv.block(P, y + 48, flat(a["not_confirmed_after_" + lang]), 12, MW - 2 * P, 17, fill=C["muted"])
-    if a["track"].get("deadline"):
-        y = cv.block(P, y + 4, deadline_text(t, a), 12, MW - 2 * P, 17,
+    if card_deadline(lang, a):
+        y = cv.block(P, y + 4, card_deadline(lang, a), 12, MW - 2 * P, 17,
                      weight=700, fill=C["planned"])
     for x in a.get("aliases_public") or []:
         y = cv.block(P, y + 4, t["alias"].format(x=x), 12, MW - 2 * P, 17, fill=C["muted"])
