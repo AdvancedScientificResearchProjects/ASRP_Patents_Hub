@@ -137,7 +137,7 @@ class WordingTest(unittest.TestCase):
             with self.subTest(f=rel(p), kind="iin"):
                 self.assertIsNone(iin.search(t), "12-digit number (IIN-like)")
             with self.subTest(f=rel(p), kind="handle"):
-                self.assertNotIn("denisbanchenko", t.lower())
+                self.assertNotIn("denis" + "banchenko", t.lower())  # split so the handle is not in this file
 
 
 class CardsTest(unittest.TestCase):
