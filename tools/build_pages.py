@@ -535,6 +535,14 @@ def landing(m, root, lang):
 
 
 # ------------------------------------------------------------------ machine-readable
+def en(v):
+    return {"@language": "en", "@value": v}
+
+
+def ru(v):
+    return {"@language": "ru", "@value": v}
+
+
 def jsonld(m) -> str:
     hub = m["hub"]
     # Same Organization node as ASRP_Research_Hub tools/build_pages.py (joins the graphs on the ROR @id). It is the
@@ -542,18 +550,22 @@ def jsonld(m) -> str:
     org = {"@type": "Organization", "@id": ROR, "name": "Advanced Scientific Research Projects",
            "legalName": hub["organization"], "alternateName": hub["organization_alternate"], "url": hub["website"],
            "identifier": ROR, "sameAs": ROR}
-    g = [org, {"@type": "Dataset", "@id": f"{HUB_URL}#hub", "name": hub["title_en"], "alternateName": hub["title_ru"],
-               "url": HUB_URL, "inLanguage": ["en", "ru"], "description": flat(hub["description_en"]),
-               "publisher": {"@id": ROR}, "license": "https://creativecommons.org/licenses/by/4.0/",
-               "comment": " ".join(hub["framing_en"])}]
+    notice = f"{BLOB}/NOTICE"
+    excluded = f" Not covered by the hub licence ({hub['license'].replace('-', ' ')}): see NOTICE."
+    g = [org, {"@type": "Dataset", "@id": f"{HUB_URL}#hub", "name": en(hub["title_en"]), "alternateName": ru(hub["title_ru"]),
+               "url": HUB_URL, "inLanguage": ["en", "ru"], "description": en(flat(hub["description_en"])),
+               "publisher": {"@id": ROR}, "creator": {"@id": ROR}, "license": hub["license_url"], "usageInfo": notice,
+               "isAccessibleForFree": True, "version": str(hub["version"]), "dateModified": hub["check_date"].isoformat(),
+               "keywords": [en(k) for k in hub["keywords_en"]] + [ru(k) for k in hub["keywords_ru"]],
+               "comment": en(" ".join(hub["framing_en"]))}]
     for a in m["apps"]:
         # The Organization is the publisher of the registry dataset only; application records never reference it.
         # name = the official title; a translation is an alternateName marked as such; a working title is never a name.
         if a.get("title_official_ru"):
-            name = a["title_official_ru"]
-            alt = [f"{a['title_en']} (translation, not official)"] if a.get("title_en") else []
+            name = ru(a["title_official_ru"])
+            alt = [en(f"{a['title_en']} (translation, not official)")] if a.get("title_en") else []
         else:
-            name, alt = f"{a['number']} (official title not confirmed)", []
+            name, alt = en(f"{a['number']} (official title not confirmed)"), []
         comment = (f"Filed {a['filing_date'].isoformat()}. {flat(a['stage_en'])} — per {a['stage_source']} as of "
                    f"{a['stage_as_of'].isoformat()}; not confirmed after. Filed by ASRP researchers as individuals; no "
                    f"assignment to the company is documented (as of {ASSIGNMENT_AS_OF}).")
@@ -566,15 +578,15 @@ def jsonld(m) -> str:
         for k in ("medical_disclaimer_en", "scope_note_en"):
             if a.get(k):
                 comment += " " + flat(a[k])
+        comment += " " + hub["framing_en"][2] + excluded
         n = {"@type": "CreativeWork", "@id": f"{BLOB}/docs/applications/{a['id']}.md",
              "identifier": [a["number"]] + list(a.get("aliases_public") or []),
-             "name": name, "additionalType": "patent application (not a granted patent)",
-             "isPartOf": {"@id": f"{HUB_URL}#hub"},
-             "comment": comment}
+             "name": name, "disambiguatingDescription": en("Patent application (not a granted patent)." + (
+                 f" {a['title_official_note_en']}." if a.get("title_official_note_en") else "")),
+             "isPartOf": {"@id": f"{HUB_URL}#hub"}, "usageInfo": notice,
+             "comment": en(comment)}
         if alt:
             n["alternateName"] = alt
-        if a.get("title_official_note_en"):
-            n["disambiguatingDescription"] = a["title_official_note_en"]
         # sameAs: the research hub's node for the same application (its @id and alias anchors), so the graphs join;
         # only when the hub entry IS this application (the PCT filing is a note on the national entry there, not a node).
         same = []
@@ -588,10 +600,12 @@ def jsonld(m) -> str:
         g.append(n)
     for c in m["cps"]:
         n = {"@type": "CreativeWork", "@id": f"{BLOB}/docs/copyrights/README.md#{c['id']}", "identifier": c["number"],
-             "name": c["title_official"], "additionalType": "US copyright registration (not a patent)",
-             "isPartOf": {"@id": f"{HUB_URL}#hub"}, "url": c["official_url"],
-             "comment": (f"Registered with the U.S. Copyright Office on {c['date'].isoformat()}. Search the register "
-                         f"for {c['number']}.")}
+             "name": en(c["title_official"]),
+             "disambiguatingDescription": en("US copyright registration of a work (not a patent)."),
+             "isPartOf": {"@id": f"{HUB_URL}#hub"}, "usageInfo": notice,
+             "comment": en(f"Registered with the U.S. Copyright Office on {c['date'].isoformat()} (registration date). "
+                           f"Search the register ({c['official_url']}) for {c['number']}.{excluded} The registered work is "
+                           "not in this repository.")}
         g.append(n)
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False, indent=1)
 
@@ -613,10 +627,13 @@ def llms(m) -> str:
                  + (f"; {age_line(m, a, 'en')}" if age_line(m, a, "en") else "") + ")"
                  + "".join(f"; {flat(a[k])}" for k in ("medical_disclaimer_en", "scope_note_en") if a.get(k)))
     o += ["", "## ASRP ecosystem"]
-    o += [f"- [{e['repo']}]({ORG}/{e['repo']}): {e['role_en']}" for e in hub.get("ecosystem", []) if e.get("public")]
+    o += [f"- [{e['repo']}]({ORG}/{e['repo']}): {e['role_en']}" + (
+        f"; its JSON-LD names ASRP by the same ROR id ({ROR}); its docs/patents/README.md lists the same applications (the PCT filing as a note)"
+        if e["repo"] == m["rh"].get("repo") else "") for e in hub.get("ecosystem", []) if e.get("public")]
     o += ["", "## Caveats"] + [f"- {x}" for x in hub["framing_en"]]
     o += ["- Application texts, claims and descriptions are not in this repository and are not covered by its licence.",
-          "- Licence: CC BY 4.0 for text, MIT for code in tools/; see LICENSE, LICENSE-CODE, NOTICE."]
+          f"- Licence: {hub['license'].replace('-', ' ')} for text, {hub['license_code']} for code in tools/; see LICENSE, "
+          "LICENSE-CODE, NOTICE. Application texts and the registered works are not covered."]
     return "\n".join(o) + "\n"
 
 

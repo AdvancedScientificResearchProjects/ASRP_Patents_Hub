@@ -35,6 +35,14 @@ hub:
   organization_ror: https://ror.org/03v7hjb52
   website: https://asrp.tech
   email: info@asrp.tech
+  # Licence of the registry itself (text: CC BY 4.0, code in tools/: MIT). Only the registry Dataset carries it; application
+  # and copyright records carry none — NOTICE excludes the application texts and the registered works.
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_code: MIT
+  # Keywords (safe set from the dossier; never: patented, medical, neurodiagnostic, device, innovation, breakthrough)
+  keywords_en: [patent applications, Kazpatent, PCT, US Copyright registrations, registry, ASRP]
+  keywords_ru: [патентные заявки, Казпатент, PCT, регистрации US Copyright, реестр, ASRP]
   # ASRP ecosystem (same block as ASRP_Research_Hub). `public` = real GitHub visibility, checked 2026-12-19.
   # Only public: true entries are rendered.
   ecosystem:

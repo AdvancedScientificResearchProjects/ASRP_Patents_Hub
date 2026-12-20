@@ -14,19 +14,88 @@
   {
    "@type": "Dataset",
    "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub",
-   "name": "ASRP Patents Hub",
-   "alternateName": "Патентный хаб ASRP",
+   "name": {
+    "@language": "en",
+    "@value": "ASRP Patents Hub"
+   },
+   "alternateName": {
+    "@language": "ru",
+    "@value": "Патентный хаб ASRP"
+   },
    "url": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub",
    "inLanguage": [
     "en",
     "ru"
    ],
-   "description": "A registry of the patent applications filed by ASRP researchers (as individuals) with the Kazakhstan patent office (Kazpatent: national applications and one PCT application through the receiving office), and of related US Copyright registrations. It records number, official title, filing date, stage with its check date, and links to official public records where they exist and to ASRP studies. It does not publish application texts.",
+   "description": {
+    "@language": "en",
+    "@value": "A registry of the patent applications filed by ASRP researchers (as individuals) with the Kazakhstan patent office (Kazpatent: national applications and one PCT application through the receiving office), and of related US Copyright registrations. It records number, official title, filing date, stage with its check date, and links to official public records where they exist and to ASRP studies. It does not publish application texts."
+   },
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
    },
+   "creator": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
    "license": "https://creativecommons.org/licenses/by/4.0/",
-   "comment": "These are patent APPLICATIONS, not patents. No grant is documented (as of each card's source date; not confirmed after). Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). An application is an intellectual-property claim; it is not scientific validation of the effects it describes. None of the described systems is a certified or registered medical device, and none is offered for diagnosis, treatment or monitoring; nothing here is medical advice. Every status carries the date of the source it rests on and is not confirmed after that date."
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "isAccessibleForFree": true,
+   "version": "2026.12",
+   "dateModified": "2026-12-19",
+   "keywords": [
+    {
+     "@language": "en",
+     "@value": "patent applications"
+    },
+    {
+     "@language": "en",
+     "@value": "Kazpatent"
+    },
+    {
+     "@language": "en",
+     "@value": "PCT"
+    },
+    {
+     "@language": "en",
+     "@value": "US Copyright registrations"
+    },
+    {
+     "@language": "en",
+     "@value": "registry"
+    },
+    {
+     "@language": "en",
+     "@value": "ASRP"
+    },
+    {
+     "@language": "ru",
+     "@value": "патентные заявки"
+    },
+    {
+     "@language": "ru",
+     "@value": "Казпатент"
+    },
+    {
+     "@language": "ru",
+     "@value": "PCT"
+    },
+    {
+     "@language": "ru",
+     "@value": "регистрации US Copyright"
+    },
+    {
+     "@language": "ru",
+     "@value": "реестр"
+    },
+    {
+     "@language": "ru",
+     "@value": "ASRP"
+    }
+   ],
+   "comment": {
+    "@language": "en",
+    "@value": "These are patent APPLICATIONS, not patents. No grant is documented (as of each card's source date; not confirmed after). Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). An application is an intellectual-property claim; it is not scientific validation of the effects it describes. None of the described systems is a certified or registered medical device, and none is offered for diagnosis, treatment or monitoring; nothing here is medical advice. Every status carries the date of the source it rests on and is not confirmed after that date."
+   }
   },
   {
    "@type": "CreativeWork",
@@ -34,14 +103,27 @@
    "identifier": [
     "KZ 2025/1095.1"
    ],
-   "name": "ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS)",
-   "additionalType": "patent application (not a granted patent)",
+   "name": {
+    "@language": "ru",
+    "@value": "ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS)"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "Patent application (not a granted patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "comment": "Filed 2025-11-08. Substantive examination (formal examination passed 2026-03-18) — per Kazpatent cabinet 2026-07-14; formal-examination result per office letter 2026-03-18 as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.md (navigation, not evidence). No effect is established in any of these studies; the application text does not mention them; the link is the applicants' own statement. Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Filed 2025-11-08. Substantive examination (formal examination passed 2026-03-18) — per Kazpatent cabinet 2026-07-14; formal-examination result per office letter 2026-03-18 as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.md (navigation, not evidence). No effect is established in any of these studies; the application text does not mention them; the link is the applicants' own statement. Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
+   },
    "alternateName": [
-    "Fractal biomedical system of hyperbolic fields (FBHFS) (translation, not official)"
+    {
+     "@language": "en",
+     "@value": "Fractal biomedical system of hyperbolic fields (FBHFS) (translation, not official)"
+    }
    ],
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1095-1"
   },
@@ -51,14 +133,27 @@
    "identifier": [
     "KZ 2025/1096.1"
    ],
-   "name": "ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)",
-   "additionalType": "patent application (not a granted patent)",
+   "name": {
+    "@language": "ru",
+    "@value": "ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "Patent application (not a granted patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "comment": "Filed 2025-11-08. Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among the documents) as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md (navigation, not evidence). ASRP_Research_Hub lists GFS as proposed and conceptual, not deployed. An application is an intellectual-property claim; no forecasting accuracy or performance is stated or implied.",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Filed 2025-11-08. Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among the documents) as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md (navigation, not evidence). ASRP_Research_Hub lists GFS as proposed and conceptual, not deployed. An application is an intellectual-property claim; no forecasting accuracy or performance is stated or implied. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
+   },
    "alternateName": [
-    "Global Forecasting System (GFS) (translation, not official)"
+    {
+     "@language": "en",
+     "@value": "Global Forecasting System (GFS) (translation, not official)"
+    }
    ],
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1096-1"
   },
@@ -68,14 +163,27 @@
    "identifier": [
     "KZ 2025/1097.1"
    ],
-   "name": "БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА",
-   "additionalType": "patent application (not a granted patent)",
+   "name": {
+    "@language": "ru",
+    "@value": "БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "Patent application (not a granted patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "comment": "Filed 2025-11-08. Substantive examination — per Kazpatent cabinet 2026-07-14 as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Title as filed. No diagnostic or clinical performance is claimed or documented. Nothing here is medical advice.",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Filed 2025-11-08. Substantive examination — per Kazpatent cabinet 2026-07-14 as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Title as filed. No diagnostic or clinical performance is claimed or documented. Nothing here is medical advice. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
+   },
    "alternateName": [
-    "Biophotonic optical neurodiagnostic system (translation, not official)"
+    {
+     "@language": "en",
+     "@value": "Biophotonic optical neurodiagnostic system (translation, not official)"
+    }
    ],
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1097-1"
   },
@@ -85,16 +193,28 @@
    "identifier": [
     "KZ 2025/0592.1"
    ],
-   "name": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО",
-   "additionalType": "patent application (not a granted patent)",
+   "name": {
+    "@language": "ru",
+    "@value": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "Patent application (not a granted patent). Russian title as in the family's cabinet record, PCT/KZ2026/000010."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "comment": "Filed 2025-06-20. Formal examination passed 2025-09-17; later stage not confirmed — per office documents to 2025-09-24 (formal-examination result 2025-09-17) as of 2025-09-24; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md (navigation, not evidence). Nothing here is medical or psychological advice.",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Filed 2025-06-20. Formal examination passed 2025-09-17; later stage not confirmed — per office documents to 2025-09-24 (formal-examination result 2025-09-17) as of 2025-09-24; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md (navigation, not evidence). Nothing here is medical or psychological advice. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
+   },
    "alternateName": [
-    "Platform for noogenetic measurement of reactions to art (translation, not official)"
+    {
+     "@language": "en",
+     "@value": "Platform for noogenetic measurement of reactions to art (translation, not official)"
+    }
    ],
-   "disambiguatingDescription": "Russian title as in the family's cabinet record, PCT/KZ2026/000010",
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0592-1"
   },
   {
@@ -103,14 +223,27 @@
    "identifier": [
     "PCT/KZ2026/000010"
    ],
-   "name": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО",
-   "additionalType": "patent application (not a granted patent)",
+   "name": {
+    "@language": "ru",
+    "@value": "ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "Patent application (not a granted patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "comment": "Filed 2026-03-07. Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed \"Registration\" — per office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14) as of 2026-05-12; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md (navigation, not evidence). Nothing here is medical or psychological advice.",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Filed 2026-03-07. Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed \"Registration\" — per office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14) as of 2026-05-12; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md (navigation, not evidence). Nothing here is medical or psychological advice. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
+   },
    "alternateName": [
-    "Platform for noogenetic measurement of reactions to art (translation, not official)"
+    {
+     "@language": "en",
+     "@value": "Platform for noogenetic measurement of reactions to art (translation, not official)"
+    }
    ]
   },
   {
@@ -120,14 +253,27 @@
     "KZ 2026/0347.1",
     "KZ 413554"
    ],
-   "name": "ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ",
-   "additionalType": "patent application (not a granted patent)",
+   "name": {
+    "@language": "ru",
+    "@value": "ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "Patent application (not a granted patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "comment": "Filed 2026-03-24. Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md (navigation, not evidence). Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice. The title is the applicants' wording, not a result. The hub documents no working brain-computer interface, no transmission of thoughts or information between people and no demonstrated effect; an application is an intellectual-property claim, not validation.",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Filed 2026-03-24. Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md (navigation, not evidence). Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice. The title is the applicants' wording, not a result. The hub documents no working brain-computer interface, no transmission of thoughts or information between people and no demonstrated effect; an application is an intellectual-property claim, not validation. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
+   },
    "alternateName": [
-    "Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication (translation, not official)"
+    {
+     "@language": "en",
+     "@value": "Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication (translation, not official)"
+    }
    ],
    "sameAs": [
     "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2026-0347-1",
@@ -140,49 +286,86 @@
    "identifier": [
     "KZ 2025/0914.1"
    ],
-   "name": "KZ 2025/0914.1 (official title not confirmed)",
-   "additionalType": "patent application (not a granted patent)",
+   "name": {
+    "@language": "en",
+    "@value": "KZ 2025/0914.1 (official title not confirmed)"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "Patent application (not a granted patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "comment": "Filed 2025-09-20. Formal examination passed 2025-12-11; the start of substantive examination is not documented — per office formal-examination result 2025-12-11; later document 2025-12-17 (no start of substantive examination documented) as of 2025-12-17; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md (navigation, not evidence). Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Filed 2025-09-20. Formal examination passed 2025-12-11; the start of substantive examination is not documented — per office formal-examination result 2025-12-11; later document 2025-12-17 (no start of substantive examination documented) as of 2025-12-17; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md (navigation, not evidence). Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
+   },
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0914-1"
   },
   {
    "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/copyrights/README.md#txu002114560",
    "identifier": "TXu002114560",
-   "name": "Global Foresight System",
-   "additionalType": "US copyright registration (not a patent)",
+   "name": {
+    "@language": "en",
+    "@value": "Global Foresight System"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "US copyright registration of a work (not a patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "url": "https://publicrecords.copyright.gov/",
-   "comment": "Registered with the U.S. Copyright Office on 2018-08-27. Search the register for TXu002114560."
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Registered with the U.S. Copyright Office on 2018-08-27 (registration date). Search the register (https://publicrecords.copyright.gov/) for TXu002114560. Not covered by the hub licence (CC BY 4.0): see NOTICE. The registered work is not in this repository."
+   }
   },
   {
    "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/copyrights/README.md#txu002116250",
    "identifier": "TXu002116250",
-   "name": "Body Food System",
-   "additionalType": "US copyright registration (not a patent)",
+   "name": {
+    "@language": "en",
+    "@value": "Body Food System"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "US copyright registration of a work (not a patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "url": "https://publicrecords.copyright.gov/",
-   "comment": "Registered with the U.S. Copyright Office on 2018-09-08. Search the register for TXu002116250."
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Registered with the U.S. Copyright Office on 2018-09-08 (registration date). Search the register (https://publicrecords.copyright.gov/) for TXu002116250. Not covered by the hub licence (CC BY 4.0): see NOTICE. The registered work is not in this repository."
+   }
   },
   {
    "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/copyrights/README.md#vau001586295",
    "identifier": "VAu001586295",
-   "name": "Bearer of Souls",
-   "additionalType": "US copyright registration (not a patent)",
+   "name": {
+    "@language": "en",
+    "@value": "Bearer of Souls"
+   },
+   "disambiguatingDescription": {
+    "@language": "en",
+    "@value": "US copyright registration of a work (not a patent)."
+   },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub#hub"
    },
-   "url": "https://publicrecords.copyright.gov/",
-   "comment": "Registered with the U.S. Copyright Office on 2026-01-04. Search the register for VAu001586295."
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/NOTICE",
+   "comment": {
+    "@language": "en",
+    "@value": "Registered with the U.S. Copyright Office on 2026-01-04 (registration date). Search the register (https://publicrecords.copyright.gov/) for VAu001586295. Not covered by the hub licence (CC BY 4.0): see NOTICE. The registered work is not in this repository."
+   }
   }
  ]
 }

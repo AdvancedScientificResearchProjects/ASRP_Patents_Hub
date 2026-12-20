@@ -21,7 +21,7 @@
 - [KZ 2025/0914.1](https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub/blob/main/docs/applications/kz-2025-0914-1.md): Inspira-X; filed 2025-09-20; Formal examination passed 2025-12-11; the start of substantive examination is not documented (as of 2025-12-17, not confirmed after; Stage source is older than 150 days (measured against the build date 2026-12-20); later events are not known); Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
 
 ## ASRP ecosystem
-- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): the ASRP research registry: studies, publications and reports, with the applications each study is linked to
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): the ASRP research registry: studies, publications and reports, with the applications each study is linked to; its JSON-LD names ASRP by the same ROR id (https://ror.org/03v7hjb52); its docs/patents/README.md lists the same applications (the PCT filing as a note)
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue, interviews, articles and research pieces about ASRP
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press and publication documents
@@ -34,4 +34,4 @@
 - None of the described systems is a certified or registered medical device, and none is offered for diagnosis, treatment or monitoring; nothing here is medical advice.
 - Every status carries the date of the source it rests on and is not confirmed after that date.
 - Application texts, claims and descriptions are not in this repository and are not covered by its licence.
-- Licence: CC BY 4.0 for text, MIT for code in tools/; see LICENSE, LICENSE-CODE, NOTICE.
+- Licence: CC BY 4.0 for text, MIT for code in tools/; see LICENSE, LICENSE-CODE, NOTICE. Application texts and the registered works are not covered.
