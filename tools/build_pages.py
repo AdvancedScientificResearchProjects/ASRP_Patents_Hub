@@ -85,6 +85,7 @@ L = {
                         "Each card shows the number, title, filing date, office and the stage with the date of its "
                         "source. No grant is documented for any of them."),
         col_num="Number", col_title="Title", col_filed="Filed", col_stage="Stage (as of)", as_of="as of",
+        col_app="Application · filed",
         cps_lead=("Registrations with the U.S. Copyright Office related to the application families. A copyright "
                   "registration registers a work (a text, a painting); it is **not a patent and not a patent "
                   "application**. Individual claimant names and addresses are not copied here; follow the official "
@@ -151,6 +152,7 @@ L = {
                         "В карточке — номер, название, дата подачи, ведомство и стадия с датой источника. "
                         "Выдача ни по одной не задокументирована."),
         col_num="Номер", col_title="Название", col_filed="Подана", col_stage="Стадия (на дату)", as_of="на",
+        col_app="Заявка · подана",
         cps_lead=("Регистрации в Бюро авторского права США, связанные с семействами заявок. Регистрация авторского "
                   "права регистрирует произведение (текст, картину); это **не патент и не патентная заявка**. "
                   "Имена и адреса заявителей-физических лиц здесь не копируются; смотрите официальную запись."),
@@ -175,7 +177,7 @@ L = {
         fig_timeline="Хронология заявок {start} — {end}: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
         fig_link=("Изобретения, исследования и записи: каждое изобретение, связанные исследования ASRP_Research_Hub с их "
                   "статусом, перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"),
-        lk_cols=("Изобретение, его заявки · пресса · US Copyright", "Исследования ASRP_Research_Hub (статус на {d})"),
+        lk_cols=("Изобретение, его заявки · пресса · US Copyright", "Исследования ASRP_Research_Hub (названия и статус — как в хабе, на {d})"),
         lk_summary="Связи таблицей",
         lk_private="закрытых без названий: {n} ({s})", lk_stmt="утверждение заявителей", lk_ne="эффект не установлен",
         lk_wd="считается отозванной с\u00a0{d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
@@ -493,6 +495,15 @@ def nb_asof(label: str, d) -> str:
     return label.replace(" ", "\u00a0") + "\u00a0" + nb(d)
 
 
+def app_row(p, a, lang, title, stage) -> str:
+    """One 2-column row (visual-review-3 D1: a 4-column table scrolled sideways on a phone):
+    number, title, filed date | stage, 'as of' date on its own line."""
+    t = p.t
+    return (f"| {p.link('docs/applications/' + a['id'], a['number'])}<br>{title}<br>"
+            f"{t['col_filed'].lower()}\u00a0{nb(a['filing_date'])} | "
+            f"{nb_dates(stage)}<br>{nb_asof(t['as_of'], a['stage_as_of'])} |")
+
+
 def apps_index(m, root, lang):
     p = Page(root, "docs/applications/README", lang)
     t = p.t
@@ -502,10 +513,9 @@ def apps_index(m, root, lang):
     o += p.figure("portfolio-map", t["fig_map"])
     for f in m["fams"]:
         o += [f'<a id="{f["id"]}"></a>', "", f"## {f['name_' + lang]}", "",
-              f"| {t['col_num']} | {t['col_title']} | {t['col_filed']} | {t['col_stage']} |", "|---|---|---|---|"]
+              f"| {t['col_app']} | {t['col_stage']} |", "|---|---|"]
         for a in f["apps"]:
-            o.append(f"| {p.link('docs/applications/' + a['id'], a['number'])} | {title_of(a, lang)} | "
-                     f"{nb(a['filing_date'])} | {nb_dates(flat(a['stage_' + lang]))} · {nb_asof(t['as_of'], a['stage_as_of'])} |")
+            o.append(app_row(p, a, lang, title_of(a, lang), flat(a["stage_" + lang])))
         o.append("")
     o += p.foot(up=("docs/README", t["docs"]))
     return p.path, o
@@ -603,10 +613,8 @@ def landing(m, root, lang):
     t = p.t
     tpl = (TEMPLATES / f"README.{lang}.md").read_text(encoding="utf-8")
     hub = m["hub"]
-    table = [f"| {t['col_num']} | {t['col_title']} | {t['col_filed']} | {t['col_stage']} |", "|---|---|---|---|"]
-    for a in m["apps"]:
-        table.append(f"| {p.link('docs/applications/' + a['id'], a['number'])} | {a['short_' + lang]} | "
-                     f"{nb(a['filing_date'])} | {nb_dates(short_stage(a, lang))} · {nb_asof(t['as_of'], a['stage_as_of'])} |")
+    table = [f"| {t['col_app']} | {t['col_stage']} |", "|---|---|"]
+    table += [app_row(p, a, lang, a["short_" + lang], short_stage(a, lang)) for a in m["apps"]]
     meta = m["meta"]
     vals = {
         "GEN": GEN, "NAPP": len(m["apps"]), "NFAM": len(m["fams"]), "NCP": len(m["cps"]), "COUNTS": counts(m, lang),
