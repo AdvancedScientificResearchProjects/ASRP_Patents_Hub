@@ -102,20 +102,20 @@ hub:
 # ASRP_Research_Hub studies the applications are linked to (titles copied from its metadata.yaml, 2026-12-19).
 # status / visibility = its studies[].status / visibility (2026-12-19); shown next to every link, mapped as the research hub
 #   shows it (a private study with status Available is shown as "Not yet published").
-# no_effect: true = the research hub itself says no effect is established / not reproducible / no results claimed;
-#   studies with status Planned* have no results by definition. Only then may a figure say "none establishes an effect".
+# no_effect: true = the research hub's own text for that study says no effect is established / not yet reproducible /
+#   no results claimed / no data. Only when every linked study has it may a figure say "none establishes an effect".
 research_hub:
   repo: ASRP_Research_Hub
   as_of: 2026-12-19
   studies:
-    hyperbolic-agricultural: {title_en: "Hyperbolic Field — Agricultural", title_ru: "Hyperbolic Field — сельскохозяйственное", status: "Planned, no results", visibility: public}
+    hyperbolic-agricultural: {title_en: "Hyperbolic Field — Agricultural", title_ru: "Hyperbolic Field — сельскохозяйственное", status: "Planned, no results", visibility: public, no_effect: true}   # "no effect is established"
     hyperbolic-blood-plasma: {title_en: "Hyperbolic Field — Blood Plasma", title_ru: "Hyperbolic Field — плазма крови", status: Available, visibility: public, no_effect: true}   # "suggestive but inconclusive"
     hyperbolic-saccharomyces: {title_en: "Hyperbolic Field — Saccharomyces cerevisiae", title_ru: "Hyperbolic Field — дрожжи Saccharomyces cerevisiae", status: Available, visibility: public, no_effect: true}   # "not yet a reproducible effect"
     hyperbolic-daat-crystal: {title_en: "Hyperbolic Field — DAAT Crystal", title_ru: "Hyperbolic Field — кристалл DAAT", status: Available, visibility: private, no_effect: true}   # "No results are claimed here"
-    hyperbolic-platform: {title_en: "Hyperbolic Field — Platform (theoretical umbrella)", title_ru: "Hyperbolic Field — платформа (теоретический зонтик)", status: Planned, visibility: private}
+    hyperbolic-platform: {title_en: "Hyperbolic Field — Platform (theoretical umbrella)", title_ru: "Hyperbolic Field — платформа (теоретический зонтик)", status: Planned, visibility: private, no_effect: true}   # "No results are claimed here"
     global-forecasting-system: {title_en: "Global Forecasting System (GFS)", title_ru: "Глобальная система прогнозирования (GFS)", status: Planned, visibility: private}
     axionetic-art: {title_en: "Axionetic Sensing Reactions Platform in Art (ASRP.art)", title_ru: "Искусство и сознание (ASRP.art)", status: Available, visibility: public}
-    asrp-drift: {title_en: "ASRP.drift (neurointegration core)", title_ru: "ASRP.drift (ядро нейроинтеграции)", status: Planned, visibility: private}   # "planned platform; no data in the hub"
+    asrp-drift: {title_en: "ASRP.drift (neurointegration core)", title_ru: "ASRP.drift (ядро нейроинтеграции)", status: Planned, visibility: private, no_effect: true}   # "planned platform; no data in the hub"
     inspira-x: {title_en: "Inspira-X (respiratory analysis)", title_ru: "Inspira-X (респираторный анализ)", status: Planned, visibility: private}
   # source: asrp.research-hub/metadata.yaml:181-451 (studies[].title_en/ru, status, visibility, summary_en); patents[] at :626-679
 

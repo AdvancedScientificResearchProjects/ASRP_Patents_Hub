@@ -321,8 +321,8 @@ def chip(cv: Canvas, x, yc, label, col, size, glyph=None, mono=False, rect=False
 
 # ------------------------------------------------------------------ data
 def no_effect(s: dict) -> bool:
-    """True only where the research hub says so (no_effect) or the study is planned (no results by definition)."""
-    return bool(s.get("no_effect")) or str(s.get("status", "")).startswith("Planned")
+    """True only where metadata.yaml records that the research hub's own text says so (no_effect: true)."""
+    return bool(s.get("no_effect"))
 
 
 def model():
