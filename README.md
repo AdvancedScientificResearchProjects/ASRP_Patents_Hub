@@ -53,15 +53,15 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 </details>
 
-| Number | Title | Filed | Stage (as of) |
-|---|---|---|---|
-| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md) | FBHFS | 2025‑11‑08 | Substantive examination … · as of 2026‑07‑14 |
-| [KZ 2025/1096.1](docs/applications/kz-2025-1096-1.md) | GFS | 2025‑11‑08 | Substantive examination · as of 2026‑07‑14 |
-| [KZ 2025/1097.1](docs/applications/kz-2025-1097-1.md) | Biophotonic optical system | 2025‑11‑08 | Substantive examination · as of 2026‑07‑14 |
-| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md) | ASRP.art | 2025‑06‑20 | Formal examination passed 2025‑09‑17 … · as of 2025‑09‑24 |
-| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md) | ASRP.art | 2026‑03‑07 | Deemed withdrawn since 2026‑05‑12 … · as of 2026‑05‑12 |
-| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md) | ASRP.drift | 2026‑03‑24 | Formal examination … · as of 2026‑07‑14 |
-| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md) | Inspira-X | 2025‑09‑20 | Formal examination passed 2025‑12‑11 … · as of 2025‑12‑17 |
+| Application · filed | Stage (as of) |
+|---|---|
+| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md)<br>FBHFS<br>filed 2025‑11‑08 | Substantive examination …<br>as of 2026‑07‑14 |
+| [KZ 2025/1096.1](docs/applications/kz-2025-1096-1.md)<br>GFS<br>filed 2025‑11‑08 | Substantive examination<br>as of 2026‑07‑14 |
+| [KZ 2025/1097.1](docs/applications/kz-2025-1097-1.md)<br>Biophotonic optical system<br>filed 2025‑11‑08 | Substantive examination<br>as of 2026‑07‑14 |
+| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md)<br>ASRP.art<br>filed 2025‑06‑20 | Formal examination passed 2025‑09‑17 …<br>as of 2025‑09‑24 |
+| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md)<br>ASRP.art<br>filed 2026‑03‑07 | Deemed withdrawn since 2026‑05‑12 …<br>as of 2026‑05‑12 |
+| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md)<br>ASRP.drift<br>filed 2026‑03‑24 | Formal examination …<br>as of 2026‑07‑14 |
+| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md)<br>Inspira-X<br>filed 2025‑09‑20 | Formal examination passed 2025‑12‑11 …<br>as of 2025‑12‑17 |
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
 
@@ -122,13 +122,13 @@ Every link is navigation, not evidence: a linked study does not validate an appl
 
 A registry of the patent applications filed by ASRP researchers (as individuals) with the Kazakhstan patent office (Kazpatent: national applications and one PCT application through the receiving office), and of related US Copyright registrations. It records number, official title, filing date, stage with its check date, and links to official public records where they exist and to ASRP studies. It does not publish application texts.
 
-```
+```text
 asrp.patents-hub/
-├── README.md, README.ru.md   this landing page (generated from tools/templates/)
-├── metadata.yaml             source of truth: families, applications, copyright registrations, passport
-├── docs/                     generated pages: applications/, copyrights/, knowledge/, agents/, data/
-├── knowledge/                public knowledge corner (ASRP knowledge standard 1.2): public registry facts only
-└── tools/                    generators: build_pages.py, build_knowledge.py, build_visuals.py, check_links.py
+├── README.md     this page (+ README.ru.md), from tools/templates/
+├── metadata.yaml source of truth: applications, copyrights
+├── docs/         generated pages: applications, copyrights, …
+├── knowledge/    knowledge corner 1.2: public registry facts
+└── tools/        generators: build_*.py, check_links.py
 ```
 
 Every page under `docs/`, both READMEs, `llms.txt` and `knowledge/` are generated from `metadata.yaml`; never edit them by hand. Application texts, claims, abstracts, descriptions, figures and office correspondence are not in this repository.

@@ -20,7 +20,7 @@ inputs:
 - path: docs/applications/pct-kz2026-000010.md
   sha256: 549066e3c5e2757e74b7fdbe61ea9b9e703026ee9e40672e8c09e5d1daf906b7
 - path: docs/applications/kz-2026-0347-1.md
-  sha256: 8f96339f897995acfa132fcc327cad71113392781fcaf913b6c6c665bb07bd81
+  sha256: 7b8d012b157b8898b5295551c6814500ff801b64b1f2b4ee1531225bc609baa2
 - path: docs/applications/kz-2025-0914-1.md
   sha256: 47c0c5e8da2bbb643a202b23189653a7bd8c55121d6cfcaec375e1fe2887ac13
 outputs:

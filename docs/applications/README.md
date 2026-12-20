@@ -26,50 +26,50 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 ## Fractal Biomedical Hyperbolic Field System (FBHFS)
 
-| Number | Title | Filed | Stage (as of) |
-|---|---|---|---|
-| [KZ 2025/1095.1](kz-2025-1095-1.md) | Fractal biomedical system of hyperbolic fields (FBHFS) (translation, not an official title) | 2025‑11‑08 | Substantive examination (formal examination passed 2026‑03‑18) · as of 2026‑07‑14 |
+| Application · filed | Stage (as of) |
+|---|---|
+| [KZ 2025/1095.1](kz-2025-1095-1.md)<br>Fractal biomedical system of hyperbolic fields (FBHFS) (translation, not an official title)<br>filed 2025‑11‑08 | Substantive examination (formal examination passed 2026‑03‑18)<br>as of 2026‑07‑14 |
 
 <a id="gfs"></a>
 
 ## Global Forecasting System (GFS)
 
-| Number | Title | Filed | Stage (as of) |
-|---|---|---|---|
-| [KZ 2025/1096.1](kz-2025-1096-1.md) | Global Forecasting System (GFS) (translation, not an official title) | 2025‑11‑08 | Substantive examination · as of 2026‑07‑14 |
+| Application · filed | Stage (as of) |
+|---|---|
+| [KZ 2025/1096.1](kz-2025-1096-1.md)<br>Global Forecasting System (GFS) (translation, not an official title)<br>filed 2025‑11‑08 | Substantive examination<br>as of 2026‑07‑14 |
 
 <a id="biophotonic"></a>
 
 ## Biophotonic optical neurodiagnostic system
 
-| Number | Title | Filed | Stage (as of) |
-|---|---|---|---|
-| [KZ 2025/1097.1](kz-2025-1097-1.md) | Biophotonic optical neurodiagnostic system (translation, not an official title) | 2025‑11‑08 | Substantive examination · as of 2026‑07‑14 |
+| Application · filed | Stage (as of) |
+|---|---|
+| [KZ 2025/1097.1](kz-2025-1097-1.md)<br>Biophotonic optical neurodiagnostic system (translation, not an official title)<br>filed 2025‑11‑08 | Substantive examination<br>as of 2026‑07‑14 |
 
 <a id="axionetic-art"></a>
 
 ## ASRP.art (Axionetic Sensing Reactions Platform in Art)
 
-| Number | Title | Filed | Stage (as of) |
-|---|---|---|---|
-| [KZ 2025/0592.1](kz-2025-0592-1.md) | Platform for noogenetic measurement of reactions to art (translation, not an official title) | 2025‑06‑20 | Formal examination passed 2025‑09‑17; later stage not confirmed · as of 2025‑09‑24 |
-| [PCT/KZ2026/000010](pct-kz2026-000010.md) | Platform for noogenetic measurement of reactions to art (translation, not an official title) | 2026‑03‑07 | Deemed withdrawn since 2026‑05‑12 (PCT Art. 14(3)); the cabinet of 2026‑07‑14 still showed "Registration" · as of 2026‑05‑12 |
+| Application · filed | Stage (as of) |
+|---|---|
+| [KZ 2025/0592.1](kz-2025-0592-1.md)<br>Platform for noogenetic measurement of reactions to art (translation, not an official title)<br>filed 2025‑06‑20 | Formal examination passed 2025‑09‑17; later stage not confirmed<br>as of 2025‑09‑24 |
+| [PCT/KZ2026/000010](pct-kz2026-000010.md)<br>Platform for noogenetic measurement of reactions to art (translation, not an official title)<br>filed 2026‑03‑07 | Deemed withdrawn since 2026‑05‑12 (PCT Art. 14(3)); the cabinet of 2026‑07‑14 still showed "Registration"<br>as of 2026‑05‑12 |
 
 <a id="drift"></a>
 
 ## ASRP.drift — Advanced Synchro-Resonance Platform (project name, not the official title)
 
-| Number | Title | Filed | Stage (as of) |
-|---|---|---|---|
-| [KZ 2026/0347.1](kz-2026-0347-1.md) | Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication (translation, not an official title) | 2026‑03‑24 | Formal examination; the office's reply deadline of 2026‑08‑18 has passed, and the outcome is not documented · as of 2026‑07‑14 |
+| Application · filed | Stage (as of) |
+|---|---|
+| [KZ 2026/0347.1](kz-2026-0347-1.md)<br>Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication (translation, not an official title)<br>filed 2026‑03‑24 | Formal examination; the office's reply deadline of 2026‑08‑18 has passed, and the outcome is not documented<br>as of 2026‑07‑14 |
 
 <a id="inspira-x"></a>
 
 ## Inspira-X (respiratory analysis)
 
-| Number | Title | Filed | Stage (as of) |
-|---|---|---|---|
-| [KZ 2025/0914.1](kz-2025-0914-1.md) | Inspira-X, neural-network respiratory analysis tool (working title, not official) | 2025‑09‑20 | Formal examination passed 2025‑12‑11; the start of substantive examination is not documented · as of 2025‑12‑17 |
+| Application · filed | Stage (as of) |
+|---|---|
+| [KZ 2025/0914.1](kz-2025-0914-1.md)<br>Inspira-X, neural-network respiratory analysis tool (working title, not official)<br>filed 2025‑09‑20 | Formal examination passed 2025‑12‑11; the start of substantive examination is not documented<br>as of 2025‑12‑17 |
 
 
 ---
