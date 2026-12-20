@@ -98,6 +98,8 @@ L = {
         fig_hero=("ASRP Patents Hub: {n} patent applications (not patents) in {f} families by stage, stage dates per filing, "
                   "latest {d} — {s} in substantive examination, {fo} at or past formal examination, {w} deemed withdrawn; "
                   "no decision documented. Applications by ASRP researchers, filed as individuals"),
+        fig_status=("Registry status panel: filings by stage with their stage dates, grants documented, withdrawn, "
+                    "stage data older than the age limit, official records linked; last registry check {d}"),
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
         fig_timeline="Filing timeline 2024-11 to 2026-12: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
@@ -162,6 +164,8 @@ L = {
                   "каждой подачи, последняя {d} — на экспертизе по существу: {s}; на формальной экспертизе или после неё: "
                   "{fo}; считается отозванной: {w}; решений не задокументировано. Заявки исследователей ASRP, поданные "
                   "физическими лицами"),
+        fig_status=("Панель статуса реестра: подачи по стадиям с датами стадий, задокументированные выдачи, отозванные, "
+                    "данные о стадии старше предела, связанные официальные записи; последняя проверка реестра {d}"),
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
         fig_timeline="Хронология заявок 2024-11 — 2026-12: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
@@ -585,6 +589,7 @@ def landing(m, root, lang):
         "TIMELINE": "\n".join(p.figure("filing-timeline", t["fig_timeline"])).strip(),
         "LINKMAP": "\n".join(p.figure("link-map", t["fig_link"])).strip(),
         "LINKTABLE": "\n".join(link_table(m, p, lang)),
+        "STATUS": "\n".join(p.figure("status-panel", t["fig_status"].format(d=hub["check_date"].isoformat()))).strip(),
         "FRAMING": "\n".join(f"- {x}" for x in hub["framing_" + lang]),
         "TABLE": "\n".join(table),
         "PASSPORT": t["passport"].format(id=meta["id"], st=meta["status"], cl=meta["data_classification"],

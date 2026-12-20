@@ -17,6 +17,7 @@ Writes docs/assets/visuals/:
     app-<id>[-mobile].<lang>.svg         icons/<name>.svg
     filing-timeline[-mobile].<lang>.svg  (tools/visuals_timeline.py)
     link-map[-mobile].<lang>.svg         (tools/visuals_linkmap.py: invention <-> studies <-> press <-> US Copyright)
+    status-panel[-mobile].<lang>.svg     (tools/visuals_dashboard.py)
 
     python3 tools/build_visuals.py            # write the figures (and remove SVGs no longer generated)
     python3 tools/build_visuals.py --check    # exit 1 if any figure is stale or an extra SVG is present
@@ -38,6 +39,7 @@ import yaml
 
 import visuals_timeline
 import visuals_linkmap   # tools/ (this script's folder) is on sys.path
+import visuals_dashboard   # status panel (KPI tiles); uses this module's canvas, marks and guards
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "assets" / "visuals"
@@ -835,6 +837,7 @@ def render() -> dict[Path, str]:
             files[OUT / f"app-{a['id']}-mobile.{lang}.svg"] = card_mobile(lang, a, famby[a["family"]])
     files.update(visuals_timeline.render(sys.modules[__name__], apps, model_hub()))
     files.update(visuals_linkmap.figures(sys.modules[__name__], apps, fams))   # link-map[-mobile].<lang>.svg
+    files.update(visuals_dashboard.render(sys.modules[__name__], apps))   # status-panel[-mobile].<lang>.svg
     for n, s in icons().items():
         files[OUT / "icons" / f"{n}.svg"] = s
     guard(files)

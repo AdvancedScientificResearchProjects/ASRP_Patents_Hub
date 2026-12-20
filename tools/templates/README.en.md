@@ -13,6 +13,8 @@
 <!-- asrp.memory:passport -->
 {{PASSPORT}}
 
+{{STATUS}}
+
 ## Read this first
 
 {{FRAMING}}
