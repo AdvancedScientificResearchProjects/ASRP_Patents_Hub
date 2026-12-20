@@ -214,11 +214,114 @@ class VisualReview2Test(unittest.TestCase):
                     self.assertNotRegex(r, r"\d{4}-\d{2}-\d{2}", r)
 
     def test_drift_card_says_outcome_twice_not_three_times(self):
+        """Since D7 (visual-review-3): once in the stage sentence, once in the card's "?" key line."""
         for lang, pat in (("en", r"not documented|outcome unknown"), ("ru", r"не задокументирован|итог неизвестен")):
             t = read(os.path.join(ROOT, f"docs/assets/visuals/app-kz-2026-0347-1.{lang}.svg"))
             body = " ".join(re.findall(r">([^<]+)</text>", t)).replace("\u00a0", " ")   # RU glues short words (NBSP)
             with self.subTest(lang=lang):
                 self.assertEqual(len(re.findall(pat, body)), 2, body)
+
+def svg_body(name):
+    """Visible text of a figure (after <desc>), NBSP normalised."""
+    t = read(os.path.join(ROOT, "docs/assets/visuals", name)).split("</desc>", 1)[1]
+    return " ".join(re.findall(r">([^<]+)</t(?:ext|span)>", t)).replace("\u00a0", " ")
+
+
+class VisualReview3Test(unittest.TestCase):
+    """reports/visual-review-3.md D1-D10: phone table, one meaning of "?", text fences, link map, said once."""
+    KEY = {"en": "next step not documented", "ru": "следующий шаг не задокументирован"}
+
+    def test_application_tables_two_columns(self):
+        """D1: number + name + filed | stage + as-of; no 4-column table that scrolls sideways on a phone."""
+        for f, head in (("README.md", "| Application · filed | Stage (as of) |"),
+                        ("README.ru.md", "| Заявка · подана | Стадия (на дату) |"),
+                        ("docs/applications/README.md", "| Application · filed | Stage (as of) |"),
+                        ("docs/applications/README.ru.md", "| Заявка · подана | Стадия (на дату) |")):
+            t = read(os.path.join(ROOT, f))
+            rows = [ln for ln in t.splitlines() if ln.startswith(("| [KZ", "| [PCT"))]
+            filed, asof = ("filed", "as\u00a0of") if ".ru." not in f else ("подана", "на")
+            with self.subTest(f=f):
+                self.assertIn(head + "\n|---|---|\n", t)
+                self.assertNotIn("|---|---|---|---|", t)
+                self.assertTrue(rows)
+                for r in rows:
+                    cells = r.strip("| ").split(" | ")
+                    self.assertEqual(len(cells), 2, r)
+                    left, right = (c.split("<br>") for c in cells)
+                    self.assertEqual(len(left), 3, r)                                  # number, name, filed date
+                    self.assertTrue(left[2].startswith(filed + "\u00a0"), r)
+                    self.assertRegex(left[2], r"\d{4}\u2011\d{2}\u2011\d{2}$")
+                    self.assertTrue(right[-1].startswith(asof + "\u00a0"), r)
+                    self.assertNotIn(" · ", cells[1], r)                                 # D9: no "… · as of"
+
+    def test_question_mark_key_is_one_text(self):
+        """D2: every figure that draws "?" explains it with the same words, and only those words."""
+        vis = os.path.join(ROOT, "docs/assets/visuals")
+        for n in sorted(os.listdir(vis)):
+            if not n.endswith(".svg") or not n.startswith(("hero-banner", "portfolio-map", "filing-timeline", "app-")):
+                continue
+            lang = n.rsplit(".", 2)[-2]
+            body = svg_body(n)
+            with self.subTest(f=n):
+                if ">?</text>" in read(os.path.join(vis, n)):
+                    self.assertIn("? " + self.KEY[lang], body)
+                self.assertNotIn("? not confirmed after", body)
+                self.assertNotIn("? позже не подтверждено", body)
+
+    def test_every_active_filing_has_question_mark(self):
+        """D2: the map and hero draw "?" on every active filing, as the timeline does (no row reads as confirmed)."""
+        import yaml
+        apps = [a for a in yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))["applications"]
+                if a.get("publish") is True]
+        n_act = sum(a["track"]["state"] != "withdrawn" for a in apps)
+        for lang in ("en", "ru"):
+            for stem in ("portfolio-map", "hero-banner"):
+                t = read(os.path.join(ROOT, f"docs/assets/visuals/{stem}.{lang}.svg"))
+                with self.subTest(f=f"{stem}.{lang}"):
+                    self.assertEqual(t.count(">?</text>"), n_act)
+
+    def test_tree_fence_is_text_and_narrow(self):
+        """D3: GitHub must not guess a language (it showed the RU tree as Ruby); the tree fits the column."""
+        for f in ("README.md", "README.ru.md"):
+            t = read(os.path.join(ROOT, f))
+            with self.subTest(f=f):
+                self.assertIn("```text\nasrp.patents-hub/", t)
+                tree = t.split("```text\n", 1)[1].split("\n```", 1)[0]
+                self.assertLessEqual(max(len(x) for x in tree.split("\n")), 72)
+
+    def test_link_map_columns(self):
+        """D4/D6: copyright column wider than the old 120; every public study box is title, then 'Status: …'."""
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import visuals_linkmap as lm
+        self.assertGreaterEqual(lm.RX1 - lm.RX0, 140)
+        for lang, word in (("en", "Status: "), ("ru", "Статус: ")):
+            t = read(os.path.join(ROOT, f"docs/assets/visuals/link-map.{lang}.svg"))
+            with self.subTest(lang=lang):
+                self.assertNotIn("<tspan", t)                                           # no one-line "Title · status"
+                self.assertGreaterEqual(t.count(">" + word), 4)
+
+    def test_ru_study_titles_attributed(self):
+        """D5: RU study titles are the research hub's own; the column header says so (no invented translation)."""
+        self.assertIn("названия как в хабе", svg_body("link-map.ru.svg"))
+        self.assertIn("названия и статус — как в хабе", read(os.path.join(ROOT, "README.ru.md")))
+
+    def test_deadline_said_once_per_card(self):
+        """D7: the 0347.1 card states the passed reply deadline once (in the stage sentence)."""
+        for lang in ("en", "ru"):
+            for m in ("", "-mobile"):
+                body = svg_body(f"app-kz-2026-0347-1{m}.{lang}.svg")
+                with self.subTest(f=f"{lang}{m}"):
+                    self.assertEqual(body.count("2026-08-18"), 1, body)
+
+    def test_phone_timeline_merges_close_labels(self):
+        """D8: formal exam and last stage source a week apart share one label on the phone (both dates whole)."""
+        for lang in ("en", "ru"):
+            body = svg_body(f"filing-timeline-mobile.{lang}.svg")
+            with self.subTest(lang=lang):
+                self.assertIn("2025-09-17 / 2025-09-24", body)
+                self.assertIn("2025-12-11 / 2025-12-17", body)
+
+
 class LinkMapTest(unittest.TestCase):
     """link-map figure: every variant exists, is accessible, draws only published filings and says
     "applicants' statement" / "no effect" only where metadata.yaml says so."""
