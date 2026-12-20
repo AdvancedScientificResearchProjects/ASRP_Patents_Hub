@@ -171,6 +171,56 @@ class SvgTest(unittest.TestCase):
                 self.assertRegex(read(p), r"<svg[^>]*xml:lang=")
 
 
+class VisualReview2Test(unittest.TestCase):
+    """visual-review-2 R1-R6: minima, wraps and README tables stay as fixed."""
+
+    def test_mobile_hero_minimum_14(self):
+        for lang in ("en", "ru"):
+            t = read(os.path.join(ROOT, f"docs/assets/visuals/hero-banner-mobile.{lang}.svg"))
+            sizes = [float(x) for x in re.findall(r'font-size="([\d.]+)"', t)]
+            with self.subTest(lang=lang):
+                self.assertTrue(sizes)
+                self.assertGreaterEqual(min(sizes), 14)
+
+    def test_ru_hero_subtitle_breakable_before_ne(self):
+        t = read(os.path.join(ROOT, "docs/assets/visuals/hero-banner.ru.svg"))
+        self.assertNotIn("лицами,\u00a0—\u00a0не", t)   # one long unbreakable tail made line 2 short (R3)
+
+    def test_disclaimer_icon_clears_label(self):
+        """Warning icon ends at chip x+24, the label starts at x+31 (R4)."""
+        t = read(os.path.join(ROOT, "docs/assets/visuals/app-kz-2026-0347-1.en.svg"))
+        m = re.search(r'<g transform="translate\(([\d.]+) [\d.]+\) scale\(([\d.]+)\)">', t)
+        self.assertIsNotNone(m)
+        icon_right = float(m.group(1)) + 64 * float(m.group(2))
+        tx = re.search(r'<text x="([\d.]+)"[^>]*>Not a certified medical device<', t)
+        self.assertIsNotNone(tx)
+        self.assertGreaterEqual(float(tx.group(1)) - icon_right, 5)
+
+    def test_start_here_has_icons(self):
+        for f in ("README.md", "README.ru.md"):
+            t = read(os.path.join(ROOT, f))
+            icons = re.findall(r'<img src="(docs/assets/visuals/icons/\w+\.svg)" width="44" height="44" alt="">', t)
+            with self.subTest(f=f):
+                self.assertEqual(len(icons), 5)
+                for i in icons:
+                    self.assertTrue(os.path.exists(os.path.join(ROOT, i)), i)
+
+    def test_table_dates_do_not_break(self):
+        for f in ("README.md", "README.ru.md", "docs/applications/README.md", "docs/applications/README.ru.md"):
+            rows = [ln for ln in read(os.path.join(ROOT, f)).splitlines() if ln.startswith(("| [KZ", "| [PCT"))]
+            with self.subTest(f=f):
+                self.assertTrue(rows)
+                for r in rows:
+                    self.assertNotRegex(r, r"\d{4}-\d{2}-\d{2}", r)
+
+    def test_drift_card_says_outcome_twice_not_three_times(self):
+        for lang, pat in (("en", r"not documented|outcome unknown"), ("ru", r"не задокументирован|итог неизвестен")):
+            t = read(os.path.join(ROOT, f"docs/assets/visuals/app-kz-2026-0347-1.{lang}.svg"))
+            body = " ".join(re.findall(r">([^<]+)</text>", t))
+            with self.subTest(lang=lang):
+                self.assertEqual(len(re.findall(pat, body)), 2, body)
+
+
 class ForbiddenPathsTest(unittest.TestCase):
     FORBIDDEN = ("patents/kazpatent/documents/", "patents/kazpatent/data/", "archive/", "knowledge/texts/")
 

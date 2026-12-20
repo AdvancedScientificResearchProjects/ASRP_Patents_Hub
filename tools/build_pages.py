@@ -437,6 +437,21 @@ def app_page(m, root, a, lang, prev, nxt):
     return p.path, o
 
 
+def nb(d) -> str:
+    """Date for a table cell: non-breaking hyphens (U+2011), so a narrow column never splits 2025-11-08 at a hyphen."""
+    return d.isoformat().replace("-", "\u2011")
+
+
+def nb_dates(s: str) -> str:
+    """The same for ISO dates inside table text (stage sentences)."""
+    return re.sub(r"\b(\d{4})-(\d{2})-(\d{2})\b", "\\1\u2011\\2\u2011\\3", s)
+
+
+def nb_asof(label: str, d) -> str:
+    """'as of 2026-07-14' kept on one line (NBSP between words, U+2011 in the date)."""
+    return label.replace(" ", "\u00a0") + "\u00a0" + nb(d)
+
+
 def apps_index(m, root, lang):
     p = Page(root, "docs/applications/README", lang)
     t = p.t
@@ -449,7 +464,7 @@ def apps_index(m, root, lang):
               f"| {t['col_num']} | {t['col_title']} | {t['col_filed']} | {t['col_stage']} |", "|---|---|---|---|"]
         for a in f["apps"]:
             o.append(f"| {p.link('docs/applications/' + a['id'], a['number'])} | {title_of(a, lang)} | "
-                     f"{a['filing_date'].isoformat()} | {flat(a['stage_' + lang])} · {t['as_of']} {a['stage_as_of'].isoformat()} |")
+                     f"{nb(a['filing_date'])} | {nb_dates(flat(a['stage_' + lang]))} · {nb_asof(t['as_of'], a['stage_as_of'])} |")
         o.append("")
     o += p.foot(up=("docs/README", t["docs"]))
     return p.path, o
@@ -516,7 +531,7 @@ def landing(m, root, lang):
     table = [f"| {t['col_num']} | {t['col_title']} | {t['col_filed']} | {t['col_stage']} |", "|---|---|---|---|"]
     for a in m["apps"]:
         table.append(f"| {p.link('docs/applications/' + a['id'], a['number'])} | {a['short_' + lang]} | "
-                     f"{a['filing_date'].isoformat()} | {flat(a['stage_' + lang])} · {t['as_of']} {a['stage_as_of'].isoformat()} |")
+                     f"{nb(a['filing_date'])} | {nb_dates(flat(a['stage_' + lang]))} · {nb_asof(t['as_of'], a['stage_as_of'])} |")
     meta = m["meta"]
     vals = {
         "GEN": GEN, "NAPP": len(m["apps"]), "NFAM": len(m["fams"]), "NCP": len(m["cps"]), "COUNTS": counts(m, lang),

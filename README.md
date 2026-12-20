@@ -31,13 +31,15 @@ ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage; st
 
 ## Start here
 
-| Section | What it holds |
-|---|---|
-| **[Patent applications](docs/applications/README.md)** | One card per application: number, title, filing date, office, dated stage, number history, official record |
-| **[US copyright registrations](docs/copyrights/README.md)** | Related registrations of works (not patents), linked to the official register |
-| **[Knowledge corner](docs/knowledge/README.md)** | Claims about the public registry facts, with evidence levels E0–E1 |
-| **[Site map](docs/README.md)** | Every page of the hub; machine-readable registry |
-| **[For agents and maintainers](docs/agents/READING.md)** | How to read the registry and how to change it; agents start at <code>AGENTS.md</code> |
+<!-- the &nbsp; header keeps the icon column 44 px wide on phones: GitHub gives <img> max-width:100%, so an empty header lets the column collapse -->
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Section |
+|:-:|---|
+| <img src="docs/assets/visuals/icons/filing.svg" width="44" height="44" alt=""> | **[Patent applications](docs/applications/README.md)**<br>One card per application: number, title, filing date, office, dated stage, number history, official record |
+| <img src="docs/assets/visuals/icons/copyright.svg" width="44" height="44" alt=""> | **[US copyright registrations](docs/copyrights/README.md)**<br>Related registrations of works (not patents), linked to the official register |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge corner](docs/knowledge/README.md)**<br>Claims about the public registry facts, with evidence levels E0–E1 |
+| <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Site map](docs/README.md)**<br>Every page of the hub; machine-readable registry |
+| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[For agents and maintainers](docs/agents/READING.md)**<br>How to read the registry and how to change it; agents start at <code>AGENTS.md</code> |
 
 7 patent applications · 6 families · 3 US copyright registrations · no grant is documented (as of each card's source date)
 
@@ -55,13 +57,13 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 | Number | Title | Filed | Stage (as of) |
 |---|---|---|---|
-| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md) | FBHFS | 2025-11-08 | Substantive examination (formal examination passed 2026-03-18) · as of 2026-07-14 |
-| [KZ 2025/1096.1](docs/applications/kz-2025-1096-1.md) | GFS | 2025-11-08 | Substantive examination · as of 2026-07-14 |
-| [KZ 2025/1097.1](docs/applications/kz-2025-1097-1.md) | Biophotonic optical system | 2025-11-08 | Substantive examination · as of 2026-07-14 |
-| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md) | ASRP.art | 2025-06-20 | Formal examination passed 2025-09-17; later stage not confirmed · as of 2025-09-24 |
-| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md) | ASRP.art | 2026-03-07 | Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration" · as of 2026-05-12 |
-| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md) | ASRP.drift | 2026-03-24 | Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented · as of 2026-07-14 |
-| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md) | Inspira-X | 2025-09-20 | Formal examination passed 2025-12-11; the start of substantive examination is not documented · as of 2025-12-17 |
+| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md) | FBHFS | 2025‑11‑08 | Substantive examination (formal examination passed 2026‑03‑18) · as of 2026‑07‑14 |
+| [KZ 2025/1096.1](docs/applications/kz-2025-1096-1.md) | GFS | 2025‑11‑08 | Substantive examination · as of 2026‑07‑14 |
+| [KZ 2025/1097.1](docs/applications/kz-2025-1097-1.md) | Biophotonic optical system | 2025‑11‑08 | Substantive examination · as of 2026‑07‑14 |
+| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md) | ASRP.art | 2025‑06‑20 | Formal examination passed 2025‑09‑17; later stage not confirmed · as of 2025‑09‑24 |
+| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md) | ASRP.art | 2026‑03‑07 | Deemed withdrawn since 2026‑05‑12 (PCT Art. 14(3)); the cabinet of 2026‑07‑14 still showed "Registration" · as of 2026‑05‑12 |
+| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md) | ASRP.drift | 2026‑03‑24 | Formal examination; the office's reply deadline of 2026‑08‑18 has passed, and the outcome is not documented · as of 2026‑07‑14 |
+| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md) | Inspira-X | 2025‑09‑20 | Formal examination passed 2025‑12‑11; the start of substantive examination is not documented · as of 2025‑12‑17 |
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
 

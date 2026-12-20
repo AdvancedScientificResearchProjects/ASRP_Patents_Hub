@@ -103,7 +103,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2026/0347.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2026/0347.1, line 29](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1 was filed on 2026-03-24. | E1 | stated | [KZ 2026/0347.1, line 35](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. The 2026-08-18 reply deadline has passed; its outcome is not documented. | E1 | stated | [KZ 2026/0347.1, line 36](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. | E1 | stated | [KZ 2026/0347.1, line 36](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2026/0347.1, line 19](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1: Treated as one application (inferred). KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers. | E0 | stated | [KZ 2026/0347.1, line 42](../applications/kz-2026-0347-1.md) |
 

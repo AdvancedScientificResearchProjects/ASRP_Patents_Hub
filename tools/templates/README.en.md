@@ -21,13 +21,15 @@
 
 ## Start here
 
-| Section | What it holds |
-|---|---|
-| **[Patent applications](docs/applications/README.md)** | One card per application: number, title, filing date, office, dated stage, number history, official record |
-| **[US copyright registrations](docs/copyrights/README.md)** | Related registrations of works (not patents), linked to the official register |
-| **[Knowledge corner](docs/knowledge/README.md)** | Claims about the public registry facts, with evidence levels E0–E1 |
-| **[Site map](docs/README.md)** | Every page of the hub; machine-readable registry |
-| **[For agents and maintainers](docs/agents/READING.md)** | How to read the registry and how to change it; agents start at <code>AGENTS.md</code> |
+<!-- the &nbsp; header keeps the icon column 44 px wide on phones: GitHub gives <img> max-width:100%, so an empty header lets the column collapse -->
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Section |
+|:-:|---|
+| <img src="docs/assets/visuals/icons/filing.svg" width="44" height="44" alt=""> | **[Patent applications](docs/applications/README.md)**<br>One card per application: number, title, filing date, office, dated stage, number history, official record |
+| <img src="docs/assets/visuals/icons/copyright.svg" width="44" height="44" alt=""> | **[US copyright registrations](docs/copyrights/README.md)**<br>Related registrations of works (not patents), linked to the official register |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge corner](docs/knowledge/README.md)**<br>Claims about the public registry facts, with evidence levels E0–E1 |
+| <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Site map](docs/README.md)**<br>Every page of the hub; machine-readable registry |
+| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[For agents and maintainers](docs/agents/READING.md)**<br>How to read the registry and how to change it; agents start at <code>AGENTS.md</code> |
 
 {{COUNTS}}
 

@@ -458,8 +458,9 @@ applications:
     track: {step: formal, state: current, deadline: 2026-08-18}   # figures; mirrors stage_* above
     stage_source_ru: кабинет Казпатента 2026-07-14; запрос ведомства 2026-05-18
     # source: facts drift-patent.stage-and-deadline (open), drift-patent.reply-deadline-2026-08-18 (open); cabinet 2026-07-14
-    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. The 2026-08-18 reply deadline has passed; its outcome is not documented.
-    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Срок ответа 2026-08-18 истёк; его итог не задокументирован.
+    # the passed reply deadline is said once in stage_* and once on the card (track.deadline), not a third time here
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     official_url: null
     number_history_en: Treated as one application (inferred). KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
     number_history_ru: Рассматривается как одна заявка (вывод). KZ 413554 — её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.

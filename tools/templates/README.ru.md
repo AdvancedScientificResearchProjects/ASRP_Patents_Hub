@@ -21,13 +21,15 @@
 
 ## С чего начать
 
-| Раздел | Что в нём |
-|---|---|
-| **[Патентные заявки](docs/applications/README.ru.md)** | Карточка каждой заявки: номер, название, дата подачи, ведомство, стадия с датой, история номера, официальная запись |
-| **[Регистрации US Copyright](docs/copyrights/README.ru.md)** | Связанные регистрации произведений (не патенты) со ссылкой на официальный реестр |
-| **[Уголок знаний](docs/knowledge/README.ru.md)** | Утверждения о публичных фактах реестра, уровни доказательности E0–E1 |
-| **[Карта сайта](docs/README.ru.md)** | Все страницы хаба; машиночитаемый реестр |
-| **[Для агентов и сопровождающих](docs/agents/READING.ru.md)** | Как читать реестр и как его менять; агенты начинают с <code>AGENTS.md</code> |
+<!-- the &nbsp; header keeps the icon column 44 px wide on phones: GitHub gives <img> max-width:100%, so an empty header lets the column collapse -->
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Раздел |
+|:-:|---|
+| <img src="docs/assets/visuals/icons/filing.svg" width="44" height="44" alt=""> | **[Патентные заявки](docs/applications/README.ru.md)**<br>Карточка каждой заявки: номер, название, дата подачи, ведомство, стадия с датой, история номера, официальная запись |
+| <img src="docs/assets/visuals/icons/copyright.svg" width="44" height="44" alt=""> | **[Регистрации US Copyright](docs/copyrights/README.ru.md)**<br>Связанные регистрации произведений (не патенты) со ссылкой на официальный реестр |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Уголок знаний](docs/knowledge/README.ru.md)**<br>Утверждения о публичных фактах реестра, уровни доказательности E0–E1 |
+| <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Карта сайта](docs/README.ru.md)**<br>Все страницы хаба; машиночитаемый реестр |
+| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Для агентов и сопровождающих](docs/agents/READING.ru.md)**<br>Как читать реестр и как его менять; агенты начинают с <code>AGENTS.md</code> |
 
 {{COUNTS}}
 

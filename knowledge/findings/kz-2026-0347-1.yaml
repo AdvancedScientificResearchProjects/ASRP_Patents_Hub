@@ -66,10 +66,9 @@ findings:
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2026-0347-1-stage
   claim_en: 'KZ 2026/0347.1: Formal examination; the office''s reply deadline of 2026-08-18 has passed, and the outcome is
-    not documented — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. The 2026-08-18 reply deadline
-    has passed; its outcome is not documented.'
+    not documented — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.'
   claim_ru: 'KZ 2026/0347.1: Формальная экспертиза; срок ответа ведомству до 2026-08-18 истёк, итог не задокументирован —
-    По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Срок ответа 2026-08-18 истёк; его итог не задокументирован.'
+    По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.'
   type: observation
   polarity: positive
   tier: raw

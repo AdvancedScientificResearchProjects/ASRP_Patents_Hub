@@ -29,10 +29,9 @@ document:
   links_research: []
   links_other_hubs: []
   open_questions_en:
-  - Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. The 2026-08-18 reply deadline has passed; its
-    outcome is not documented.
+  - Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
   open_questions_ru:
-  - По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Срок ответа 2026-08-18 истёк; его итог не задокументирован.
+  - По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
   verification:
     semantic: pending
     verified_by: null

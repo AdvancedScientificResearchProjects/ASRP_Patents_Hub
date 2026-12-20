@@ -43,7 +43,7 @@ LANGS = ("en", "ru")
 W = 1000            # desktop canvas: at GitHub's ~846 px column, 14-unit text is drawn at 11.8 px (hub minimum 14)
 MW_HERO = 440       # = ASRP_Research_Hub hero-banner-mobile width
 MW = 380            # = ASRP_Research_Hub card twins: at a 358 px column, 12-unit text is drawn at 11.3 px
-FLOOR = {W: 14, MW_HERO: 13, MW: 12}
+FLOOR = {W: 14, MW_HERO: 14, MW: 12}   # hero twin 14 = the research hub's mobile hero minimum
 PAD = 8             # no text closer than this to the canvas edge
 # Mono stack = the theme's, with fonts that carry Cyrillic and ship with macOS/Windows (Menlo, SF Mono, Courier New)
 # placed before the generic: Chrome's generic monospace on macOS has no Cyrillic and falls back to a serif. The theme
@@ -102,7 +102,7 @@ S = {
     ),
     "ru": dict(
         kicker="ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ", mark="ПНИР", title="Патентный хаб",
-        sub="Патентные заявки исследователей ASRP, поданные физическими лицами,\u00a0—\u00a0не\u00a0патенты.",
+        sub="Патентные заявки исследователей ASRP, поданные физическими лицами,\u00a0— не\u00a0патенты.",   # NBSP keeps the dash off a line start; a short unbreakable tail wraps evenly
         stations=["Подготовка", "Регистрация", "Формальная экспертиза", "Экспертиза по\u00a0существу", "Решение"],
         rail_cap="Где стоит каждая заявка",
         chip_apps="заявок: {n} · семейств: {f}", chip_sub="на экспертизе по существу: {n}",
@@ -300,10 +300,11 @@ def mark_key(cv: Canvas, lang, x0, y, maxx, size, hero=False) -> float:
     return y
 
 
-def chip(cv: Canvas, x, yc, label, col, size, glyph=None, mono=False, rect=False, bold=True, text_col=None) -> float:
-    """Rounded chip (rectangular pill if rect) with an optional leading mark; returns its width. yc = centre."""
+def chip(cv: Canvas, x, yc, label, col, size, glyph=None, mono=False, rect=False, bold=True, text_col=None,
+         gw=18) -> float:
+    """Rounded chip (rectangular pill if rect) with an optional leading mark gw wide; returns its width. yc = centre."""
     h = size + 14
-    gx = 18 if glyph else 0
+    gx = gw if glyph else 0
     bold = bold and not mono          # a mono pill (dates) stays regular weight even when set in sans for Cyrillic
     mono = cyr(label, mono)
     # width() errs wide for DejaVu; Helvetica/Arial (what most GitHub readers get) is ~15 % narrower. 0.95 x estimate
@@ -471,15 +472,15 @@ def hero_mobile(lang, apps, fams, asof):
     P = 20
     cv.text(MW_HERO - P, 36, t["mark"], 15, "end", 700, C["accent"])
     y = 36
-    for ln in wrap(t["kicker"], 13, MW_HERO - 2 * P - 64, True, ls=1.2):
-        cv.text(P, y, ln, 13, weight=700, fill=C["accent2"], ls=1.2)
-        y += 18
+    for ln in wrap(t["kicker"], 14, MW_HERO - 2 * P - 64, True, ls=1.2):
+        cv.text(P, y, ln, 14, weight=700, fill=C["accent2"], ls=1.2)
+        y += 19
     cv.text(P, y + 30, t["title"], 34, weight=700)
     y = cv.block(P, y + 60, t["sub"], 14, MW_HERO - 2 * P, 19, fill=C["muted"], max_lines=4)
     y = cv.block(P, y + 14, t["rail_cap"], 14, MW_HERO - 2 * P, 19, weight=700, fill=C["muted"])
-    ny = rail(cv, lang, apps, 50, 85, y + 76, 7, 22, 13, True)
-    y = station_counts(cv, lang, apps, P, ny + 30, 13, MW_HERO - 2 * P, 19)
-    y = mark_key(cv, lang, P, y + 8, MW_HERO - P, 13, hero=True)
+    ny = rail(cv, lang, apps, 50, 85, y + 76, 7, 22, 14, True)
+    y = station_counts(cv, lang, apps, P, ny + 30, 14, MW_HERO - 2 * P, 20)
+    y = mark_key(cv, lang, P, y + 8, MW_HERO - P, 14, hero=True)
     y = hero_chips(cv, lang, apps, fams, asof, P, y + 16, MW_HERO - P, True)
     return cv.finish(y + 24, f"ASRP {t['title']}", hero_desc(lang, apps, fams, asof))
 
@@ -548,7 +549,7 @@ def map_desc(lang, apps, fams, asof):
 
 
 def note_strip(cv: Canvas, lang, x, y, w, size, lh) -> float:
-    lines = wrap(S[lang]["map_note"], size, w - 56, True)
+    lines = wrap(S[lang]["map_note"], size, (w - 56) / CHIP_FIT, True)   # as chips: width() errs wide (R8)
     h = 18 + lh * len(lines)
     cv.raw(f'<rect x="{x}" y="{y:.0f}" width="{w}" height="{h}" rx="10" fill="{C["panel"]}" stroke="{C["border"]}"/>')
     cv.raw(icon_at("disclaimer", x + 10, y + h / 2 - 12, 24))
@@ -668,13 +669,14 @@ def card_chips(cv: Canvas, lang, a, x0, y, maxx, size) -> float:
     items = [(t["kinds"][a["kind"]], C["planned"] if a["wd"] else C["accent"], None, False),
              (t["not_patent"], C["planned"], None, True)]
     if a.get("medical_disclaimer_" + lang) and a.get("medical_chip", True):
-        items.append((t["med"], C["implemented"], lambda x, yy: icon_at("disclaimer", x - 9, yy - 9, 18), True))
+        # 16-px warning icon at x+8..x+24 and the label from x+31: a 7-px gap, not 2 (visual-review-2 R4)
+        items.append((t["med"], C["implemented"], lambda x, yy: icon_at("disclaimer", x - 8, yy - 8, 16), True))
     x = x0
     for label, col, g, bold in items:
-        wd = width(label, size, bold) * CHIP_FIT + 16 + (18 if g else 0)
+        wd = width(label, size, bold) * CHIP_FIT + 16 + (22 if g else 0)
         if x > x0 and x + wd > maxx:
             x, y = x0, y + size + 22
-        x += chip(cv, x, y, label, col, size, glyph=g, bold=bold) + 8
+        x += chip(cv, x, y, label, col, size, glyph=g, bold=bold, gw=22) + 8
     return y
 
 
