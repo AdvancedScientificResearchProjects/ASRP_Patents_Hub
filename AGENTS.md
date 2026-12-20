@@ -31,7 +31,7 @@ descriptions, claims, abstracts, figures and correspondence live in a closed mod
 ## Rules for both missions
 
 - **Application ≠ patent.** No grant is documented. Never "patented", "proven", or a medical promise; the
-  systems are not medical devices.
+  systems are not certified or registered medical devices; nothing here is medical advice.
 - **Every stage with its date and source**, "not confirmed after that date".
 - **Applicants are individuals.** Never say that an application belongs to the company; say "no assignment to the
   company is documented (as of <date>)".

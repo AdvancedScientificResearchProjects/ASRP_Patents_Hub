@@ -33,7 +33,7 @@ a separate **work** task ([Working with the registry](MAINTAINING.md)).
   2026-07-14; not confirmed after".
 - The applications were **filed by ASRP researchers as individuals**; never say that they belong to the company.
 - Do not name inventors or applicants; the hub does not publish them.
-- No medical promises: none of the systems is a medical device.
+- No medical promises: none of the systems is a certified or registered medical device; nothing here is medical advice.
 - Application texts, claims and descriptions are not in this repository; do not quote or paraphrase them from
   elsewhere.
 

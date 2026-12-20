@@ -81,7 +81,7 @@ Text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/`: MIT ([`LICENSE-CODE`
 
 <a id="disclaimer"></a>
 
-This repository is a **registry of patent applications**, not a patent register and not legal advice: it lists filings and their documented stages and does not assess them. **An application is not a patent**; no grant is documented for any filing listed here. None of the described systems is a medical device, and **nothing here is medical advice**. The applications were filed by ASRP researchers as individuals; **no assignment to the company is documented** (as of 2026-06-06). Every stage is given as of the date of its source and is not confirmed after that date. Registry checked on {{CHECK_DATE}}.
+This repository is a **registry of patent applications**, not a patent register and not legal advice: it lists filings and their documented stages and does not assess them. **An application is not a patent**; no grant is documented for any filing listed here. None of the described systems is a certified or registered medical device, and **nothing here is medical advice**. The applications were filed by ASRP researchers as individuals; **no assignment to the company is documented** (as of 2026-06-06). Every stage is given as of the date of its source and is not confirmed after that date. Registry checked on {{CHECK_DATE}}.
 
 ---
 

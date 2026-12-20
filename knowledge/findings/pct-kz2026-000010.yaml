@@ -13,7 +13,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/pct-kz2026-000010.md:25
+    locator: docs/applications/pct-kz2026-000010.md:27
     quote: Application number | `PCT/KZ2026/000010`
     relation: supports
   independence:
@@ -43,7 +43,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/pct-kz2026-000010.md:31
+    locator: docs/applications/pct-kz2026-000010.md:33
     quote: Filing date | 2026-03-07
     relation: supports
   independence:
@@ -76,7 +76,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/pct-kz2026-000010.md:32
+    locator: docs/applications/pct-kz2026-000010.md:34
     quote: Stage | Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration"
     relation: supports
   independence:
@@ -138,7 +138,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/pct-kz2026-000010.md:38
+    locator: docs/applications/pct-kz2026-000010.md:40
     quote: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings
     relation: supports
   independence:

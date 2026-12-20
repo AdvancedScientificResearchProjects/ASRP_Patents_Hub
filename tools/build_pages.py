@@ -65,7 +65,7 @@ L = {
         rh_entry_text="patent applications page", school="Courses (school)", press="Press",
         cps_rel="Related US copyright registrations",
         kn_link="Knowledge corner (public facts, E0–E1)",
-        medical="Not a medical device", note="Note",
+        medical="Medical disclaimer", scope="What is not claimed", note="Note",
         not_patent=("**Application ≠ patent.** This is a patent application, not a granted patent; no grant is "
                     "documented. An application is an intellectual-property claim, not scientific validation of the "
                     "effects it describes."),
@@ -118,7 +118,7 @@ L = {
         rh_entry_text="страница патентных заявок", school="Курсы (школа)", press="Пресса",
         cps_rel="Связанные регистрации US Copyright",
         kn_link="Уголок знаний (публичные факты, E0–E1)",
-        medical="Не медицинское изделие", note="Примечание",
+        medical="Медицинская оговорка", scope="Что не утверждается", note="Примечание",
         not_patent=("**Заявка ≠ патент.** Это патентная заявка, а не выданный патент; выдача не задокументирована. "
                     "Заявка — это заявление права на изобретение, а не научное подтверждение описанных в ней эффектов."),
         individuals=("Подана исследователями ASRP как физическими лицами; передача прав компании не задокументирована "
@@ -336,6 +336,8 @@ def app_page(m, root, a, lang, prev, nxt):
     o += [f"> {t['not_patent']}", ">", f"> {t['individuals'].format(d=ASSIGNMENT_AS_OF)}", ""]
     if a.get("medical_disclaimer_" + lang):
         o += [f"> **{t['medical']}.** {flat(a['medical_disclaimer_' + lang])}", ""]
+    if a.get("scope_note_" + lang):
+        o += [f"> **{t['scope']}.** {flat(a['scope_note_' + lang])}", ""]
     title_en = a.get("title_en")
     if title_en:
         title_en = f"{title_en} ({t['title_en_note'] if a.get('title_official_ru') else t['title_work']})"
@@ -397,7 +399,8 @@ def apps_index(m, root, lang):
     p = Page(root, "docs/applications/README", lang)
     t = p.t
     o = p.head([("README", t["hub"])], t["apps"])
-    o += [t["app_index_lead"].format(n=len(m["apps"]), f=len(m["fams"])), "", f"> {t['not_patent']}", ""]
+    o += [t["app_index_lead"].format(n=len(m["apps"]), f=len(m["fams"])), "", f"> {t['not_patent']}", ">",
+          f"> **{t['medical']}.** {flat(m['hub']['medical_line_' + lang])}", ""]
     o += p.figure("portfolio-map", t["fig_map"])
     for f in m["fams"]:
         o += [f'<a id="{f["id"]}"></a>', "", f"## {f['name_' + lang]}", "",
@@ -512,8 +515,9 @@ def jsonld(m) -> str:
         comment = (f"Filed {a['filing_date'].isoformat()}. {flat(a['stage_en'])} — per {a['stage_source']} as of "
                    f"{a['stage_as_of'].isoformat()}; not confirmed after. Filed by ASRP researchers as individuals; no "
                    f"assignment to the company is documented (as of {ASSIGNMENT_AS_OF}).")
-        if a.get("medical_disclaimer_en"):
-            comment += " " + flat(a["medical_disclaimer_en"])
+        for k in ("medical_disclaimer_en", "scope_note_en"):
+            if a.get(k):
+                comment += " " + flat(a[k])
         n = {"@type": "CreativeWork", "@id": f"{BLOB}/docs/applications/{a['id']}.md",
              "identifier": [a["number"]] + list(a.get("aliases_public") or []),
              "name": name, "additionalType": "patent application (not a granted patent)",
@@ -558,7 +562,8 @@ def llms(m) -> str:
          f"- [How to read this repository]({BLOB}/docs/agents/READING.md)", "", "## Applications"]
     for a in m["apps"]:
         o.append(f"- [{a['number']}]({BLOB}/docs/applications/{a['id']}.md): {a['short_en']}; filed "
-                 f"{a['filing_date'].isoformat()}; {flat(a['stage_en'])} (as of {a['stage_as_of'].isoformat()}, not confirmed after)")
+                 f"{a['filing_date'].isoformat()}; {flat(a['stage_en'])} (as of {a['stage_as_of'].isoformat()}, not confirmed after)"
+                 + "".join(f"; {flat(a[k])}" for k in ("medical_disclaimer_en", "scope_note_en") if a.get(k)))
     o += ["", "## ASRP ecosystem"]
     o += [f"- [{e['repo']}]({ORG}/{e['repo']}): {e['role_en']}" for e in hub.get("ecosystem", []) if e.get("public")]
     o += ["", "## Caveats"] + [f"- {x}" for x in hub["framing_en"]]

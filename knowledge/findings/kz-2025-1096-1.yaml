@@ -15,7 +15,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/kz-2025-1096-1.md:25
+    locator: docs/applications/kz-2025-1096-1.md:27
     quote: Application number | `KZ 2025/1096.1`
     relation: supports
   independence:
@@ -45,7 +45,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/kz-2025-1096-1.md:31
+    locator: docs/applications/kz-2025-1096-1.md:33
     quote: Filing date | 2025-11-08
     relation: supports
   independence:
@@ -76,7 +76,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/kz-2025-1096-1.md:32
+    locator: docs/applications/kz-2025-1096-1.md:34
     quote: Stage | Substantive examination
     relation: supports
   independence:
@@ -138,7 +138,7 @@ findings:
   evidence_level: E1
   evidence:
   - source: self
-    locator: docs/applications/kz-2025-1096-1.md:38
+    locator: docs/applications/kz-2025-1096-1.md:40
     quote: A new filing, not a renumbering
     relation: supports
   independence:

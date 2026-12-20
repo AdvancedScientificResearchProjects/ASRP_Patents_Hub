@@ -65,14 +65,17 @@ hub:
     - "These are patent APPLICATIONS, not patents. No grant is documented (as of each card's source date; not confirmed after)."
     - "Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06)."
     - "An application is an intellectual-property claim; it is not scientific validation of the effects it describes."
-    - "None of the described systems is a medical device; nothing here is medical advice."
+    - &medical_en "None of the described systems is a certified or registered medical device, and none is offered for diagnosis, treatment or monitoring; nothing here is medical advice."
     - "Every status carries the date of the source it rests on and is not confirmed after that date."
   framing_ru:
     - "Это патентные ЗАЯВКИ, а не патенты. Выдача не задокументирована (на дату источника в каждой карточке; позже не подтверждено)."
     - "Поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована (на 2026-06-06)."
     - "Заявка — это заявление права на изобретение, а не научное подтверждение описанных в ней эффектов."
-    - "Ни одна из описанных систем не является медицинским изделием; ничто здесь не является медицинской рекомендацией."
+    - &medical_ru "Ни одна из описанных систем не является сертифицированным или зарегистрированным медицинским изделием и не предлагается для диагностики, лечения или мониторинга; ничто здесь не является медицинской рекомендацией."
     - "Каждый статус указан с датой источника и после этой даты не подтверждён."
+  # Medical line on the applications index (the same sentence as framing line 4).
+  medical_line_en: *medical_en
+  medical_line_ru: *medical_ru
   # source (framing): facts kazpatent.no-granted-patents, patent-portfolio.individual-applicants-rule,
   #   asrp-too-pnir-kazakhstan.no-assignment-document (as of 2026-06-06), research-hub.kc-patent-application-is-not-validation
   description_en: >-
@@ -180,8 +183,8 @@ applications:
     official_url: null               # no official public record linked yet (registers not searched automatically, 2026-12-19)
     number_history_en: null
     number_history_ru: null
-    medical_disclaimer_en: Not a medical device and not a medical treatment; nothing here is medical advice.
-    medical_disclaimer_ru: Не медицинское изделие и не метод лечения; ничто здесь не является медицинской рекомендацией.
+    medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
+    medical_disclaimer_ru: Не сертифицированное и не зарегистрированное медицинское изделие; регуляторное одобрение и клиническая валидация не задокументированы. Ничто здесь не является медицинской рекомендацией.
     note_en: The link to the hyperbolic-field studies is the applicants' own statement.
     note_ru: Связь с исследованиями гиперболического поля — утверждение самих заявителей.
     # source: fact fbhfs-patent.plasma-crystal-link-claimed; asrp.research-hub/metadata.yaml:658-666
@@ -230,6 +233,13 @@ applications:
     number_history_en: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting".
     number_history_ru: Новая подача, а не перенумерация. Связанная регистрация US Copyright (TXu002114560) называется «Global Foresight System»; в заявке — «Прогнозирования».
     # source: facts gfs-patent.c13-withdrawn, copyright-txu002114560.official-title-foresight
+    scope_note_en: >-
+      ASRP_Research_Hub lists GFS as proposed and conceptual, not deployed. An application is an intellectual-property
+      claim; no forecasting accuracy or performance is stated or implied.
+    scope_note_ru: >-
+      ASRP_Research_Hub указывает GFS как предлагаемую и концептуальную систему, не развёрнутую. Заявка — это заявление
+      права на изобретение; точность или качество прогнозов не заявляются и не подразумеваются.
+    # source: asrp.research-hub/metadata.yaml:368-383 (global-forecasting-system summary)
     links:
       research_hub_patent: kz-2025-1096-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_studies: [global-forecasting-system]   # source: asrp.research-hub/metadata.yaml:643
@@ -271,8 +281,13 @@ applications:
     official_url: null
     number_history_en: null
     number_history_ru: null
-    medical_disclaimer_en: Not a medical device and not a diagnostic tool; the application describes a proposed system.
-    medical_disclaimer_ru: Не медицинское изделие и не диагностический инструмент; заявка описывает предлагаемую систему.
+    medical_disclaimer_en: >-
+      Not a certified or registered medical device; no regulatory clearance or clinical validation is documented.
+      Title as filed. No diagnostic or clinical performance is claimed or documented. Nothing here is medical advice.
+    medical_disclaimer_ru: >-
+      Не сертифицированное и не зарегистрированное медицинское изделие; регуляторное одобрение и клиническая валидация не
+      задокументированы. Название приведено как подано. Диагностические или клинические характеристики не заявляются и не
+      задокументированы. Ничто здесь не является медицинской рекомендацией.
     links:
       research_hub_patent: kz-2025-1097-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_studies: []
@@ -317,6 +332,9 @@ applications:
     not_confirmed_after_en: Per office documents as of 2025-09-24; not confirmed after.
     not_confirmed_after_ru: По документам ведомства на 2025-09-24; позже не подтверждено.
     official_url: null
+    medical_disclaimer_en: Nothing here is medical or psychological advice.
+    medical_disclaimer_ru: Ничто здесь не является медицинской или психологической рекомендацией.
+    medical_chip: false              # advice note only; no "not a certified medical device" chip
     number_history_en: >-
       Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. The PCT
       application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12.
@@ -362,6 +380,9 @@ applications:
     not_confirmed_after_en: Per the office notice of 2026-05-12; no later document. Not confirmed after.
     not_confirmed_after_ru: По уведомлению ведомства от 2026-05-12; более поздних документов нет. Позже не подтверждено.
     official_url: null
+    medical_disclaimer_en: Nothing here is medical or psychological advice.
+    medical_disclaimer_ru: Ничто здесь не является медицинской или психологической рекомендацией.
+    medical_chip: false              # advice note only; no "not a certified medical device" chip
     number_history_en: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings.
     number_history_ru: По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) — отдельные подачи.
     # source: facts axionetic-patent.c1-national, axionetic-patent.pct-withdrawn
@@ -405,8 +426,16 @@ applications:
     number_history_en: One application. KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
     number_history_ru: Одна заявка. KZ 413554 — её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.
     # source: fact drift-patent.renumbering-413554
-    medical_disclaimer_en: Not a medical device; nothing here is medical advice.
-    medical_disclaimer_ru: Не медицинское изделие; ничто здесь не является медицинской рекомендацией.
+    medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
+    medical_disclaimer_ru: Не сертифицированное и не зарегистрированное медицинское изделие; регуляторное одобрение и клиническая валидация не задокументированы. Ничто здесь не является медицинской рекомендацией.
+    scope_note_en: >-
+      The title is the applicants' wording, not a result. The hub documents no working brain-computer interface, no
+      transmission of thoughts or information between people and no demonstrated effect; an application is an
+      intellectual-property claim, not validation.
+    scope_note_ru: >-
+      Название — формулировка заявителей, а не результат. Хаб не документирует ни работающего нейрокомпьютерного
+      интерфейса, ни передачи мыслей или информации между людьми, ни продемонстрированного эффекта; заявка — это заявление
+      права на изобретение, а не подтверждение.
     links:
       research_hub_patent: kz-2026-0347-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_aliases: [kz-413554]     # extra anchor of the same entry on that page (hub metadata patents.aliases)
@@ -450,9 +479,9 @@ applications:
     official_url: null
     number_history_en: null
     number_history_ru: null
-    medical_disclaimer_en: Not a medical device and not a clinical validation in the regulatory sense; nothing here is medical advice.
-    medical_disclaimer_ru: Не медицинское изделие и не клиническая валидация в регуляторном смысле; ничто здесь не является медицинской рекомендацией.
-    # source: asrp.research-hub/metadata.yaml:146-151 (respiratory family caveat)
+    medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
+    medical_disclaimer_ru: Не сертифицированное и не зарегистрированное медицинское изделие; регуляторное одобрение и клиническая валидация не задокументированы. Ничто здесь не является медицинской рекомендацией.
+    # source: facts inspira-x.s-inx-1 ("not a certified medical device"), inspira-x.reva-pack-spec; asrp.research-hub/metadata.yaml:146-151
     links:
       research_hub_patent: kz-2025-0914-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_studies: [inspira-x]   # source: asrp.research-hub/metadata.yaml:657

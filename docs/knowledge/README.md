@@ -53,11 +53,11 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 
 | Finding | Level | Record | Card line |
 |---|---|---|---|
-| KZ 2025/1096.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1096.1, line 25](../applications/kz-2025-1096-1.md) |
-| KZ 2025/1096.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1096.1, line 31](../applications/kz-2025-1096-1.md) |
-| KZ 2025/1096.1: Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among the documents) as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2025/1096.1, line 32](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1096.1, line 27](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1096.1, line 33](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1: Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among the documents) as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2025/1096.1, line 34](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/1096.1, line 19](../applications/kz-2025-1096-1.md) |
-| KZ 2025/1096.1: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting". | E1 | stated | [KZ 2025/1096.1, line 38](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting". | E1 | stated | [KZ 2025/1096.1, line 40](../applications/kz-2025-1096-1.md) |
 
 <a id="kz-2025-1097-1"></a>
 
@@ -76,11 +76,11 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 
 | Finding | Level | Record | Card line |
 |---|---|---|---|
-| KZ 2025/0592.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/0592.1, line 25](../applications/kz-2025-0592-1.md) |
-| KZ 2025/0592.1 was filed on 2025-06-20. | E1 | stated | [KZ 2025/0592.1, line 31](../applications/kz-2025-0592-1.md) |
-| KZ 2025/0592.1: Formal examination passed 2025-09-17; later stage not confirmed — per office documents to 2025-09-24 (formal-examination result 2025-09-17) as of 2025-09-24; not confirmed after. | E1 | stated | [KZ 2025/0592.1, line 32](../applications/kz-2025-0592-1.md) |
+| KZ 2025/0592.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/0592.1, line 27](../applications/kz-2025-0592-1.md) |
+| KZ 2025/0592.1 was filed on 2025-06-20. | E1 | stated | [KZ 2025/0592.1, line 33](../applications/kz-2025-0592-1.md) |
+| KZ 2025/0592.1: Formal examination passed 2025-09-17; later stage not confirmed — per office documents to 2025-09-24 (formal-examination result 2025-09-17) as of 2025-09-24; not confirmed after. | E1 | stated | [KZ 2025/0592.1, line 34](../applications/kz-2025-0592-1.md) |
 | KZ 2025/0592.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/0592.1, line 19](../applications/kz-2025-0592-1.md) |
-| KZ 2025/0592.1: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. The PCT application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12. | E1 | stated | [KZ 2025/0592.1, line 38](../applications/kz-2025-0592-1.md) |
+| KZ 2025/0592.1: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. The PCT application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12. | E1 | stated | [KZ 2025/0592.1, line 40](../applications/kz-2025-0592-1.md) |
 
 <a id="pct-kz2026-000010"></a>
 
@@ -88,11 +88,11 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 
 | Finding | Level | Record | Card line |
 |---|---|---|---|
-| PCT/KZ2026/000010 is a patent application filed with Kazpatent as PCT receiving office (RO/KZ). | E1 | stated | [PCT/KZ2026/000010, line 25](../applications/pct-kz2026-000010.md) |
-| PCT/KZ2026/000010 was filed on 2026-03-07. | E1 | stated | [PCT/KZ2026/000010, line 31](../applications/pct-kz2026-000010.md) |
-| PCT/KZ2026/000010: Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration" — per office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14) as of 2026-05-12; not confirmed after. | E1 | stated | [PCT/KZ2026/000010, line 32](../applications/pct-kz2026-000010.md) |
+| PCT/KZ2026/000010 is a patent application filed with Kazpatent as PCT receiving office (RO/KZ). | E1 | stated | [PCT/KZ2026/000010, line 27](../applications/pct-kz2026-000010.md) |
+| PCT/KZ2026/000010 was filed on 2026-03-07. | E1 | stated | [PCT/KZ2026/000010, line 33](../applications/pct-kz2026-000010.md) |
+| PCT/KZ2026/000010: Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration" — per office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14) as of 2026-05-12; not confirmed after. | E1 | stated | [PCT/KZ2026/000010, line 34](../applications/pct-kz2026-000010.md) |
 | PCT/KZ2026/000010 is an application, not a granted patent; no grant is documented. | E1 | stated | [PCT/KZ2026/000010, line 19](../applications/pct-kz2026-000010.md) |
-| PCT/KZ2026/000010: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. | E1 | stated | [PCT/KZ2026/000010, line 38](../applications/pct-kz2026-000010.md) |
+| PCT/KZ2026/000010: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. | E1 | stated | [PCT/KZ2026/000010, line 40](../applications/pct-kz2026-000010.md) |
 
 <a id="kz-2026-0347-1"></a>
 
@@ -100,11 +100,11 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 
 | Finding | Level | Record | Card line |
 |---|---|---|---|
-| KZ 2026/0347.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2026/0347.1, line 27](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1 was filed on 2026-03-24. | E1 | stated | [KZ 2026/0347.1, line 33](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1: Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2026/0347.1, line 34](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2026/0347.1, line 29](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1 was filed on 2026-03-24. | E1 | stated | [KZ 2026/0347.1, line 35](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1: Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2026/0347.1, line 36](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2026/0347.1, line 19](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1: One application. KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers. | E1 | stated | [KZ 2026/0347.1, line 40](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1: One application. KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers. | E1 | stated | [KZ 2026/0347.1, line 42](../applications/kz-2026-0347-1.md) |
 
 <a id="kz-2025-0914-1"></a>
 
