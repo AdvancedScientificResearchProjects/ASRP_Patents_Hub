@@ -127,9 +127,13 @@ findings:
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1096-1-number-history
   claim_en: 'KZ 2025/1096.1: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled
-    "Global Foresight System"; the application says "Forecasting".'
+    "Global Foresight System"; the application says "Forecasting". The registration covers a 2018 text work, not the system
+    or method claimed in the application; the two names are used by the applicants for the same subject (applicants'' statement,
+    as of 2026-04-04).'
   claim_ru: 'KZ 2025/1096.1: Новая подача, а не перенумерация. Связанная регистрация US Copyright (TXu002114560) называется
-    «Global Foresight System»; в заявке — «Прогнозирования».'
+    «Global Foresight System»; в заявке — «Прогнозирования». Регистрация охватывает текстовое произведение 2018 года, а не
+    систему или способ, заявленные в заявке; оба названия заявители используют для одного предмета (утверждение заявителей,
+    на 2026-04-04).'
   type: observation
   polarity: positive
   tier: raw

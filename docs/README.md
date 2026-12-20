@@ -15,7 +15,7 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
 - **[Patent applications](applications/README.md)** (7)
   - [KZ 2025/1095.1](applications/kz-2025-1095-1.md) — FBHFS
   - [KZ 2025/1096.1](applications/kz-2025-1096-1.md) — GFS
-  - [KZ 2025/1097.1](applications/kz-2025-1097-1.md) — Biophotonic
+  - [KZ 2025/1097.1](applications/kz-2025-1097-1.md) — Biophotonic optical system
   - [KZ 2025/0592.1](applications/kz-2025-0592-1.md) — ASRP.art
   - [PCT/KZ2026/000010](applications/pct-kz2026-000010.md) — ASRP.art
   - [KZ 2026/0347.1](applications/kz-2026-0347-1.md) — ASRP.drift

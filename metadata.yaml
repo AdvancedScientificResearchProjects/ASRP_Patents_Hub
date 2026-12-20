@@ -132,14 +132,14 @@ families:
     name_en: Global Forecasting System (GFS)
     name_ru: Глобальная система прогнозирования (GFS)
   - id: biophotonic
-    name_en: Biophotonic Neurodiagnostic System
-    name_ru: Биофотонная нейродиагностическая система
+    name_en: Biophotonic optical neurodiagnostic system   # wording of the official title (as filed)
+    name_ru: Биофотонная оптическая нейродиагностическая система
   - id: axionetic-art
     name_en: ASRP.art (Axionetic Sensing Reactions Platform in Art)
     name_ru: ПНИР.искусство (ASRP.art)
   - id: drift
-    name_en: ASRP.drift (Advanced Synchro-Resonance Platform)
-    name_ru: ПНИР.дрифт (ASRP.drift)
+    name_en: ASRP.drift — Advanced Synchro-Resonance Platform (project name, not the official title)
+    name_ru: ПНИР.дрифт (ASRP.drift; название проекта, не официальное название заявки)
   - id: inspira-x
     name_en: Inspira-X (respiratory analysis)
     name_ru: Inspira-X (анализ дыхания)
@@ -214,7 +214,7 @@ applications:
     state: pending
     title_official_ru: ГЛОБАЛЬНАЯ СИСТЕМА ПРОГНОЗИРОВАНИЯ (GFS)
     # source: cabinet 2026-07-14
-    title_en: Global forecasting system (GFS)
+    title_en: Global Forecasting System (GFS)
     short_en: GFS
     short_ru: ГСП (GFS)              # as ASRP_Research_Hub patents.name_ru
     filing_date: 2025-11-08
@@ -230,8 +230,16 @@ applications:
     not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
     not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     official_url: null
-    number_history_en: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting".
-    number_history_ru: Новая подача, а не перенумерация. Связанная регистрация US Copyright (TXu002114560) называется «Global Foresight System»; в заявке — «Прогнозирования».
+    number_history_en: >-
+      A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight
+      System"; the application says "Forecasting". The registration covers a 2018 text work, not the system or method
+      claimed in the application; the two names are used by the applicants for the same subject (applicants' statement,
+      as of 2026-04-04).
+    number_history_ru: >-
+      Новая подача, а не перенумерация. Связанная регистрация US Copyright (TXu002114560) называется «Global Foresight
+      System»; в заявке — «Прогнозирования». Регистрация охватывает текстовое произведение 2018 года, а не систему или
+      способ, заявленные в заявке; оба названия заявители используют для одного предмета (утверждение заявителей, на
+      2026-04-04).
     # source: facts gfs-patent.c13-withdrawn, copyright-txu002114560.official-title-foresight
     scope_note_en: >-
       ASRP_Research_Hub lists GFS as proposed and conceptual, not deployed. An application is an intellectual-property
@@ -265,8 +273,8 @@ applications:
     title_official_ru: БИОФОТОННАЯ ОПТИЧЕСКАЯ НЕЙРОДИАГНОСТИЧЕСКАЯ СИСТЕМА
     # source: cabinet 2026-07-14
     title_en: Biophotonic optical neurodiagnostic system
-    short_en: Biophotonic
-    short_ru: Биофотонная система
+    short_en: Biophotonic optical system
+    short_ru: Биофотонная оптическая система
     filing_date: 2025-11-08
     filing_date_source: applicant document and cabinet agree   # source: fact biophotonic-patent.filed-2025-11-08; cabinet 2026-07-14
     stage_en: Substantive examination
@@ -291,8 +299,8 @@ applications:
     links:
       research_hub_patent: kz-2025-1097-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_studies: []
-      research_hub_line_en: BCI / neural-interface and EEG diagnostics line   # source: asrp.research-hub/metadata.yaml:678
-      research_hub_line_ru: Линия BCI / ЭЭГ-диагностики
+      research_hub_line_en: null   # not shown: the research hub's line label goes beyond the title (role reviews 2026-12-20)
+      research_hub_line_ru: null
       courses: []
       press:
         - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
@@ -408,6 +416,8 @@ applications:
     title_official_ru: ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ
     # source: cabinet 2026-07-14 (spelling "ТРАНСКОМУНИКАЦИИ" as in the cabinet; do not correct)
     title_en: Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication
+    title_en_note_en: literal translation; "transcommunication" is the applicants' term, not a recognised neuroscience term
+    title_en_note_ru: дословный перевод; «транскоммуникация» — термин заявителей, а не признанный термин нейронауки
     short_en: ASRP.drift
     short_ru: ПНИР.дрифт (ASRP.drift)  # as ASRP_Research_Hub patents.name_ru
     filing_date: 2026-03-24

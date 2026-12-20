@@ -8,19 +8,19 @@ models:
 prompt_version: patents-hub-public/1.0
 inputs:
 - path: metadata.yaml
-  sha256: 0f48823978362c1eeda7468679c37cbdb16e456e5704c7b7c334b3984c1546ad
+  sha256: 304302be83429520a933630bef165d18d5eed266d6244e398c55c5e0a4e0c4dc
 - path: docs/applications/kz-2025-1095-1.md
   sha256: de13b1d22ff5f2490a7ee229cf863985aa7dfff735f5a28b5ffa3a9703f72735
 - path: docs/applications/kz-2025-1096-1.md
-  sha256: 2fed2b48f72f018ad07b0eef03878dc9aca5c267475a23bbe60ca955c2713367
+  sha256: fb6b457dd1fe6d043d9107b673c94b11bd06f67fb15a440f96697de6f8c3e0fb
 - path: docs/applications/kz-2025-1097-1.md
-  sha256: b84bad485f2061da720018ddb70fff4dba62843f2fa0ce648960b8261f453d36
+  sha256: b6c15ac3b40266399d7f08d0065c07984c39960ca1509520cfdb37b877727763
 - path: docs/applications/kz-2025-0592-1.md
   sha256: 17fc0ff28b7bf6b42d548a5d1b19d4d8ef51cbbf67c8367480314fde09776ca8
 - path: docs/applications/pct-kz2026-000010.md
   sha256: 4075b97c1c023c21f85b1a3913285d1c28659e2a04c6a05440470f74af501740
 - path: docs/applications/kz-2026-0347-1.md
-  sha256: eed37dd047b77ae666223b20e5aa05a598ea4b3d00cb546b1276320d7ce07baf
+  sha256: 1d2e3491d23ceca0dbbfb0fb326514846bbbe780fd78604dbd92b64aa9dc8ed3
 - path: docs/applications/kz-2025-0914-1.md
   sha256: a4639aa1e8afe49499e990ba8ae2cc0c7458e853551da3fa1994db85c1b9fd12
 outputs:
@@ -47,7 +47,7 @@ outputs:
 - path: knowledge/findings/kz-2025-1095-1.yaml
   sha256: 4dc30f50a4df22555c29c34bde863031654e994b8e9721f87c58f083749ff4cf
 - path: knowledge/findings/kz-2025-1096-1.yaml
-  sha256: e6ed0856580c8d70848a6032873e602a6e80cf8836c2ea3b4fc2c8f6a238add7
+  sha256: 7f90ed7b24b00d1f3dcb4e8871c70474b3cbe5528f3397da726f70a06407147a
 - path: knowledge/findings/kz-2025-1097-1.yaml
   sha256: d30566f26ef80457338d3e7b3cbdde465927d021d2ed371927883b17f4a4dac7
 - path: knowledge/findings/kz-2026-0347-1.yaml

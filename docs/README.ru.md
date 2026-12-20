@@ -15,7 +15,7 @@
 - **[Патентные заявки](applications/README.ru.md)** (7)
   - [KZ 2025/1095.1](applications/kz-2025-1095-1.ru.md) — ФБСГП
   - [KZ 2025/1096.1](applications/kz-2025-1096-1.ru.md) — ГСП (GFS)
-  - [KZ 2025/1097.1](applications/kz-2025-1097-1.ru.md) — Биофотонная система
+  - [KZ 2025/1097.1](applications/kz-2025-1097-1.ru.md) — Биофотонная оптическая система
   - [KZ 2025/0592.1](applications/kz-2025-0592-1.ru.md) — ПНИР.искусство (ASRP.art)
   - [PCT/KZ2026/000010](applications/pct-kz2026-000010.ru.md) — ПНИР.искусство (ASRP.art)
   - [KZ 2026/0347.1](applications/kz-2026-0347-1.ru.md) — ПНИР.дрифт (ASRP.drift)

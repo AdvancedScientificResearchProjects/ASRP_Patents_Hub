@@ -301,7 +301,7 @@ def title_of(a, lang) -> str:
     if not a.get("title_official_ru"):
         w = a.get("title_ru_working") if lang == "ru" else a.get("title_en")
         return f"{w} ({t['title_work']})" if w else a["number"]
-    return a.get("title_en") or a["number"]
+    return f"{a['title_en']} ({t['title_en_note']})" if a.get("title_en") else a["number"]
 
 
 def press_link(x, lang) -> str:
@@ -341,6 +341,8 @@ def app_page(m, root, a, lang, prev, nxt):
     title_en = a.get("title_en")
     if title_en:
         title_en = f"{title_en} ({t['title_en_note'] if a.get('title_official_ru') else t['title_work']})"
+        if a.get("title_en_note_" + lang):
+            title_en += f"; {a['title_en_note_' + lang]}"
     filed = a["filing_date"].isoformat()
     if a.get("filing_date_cabinet"):
         filed += f" ({t['filed_cab'].format(d=a['filing_date_cabinet'].isoformat())})"

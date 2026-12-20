@@ -57,11 +57,11 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 | KZ 2025/1096.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1096.1, line 33](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1: Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among the documents) as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2025/1096.1, line 34](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/1096.1, line 19](../applications/kz-2025-1096-1.md) |
-| KZ 2025/1096.1: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting". | E1 | stated | [KZ 2025/1096.1, line 40](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting". The registration covers a 2018 text work, not the system or method claimed in the application; the two names are used by the applicants for the same subject (applicants' statement, as of 2026-04-04). | E1 | stated | [KZ 2025/1096.1, line 40](../applications/kz-2025-1096-1.md) |
 
 <a id="kz-2025-1097-1"></a>
 
-### KZ 2025/1097.1 — Biophotonic
+### KZ 2025/1097.1 — Biophotonic optical system
 
 | Finding | Level | Record | Card line |
 |---|---|---|---|
