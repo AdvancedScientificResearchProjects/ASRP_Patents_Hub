@@ -29,11 +29,9 @@ document:
   links_research: []
   links_other_hubs: []
   open_questions_en:
-  - Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented
-    as resolved (as of 2026-06-06).
+  - Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
   open_questions_ru:
-  - По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Уведомления ведомства от 2026-05-18 не задокументированы
-    как закрытые (на 2026-06-06).
+  - По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
   verification:
     semantic: pending
     verified_by: null

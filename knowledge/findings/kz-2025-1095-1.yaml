@@ -66,10 +66,9 @@ findings:
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-1095-1-stage
   claim_en: 'KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — Per the Kazpatent cabinet as
-    of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06).'
+    of 2026-07-14; not confirmed after that date.'
   claim_ru: 'KZ 2025/1095.1: Экспертиза по существу (формальная экспертиза пройдена 2026-03-18) — По кабинету Казпатента на
-    2026-07-14; после этой даты не подтверждено. Уведомления ведомства от 2026-05-18 не задокументированы как закрытые (на
-    2026-06-06).'
+    2026-07-14; после этой даты не подтверждено.'
   type: observation
   polarity: positive
   tier: raw

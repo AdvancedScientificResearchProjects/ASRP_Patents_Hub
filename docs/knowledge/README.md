@@ -44,7 +44,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/1095.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1095.1, line 27](../applications/kz-2025-1095-1.md) |
 | KZ 2025/1095.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1095.1, line 33](../applications/kz-2025-1095-1.md) |
-| KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06). | E1 | stated | [KZ 2025/1095.1, line 34](../applications/kz-2025-1095-1.md) |
+| KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. | E1 | stated | [KZ 2025/1095.1, line 34](../applications/kz-2025-1095-1.md) |
 | KZ 2025/1095.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2025/1095.1, line 19](../applications/kz-2025-1095-1.md) |
 | KZ 2025/1095.1: the link to 5 ASRP_Research_Hub studies is the applicants' own statement; per ASRP_Research_Hub no effect is established in any of them (as of 2026-12-19). | E0 | stated | [KZ 2025/1095.1, line 49](../applications/kz-2025-1095-1.md) |
 
@@ -56,7 +56,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/1096.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1096.1, line 27](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1096.1, line 33](../applications/kz-2025-1096-1.md) |
-| KZ 2025/1096.1: Substantive examination — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06). | E1 | stated | [KZ 2025/1096.1, line 34](../applications/kz-2025-1096-1.md) |
+| KZ 2025/1096.1: Substantive examination — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. | E1 | stated | [KZ 2025/1096.1, line 34](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2025/1096.1, line 19](../applications/kz-2025-1096-1.md) |
 | KZ 2025/1096.1: A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight System"; the application says "Forecasting". The registration covers a 2018 text work, not the system or method claimed in the application; the two names are used by the applicants for the same subject (applicants' statement, as of 2026-04-04). | E1 | stated | [KZ 2025/1096.1, line 40](../applications/kz-2025-1096-1.md) |
 
@@ -68,7 +68,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/1097.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/1097.1, line 27](../applications/kz-2025-1097-1.md) |
 | KZ 2025/1097.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1097.1, line 33](../applications/kz-2025-1097-1.md) |
-| KZ 2025/1097.1: Substantive examination — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06). | E1 | stated | [KZ 2025/1097.1, line 34](../applications/kz-2025-1097-1.md) |
+| KZ 2025/1097.1: Substantive examination — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. | E1 | stated | [KZ 2025/1097.1, line 34](../applications/kz-2025-1097-1.md) |
 | KZ 2025/1097.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2025/1097.1, line 19](../applications/kz-2025-1097-1.md) |
 
 <a id="kz-2025-0592-1"></a>

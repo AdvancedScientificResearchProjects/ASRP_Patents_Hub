@@ -10,6 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: only asrp.tech identities in history (no web merges)
+        run: "! git log --format='%ae %ce' | tr ' ' '\\n' | grep -v -e '@asrp.tech$' -e '^noreply@anthropic.com$' | grep ."
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install pyyaml
