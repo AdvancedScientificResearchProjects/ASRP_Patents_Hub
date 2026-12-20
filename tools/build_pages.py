@@ -98,6 +98,8 @@ L = {
         fig_hero=("ASRP Patents Hub: {n} patent applications (not patents) in {f} families by stage, stage dates per filing, "
                   "latest {d} — {s} in substantive examination, {fo} at or past formal examination, {w} deemed withdrawn; "
                   "no decision documented. Applications by ASRP researchers, filed as individuals"),
+        fig_status=("Registry status panel: filings by stage with their stage dates, grants documented, withdrawn, "
+                    "stage data older than the age limit, official records linked; last registry check {d}"),
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
         count_line="{n} patent applications · {f} families · {c} US copyright registrations · no grant is documented (as of each card's source date)",
@@ -156,6 +158,8 @@ L = {
                   "каждой подачи, последняя {d} — на экспертизе по существу: {s}; на формальной экспертизе или после неё: "
                   "{fo}; считается отозванной: {w}; решений не задокументировано. Заявки исследователей ASRP, поданные "
                   "физическими лицами"),
+        fig_status=("Панель статуса реестра: подачи по стадиям с датами стадий, задокументированные выдачи, отозванные, "
+                    "данные о стадии старше предела, связанные официальные записи; последняя проверка реестра {d}"),
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
         count_line="патентных заявок: {n} · семейств: {f} · регистраций US Copyright: {c} · выдача не задокументирована (на дату источника в каждой карточке)",
@@ -522,6 +526,7 @@ def landing(m, root, lang):
         "GEN": GEN, "NAPP": len(m["apps"]), "NFAM": len(m["fams"]), "NCP": len(m["cps"]), "COUNTS": counts(m, lang),
         "HERO": "\n".join(p.figure("hero-banner", hero_alt(m, lang))).strip(),
         "MAP": "\n".join(p.figure("portfolio-map", t["fig_map"])).strip(),
+        "STATUS": "\n".join(p.figure("status-panel", t["fig_status"].format(d=hub["check_date"].isoformat()))).strip(),
         "FRAMING": "\n".join(f"- {x}" for x in hub["framing_" + lang]),
         "TABLE": "\n".join(table),
         "PASSPORT": t["passport"].format(id=meta["id"], st=meta["status"], cl=meta["data_classification"],

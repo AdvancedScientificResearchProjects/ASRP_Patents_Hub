@@ -15,6 +15,7 @@ an application is a triangle on the station it has reached. Marks (shape + word,
 Writes docs/assets/visuals/:
     hero-banner[-mobile].<lang>.svg      portfolio-map[-mobile].<lang>.svg
     app-<id>[-mobile].<lang>.svg         icons/<name>.svg
+    status-panel[-mobile].<lang>.svg     (tools/visuals_dashboard.py)
 
     python3 tools/build_visuals.py            # write the figures (and remove SVGs no longer generated)
     python3 tools/build_visuals.py --check    # exit 1 if any figure is stale or an extra SVG is present
@@ -33,6 +34,8 @@ from html import escape
 from pathlib import Path
 
 import yaml
+
+import visuals_dashboard   # status panel (KPI tiles); uses this module's canvas, marks and guards
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "assets" / "visuals"
@@ -822,6 +825,7 @@ def render() -> dict[Path, str]:
         for a in apps:
             files[OUT / f"app-{a['id']}.{lang}.svg"] = card(lang, a, famby[a["family"]])
             files[OUT / f"app-{a['id']}-mobile.{lang}.svg"] = card_mobile(lang, a, famby[a["family"]])
+    files.update(visuals_dashboard.render(sys.modules[__name__], apps))   # status-panel[-mobile].<lang>.svg
     for n, s in icons().items():
         files[OUT / "icons" / f"{n}.svg"] = s
     guard(files)

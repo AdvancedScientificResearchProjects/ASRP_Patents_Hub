@@ -171,6 +171,47 @@ class SvgTest(unittest.TestCase):
                 self.assertRegex(read(p), r"<svg[^>]*xml:lang=")
 
 
+class StatusPanelTest(unittest.TestCase):
+    """tools/visuals_dashboard.py: KPI panel, counts from published entries only, no green, under the README passport."""
+    NAMES = [f"status-panel{m}.{l}.svg" for m in ("", "-mobile") for l in ("en", "ru")]
+
+    def test_files_and_accessibility(self):
+        for n in self.NAMES:
+            t = read(os.path.join(ROOT, "docs/assets/visuals", n))
+            with self.subTest(f=n):
+                w = "380" if "mobile" in n else "1000"
+                self.assertRegex(t, rf'<svg[^>]*xml:lang="(en|ru)"[^>]*viewBox="0 0 {w} \d+"[^>]*role="img"')
+                self.assertRegex(t, r"<title[ >]")
+                self.assertRegex(t, r"<desc[ >]")
+                self.assertNotIn("#34d399", t.lower())                                 # no `verified` green
+                self.assertNotRegex(t, r"<(circle|path)[^>]*stroke-dasharray[^>]*pathLength")  # no gauge arcs
+
+    def test_values_follow_metadata(self):
+        import yaml
+        m = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        apps = [a for a in m["applications"] if a.get("publish") is True]
+        wd = [a for a in apps if a["track"]["state"] == "withdrawn"]
+        act = [a for a in apps if a["track"]["state"] != "withdrawn"]
+        hub = m["hub"]
+        old = sum(1 for a in act if (hub["build_date"] - a["stage_as_of"]).days > hub["stale_after_days"])
+        us = sum(1 for c in m["copyrights"] if c.get("publish") is True and c.get("official_url"))
+        d = re.search(r"<desc[^>]*>(.*?)</desc>", read(os.path.join(ROOT, "docs/assets/visuals/status-panel.en.svg")), re.S).group(1)
+        self.assertIn("Grants documented: 0", d)
+        self.assertIn(f"Withdrawn: {len(wd)} (", d)
+        for a in wd:
+            self.assertIn(a["stage_as_of"].isoformat(), d)
+        self.assertIn(f"older than {hub['stale_after_days']} days: {old} of {len(act)}", d)
+        self.assertIn(f"{us} US Copyright", d)
+        self.assertIn(f"Last registry check: {hub['check_date'].isoformat()}", d)
+
+    def test_readme_under_passport(self):
+        for f, lang in (("README.md", "en"), ("README.ru.md", "ru")):
+            lines = [x for x in read(os.path.join(ROOT, f)).split("\n") if x.strip()]
+            i = next(k for k, x in enumerate(lines) if x.startswith("> **"))
+            with self.subTest(f=f):
+                self.assertIn(f"status-panel.{lang}.svg", lines[i + 1])
+
+
 class ForbiddenPathsTest(unittest.TestCase):
     FORBIDDEN = ("patents/kazpatent/documents/", "patents/kazpatent/data/", "archive/", "knowledge/texts/")
 

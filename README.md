@@ -19,6 +19,14 @@ ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage; st
 <!-- asrp.memory:passport -->
 > **Passport:** `asrp.patents-hub` · status `active` · classification `INTERNAL` · repository visibility `private` · memory path `sources/legal/patents-hub` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
 
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/status-panel-mobile.en.svg"><img src="docs/assets/visuals/status-panel.en.svg" width="100%" alt="Registry status panel: filings by stage with their stage dates, grants documented, withdrawn, stage data older than the age limit, official records linked; last registry check 2026-12-19"></picture>
+
+<details><summary>Figure description</summary>
+
+Registry status panel of the ASRP Patents Hub. Each value carries its own date and is not confirmed after it; applications, not patents. Filings by stage: Substantive exam: 3, stage as of 2026-07-14; Formal exam: 3, stage as of 2025-09-24 – 2026-07-14; Registration: 0 (+1 withdrawn), stage as of 2026-05-12. Grants documented: 0 (latest stage date 2026-07-14). Withdrawn: 1 (PCT/KZ2026/000010 (PCT): deemed withdrawn 2026-05-12). Stage data older than 150 days: 6 of 6 active filings, measured against the fixed build date 2026-12-20. Official public records linked: 0 Kazpatent, 3 US Copyright; 1 without a control number found; checked 2026-12-19. Last registry check: 2026-12-19.
+
+</details>
+
 ## Read this first
 
 - These are patent APPLICATIONS, not patents. No grant is documented (as of each card's source date; not confirmed after).
