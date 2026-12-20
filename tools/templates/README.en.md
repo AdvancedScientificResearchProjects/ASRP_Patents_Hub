@@ -6,14 +6,10 @@
 
 **ASRP Patents Hub is the registry of patent applications filed by ASRP researchers as individuals with the Kazakhstan patent office (Kazpatent), one of them a PCT application filed through it.** It lists {{NAPP}} applications in {{NFAM}} families and {{NCP}} related US copyright registrations, with one card per application. No assignment of the applications to the company is documented (as of 2026-06-06), and this hub holds no application texts.
 
-<div align="center">
 {{HERO}}
-</div>
 
 <!-- asrp.memory:passport -->
 {{PASSPORT}}
-
-{{STATUS}}
 
 ## Read this first
 
@@ -44,6 +40,12 @@
 {{TABLE}}
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
+
+## Status
+
+<a id="status"></a>
+
+{{STATUS}}
 
 ## Timeline
 

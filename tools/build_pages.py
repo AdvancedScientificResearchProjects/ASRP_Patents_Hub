@@ -34,6 +34,9 @@ from xml.sax.saxutils import escape
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import visuals_timeline   # noqa: E402  (axis_start: the timeline alt names the same axis range as the figure)
+
 ROOT = Path(__file__).resolve().parents[1]
 ORG = "https://github.com/AdvancedScientificResearchProjects"
 REPO = "asrp.patents-hub"
@@ -99,13 +102,14 @@ L = {
                   "latest {d} — {s} in substantive examination, {fo} at or past formal examination, {w} deemed withdrawn; "
                   "no decision documented. Applications by ASRP researchers, filed as individuals"),
         fig_status=("Registry status panel: filings by stage with their stage dates, grants documented, withdrawn, "
-                    "stage data older than the age limit, official records linked; last registry check {d}"),
+                    "stage data older than {n} days, official records linked; last registry check {d}"),
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
-        fig_timeline="Filing timeline 2024-11 to 2026-12: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
-        fig_link=("How it connects: each invention, its linked ASRP_Research_Hub studies with their status, the press "
-                  "archive cross-reference and related US Copyright registrations (works, not patents)"),
-        lk_cols=("Invention and its applications", "ASRP_Research_Hub studies (status as of {d})", "Press · US Copyright"),
+        fig_timeline="Filing timeline {start} to {end}: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
+        fig_link=("Inventions, studies and records: each invention, its linked ASRP_Research_Hub studies with their status, "
+                  "the press archive cross-reference and related US Copyright registrations (works, not patents)"),
+        lk_cols=("Invention, its applications · press · US Copyright", "ASRP_Research_Hub studies (status as of {d})"),
+        lk_summary="Links as a table",
         lk_private="{n} private, not named ({s})", lk_stmt="applicants' statement", lk_ne="no effect established",
         lk_wd="deemed withdrawn {d}", lk_checked="checked\u00a0{d}", lk_press="ASRP press archive",
         count_line="{n} patent applications · {f} families · {c} US copyright registrations · no grant is documented (as of each card's source date)",
@@ -165,15 +169,16 @@ L = {
                   "{fo}; считается отозванной: {w}; решений не задокументировано. Заявки исследователей ASRP, поданные "
                   "физическими лицами"),
         fig_status=("Панель статуса реестра: подачи по стадиям с датами стадий, задокументированные выдачи, отозванные, "
-                    "данные о стадии старше предела, связанные официальные записи; последняя проверка реестра {d}"),
+                    "данные о стадии старше {n} дней, связанные официальные записи; последняя проверка реестра {d}"),
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
-        fig_timeline="Хронология заявок 2024-11 — 2026-12: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
-        fig_link=("Как это связано: каждое изобретение, связанные исследования ASRP_Research_Hub с их статусом, "
-                  "перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"),
-        lk_cols=("Изобретение и его заявки", "Исследования ASRP_Research_Hub (статус на {d})", "Пресса · US Copyright"),
+        fig_timeline="Хронология заявок {start} — {end}: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
+        fig_link=("Изобретения, исследования и записи: каждое изобретение, связанные исследования ASRP_Research_Hub с их "
+                  "статусом, перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"),
+        lk_cols=("Изобретение, его заявки · пресса · US Copyright", "Исследования ASRP_Research_Hub (статус на {d})"),
+        lk_summary="Связи таблицей",
         lk_private="закрытых без названий: {n} ({s})", lk_stmt="утверждение заявителей", lk_ne="эффект не установлен",
-        lk_wd="считается отозванной с {d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
+        lk_wd="считается отозванной с\u00a0{d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
         count_line="патентных заявок: {n} · семейств: {f} · регистраций US Copyright: {c} · выдача не задокументирована (на дату источника в каждой карточке)",
         expected_fmt="{}",
         passport=("> **Паспорт:** `{id}` · статус `{st}` · классификация `{cl}` · видимость репозитория `{vis}` · "
@@ -181,6 +186,8 @@ L = {
                   "[`docs/data/registry.jsonld`](docs/data/registry.jsonld)"),
     ),
 }
+
+DENSE = ("filing-timeline", "link-map")   # densest small text: phone twin up to 767 px
 
 # Top-level sections: (index page stem, wording key). Same order on every page's section bar.
 SECTIONS = (("docs/applications/README", "apps"), ("docs/copyrights/README", "cps"),
@@ -285,18 +292,24 @@ class Page:
         return out + [" · ".join(home), ""]
 
     def figure(self, slot: str, alt: str) -> list[str]:
-        """<picture> with the phone twin and the folded description from the SVG's own <desc>."""
+        """<picture> with the phone twin and the folded description from the SVG's own <desc>. The dense figures swap
+        to the phone twin below GitHub's md breakpoint (767 px), the others below 600 px. The <summary> names the
+        figure (its SVG <title>), so a screen reader's list of summaries tells them apart."""
         svg = f"docs/assets/visuals/{slot}.{self.lang}.svg"
         mob = f"docs/assets/visuals/{slot}-mobile.{self.lang}.svg"
         if not (self.root / svg).exists():
             return [f"<!-- figure-slot: {slot} — no {svg} yet; figures are written by tools/build_visuals.py -->", ""]
         src = f'<img src="{rel(self.path, svg)}" width="100%" alt="{escape(alt, {chr(34): "&quot;"})}">'
         if (self.root / mob).exists():
-            src = f'<picture><source media="(max-width: 600px)" srcset="{rel(self.path, mob)}">{src}</picture>'
-        m = re.search(r"<desc[^>]*>(.*?)</desc>", (self.root / svg).read_text(encoding="utf-8"), re.S)
+            bp = 767 if slot in DENSE else 600
+            src = f'<picture><source media="(max-width: {bp}px)" srcset="{rel(self.path, mob)}">{src}</picture>'
+        txt = (self.root / svg).read_text(encoding="utf-8")
+        m = re.search(r"<desc[^>]*>(.*?)</desc>", txt, re.S)
+        tt = re.search(r"<title[^>]*>(.*?)</title>", txt, re.S)
         out = [src, ""]
         if m:
-            out += ["<details><summary>" + self.t["fig_desc"] + "</summary>", "", flat(m.group(1)), "", "</details>", ""]
+            summ = self.t["fig_desc"] + (f": {flat(tt.group(1))}" if tt else "")
+            out += ["<details><summary>" + summ + "</summary>", "", flat(m.group(1)), "", "</details>", ""]
         return out
 
     def facts(self, rows) -> list[str]:
@@ -463,6 +476,18 @@ def nb_dates(s: str) -> str:
     return re.sub(r"\b(\d{4})-(\d{2})-(\d{2})\b", "\\1\u2011\\2\u2011\\3", s)
 
 
+def short_stage(a, lang) -> str:
+    """Short stage for the README table (phone: the Stage column stays readable): the first clause of the metadata
+    stage sentence, parentheses removed; "…" marks that the card (and the map's description) carries the rest.
+    No new wording: only cut from `stage_<lang>`."""
+    full = flat(a["stage_" + lang])
+    s = full.split(";")[0]
+    while re.search(r"\([^()]*\)", s):
+        s = re.sub(r"\s*\([^()]*\)", "", s)
+    s = s.strip()
+    return s if s == full else s + "\u00a0…"
+
+
 def nb_asof(label: str, d) -> str:
     """'as of 2026-07-14' kept on one line (NBSP between words, U+2011 in the date)."""
     return label.replace(" ", "\u00a0") + "\u00a0" + nb(d)
@@ -540,10 +565,11 @@ def template_page(m, root, stem, name, lang, crumbs_title):
 
 
 def link_table(m, p, lang) -> list[str]:
-    """Clickable twin of the link-map figure (an SVG inside <img> has no live links): one row per family.
-    Public studies are linked; private ones are counted, never named (as in the figure)."""
+    """Clickable twin of the link-map figure (an SVG inside <img> has no live links): one row per family, folded in
+    <details> (the figure above shows the same edges). Two columns: invention + its filings, press and copyright
+    records | studies. Public studies are linked; private ones are counted, never named (as in the figure)."""
     t, studies = p.t, (m["rh"].get("studies") or {})
-    out = ["| " + " | ".join(c.format(d=m["rh"]["as_of"].isoformat()) for c in t["lk_cols"]) + " |", "|---|---|---|"]
+    out = ["| " + " | ".join(c.format(d=nb(m["rh"]["as_of"])) for c in t["lk_cols"]) + " |", "|---|---|"]
     for f in m["fams"]:
         slugs, press, cps, stmt = [], [], [], set()
         for a in f["apps"]:
@@ -568,8 +594,8 @@ def link_table(m, p, lang) -> list[str]:
         rt += [p.link("docs/copyrights/README", f"`{c['number']}`", c["id"]) + f" {c['title_official']}"
                + (f" (*{t['lk_stmt']}*)" if "us_copyrights" in stmt else "") for c in cps]
         name = "**" + p.link("docs/applications/README", f["apps"][0]["short_" + lang], f["id"]) + "**"
-        out.append(f"| {name}<br>{apps} | {st} | {'<br>'.join(rt) or t['none']} |")
-    return out
+        out.append(f"| {name}<br>{apps}" + "".join(f"<br>{x}" for x in rt) + f" | {st} |")   # 2 columns: fits a phone
+    return ["<details><summary>" + t["lk_summary"] + "</summary>", ""] + out + ["", "</details>"]
 
 
 def landing(m, root, lang):
@@ -580,16 +606,18 @@ def landing(m, root, lang):
     table = [f"| {t['col_num']} | {t['col_title']} | {t['col_filed']} | {t['col_stage']} |", "|---|---|---|---|"]
     for a in m["apps"]:
         table.append(f"| {p.link('docs/applications/' + a['id'], a['number'])} | {a['short_' + lang]} | "
-                     f"{nb(a['filing_date'])} | {nb_dates(flat(a['stage_' + lang]))} · {nb_asof(t['as_of'], a['stage_as_of'])} |")
+                     f"{nb(a['filing_date'])} | {nb_dates(short_stage(a, lang))} · {nb_asof(t['as_of'], a['stage_as_of'])} |")
     meta = m["meta"]
     vals = {
         "GEN": GEN, "NAPP": len(m["apps"]), "NFAM": len(m["fams"]), "NCP": len(m["cps"]), "COUNTS": counts(m, lang),
         "HERO": "\n".join(p.figure("hero-banner", hero_alt(m, lang))).strip(),
         "MAP": "\n".join(p.figure("portfolio-map", t["fig_map"])).strip(),
-        "TIMELINE": "\n".join(p.figure("filing-timeline", t["fig_timeline"])).strip(),
+        "TIMELINE": "\n".join(p.figure("filing-timeline", t["fig_timeline"].format(
+            start=f"{visuals_timeline.axis_start(m['apps']):%Y-%m}", end=f"{visuals_timeline.END:%Y-%m}"))).strip(),
         "LINKMAP": "\n".join(p.figure("link-map", t["fig_link"])).strip(),
         "LINKTABLE": "\n".join(link_table(m, p, lang)),
-        "STATUS": "\n".join(p.figure("status-panel", t["fig_status"].format(d=hub["check_date"].isoformat()))).strip(),
+        "STATUS": "\n".join(p.figure("status-panel", t["fig_status"].format(
+            d=hub["check_date"].isoformat(), n=hub["stale_after_days"]))).strip(),
         "FRAMING": "\n".join(f"- {x}" for x in hub["framing_" + lang]),
         "TABLE": "\n".join(table),
         "PASSPORT": t["passport"].format(id=meta["id"], st=meta["status"], cl=meta["data_classification"],
