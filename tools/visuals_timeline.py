@@ -10,20 +10,38 @@ Events are read from structured metadata.yaml fields only (never parsed from pro
     stage_as_of (if not one of the above) -> last dated stage source (bar, implemented)
     hub.check_date                  -> registry check line (vertical, implemented)
 After a row's last dated event a dashed segment runs to the check line: not confirmed after (no extrapolation).
-Withdrawn rows stop at the x. The build aborts on an event before the axis start or after the check date (no future
-events), and on any label collision (the Canvas guard of build_visuals; never clips).
+Withdrawn rows stop at the x. The axis starts at the first public event minus ~45 days, floored to the 1st of the month
+(axis_start()), so no empty months lead the rows. The build aborts on an event before the axis start or after the check
+date (no future events), and on any label collision (the Canvas guard of build_visuals; never clips).
+Date labels and the deadline note carry a halo in their band colour, so the year lines never run through text.
 """
 from __future__ import annotations
 
 import datetime as dt
 
-START = dt.date(2024, 11, 1)    # axis 2024-11 .. 2026-12
+START = dt.date(2024, 11, 1)    # placeholder; render() sets it to axis_start() of the public filings
 END = dt.date(2026, 12, 31)
+LEAD_DAYS = 45                  # room before the first event for its label
+
+
+def raw_dates(a: dict) -> list[dt.date]:
+    """Every dated event of a filing, from structured fields only (the same fields events() reads)."""
+    tr = a.get("track") or {}
+    out = [a["filing_date"], a["stage_as_of"], (tr.get("passed") or {}).get("formal"), tr.get("withdrawn"),
+           tr.get("deadline")]
+    return [d for d in out if isinstance(d, dt.date)]
+
+
+def axis_start(apps) -> dt.date:
+    """First event minus LEAD_DAYS, floored to the 1st of its month (also used by build_pages for the alt text)."""
+    d = min(d for a in apps for d in raw_dates(a)) - dt.timedelta(days=LEAD_DAYS)
+    return d.replace(day=1)
 
 T = {
     "en": dict(
         kicker="ASRP PATENTS HUB", title="Filing timeline",
-        sub="Dated stage events per filing from office documents and the Kazpatent cabinet; nothing after a row's last date is confirmed",
+        sub=("Dated stage events per filing from office documents and the Kazpatent cabinet; nothing after a row's last "
+             "date is confirmed. Application ≠ patent."),
         check="Registry checked {d}", wd="deemed withdrawn",
         deadline_note="Reply deadline {d}: passed, outcome not documented",
         deadline_open="Reply deadline {d}: outcome not documented",
@@ -32,7 +50,7 @@ T = {
         ev=dict(filed="filed {d}", formal="formal examination passed {d}", asof="stage per last dated source {d}: {s}",
                 wd="deemed withdrawn {d}", deadline="office reply deadline {d} (passed, outcome not documented)",
                 deadline_open="office reply deadline {d} (outcome not documented)"),
-        desc=("Filing timeline, 2024-11 to 2026-12: dated stage events of {n} patent applications (not patents) by ASRP "
+        desc=("Filing timeline, {start} to {end}: dated stage events of {n} patent applications (not patents) by ASRP "
               "researchers, filed as individuals. Registry checked {c}; no event after a filing's last dated source is "
               "documented, and no decision to grant is documented for any filing."),
         row="{num} ({short}): {ev}.",
@@ -40,7 +58,8 @@ T = {
     ),
     "ru": dict(
         kicker="ПАТЕНТНЫЙ ХАБ ASRP", title="Хронология заявок",
-        sub="Датированные события стадий каждой подачи по документам ведомства и кабинету Казпатента; после последней даты строки ничего не подтверждено",
+        sub=("Датированные события стадий каждой подачи по документам ведомства и кабинету Казпатента; после последней "
+             "даты строки ничего не подтверждено. Заявка ≠ патент."),
         check="Реестр проверен {d}", wd="считается отозванной",
         deadline_note="Срок ответа {d}: истёк, итог не задокументирован",
         deadline_open="Срок ответа {d}: итог не задокументирован",
@@ -51,7 +70,7 @@ T = {
                 asof="стадия по последнему датированному источнику {d}: {s}", wd="считается отозванной с {d}",
                 deadline="срок ответа ведомству {d} (истёк, итог не задокументирован)",
                 deadline_open="срок ответа ведомству {d} (итог не задокументирован)"),
-        desc=("Хронология заявок, 2024-11 — 2026-12: датированные события стадий {n} патентных заявок (не патентов) "
+        desc=("Хронология заявок, {start} — {end}: датированные события стадий {n} патентных заявок (не патентов) "
               "исследователей ASRP, поданных как физическими лицами. Реестр проверен {c}; после последнего "
               "датированного источника каждой подачи события не задокументированы, решение о выдаче ни по одной заявке "
               "не задокументировано."),
@@ -75,7 +94,7 @@ def events(a: dict, check: dt.date, bv) -> list[tuple[str, dt.date]]:
         ev.append(("deadline", tr["deadline"]))
     if a["stage_as_of"] not in [d for _, d in ev]:
         ev.append(("asof", a["stage_as_of"]))
-    for k, d in ev:
+    for k, d in ev:   # START is read here, at call time (render() sets it first)
         if not isinstance(d, dt.date):
             bv.fail(f"{a['id']}: {k} date {d!r} is not a date")
         if d < START or d > check:
@@ -130,7 +149,7 @@ def seg_width(bv, segs, size) -> float:
     return sum(bv.width(s, size, False, bv.cyr(s, m)) for s, m in segs) + 5 * (len(segs) - 1)
 
 
-def place(bv, cv, lang, axis, y, evs, size, check) -> tuple[float, float]:
+def place(bv, cv, lang, axis, y, evs, size, check, halo=None) -> tuple[float, float]:
     """Labels of one row's marks. Each label sits above or below its mark (centred, or ending / starting at it), on
     lane 0 or, with a leader line, on a further lane; a leader may not cross a nearer-lane label. A depth-first search
     takes the first collision-free set in that order of preference. Returns (top, bottom) of the drawn labels."""
@@ -183,8 +202,8 @@ def place(bv, cv, lang, axis, y, evs, size, check) -> tuple[float, float]:
         by = base[lane]
         xx = x0
         for s_, m in segs:
-            fill = C["text"] if m else (C["blocked"] if kind == "wd" else C["planned"])
-            xx += cv.text(xx, by, s_, size, weight=700 if not m else 400, fill=fill, mono=m) + 5
+            fill = C["text"] if m else C["planned"]   # the x mark is red; its words stay grey (family rule)
+            xx += cv.text(xx, by, s_, size, weight=700 if not m else 400, fill=fill, mono=m, halo=halo) + 5
         if lane[1]:
             ya, yb = (by + 4, y - 8) if lane[0] == "a" else (y + 8, by - size + 1)
             cv.raw(f'<path d="M{x:.1f} {ya:.1f}V{yb:.1f}" stroke="{C["muted"]}" stroke-width="1"/>')
@@ -204,9 +223,11 @@ def row_line(bv, cv, axis, y, a, evs, check):
 
 
 def grid(bv, cv, lang, axis, ytop, ybot, check, size, year_y):
-    """Year lines (decorative `border`), month ticks, axis-end labels and the check line."""
+    """Year lines (decorative `border`), month ticks, the start year at the axis start, and the check line."""
     C = bv.C
-    for yr in (2025, 2026):
+    if START.month != 1:   # the first year has no Jan-1 line: label it at the axis start
+        cv.text(axis.x0 + 4, year_y, str(START.year), size, weight=700, fill=C["muted"])
+    for yr in range(START.year + (START.month != 1), END.year + 1):
         x = axis.x(dt.date(yr, 1, 1))
         cv.raw(f'<path d="M{x:.1f} {ytop:.1f}V{ybot:.1f}" stroke="{C["border"]}" stroke-width="1"/>')
         cv.text(x + 4, year_y, str(yr), size, weight=700, fill=C["muted"])
@@ -259,16 +280,9 @@ def ev_words(lang, a, evs, build) -> str:
 
 def desc(lang, apps, check, build) -> str:
     t = T[lang]
-    return " ".join([t["desc"].format(n=len(apps), c=check.isoformat())] +
+    return " ".join([t["desc"].format(n=len(apps), c=check.isoformat(), start=f"{START:%Y-%m}", end=f"{END:%Y-%m}")] +
                     [t["row"].format(num=a["number"], short=a["short_" + lang],
                                      ev=ev_words(lang, a, a["_ev"], build)) for a in apps])
-
-
-def header(bv, cv, lang, P, w, ks, ts, ss, lh) -> float:
-    C, t = bv.C, T[lang]
-    y = cv.block(P, P + 22, t["kicker"], ks, w, ks + 5, weight=700, fill=C["accent2"], ls=1.5 if ks >= 14 else 1.2)
-    y = cv.block(P, y + ts - 10, t["title"], ts, w, ts + 6, weight=700)
-    return cv.block(P, y, t["sub"], ss, w, lh, weight=700, fill=C["implemented"])
 
 
 def deadline_note(lang, a, build):
@@ -281,8 +295,7 @@ def deadline_note(lang, a, build):
 def desktop(bv, lang, apps, check, build) -> str:
     C, W = bv.C, bv.W
     cv = bv.Canvas(W, f"filing-timeline.{lang}")
-    y = header(bv, cv, lang, 28, W - 56, 14, 26, 15, 20)
-    y = bv.note_strip(cv, lang, 28, y - 6, W - 56, 14, 20) + 30
+    y = bv.fig_header(cv, 28, W - 56, T[lang]["title"], T[lang]["sub"]) + 26
     axis = Axis(268, 946)
     year_y, ytop = y, y + 14
     cv.text(axis.x(check), year_y, T[lang]["check"].format(d=check.isoformat()), 14, "end", 700, C["implemented"])
@@ -296,13 +309,13 @@ def desktop(bv, lang, apps, check, build) -> str:
         bv.number(cv, 36, ly - 2, a, 14)
         cv.text(36, ly + 18, a["short_" + lang], 14, fill=C["planned"] if a["wd"] else C["text"])
         row_line(bv, cv, axis, ly, a, evs, check)
-        place(bv, cv, lang, axis, ly, evs, 14, check)
+        place(bv, cv, lang, axis, ly, evs, 14, check, halo=C["panel"])
         if not a["wd"]:
             cv.text(axis.x(check) + 8, ly + 5, "?", 15, weight=700, fill=C["planned"])
         end = ly + max(b0, 24)
         note = deadline_note(lang, a, build)
         if note:
-            end = cv.block(36, end + 18, note, 14, W - 72, 19, weight=700, fill=C["planned"]) - 15
+            end = cv.block(36, end + 18, note, 14, W - 72, 19, weight=700, fill=C["planned"], halo=C["panel"]) - 15
         panels.append(f'<rect x="20" y="{y:.0f}" width="{W - 40}" height="{end + 10 - y:.0f}" rx="8" fill="{C["panel"]}"/>')
         y = end + 18
     behind(cv, idx, panels, lambda: grid(bv, cv, lang, axis, ytop, y - 8, check, 14, year_y))
@@ -316,8 +329,7 @@ def mobile(bv, lang, apps, check, build) -> str:
     C, MW = bv.C, bv.MW
     cv = bv.Canvas(MW, f"filing-timeline-mobile.{lang}")
     P = 16
-    y = header(bv, cv, lang, P, MW - 2 * P, 12, 22, 13, 18)
-    y = bv.note_strip(cv, lang, P, y - 4, MW - 2 * P, 13, 18) + 26
+    y = bv.fig_header(cv, P, MW - 2 * P, T[lang]["title"], T[lang]["sub"], mobile=True) + 22
     axis = Axis(P + 8, MW - P - 26)
     cv.text(MW - P, y, T[lang]["check"].format(d=check.isoformat()), 12, "end", 700, C["implemented"])
     year_y = y + 22
@@ -331,15 +343,15 @@ def mobile(bv, lang, apps, check, build) -> str:
                      fill=C["planned"] if a["wd"] else C["text"])
         scratch = bv.Canvas(MW, cv.name)
         t0, b0 = place(bv, scratch, lang, axis, 0, evs, 12, check)
-        ly = y - t0 - 14
+        ly = y - t0   # label band top = y: one clear line under the row title (it touched at - 14)
         row_line(bv, cv, axis, ly, a, evs, check)
-        place(bv, cv, lang, axis, ly, evs, 12, check)
+        place(bv, cv, lang, axis, ly, evs, 12, check, halo=C["bg"])
         if not a["wd"]:
             cv.text(axis.x(check) + 7, ly + 5, "?", 13, weight=700, fill=C["planned"])
         y = ly + b0 + 10
         note = deadline_note(lang, a, build)
         if note:
-            y = cv.block(P + 6, y + 8, note, 12, MW - 2 * P - 12, 17, weight=700, fill=C["planned"]) - 6
+            y = cv.block(P + 6, y + 8, note, 12, MW - 2 * P - 12, 17, weight=700, fill=C["planned"], halo=C["bg"]) - 6
         cv.raw(f'<path d="M{P} {y + 4:.0f}H{MW - P}" stroke="{C["border"]}" stroke-width="1"/>')
         y += 30
     behind(cv, idx, [], lambda: grid(bv, cv, lang, axis, ytop, y - 26, check, 12, year_y))
@@ -351,7 +363,9 @@ def mobile(bv, lang, apps, check, build) -> str:
 
 def render(bv, apps, hub) -> dict:
     """{path: svg} for both languages; `apps` = the public (publish: yes) filings from build_visuals.model()."""
+    global START
     check, build = hub["check_date"], hub["build_date"]
+    START = axis_start(apps)
     if check > build:
         bv.fail(f"check_date {check} after build_date {build}")
     for a in apps:
