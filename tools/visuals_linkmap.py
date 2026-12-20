@@ -5,7 +5,7 @@ guards, so the floor / overflow / overlap checks and the theme are the same as e
 
 Three columns, one row per invention (family, in metadata order):
     ASRP_Research_Hub studies  --"linked in ASRP_Research_Hub"--  invention (its filings)  --"cross-reference in press"-- press archive
-                                                                                          --"related work (not a patent)"-- US Copyright
+                                                                                          --"related work, not a patent"-- US Copyright
 An edge also says "applicants' statement" only where metadata.yaml lists that relation in links.applicants_statement.
 Studies show the status ASRP_Research_Hub shows (a private study marked Available reads "Not yet published"); private
 studies are counted, never named. "No effect established" only where every linked study has no_effect: true.
@@ -36,7 +36,7 @@ S = {
         note="A link is navigation, not evidence; a copyright registration covers a work, not an invention.",
         cols=("ASRP_Research_Hub studies", "Inventions (applications)", "Press ·\u00a0US\u00a0Copyright"),
         col_cp="US\u00a0Copyright",
-        e_rh="linked in ASRP_Research_Hub", e_press="cross-reference in press", e_cp="related work (not\u00a0a\u00a0patent)",
+        e_rh="linked in ASRP_Research_Hub", e_press="cross-reference in press", e_cp="related work, not\u00a0a\u00a0patent",
         stmt="applicants' statement",
         status="Status: {s}", private="{n} private {w} (not named)", private_w=("study", "studies"),
         no_study="No linked study", no_effect="No effect established (per\u00a0ASRP_Research_Hub)",
@@ -58,7 +58,7 @@ S = {
                       "позже не подтверждено. Заявка ≠ патент."),
         press_all="Все изобретения ({n}) упомянуты перекрёстной ссылкой в архиве прессы ASRP (проверено {d}).",
         note="Связь — это навигация, а не доказательство; регистрация авторского права охватывает произведение, а не изобретение.",
-        cols=("Исследования ASRP_Research_Hub (названия как в хабе)", "Изобретения (заявки)", "Пресса ·\u00a0US\u00a0Copyright"),
+        cols=("Исследования (названия как в ASRP_Research_Hub)", "Изобретения (заявки)", "Пресса ·\u00a0US\u00a0Copyright"),
         col_cp="US\u00a0Copyright",
         e_rh="связь в ASRP_Research_Hub", e_press="перекрёстная ссылка в\u00a0прессе",
         e_cp="связанное произведение (не\u00a0патент)", stmt="утверждение заявителей",
@@ -229,6 +229,12 @@ def header(bv, cv, lang, x, w, dates, mobile) -> float:
     return cv.block(x, y + 4, plain, size, w if mobile else min(w, bv.LEAD_MAX), lh, fill=bv.C["text"])
 
 
+def work_line(c, lang) -> str:
+    """'<work type>, <date>' in a copyright box: the type without its parenthesis (e.g. "(project ASRP.art)"): the edge
+    already shows which invention the work relates to; the full type stays in the figure's <desc> (visual-review-4 V1)."""
+    return f"{c['work_type_' + lang].split(' (')[0]}, {c['date'].isoformat()}"
+
+
 def fit(bv, cv, s, size, max_w, bold=False):
     """Wrapped lines that must each fit max_w (an unbreakable word wider than its column aborts the build)."""
     lines = bv.wrap(s, size, max_w, bold)
@@ -239,9 +245,10 @@ def fit(bv, cv, s, size, max_w, bold=False):
 
 
 # ------------------------------------------------------------------ desktop
-LX0, LX1 = 28, 384          # studies
-CX0, CX1 = 520, 704         # inventions; the gaps either side fit the edge labels (fit() aborts otherwise)
-RX0, RX1 = 836, 976         # press (only an entry not shared by all), copyright: 140 wide (was 120, D4)
+LX0, LX1 = 28, 384          # studies: 356 keeps "Закрытых исследований: 2 (без названий)" on one line
+CX0, CX1 = 512, 696         # inventions: 184 ("ПНИР.искусство" bold 144 after the 32-unit mark)
+RX0, RX1 = 816, 976         # press (only an entry not shared by all), copyright: 160, text 140 (was 120: titles broke
+                            # after every word, visual-review-4 V1); both edge-label gaps are 112 ("утверждение" bold), 4 units off the dots
 SPINE = LX1 + 8
 FS, LH = 14, 18
 
@@ -294,7 +301,7 @@ def row_desktop(bv, cv, lang, r, top) -> float:
     """One invention row. The left study stack starts at `top`; the invention box is as tall as its content and centred
     on the stack (never above `top`); every edge meets the box (the box grows if an edge would miss it)."""
     C, t = bv.C, S[lang]
-    gl, gr = (SPINE + 8, CX0 - 8), (CX1 + 8, RX0 - 8)
+    gl, gr = (SPINE + 4, CX0 - 4), (CX1 + 4, RX0 - 4)   # label measure: 112 each
     # centre content, as offsets from the box top
     name = fit(bv, cv, r["short"][lang], FS, CX1 - CX0 - 40, True)
     cy = 26
@@ -336,7 +343,8 @@ def row_desktop(bv, cv, lang, r, top) -> float:
         y = stack_bottom
         if r["no_effect"]:
             y += 6
-            for ln in fit(bv, cv, t["no_effect"], FS, LX1 - LX0, True):
+            # one line: it may run under the spine into the empty gap (the edge labels sit at the stack's middle)
+            for ln in fit(bv, cv, t["no_effect"], FS, CX0 - 16 - LX0, True):
                 y += LH
                 cv.text(LX0, y, ln, FS, weight=700, fill=C["implemented"])
             y += 6
@@ -361,7 +369,7 @@ def row_desktop(bv, cv, lang, r, top) -> float:
     for c in r["cps"]:
         ls = [(c["number"], C["text"], 700, True)]
         ls += [(x, C["text"], 400, False) for x in fit(bv, cv, c["title_official"], FS, w)]
-        ls += [(x, C["muted"], 400, False) for x in fit(bv, cv, f"{c['work_type_' + lang]}, {c['date'].isoformat()}", FS, w)]
+        ls += [(x, C["muted"], 400, False) for x in fit(bv, cv, work_line(c, lang), FS, w)]
         nodes.append(("e_cp", "us_copyrights" in r["stmt"], ls, C["accent"]))   # a work: blue, never violet
     y = btop + hb / 2 - (30 + (len(nodes[0][2]) - 1) * LH) / 2 if nodes else top
     y = max(top, y)
@@ -419,7 +427,7 @@ def desktop(bv, lang, rws, dates):
     y += 18
     for r in rws:
         cv.mark = len(cv.o)
-        y = row_desktop(bv, cv, lang, r, y) + 12
+        y = row_desktop(bv, cv, lang, r, y) + 6     # rows 16 apart (boxes inside a row: 8)
     y = key(bv, cv, lang, 28, y + 6, 14, W - 28)
     cv.raw(f'<path d="M28 {y + 16:.0f}H972" stroke="{C["border"]}"/>')
     y = cv.block(28, y + 40, t["foot"], 14, W - 56, 18, fill=C["muted"], mono=True)
@@ -465,7 +473,7 @@ def mobile(bv, lang, rws, dates):
         for c in r["cps"]:
             ls = [(c["number"], C["text"], 700, True)]
             ls += [(x, C["text"], 400, False) for x in fit(bv, cv, c["title_official"], 13, IW - 16)]
-            ls += [(x, C["muted"], 400, False) for x in fit(bv, cv, f"{c['work_type_' + lang]}, {c['date'].isoformat()}", 12, IW - 16)]
+            ls += [(x, C["muted"], 400, False) for x in fit(bv, cv, work_line(c, lang), 12, IW - 16)]
             groups.append(("e_cp", "us_copyrights" in r["stmt"], [(ls, C["accent"])]))
         yy += 8
         for kind, st, its in groups:

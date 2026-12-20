@@ -606,6 +606,10 @@ def note_strip(cv: Canvas, lang, x, y, w, size, lh) -> float:
     return y + h
 
 
+# portfolio-map rows (visual-review-4 V2): kind chip centre, short-name baseline, desktop row height (units of the row top)
+CHIP_YC, NAME_Y, NAME_Y_M, ROW_H = 16, 51, 48, 62
+
+
 def family_notes(lang, f) -> list[str]:
     t = S[lang]
     out = []
@@ -629,13 +633,15 @@ def portfolio(lang, apps, fams, asof):
     for f in fams:
         y = cv.block(28, y, f["name_" + lang], 14, W - 56, 19, weight=700, fill=C["muted"]) - 8
         for a in f["apps"]:
-            cv.raw(f'<rect x="20" y="{y:.0f}" width="{W - 40}" height="50" rx="8" fill="{C["panel"]}"/>')
+            # the chip spans y+2..y+30; the name's cap top (baseline - 0.72 em) sits 11 units below it (>= 8 px at an
+            # 846-px column, visual-review-4 V2; tests/test_hub.py measures it)
+            cv.raw(f'<rect x="20" y="{y:.0f}" width="{W - 40}" height="{ROW_H}" rx="8" fill="{C["panel"]}"/>')
             nw = number(cv, 36, y + 21, a, 14)
-            kind_chip(cv, lang, 36 + nw + 10, y + 16, a, 14)
-            cv.text(36, y + 41, a["short_" + lang], 14, fill=C["planned"] if a["wd"] else C["text"])
-            track(cv, lang, a, x0, dx, y + 27)
-            cv.text(972, y + 31, a["stage_as_of"].isoformat(), 14, "end", fill=C["muted"], mono=True)
-            y += 56
+            kind_chip(cv, lang, 36 + nw + 10, y + CHIP_YC, a, 14)
+            cv.text(36, y + NAME_Y, a["short_" + lang], 14, fill=C["planned"] if a["wd"] else C["text"])
+            track(cv, lang, a, x0, dx, y + 31)
+            cv.text(972, y + 35, a["stage_as_of"].isoformat(), 14, "end", fill=C["muted"], mono=True)
+            y += ROW_H + 6
         notes = family_notes(lang, f)
         y += 12
         for e in notes:
@@ -660,15 +666,15 @@ def portfolio_mobile(lang, apps, fams, asof):
     for f in fams:
         y = cv.block(P, y, f["name_" + lang], 13, MW - 2 * P, 18, weight=700, fill=C["muted"]) - 8
         for a in f["apps"]:
-            h = 102 if a["wd"] else 86   # track 6 px lower than the short name's line: the "?" clears it
+            h = 110 if a["wd"] else 94   # track 6 px lower than the short name's line: the "?" clears it
             cv.raw(f'<rect x="{P - 6}" y="{y:.0f}" width="{MW - 2 * P + 12}" height="{h}" rx="8" fill="{C["panel"]}"/>')
             nw = number(cv, P + 6, y + 21, a, 13)
-            kind_chip(cv, lang, P + 6 + nw + 8, y + 16, a, 12)
-            cv.text(P + 6, y + 40, a["short_" + lang], 13, fill=C["planned"] if a["wd"] else C["text"])
-            track(cv, lang, a, x0, dx, y + 68, r=5, words=False, qsize=13)
-            cv.text(MW - P - 4, y + 72, a["stage_as_of"].isoformat(), 12, "end", fill=C["muted"], mono=True)
+            kind_chip(cv, lang, P + 6 + nw + 8, y + CHIP_YC, a, 12)   # chip y+3..y+29; name cap top ~y+38.6
+            cv.text(P + 6, y + NAME_Y_M, a["short_" + lang], 13, fill=C["planned"] if a["wd"] else C["text"])
+            track(cv, lang, a, x0, dx, y + 76, r=5, words=False, qsize=13)
+            cv.text(MW - P - 4, y + 80, a["stage_as_of"].isoformat(), 12, "end", fill=C["muted"], mono=True)
             if a["wd"]:
-                cv.text(P + 6, y + 93, t["wd_words"].format(d=a["stage_as_of"].isoformat()), 12, fill=C["planned"])
+                cv.text(P + 6, y + 101, t["wd_words"].format(d=a["stage_as_of"].isoformat()), 12, fill=C["planned"])
             y += h + 8
         notes = family_notes(lang, f)
         y += 10

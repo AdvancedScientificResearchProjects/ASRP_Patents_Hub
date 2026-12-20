@@ -302,8 +302,9 @@ class VisualReview3Test(unittest.TestCase):
 
     def test_ru_study_titles_attributed(self):
         """D5: RU study titles are the research hub's own; the column header says so (no invented translation)."""
-        self.assertIn("названия как в хабе", svg_body("link-map.ru.svg"))
-        self.assertIn("названия и статус — как в хабе", read(os.path.join(ROOT, "README.ru.md")))
+        self.assertIn("названия как в ASRP_Research_Hub", svg_body("link-map.ru.svg"))     # header, one line (V1)
+        self.assertIn("Названия и статусы исследований — как их показывает ASRP_Research_Hub",
+                      read(os.path.join(ROOT, "README.ru.md")))                          # under the link table (V4)
 
     def test_deadline_said_once_per_card(self):
         """D7: the 0347.1 card states the passed reply deadline once (in the stage sentence)."""
@@ -320,6 +321,139 @@ class VisualReview3Test(unittest.TestCase):
             with self.subTest(lang=lang):
                 self.assertIn("2025-09-17 / 2025-09-24", body)
                 self.assertIn("2025-12-11 / 2025-12-17", body)
+
+
+def svg_shapes(name):
+    """(kind, attrs, text) for every <rect> and <text> of a figure body, in document order."""
+    t = read(os.path.join(ROOT, "docs/assets/visuals", name)).split("</desc>", 1)[1]
+    out = []
+    for m in re.finditer(r"<rect ([^>]*?)/>|<text ([^>]*)>(.*?)</text>", t):
+        attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', m.group(1) or m.group(2)))
+        out.append(("rect" if m.group(1) is not None else "text", attrs,
+                    re.sub(r"<[^>]+>", "", m.group(3) or "").replace("\u00a0", " ")))
+    return out
+
+
+def svg_height(name):
+    return float(re.search(r'viewBox="0 0 [\d.]+ ([\d.]+)"', read(os.path.join(ROOT, "docs/assets/visuals", name))).group(1))
+
+
+class VisualReview4Test(unittest.TestCase):
+    """reports/visual-review-4.md V1-V5, measured from the SVG geometry (no estimate of what a reader sees beyond the
+    width estimator every figure guard already uses). Rendered columns: desktop figure 846 px of 1000 units (GitHub
+    column; 948 px on a wide page), phone figure 358 px of 380 units."""
+    CAP = 0.73          # cap height / em of DejaVu Sans (Helvetica 0.717): the top of a name's capitals
+    SCALE = {"": 846 / 1000, "-mobile": 358 / 380}
+
+    @classmethod
+    def setUpClass(cls):
+        import yaml
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_visuals
+        cls.width = staticmethod(build_visuals.width)
+        cls.cps = {c["number"]: c for c in yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))["copyrights"]}
+
+    def copyright_boxes(self, name):
+        """{number: (rect attrs, [text lines inside the box, number first])} of one link-map figure."""
+        sh, out = svg_shapes(name), {}
+        for i, (k, a, txt) in enumerate(sh):
+            if k != "text" or txt not in self.cps:
+                continue
+            rect = next(ra for rk, ra, _ in reversed(sh[:i]) if rk == "rect" and "stroke" in ra)
+            y0, y1 = float(rect["y"]), float(rect["y"]) + float(rect["height"])
+            lines = [tx for kk, aa, tx in sh[i:] if kk == "text" and aa["x"] == a["x"] and y0 < float(aa["y"]) < y1]
+            out[txt] = (rect, lines, [aa for kk, aa, tx in sh[i:] if kk == "text" and aa["x"] == a["x"]
+                                      and y0 < float(aa["y"]) < y1])
+        return out
+
+    def test_copyright_boxes_do_not_break_word_by_word(self):
+        """V1: in every link map (desktop + phone, EN + RU) a copyright box is number / title (<= 2 lines, never one
+        word per line) / work type and date (<= 2 lines); every line fits inside its box with 8 units to spare."""
+        for m in ("", "-mobile"):
+            for lang in ("en", "ru"):
+                name = f"link-map{m}.{lang}.svg"
+                boxes = self.copyright_boxes(name)
+                self.assertTrue(boxes, name)
+                for num, (rect, lines, attrs) in boxes.items():
+                    with self.subTest(f=name, cp=num):
+                        title = self.cps[num]["title_official"]
+                        n, acc = 0, ""
+                        while acc != title:
+                            n += 1
+                            self.assertLess(n, len(lines), (lines, title))
+                            acc = " ".join(lines[1:n + 1])
+                        words = len(title.split())
+                        self.assertLessEqual(n, 2, lines)
+                        if words > 1:
+                            self.assertLess(n, words, lines)                     # not one word per line
+                        self.assertLessEqual(len(lines) - 1 - n, 2, lines)        # work type, date
+                        self.assertLessEqual(len(lines), 4, lines)
+                        for tx, a in zip(lines, attrs):
+                            mono = "Mono" in a.get("font-family", "")
+                            w = self.width(tx, float(a["font-size"]), a.get("font-weight") == "700", mono)
+                            self.assertLessEqual(float(a["x"]) + w, float(rect["x"]) + float(rect["width"]) - 8, tx)
+
+    def test_link_map_desktop_height(self):
+        """V1/V6: the desktop link map stays <= 1100 px tall on a wide GitHub page (948-px column); RU is longer
+        (2-line names, 3-line edge labels) and is held to its measured 2026-12-20 height."""
+        for lang, cap in (("en", 1100), ("ru", 1180)):
+            with self.subTest(lang=lang):
+                self.assertLessEqual(svg_height(f"link-map.{lang}.svg") * 948 / 1000, cap)
+
+    def test_kind_chip_clears_name(self):
+        """V2: the kind chip ("national", "PCT", ...) ends >= 8 rendered px above the cap top of the short name under
+        it, in every portfolio-map row, desktop (846-px column) and phone (358-px column)."""
+        for m in ("", "-mobile"):
+            for lang in ("en", "ru"):
+                name = f"portfolio-map{m}.{lang}.svg"
+                sh, rows = svg_shapes(name), 0
+                for i, (k, a, _) in enumerate(sh[:-2]):
+                    pill = (k == "rect" and a.get("fill") == "#0B1220" and "stroke" in a
+                            and abs(float(a["rx"]) - float(a["height"]) / 2) < 0.01)
+                    if not pill or sh[i + 1][0] != "text" or sh[i + 2][0] != "text":
+                        continue
+                    nm = sh[i + 2][1]
+                    if float(nm["x"]) >= float(a["x"]):     # not a row chip (key, header)
+                        continue
+                    rows += 1
+                    gap = (float(nm["y"]) - self.CAP * float(nm["font-size"])) - (float(a["y"]) + float(a["height"]))
+                    with self.subTest(f=name, name=sh[i + 2][2]):
+                        self.assertGreaterEqual(gap * self.SCALE[m], 8.0)
+                with self.subTest(f=name):
+                    self.assertEqual(rows, 7)                                     # every published filing
+
+    def test_one_picture_breakpoint(self):
+        """V3: every <picture> swaps to its phone twin at the research hub's breakpoint (max-width: 600px)."""
+        bps = set()
+        for f in public_files():
+            if f.endswith(".md"):
+                bps |= set(re.findall(r'<source media="\(max-width: (\d+)px\)"', read(f)))
+        self.assertEqual(bps, {"600"})
+
+    def test_link_table_header_is_short(self):
+        """V4: the folded link table's header has no long unbreakable word (it pushed the table past 358 px)."""
+        for f, summ in (("README.md", "Links as a table"), ("README.ru.md", "Связи таблицей")):
+            t = read(os.path.join(ROOT, f))
+            head = t.split(f"<summary>{summ}</summary>", 1)[1].split("\n|---|", 1)[0].strip()
+            with self.subTest(f=f):
+                self.assertNotIn("ASRP_Research_Hub", head)
+                self.assertNotIn("US Copyright", head)
+                self.assertEqual(head.count(" | "), 0)                            # 1 column (2 cannot fit, see build_pages)
+                self.assertIn("<br>(", head)                                      # the date on its own line
+                body = t.split(f"<summary>{summ}</summary>", 1)[1].split("</details>", 1)[0]
+                self.assertIn(head + "\n|---|\n", body)
+                rows = [ln for ln in body.splitlines() if ln.startswith("| **")]
+                self.assertEqual(len(rows), 6)
+                for r in rows:
+                    self.assertEqual(r.count(" | "), 0, r)
+
+    def test_no_ellipsis_in_stage_cells(self):
+        """V5: README stage cells are not marked "…" (it read as truncated data)."""
+        for f in ("README.md", "README.ru.md"):
+            rows = [ln for ln in read(os.path.join(ROOT, f)).splitlines() if ln.startswith(("| [KZ", "| [PCT"))]
+            with self.subTest(f=f):
+                self.assertTrue(rows)
+                self.assertFalse([r for r in rows if "…" in r])
 
 
 class LinkMapTest(unittest.TestCase):

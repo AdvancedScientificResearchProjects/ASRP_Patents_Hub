@@ -109,7 +109,8 @@ L = {
         fig_timeline="Filing timeline {start} to {end}: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
         fig_link=("Inventions, studies and records: each invention, its linked ASRP_Research_Hub studies with their status, "
                   "the press archive cross-reference and related US Copyright registrations (works, not patents)"),
-        lk_cols=("Invention, its applications · press · US Copyright", "ASRP_Research_Hub studies (status as of {d})"),
+        lk_cols=("Invention · applications · records · studies<br>(study status as of {d})",),   # V4: one column, 358-px phone
+        lk_studies="Studies:",
         lk_summary="Links as a table",
         lk_private="{n} private, not named ({s})", lk_stmt="applicants' statement", lk_ne="no effect established",
         lk_wd="deemed withdrawn {d}", lk_checked="checked\u00a0{d}", lk_press="ASRP press archive",
@@ -177,7 +178,8 @@ L = {
         fig_timeline="Хронология заявок {start} — {end}: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
         fig_link=("Изобретения, исследования и записи: каждое изобретение, связанные исследования ASRP_Research_Hub с их "
                   "статусом, перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"),
-        lk_cols=("Изобретение, его заявки · пресса · US Copyright", "Исследования ASRP_Research_Hub (названия и статус — как в хабе, на {d})"),
+        lk_cols=("Изобретение · заявки · записи · исследования<br>(статус исследований на {d})",),   # V4; titles: line below
+        lk_studies="Исследования:",
         lk_summary="Связи таблицей",
         lk_private="закрытых без названий: {n} ({s})", lk_stmt="утверждение заявителей", lk_ne="эффект не установлен",
         lk_wd="считается отозванной с\u00a0{d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
@@ -189,7 +191,7 @@ L = {
     ),
 }
 
-DENSE = ("filing-timeline", "link-map")   # densest small text: phone twin up to 767 px
+PHONE_BP = 600   # one <picture> breakpoint for every figure, the same as ASRP_Research_Hub's README (visual-review-4 V3)
 
 # Top-level sections: (index page stem, wording key). Same order on every page's section bar.
 SECTIONS = (("docs/applications/README", "apps"), ("docs/copyrights/README", "cps"),
@@ -294,8 +296,8 @@ class Page:
         return out + [" · ".join(home), ""]
 
     def figure(self, slot: str, alt: str) -> list[str]:
-        """<picture> with the phone twin and the folded description from the SVG's own <desc>. The dense figures swap
-        to the phone twin below GitHub's md breakpoint (767 px), the others below 600 px. The <summary> names the
+        """<picture> with the phone twin and the folded description from the SVG's own <desc>. Every figure swaps
+        to its phone twin at max-width PHONE_BP (600 px), as in ASRP_Research_Hub. The <summary> names the
         figure (its SVG <title>), so a screen reader's list of summaries tells them apart."""
         svg = f"docs/assets/visuals/{slot}.{self.lang}.svg"
         mob = f"docs/assets/visuals/{slot}-mobile.{self.lang}.svg"
@@ -303,8 +305,7 @@ class Page:
             return [f"<!-- figure-slot: {slot} — no {svg} yet; figures are written by tools/build_visuals.py -->", ""]
         src = f'<img src="{rel(self.path, svg)}" width="100%" alt="{escape(alt, {chr(34): "&quot;"})}">'
         if (self.root / mob).exists():
-            bp = 767 if slot in DENSE else 600
-            src = f'<picture><source media="(max-width: {bp}px)" srcset="{rel(self.path, mob)}">{src}</picture>'
+            src = f'<picture><source media="(max-width: {PHONE_BP}px)" srcset="{rel(self.path, mob)}">{src}</picture>'
         txt = (self.root / svg).read_text(encoding="utf-8")
         m = re.search(r"<desc[^>]*>(.*?)</desc>", txt, re.S)
         tt = re.search(r"<title[^>]*>(.*?)</title>", txt, re.S)
@@ -480,14 +481,14 @@ def nb_dates(s: str) -> str:
 
 def short_stage(a, lang) -> str:
     """Short stage for the README table (phone: the Stage column stays readable): the first clause of the metadata
-    stage sentence, parentheses removed; "…" marks that the card (and the map's description) carries the rest.
+    stage sentence, parentheses removed; the card (and the map's description) carries the rest, as the line under the table says.
     No new wording: only cut from `stage_<lang>`."""
     full = flat(a["stage_" + lang])
     s = full.split(";")[0]
     while re.search(r"\([^()]*\)", s):
         s = re.sub(r"\s*\([^()]*\)", "", s)
     s = s.strip()
-    return s if s == full else s + "\u00a0…"
+    return s     # no "…" (visual-review-4 V5: it read as cut data); the line under the table points to the cards
 
 
 def nb_asof(label: str, d) -> str:
@@ -576,10 +577,10 @@ def template_page(m, root, stem, name, lang, crumbs_title):
 
 def link_table(m, p, lang) -> list[str]:
     """Clickable twin of the link-map figure (an SVG inside <img> has no live links): one row per family, folded in
-    <details> (the figure above shows the same edges). Two columns: invention + its filings, press and copyright
-    records | studies. Public studies are linked; private ones are counted, never named (as in the figure)."""
+    <details> (the figure above shows the same edges). One column: invention, its filings, press and copyright
+    records, then its studies. Public studies are linked; private ones are counted, never named (as in the figure)."""
     t, studies = p.t, (m["rh"].get("studies") or {})
-    out = ["| " + " | ".join(c.format(d=nb(m["rh"]["as_of"])) for c in t["lk_cols"]) + " |", "|---|---|"]
+    out = ["| " + " | ".join(c.format(d=nb(m["rh"]["as_of"])) for c in t["lk_cols"]) + " |", "|---|"]
     for f in m["fams"]:
         slugs, press, cps, stmt = [], [], [], set()
         for a in f["apps"]:
@@ -604,7 +605,9 @@ def link_table(m, p, lang) -> list[str]:
         rt += [p.link("docs/copyrights/README", f"`{c['number']}`", c["id"]) + f" {c['title_official']}"
                + (f" (*{t['lk_stmt']}*)" if "us_copyrights" in stmt else "") for c in cps]
         name = "**" + p.link("docs/applications/README", f["apps"][0]["short_" + lang], f["id"]) + "**"
-        out.append(f"| {name}<br>{apps}" + "".join(f"<br>{x}" for x in rt) + f" | {st} |")   # 2 columns: fits a phone
+        # one column (visual-review-4 V4): two columns could not fit 358 px, because the unbreakable "PCT/KZ2026/000010"
+        # (left) and "сельскохозяйственное" (right) together need ~375 px
+        out.append(f"| {name}<br>{apps}" + "".join(f"<br>{x}" for x in rt) + f"<br>*{t['lk_studies']}*<br>{st} |")
     return ["<details><summary>" + t["lk_summary"] + "</summary>", ""] + out + ["", "</details>"]
 
 

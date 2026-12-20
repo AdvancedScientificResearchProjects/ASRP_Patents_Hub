@@ -55,13 +55,13 @@
 
 | Заявка · подана | Стадия (на дату) |
 |---|---|
-| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.ru.md)<br>ФБСГП<br>подана 2025‑11‑08 | Экспертиза по существу …<br>на 2026‑07‑14 |
+| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.ru.md)<br>ФБСГП<br>подана 2025‑11‑08 | Экспертиза по существу<br>на 2026‑07‑14 |
 | [KZ 2025/1096.1](docs/applications/kz-2025-1096-1.ru.md)<br>ГСП (GFS)<br>подана 2025‑11‑08 | Экспертиза по существу<br>на 2026‑07‑14 |
 | [KZ 2025/1097.1](docs/applications/kz-2025-1097-1.ru.md)<br>Биофотонная оптическая система<br>подана 2025‑11‑08 | Экспертиза по существу<br>на 2026‑07‑14 |
-| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.ru.md)<br>ПНИР.искусство (ASRP.art)<br>подана 2025‑06‑20 | Формальная экспертиза пройдена 2025‑09‑17 …<br>на 2025‑09‑24 |
-| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.ru.md)<br>ПНИР.искусство (ASRP.art)<br>подана 2026‑03‑07 | Считается отозванной с 2026‑05‑12 …<br>на 2026‑05‑12 |
-| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.ru.md)<br>ПНИР.дрифт (ASRP.drift)<br>подана 2026‑03‑24 | Формальная экспертиза …<br>на 2026‑07‑14 |
-| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.ru.md)<br>Inspira-X<br>подана 2025‑09‑20 | Формальная экспертиза пройдена 2025‑12‑11 …<br>на 2025‑12‑17 |
+| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.ru.md)<br>ПНИР.искусство (ASRP.art)<br>подана 2025‑06‑20 | Формальная экспертиза пройдена 2025‑09‑17<br>на 2025‑09‑24 |
+| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.ru.md)<br>ПНИР.искусство (ASRP.art)<br>подана 2026‑03‑07 | Считается отозванной с 2026‑05‑12<br>на 2026‑05‑12 |
+| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.ru.md)<br>ПНИР.дрифт (ASRP.drift)<br>подана 2026‑03‑24 | Формальная экспертиза<br>на 2026‑07‑14 |
+| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.ru.md)<br>Inspira-X<br>подана 2025‑09‑20 | Формальная экспертиза пройдена 2025‑12‑11<br>на 2025‑12‑17 |
 
 Каждая стадия указана с датой источника и **после этой даты не подтверждена**. Подробности, история номера и ссылки на исследования ASRP — в карточке заявки.
 
@@ -83,7 +83,7 @@
 
 Даты подачи, формальной экспертизы, отзыва, срока ответа ведомству и последнего источника стадии каждой подачи — по документам ведомства и кабинету Казпатента. После последнего датированного источника подачи ничего не подтверждено; ничего не прогнозируется.
 
-<picture><source media="(max-width: 767px)" srcset="docs/assets/visuals/filing-timeline-mobile.ru.svg"><img src="docs/assets/visuals/filing-timeline.ru.svg" width="100%" alt="Хронология заявок 2025-05 — 2026-12: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/filing-timeline-mobile.ru.svg"><img src="docs/assets/visuals/filing-timeline.ru.svg" width="100%" alt="Хронология заявок 2025-05 — 2026-12: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено"></picture>
 
 <details><summary>Описание рисунка: Хронология заявок</summary>
 
@@ -95,7 +95,7 @@
 
 <a id="how-it-connects"></a>
 
-<picture><source media="(max-width: 767px)" srcset="docs/assets/visuals/link-map-mobile.ru.svg"><img src="docs/assets/visuals/link-map.ru.svg" width="100%" alt="Изобретения, исследования и записи: каждое изобретение, связанные исследования ASRP_Research_Hub с их статусом, перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/link-map-mobile.ru.svg"><img src="docs/assets/visuals/link-map.ru.svg" width="100%" alt="Изобретения, исследования и записи: каждое изобретение, связанные исследования ASRP_Research_Hub с их статусом, перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"></picture>
 
 <details><summary>Описание рисунка: Изобретения, исследования и записи</summary>
 
@@ -105,18 +105,18 @@
 
 <details><summary>Связи таблицей</summary>
 
-| Изобретение, его заявки · пресса · US Copyright | Исследования ASRP_Research_Hub (названия и статус — как в хабе, на 2026‑12‑19) |
-|---|---|
-| **[ФБСГП](docs/applications/README.ru.md#fbhfs)**<br>[KZ 2025/1095.1](docs/applications/kz-2025-1095-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20) | [Hyperbolic Field — сельскохозяйственное](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md) — Запланировано, результатов нет<br>[Hyperbolic Field — плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md) — Доступно<br>[Hyperbolic Field — дрожжи Saccharomyces cerevisiae](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md) — Доступно<br>закрытых без названий: 2 (Ещё не опубликовано, Запланировано)<br>*утверждение заявителей* · **эффект не установлен** |
-| **[ГСП (GFS)](docs/applications/README.ru.md#gfs)**<br>[KZ 2025/1096.1](docs/applications/kz-2025-1096-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>[`TXu002114560`](docs/copyrights/README.ru.md#txu002114560) Global Foresight System (*утверждение заявителей*) | закрытых без названий: 1 (Запланировано) |
-| **[Биофотонная оптическая система](docs/applications/README.ru.md#biophotonic)**<br>[KZ 2025/1097.1](docs/applications/kz-2025-1097-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20) | нет |
-| **[ПНИР.искусство (ASRP.art)](docs/applications/README.ru.md#axionetic-art)**<br>[KZ 2025/0592.1](docs/applications/kz-2025-0592-1.ru.md)<br>[PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.ru.md) (считается отозванной с 2026‑05‑12)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>[`VAu001586295`](docs/copyrights/README.ru.md#vau001586295) Bearer of Souls | [Искусство и сознание (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md) — Доступно |
-| **[ПНИР.дрифт (ASRP.drift)](docs/applications/README.ru.md#drift)**<br>[KZ 2026/0347.1](docs/applications/kz-2026-0347-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20) | закрытых без названий: 1 (Запланировано)<br>**эффект не установлен** |
-| **[Inspira-X](docs/applications/README.ru.md#inspira-x)**<br>[KZ 2025/0914.1](docs/applications/kz-2025-0914-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20) | закрытых без названий: 1 (Запланировано) |
+| Изобретение · заявки · записи · исследования<br>(статус исследований на 2026‑12‑19) |
+|---|
+| **[ФБСГП](docs/applications/README.ru.md#fbhfs)**<br>[KZ 2025/1095.1](docs/applications/kz-2025-1095-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>*Исследования:*<br>[Hyperbolic Field — сельскохозяйственное](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md) — Запланировано, результатов нет<br>[Hyperbolic Field — плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md) — Доступно<br>[Hyperbolic Field — дрожжи Saccharomyces cerevisiae](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md) — Доступно<br>закрытых без названий: 2 (Ещё не опубликовано, Запланировано)<br>*утверждение заявителей* · **эффект не установлен** |
+| **[ГСП (GFS)](docs/applications/README.ru.md#gfs)**<br>[KZ 2025/1096.1](docs/applications/kz-2025-1096-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>[`TXu002114560`](docs/copyrights/README.ru.md#txu002114560) Global Foresight System (*утверждение заявителей*)<br>*Исследования:*<br>закрытых без названий: 1 (Запланировано) |
+| **[Биофотонная оптическая система](docs/applications/README.ru.md#biophotonic)**<br>[KZ 2025/1097.1](docs/applications/kz-2025-1097-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>*Исследования:*<br>нет |
+| **[ПНИР.искусство (ASRP.art)](docs/applications/README.ru.md#axionetic-art)**<br>[KZ 2025/0592.1](docs/applications/kz-2025-0592-1.ru.md)<br>[PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.ru.md) (считается отозванной с 2026‑05‑12)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>[`VAu001586295`](docs/copyrights/README.ru.md#vau001586295) Bearer of Souls<br>*Исследования:*<br>[Искусство и сознание (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md) — Доступно |
+| **[ПНИР.дрифт (ASRP.drift)](docs/applications/README.ru.md#drift)**<br>[KZ 2026/0347.1](docs/applications/kz-2026-0347-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>*Исследования:*<br>закрытых без названий: 1 (Запланировано)<br>**эффект не установлен** |
+| **[Inspira-X](docs/applications/README.ru.md#inspira-x)**<br>[KZ 2025/0914.1](docs/applications/kz-2025-0914-1.ru.md)<br>[архив прессы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (проверено 2026‑12‑20)<br>*Исследования:*<br>закрытых без названий: 1 (Запланировано) |
 
 </details>
 
-Каждая связь — навигация, а не доказательство: связанное исследование не подтверждает заявку, а регистрация авторского права охватывает произведение, а не изобретение. Статусы исследований — как их показывает ASRP_Research_Hub на дату в заголовке таблицы, позже не подтверждены; закрытые исследования посчитаны, но не названы.
+Каждая связь — навигация, а не доказательство: связанное исследование не подтверждает заявку, а регистрация авторского права охватывает произведение, а не изобретение. Названия и статусы исследований — как их показывает ASRP_Research_Hub на дату в заголовке таблицы (статусы позже не подтверждены); закрытые исследования посчитаны, но не названы.
 
 ## Что это за репозиторий
 

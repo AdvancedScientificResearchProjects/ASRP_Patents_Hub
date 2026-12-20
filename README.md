@@ -55,13 +55,13 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 | Application · filed | Stage (as of) |
 |---|---|
-| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md)<br>FBHFS<br>filed 2025‑11‑08 | Substantive examination …<br>as of 2026‑07‑14 |
+| [KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md)<br>FBHFS<br>filed 2025‑11‑08 | Substantive examination<br>as of 2026‑07‑14 |
 | [KZ 2025/1096.1](docs/applications/kz-2025-1096-1.md)<br>GFS<br>filed 2025‑11‑08 | Substantive examination<br>as of 2026‑07‑14 |
 | [KZ 2025/1097.1](docs/applications/kz-2025-1097-1.md)<br>Biophotonic optical system<br>filed 2025‑11‑08 | Substantive examination<br>as of 2026‑07‑14 |
-| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md)<br>ASRP.art<br>filed 2025‑06‑20 | Formal examination passed 2025‑09‑17 …<br>as of 2025‑09‑24 |
-| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md)<br>ASRP.art<br>filed 2026‑03‑07 | Deemed withdrawn since 2026‑05‑12 …<br>as of 2026‑05‑12 |
-| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md)<br>ASRP.drift<br>filed 2026‑03‑24 | Formal examination …<br>as of 2026‑07‑14 |
-| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md)<br>Inspira-X<br>filed 2025‑09‑20 | Formal examination passed 2025‑12‑11 …<br>as of 2025‑12‑17 |
+| [KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md)<br>ASRP.art<br>filed 2025‑06‑20 | Formal examination passed 2025‑09‑17<br>as of 2025‑09‑24 |
+| [PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md)<br>ASRP.art<br>filed 2026‑03‑07 | Deemed withdrawn since 2026‑05‑12<br>as of 2026‑05‑12 |
+| [KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md)<br>ASRP.drift<br>filed 2026‑03‑24 | Formal examination<br>as of 2026‑07‑14 |
+| [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md)<br>Inspira-X<br>filed 2025‑09‑20 | Formal examination passed 2025‑12‑11<br>as of 2025‑12‑17 |
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
 
@@ -83,7 +83,7 @@ Registry status panel of the ASRP Patents Hub. Each value carries its own date a
 
 Dates of filing, formal examination, withdrawal, office reply deadline and last stage source for each filing, from office documents and the Kazpatent cabinet. Nothing after a filing's last dated source is confirmed; nothing is projected.
 
-<picture><source media="(max-width: 767px)" srcset="docs/assets/visuals/filing-timeline-mobile.en.svg"><img src="docs/assets/visuals/filing-timeline.en.svg" width="100%" alt="Filing timeline 2025-05 to 2026-12: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/filing-timeline-mobile.en.svg"><img src="docs/assets/visuals/filing-timeline.en.svg" width="100%" alt="Filing timeline 2025-05 to 2026-12: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed"></picture>
 
 <details><summary>Figure description: Filing timeline</summary>
 
@@ -95,7 +95,7 @@ Filing timeline, 2025-05 to 2026-12: dated stage events of 7 patent applications
 
 <a id="how-it-connects"></a>
 
-<picture><source media="(max-width: 767px)" srcset="docs/assets/visuals/link-map-mobile.en.svg"><img src="docs/assets/visuals/link-map.en.svg" width="100%" alt="Inventions, studies and records: each invention, its linked ASRP_Research_Hub studies with their status, the press archive cross-reference and related US Copyright registrations (works, not patents)"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/link-map-mobile.en.svg"><img src="docs/assets/visuals/link-map.en.svg" width="100%" alt="Inventions, studies and records: each invention, its linked ASRP_Research_Hub studies with their status, the press archive cross-reference and related US Copyright registrations (works, not patents)"></picture>
 
 <details><summary>Figure description: Inventions, studies and records</summary>
 
@@ -105,18 +105,18 @@ Inventions, studies and records. Study status per ASRP_Research_Hub as of 2026-1
 
 <details><summary>Links as a table</summary>
 
-| Invention, its applications · press · US Copyright | ASRP_Research_Hub studies (status as of 2026‑12‑19) |
-|---|---|
-| **[FBHFS](docs/applications/README.md#fbhfs)**<br>[KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20) | [Hyperbolic Field — Agricultural](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md) — Planned, no results<br>[Hyperbolic Field — Blood Plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md) — Available<br>[Hyperbolic Field — Saccharomyces cerevisiae](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md) — Available<br>2 private, not named (Not yet published, Planned)<br>*applicants' statement* · **no effect established** |
-| **[GFS](docs/applications/README.md#gfs)**<br>[KZ 2025/1096.1](docs/applications/kz-2025-1096-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>[`TXu002114560`](docs/copyrights/README.md#txu002114560) Global Foresight System (*applicants' statement*) | 1 private, not named (Planned) |
-| **[Biophotonic optical system](docs/applications/README.md#biophotonic)**<br>[KZ 2025/1097.1](docs/applications/kz-2025-1097-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20) | none |
-| **[ASRP.art](docs/applications/README.md#axionetic-art)**<br>[KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md)<br>[PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md) (deemed withdrawn 2026‑05‑12)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>[`VAu001586295`](docs/copyrights/README.md#vau001586295) Bearer of Souls | [Axionetic Sensing Reactions Platform in Art (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md) — Available |
-| **[ASRP.drift](docs/applications/README.md#drift)**<br>[KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20) | 1 private, not named (Planned)<br>**no effect established** |
-| **[Inspira-X](docs/applications/README.md#inspira-x)**<br>[KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20) | 1 private, not named (Planned) |
+| Invention · applications · records · studies<br>(study status as of 2026‑12‑19) |
+|---|
+| **[FBHFS](docs/applications/README.md#fbhfs)**<br>[KZ 2025/1095.1](docs/applications/kz-2025-1095-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>*Studies:*<br>[Hyperbolic Field — Agricultural](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md) — Planned, no results<br>[Hyperbolic Field — Blood Plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md) — Available<br>[Hyperbolic Field — Saccharomyces cerevisiae](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md) — Available<br>2 private, not named (Not yet published, Planned)<br>*applicants' statement* · **no effect established** |
+| **[GFS](docs/applications/README.md#gfs)**<br>[KZ 2025/1096.1](docs/applications/kz-2025-1096-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>[`TXu002114560`](docs/copyrights/README.md#txu002114560) Global Foresight System (*applicants' statement*)<br>*Studies:*<br>1 private, not named (Planned) |
+| **[Biophotonic optical system](docs/applications/README.md#biophotonic)**<br>[KZ 2025/1097.1](docs/applications/kz-2025-1097-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>*Studies:*<br>none |
+| **[ASRP.art](docs/applications/README.md#axionetic-art)**<br>[KZ 2025/0592.1](docs/applications/kz-2025-0592-1.md)<br>[PCT/KZ2026/000010](docs/applications/pct-kz2026-000010.md) (deemed withdrawn 2026‑05‑12)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>[`VAu001586295`](docs/copyrights/README.md#vau001586295) Bearer of Souls<br>*Studies:*<br>[Axionetic Sensing Reactions Platform in Art (ASRP.art)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md) — Available |
+| **[ASRP.drift](docs/applications/README.md#drift)**<br>[KZ 2026/0347.1](docs/applications/kz-2026-0347-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>*Studies:*<br>1 private, not named (Planned)<br>**no effect established** |
+| **[Inspira-X](docs/applications/README.md#inspira-x)**<br>[KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md)<br>[ASRP press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents#patent-portfolio--патентный-портфель) (checked 2026‑12‑20)<br>*Studies:*<br>1 private, not named (Planned) |
 
 </details>
 
-Every link is navigation, not evidence: a linked study does not validate an application, and a copyright registration covers a work, not an invention. Study statuses are as ASRP_Research_Hub shows them on the date in the table header and are not confirmed after that date; private studies are counted, not named.
+Every link is navigation, not evidence: a linked study does not validate an application, and a copyright registration covers a work, not an invention. Study titles and statuses are as ASRP_Research_Hub shows them on the date in the table header and are not confirmed after that date; private studies are counted, not named.
 
 ## What this repository is
 
