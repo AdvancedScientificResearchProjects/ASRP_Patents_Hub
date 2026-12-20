@@ -17,6 +17,8 @@ Writes docs/assets/visuals/link-map[-mobile].<lang>.svg (desktop 1000 wide, phon
 """
 from __future__ import annotations
 
+import re
+
 import yaml
 
 from build_pages import STUDY_STATUS, study_status
@@ -237,7 +239,7 @@ def fit(bv, cv, s, size, max_w, bold=False):
 
 
 # ------------------------------------------------------------------ desktop
-LX0, LX1 = 28, 332          # studies (wide: one line per title where it fits)
+LX0, LX1 = 28, 392          # studies (wide: one line per title where it fits)
 CX0, CX1 = 536, 722         # inventions
 RX0, RX1 = 856, 976         # press (only an entry not shared by all), copyright
 SPINE = LX1 + 8
@@ -249,6 +251,8 @@ def item_lines(bv, cv, lang, r):
     C, t, w = bv.C, S[lang], LX1 - LX0 - 20
 
     def item(title, st):
+        if bv.width(f"{title} · {st}", FS) <= w:   # one line: title, then " · status" in muted (a <tspan>)
+            return [[(title, C["text"], 400), (" · " + st, C["muted"], 400)]]
         ls = [[(x, C["text"], 400)] for x in fit(bv, cv, title, FS, w)]
         return ls + [[(x, C["muted"], 400)] for x in fit(bv, cv, t["status"].format(s=st), FS, w)]
 
@@ -257,6 +261,17 @@ def item_lines(bv, cv, lang, r):
         ln, sts = private_line(lang, r)
         items.append((item(ln, sts), True))
     return items
+
+
+def inline(bv, cv, x, y, segs):
+    """One <text> with <tspan> runs (e.g. title + muted status): the browser sets them edge to edge, so no estimated
+    gap; the Canvas guard measures the whole line (overflow / overlap checks as for any text)."""
+    from html import escape
+    whole = "".join(s_ for s_, _, _ in segs)
+    i = len(cv.o)
+    cv.text(x, y, whole, FS, fill=segs[0][1])
+    runs = "".join(f'<tspan fill="{f}">{escape(s_, quote=False)}</tspan>' for s_, f, _ in segs)
+    cv.o[i] = re.sub(r">[^<]*</text>$", ">" + runs + "</text>", cv.o[i])
 
 
 def label_lines(bv, cv, lang, kind, stmt, max_w):
@@ -303,21 +318,23 @@ def row_desktop(bv, cv, lang, r, top) -> float:
     l_bottom = top + 34
     if items:
         st = "research_hub_studies" in r["stmt"]
-        la, lb = label_lines(bv, cv, lang, "e_rh", st, gl[1] - gl[0])
+        # no "linked in ASRP_Research_Hub" above the edge: the column header says it once for every row
+        la, lb = [], (fit(bv, cv, t["stmt"], FS, gl[1] - gl[0], True) if st else [])
         hs = [30 + (len(ls) - 1) * LH for ls, _ in items]
         y, mids = top, []
         for (ls, dashed), h in zip(items, hs):
             cv.raw(box(bv, LX0, y, LX1 - LX0, h, C["planned"] if dashed else C["accent"], dashed))
             yy = y + 21
             for segs in ls:
-                xx = LX0 + 10
-                for txt, fill, wt in segs:
-                    xx += cv.text(xx, yy, txt, FS, weight=wt, fill=fill)
+                if len(segs) == 1:
+                    cv.text(LX0 + 10, yy, segs[0][0], FS, weight=segs[0][2], fill=segs[0][1])
+                else:
+                    inline(bv, cv, LX0 + 10, yy, segs)
                 yy += LH
             mids.append(y + h / 2)
             y += h + 8
         stack_bottom = y - 8
-        ey = max((top + stack_bottom) / 2, top + len(la) * LH + 12)
+        ey = (top + stack_bottom) / 2
         y = stack_bottom
         if r["no_effect"]:
             y += 6
