@@ -27,9 +27,9 @@ document:
   links_research: []
   links_other_hubs: []
   open_questions_en:
-  - Per office documents as of 2025-12-11; not confirmed after.
+  - Per office documents as of 2025-12-17; not confirmed after. Not in the Kazpatent cabinet snapshot of 2026-07-14.
   open_questions_ru:
-  - По документам ведомства на 2025-12-11; позже не подтверждено.
+  - По документам ведомства на 2025-12-17; позже не подтверждено. В снимке кабинета Казпатента от 2026-07-14 отсутствует.
   verification:
     semantic: pending
     verified_by: null

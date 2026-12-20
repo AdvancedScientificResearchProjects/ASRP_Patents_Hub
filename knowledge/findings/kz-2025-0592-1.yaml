@@ -108,7 +108,7 @@ findings:
   evidence:
   - source: self
     locator: docs/applications/kz-2025-0592-1.md:19
-    quote: This is a patent application, not a granted patent; no grant is documented.
+    quote: This is a patent application, not a granted patent; no grant is documented (as of
     relation: supports
   independence:
     independent_sources: 0

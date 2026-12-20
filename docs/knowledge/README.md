@@ -102,7 +102,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2026/0347.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2026/0347.1, line 29](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1 was filed on 2026-03-24. | E1 | stated | [KZ 2026/0347.1, line 35](../applications/kz-2026-0347-1.md) |
-| KZ 2026/0347.1: Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2026/0347.1, line 36](../applications/kz-2026-0347-1.md) |
+| KZ 2026/0347.1: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after. | E1 | stated | [KZ 2026/0347.1, line 36](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2026/0347.1, line 19](../applications/kz-2026-0347-1.md) |
 | KZ 2026/0347.1: One application. KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers. | E1 | stated | [KZ 2026/0347.1, line 42](../applications/kz-2026-0347-1.md) |
 
@@ -114,7 +114,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 |---|---|---|---|
 | KZ 2025/0914.1 is a patent application filed with National Institute of Intellectual Property (Kazpatent), Republic of Kazakhstan. | E1 | stated | [KZ 2025/0914.1, line 27](../applications/kz-2025-0914-1.md) |
 | KZ 2025/0914.1 was filed on 2025-09-20. | E1 | stated | [KZ 2025/0914.1, line 33](../applications/kz-2025-0914-1.md) |
-| KZ 2025/0914.1: Formal examination passed 2025-12-11; the start of substantive examination is not documented — per office formal-examination result 2025-12-11 as of 2025-12-11; not confirmed after. | E1 | stated | [KZ 2025/0914.1, line 34](../applications/kz-2025-0914-1.md) |
+| KZ 2025/0914.1: Formal examination passed 2025-12-11; the start of substantive examination is not documented — per office formal-examination result 2025-12-11; later document 2025-12-17 (no start of substantive examination documented) as of 2025-12-17; not confirmed after. | E1 | stated | [KZ 2025/0914.1, line 34](../applications/kz-2025-0914-1.md) |
 | KZ 2025/0914.1 is an application, not a granted patent; no grant is documented. | E1 | stated | [KZ 2025/0914.1, line 19](../applications/kz-2025-0914-1.md) |
 
 

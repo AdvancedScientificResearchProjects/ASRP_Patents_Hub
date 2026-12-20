@@ -24,10 +24,12 @@ hub:
   title_en: ASRP Patents Hub
   title_ru: Патентный хаб ASRP
   type: registry-hub               # navigation index of filings, not a store of application texts
-  status: Active
+  status: Active                   # as of 2026-12-19
   visibility: private              # real GitHub visibility of THIS repo (2026-12-19: stays private for now)
   version: "2026.12"
-  check_date: 2026-12-19           # date of the last registry check (official copyright records, links)
+  check_date: 2026-12-19           # date of the last registry check (official copyright records, links); Kazpatent stages are as of each card's source date
+  build_date: 2026-12-20           # fixed date the age of each stage source is measured against (no wall-clock time in generated files)
+  stale_after_days: 150            # a stage source older than this (vs build_date) gets an age line on its card
   organization: Advanced Scientific Research Projects LLC
   organization_alternate: ASRP
   organization_ror: https://ror.org/03v7hjb52
@@ -183,8 +185,9 @@ applications:
     track: {step: substantive, state: current, passed: {formal: 2026-03-18}}   # figures; mirrors stage_* above
     stage_source_ru: кабинет Казпатента 2026-07-14; результат формальной экспертизы по письму ведомства 2026-03-18
     # source: facts fbhfs-patent.stage, fbhfs-patent.formal-exam-positive-2026-03-18; cabinet 2026-07-14
-    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
-    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06).
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Уведомления ведомства от 2026-05-18 не задокументированы как закрытые (на 2026-06-06).
+    # source: fact kazpatent.foreign-applicant-attorney-requirement (open, as of 2026-06-06); content not published
     official_url: null               # no official public record linked yet (registers not searched automatically, 2026-12-19)
     number_history_en: null
     number_history_ru: null
@@ -236,8 +239,9 @@ applications:
     track: {step: substantive, state: current}   # figures; mirrors stage_* above
     stage_source_ru: кабинет Казпатента 2026-07-14 (уведомления о формальной экспертизе среди документов нет)
     # source: fact gfs-patent.stage; cabinet 2026-07-14
-    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
-    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06).
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Уведомления ведомства от 2026-05-18 не задокументированы как закрытые (на 2026-06-06).
+    # source: fact kazpatent.foreign-applicant-attorney-requirement (open, as of 2026-06-06); content not published
     official_url: null
     number_history_en: >-
       A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight
@@ -293,8 +297,9 @@ applications:
     track: {step: substantive, state: current}   # figures; mirrors stage_* above
     stage_source_ru: кабинет Казпатента 2026-07-14
     # source: fact biophotonic-patent.stage; cabinet 2026-07-14
-    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
-    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
+    not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. Office notices dated 2026-05-18 are not documented as resolved (as of 2026-06-06).
+    not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Уведомления ведомства от 2026-05-18 не задокументированы как закрытые (на 2026-06-06).
+    # source: fact kazpatent.foreign-applicant-attorney-requirement (open, as of 2026-06-06); content not published
     official_url: null
     number_history_en: null
     number_history_ru: null
@@ -432,8 +437,8 @@ applications:
     filing_date: 2026-03-24
     filing_date_source: office query of 2026-05-18   # source: facts drift-patent.number-and-filing, drift-patent.filed-2026-03-24
     filing_date_cabinet: 2025-11-12  # NOT a filing date: filing-fee payment date   # source: fact drift-patent.cabinet-date-is-fee-payment
-    stage_en: Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented
-    stage_ru: Формальная экспертиза; ведомство установило срок ответа до 2026-08-18, итог не задокументирован
+    stage_en: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented
+    stage_ru: Формальная экспертиза; срок ответа ведомству до 2026-08-18 истёк, итог не задокументирован
     stage_as_of: 2026-07-14
     stage_source: Kazpatent cabinet 2026-07-14; office query 2026-05-18
     track: {step: formal, state: current, deadline: 2026-08-18}   # figures; mirrors stage_* above
@@ -488,13 +493,13 @@ applications:
     filing_date_source: applicant document   # source: fact inspira-x-patent.filed-2025-09-20
     stage_en: Formal examination passed 2025-12-11; the start of substantive examination is not documented
     stage_ru: Формальная экспертиза пройдена 2025-12-11; начало экспертизы по существу не задокументировано
-    stage_as_of: 2025-12-11
-    stage_source: office formal-examination result 2025-12-11
+    stage_as_of: 2025-12-17
+    stage_source: office formal-examination result 2025-12-11; later document 2025-12-17 (no start of substantive examination documented)
     track: {step: formal, state: passed_then_unknown, passed: {formal: 2025-12-11}}   # figures; mirrors stage_* above
-    stage_source_ru: результат формальной экспертизы ведомства 2025-12-11
+    stage_source_ru: результат формальной экспертизы ведомства 2025-12-11; более поздний документ 2025-12-17 (начало экспертизы по существу не задокументировано)
     # source: facts inspira-x-patent.stage, inspira-x-patent.not-in-cabinet-snapshot
-    not_confirmed_after_en: Per office documents as of 2025-12-11; not confirmed after.
-    not_confirmed_after_ru: По документам ведомства на 2025-12-11; позже не подтверждено.
+    not_confirmed_after_en: Per office documents as of 2025-12-17; not confirmed after. Not in the Kazpatent cabinet snapshot of 2026-07-14.
+    not_confirmed_after_ru: По документам ведомства на 2025-12-17; позже не подтверждено. В снимке кабинета Казпатента от 2026-07-14 отсутствует.
     official_url: null
     number_history_en: null
     number_history_ru: null
@@ -559,6 +564,9 @@ copyrights:
     official_url: https://publicrecords.copyright.gov/
     official_record: null
     verified: 2026-12-19
+    verified_note_en: listed per the corporate registry (as of 2026-11-20); the register search on 2026-12-19 returned no control number
+    verified_note_ru: указана по корпоративному реестру (на 2026-11-20); поиск в реестре 2026-12-19 контрольного номера не дал
+    # source: fact us-copyrights.carried-as-is-note (as of 2026-11-20)
     note_en: Registered by the company as a work; it is not a patent application. The related applications were filed by ASRP researchers as individuals.
     note_ru: Зарегистрирована компанией как произведение; это не патентная заявка. Связанные заявки поданы исследователями ASRP как физическими лицами.
     # source: U.S. Copyright Public Records (search, 2026-12-19); fact copyright-vau001586295.registration

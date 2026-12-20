@@ -18,7 +18,7 @@
 
 <details><summary>Figure description</summary>
 
-Applications by stage. Stage date per filing (right column; latest 2026-07-14); not confirmed after. Application ≠ patent. No decision to grant is documented for any filing. None is a certified medical device. Stations: Preparation, Registration, Formal exam, Substantive exam, Decision. Fractal Biomedical Hyperbolic Field System (FBHFS): KZ 2025/1095.1 (FBHFS, national): Substantive examination (formal examination passed 2026-03-18); as of 2026-07-14. Linked ASRP studies: 5 (none establishes an effect). Global Forecasting System (GFS): KZ 2025/1096.1 (GFS, national): Substantive examination; as of 2026-07-14. Linked ASRP studies: 1 (none establishes an effect). Biophotonic optical neurodiagnostic system: KZ 2025/1097.1 (Biophotonic optical system, national): Substantive examination; as of 2026-07-14. Linked ASRP studies: none. ASRP.art (Axionetic Sensing Reactions Platform in Art): KZ 2025/0592.1 (ASRP.art, national): Formal examination passed 2025-09-17; later stage not confirmed; as of 2025-09-24; PCT/KZ2026/000010 (ASRP.art, PCT): Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration"; as of 2026-05-12 (withdrawn). 2 separate filings per office documents. Linked ASRP studies: 1. ASRP.drift — Advanced Synchro-Resonance Platform (project name, not the official title): KZ 2026/0347.1 (ASRP.drift, national): Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented; as of 2026-07-14. Linked ASRP studies: 1 (none establishes an effect). Inspira-X (respiratory analysis): KZ 2025/0914.1 (Inspira-X, national): Formal examination passed 2025-12-11; the start of substantive examination is not documented; as of 2025-12-11. Linked ASRP studies: 1 (none establishes an effect).
+Applications by stage. Stage date per filing (right column; latest 2026-07-14); not confirmed after. Application ≠ patent. No decision to grant is documented for any filing. None is a certified medical device. Stations: Preparation, Registration, Formal exam, Substantive exam, Decision. Fractal Biomedical Hyperbolic Field System (FBHFS): KZ 2025/1095.1 (FBHFS, national): Substantive examination (formal examination passed 2026-03-18); as of 2026-07-14. Linked ASRP studies: 5 (none establishes an effect). Global Forecasting System (GFS): KZ 2025/1096.1 (GFS, national): Substantive examination; as of 2026-07-14. Linked ASRP studies: 1 (none establishes an effect). Biophotonic optical neurodiagnostic system: KZ 2025/1097.1 (Biophotonic optical system, national): Substantive examination; as of 2026-07-14. Linked ASRP studies: none. ASRP.art (Axionetic Sensing Reactions Platform in Art): KZ 2025/0592.1 (ASRP.art, national): Formal examination passed 2025-09-17; later stage not confirmed; as of 2025-09-24; PCT/KZ2026/000010 (ASRP.art, PCT): Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration"; as of 2026-05-12 (withdrawn). 2 separate filings per office documents. Linked ASRP studies: 1. ASRP.drift — Advanced Synchro-Resonance Platform (project name, not the official title): KZ 2026/0347.1 (ASRP.drift, national): Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented; as of 2026-07-14. Linked ASRP studies: 1 (none establishes an effect). Inspira-X (respiratory analysis): KZ 2025/0914.1 (Inspira-X, national): Formal examination passed 2025-12-11; the start of substantive examination is not documented; as of 2025-12-17. Linked ASRP studies: 1 (none establishes an effect).
 
 </details>
 
@@ -61,7 +61,7 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 | Number | Title | Filed | Stage (as of) |
 |---|---|---|---|
-| [KZ 2026/0347.1](kz-2026-0347-1.md) | Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication (translation, not an official title) | 2026-03-24 | Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented · as of 2026-07-14 |
+| [KZ 2026/0347.1](kz-2026-0347-1.md) | Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication (translation, not an official title) | 2026-03-24 | Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented · as of 2026-07-14 |
 
 <a id="inspira-x"></a>
 
@@ -69,7 +69,7 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 | Number | Title | Filed | Stage (as of) |
 |---|---|---|---|
-| [KZ 2025/0914.1](kz-2025-0914-1.md) | Inspira-X, neural-network respiratory analysis tool (working title, not official) | 2025-09-20 | Formal examination passed 2025-12-11; the start of substantive examination is not documented · as of 2025-12-11 |
+| [KZ 2025/0914.1](kz-2025-0914-1.md) | Inspira-X, neural-network respiratory analysis tool (working title, not official) | 2025-09-20 | Formal examination passed 2025-12-11; the start of substantive examination is not documented · as of 2025-12-17 |
 
 
 ---

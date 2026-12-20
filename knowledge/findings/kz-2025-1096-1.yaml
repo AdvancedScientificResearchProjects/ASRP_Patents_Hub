@@ -67,7 +67,8 @@ findings:
 - id: f-kz-2025-1096-1-stage
   claim_en: 'KZ 2025/1096.1: Substantive examination — per Kazpatent cabinet 2026-07-14 (no formal-examination notice among
     the documents) as of 2026-07-14; not confirmed after.'
-  claim_ru: 'KZ 2025/1096.1: Экспертиза по существу — По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.'
+  claim_ru: 'KZ 2025/1096.1: Экспертиза по существу — По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
+    Уведомления ведомства от 2026-05-18 не задокументированы как закрытые (на 2026-06-06).'
   type: observation
   polarity: positive
   tier: raw
@@ -107,7 +108,7 @@ findings:
   evidence:
   - source: self
     locator: docs/applications/kz-2025-1096-1.md:19
-    quote: This is a patent application, not a granted patent; no grant is documented.
+    quote: This is a patent application, not a granted patent; no grant is documented (as of
     relation: supports
   independence:
     independent_sources: 0

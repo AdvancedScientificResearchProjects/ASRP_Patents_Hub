@@ -57,6 +57,7 @@ def cyr(s: str, mono: bool) -> bool:
     """Mono only for Latin/digit strings (dates, numbers, file names); Cyrillic words go in sans."""
     return mono and not CYR.search(s)
 
+BUILD_DATE = None   # hub.build_date from metadata.yaml, set by model()
 STEPS = ("preparation", "registration", "formal", "substantive", "decision")
 STATES = ("current", "passed_then_unknown", "withdrawn")
 BANNED = [r"\bpatented\b", r"granted patent", r"запатентован", r"\bpatent no\b", r"[\w.+-]+@[\w-]+\.[\w.]+",
@@ -96,7 +97,7 @@ S = {
         filing="{num} ({short}, {kind}): {stage}; as of {d}{wd}",
         wd_suffix=" (withdrawn)", rail_desc="Stations: {st}.",
         card_desc="{num} — {short}; family: {fam}. {kind} application, not a patent. Stage: {stage}. {nca}",
-        after_deadline="Status after the {d} reply deadline: unknown",
+        after_deadline="Status after the {d} reply deadline: unknown", deadline_passed="Reply deadline {d} has passed; outcome unknown",
         studies_desc="Linked ASRP studies: {n}.", studies_desc_ne="Linked ASRP studies: {n} (none establishes an effect).",
     ),
     "ru": dict(
@@ -128,7 +129,7 @@ S = {
         filing="{num} ({short}, {kind}): {stage}; на {d}{wd}",
         wd_suffix=" (отозвана)", rail_desc="Станции: {st}.",
         card_desc="{num} — {short}; family: {fam}. Заявка ({kind}), а не патент. Стадия: {stage}. {nca}",
-        after_deadline="Статус после срока ответа {d}: неизвестен",
+        after_deadline="Статус после срока ответа {d}: неизвестен", deadline_passed="Срок ответа {d} истёк; итог неизвестен",
         studies_desc="Связанных исследований ASRP: {n}.", studies_desc_ne="Связанных исследований ASRP: {n} (ни одно не устанавливает эффект).",
     ),
 }
@@ -328,6 +329,8 @@ def model():
     m = yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))
     apps = [a for a in m["applications"] if a.get("publish") is True]
     rh = (m.get("research_hub") or {}).get("studies") or {}
+    global BUILD_DATE
+    BUILD_DATE = m["hub"]["build_date"]
     for a in apps:
         tr = a.get("track")
         if not tr:
@@ -635,6 +638,12 @@ def portfolio_mobile(lang, apps, fams, asof):
 
 
 # ------------------------------------------------------------------ application cards
+def deadline_text(t, a) -> str:
+    """'has passed' when the office deadline lies before the fixed hub.build_date (no wall-clock time)."""
+    d = a["track"]["deadline"]
+    return t["deadline_passed" if d < BUILD_DATE else "after_deadline"].format(d=d.isoformat())
+
+
 def card_desc(lang, a, fam):
     t = S[lang]
     d = t["card_desc"].format(num=a["number"], short=a["short_" + lang], fam=fam["name_" + lang],
@@ -644,7 +653,7 @@ def card_desc(lang, a, fam):
         if a.get(k + lang):
             d += " " + flat(a[k + lang])
     if a["track"].get("deadline"):
-        d += " " + t["after_deadline"].format(d=a["track"]["deadline"].isoformat()) + "."
+        d += " " + deadline_text(t, a) + "."
     for x in a.get("aliases_public") or []:
         d += " " + t["alias"].format(x=x) + "."
     n = len(a["links"].get("research_hub_studies") or [])
@@ -689,7 +698,7 @@ def card(lang, a, fam):
     y = ly + 4   # deadline / other number: under the track (left column), beside the stage column
     lw = sx - 44 - 32
     if a["track"].get("deadline"):
-        y = cv.block(44, y + 22, t["after_deadline"].format(d=a["track"]["deadline"].isoformat()), 14, lw, 19,
+        y = cv.block(44, y + 22, deadline_text(t, a), 14, lw, 19,
                      weight=700, fill=C["planned"]) - 19
     for x in a.get("aliases_public") or []:
         y = cv.block(44, y + 22, t["alias"].format(x=x), 14, lw, 19, fill=C["muted"]) - 19
@@ -719,7 +728,7 @@ def card_mobile(lang, a, fam):
          text_col=C["text"])
     y = cv.block(P, y + 48, flat(a["not_confirmed_after_" + lang]), 12, MW - 2 * P, 17, fill=C["muted"])
     if a["track"].get("deadline"):
-        y = cv.block(P, y + 4, t["after_deadline"].format(d=a["track"]["deadline"].isoformat()), 12, MW - 2 * P, 17,
+        y = cv.block(P, y + 4, deadline_text(t, a), 12, MW - 2 * P, 17,
                      weight=700, fill=C["planned"])
     for x in a.get("aliases_public") or []:
         y = cv.block(P, y + 4, t["alias"].format(x=x), 12, MW - 2 * P, 17, fill=C["muted"])

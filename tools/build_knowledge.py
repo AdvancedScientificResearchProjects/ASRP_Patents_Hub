@@ -124,7 +124,7 @@ def build(root: Path, pages: dict[str, str]):
         claims_src["not-granted"].append(f("not-granted", "observation", "E1",
           f"{a['number']} is an application, not a granted patent; no grant is documented.",
           f"{a['number']} — заявка, а не выданный патент; выдача не задокументирована.",
-          "This is a patent application, not a granted patent; no grant is documented."))
+          "This is a patent application, not a granted patent; no grant is documented (as of"))
         if a.get("number_history_en"):
             first = bp.flat(a["number_history_en"]).split(". ")[0].rstrip(".")
             claims_src["history"][sid] = f("number-history", "observation", "E1",

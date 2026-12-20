@@ -66,6 +66,10 @@ L = {
         rh_entry_text="patent applications page", school="Courses (school)", press="Press",
         cps_rel="Related US copyright registrations",
         kn_link="Knowledge corner (public facts, E0–E1)",
+        not_patent_card=("**Application ≠ patent.** This is a patent application, not a granted patent; no grant is "
+                         "documented (as of {d}; not confirmed after). An application is an intellectual-property claim, "
+                         "not scientific validation of the effects it describes."),
+        age=("Stage source is older than {n} days (measured against the build date {b}); later events are not known"),
         medical="Medical disclaimer", scope="What is not claimed", note="Note",
         not_patent=("**Application ≠ patent.** This is a patent application, not a granted patent; no grant is "
                     "documented. An application is an intellectual-property claim, not scientific validation of the "
@@ -120,6 +124,10 @@ L = {
         rh_entry_text="страница патентных заявок", school="Курсы (школа)", press="Пресса",
         cps_rel="Связанные регистрации US Copyright",
         kn_link="Уголок знаний (публичные факты, E0–E1)",
+        not_patent_card=("**Заявка ≠ патент.** Это патентная заявка, а не выданный патент; выдача не задокументирована "
+                         "(на {d}; позже не подтверждено). Заявка — это заявление права на изобретение, а не научное "
+                         "подтверждение описанных в ней эффектов."),
+        age=("Источник стадии старше {n} дней (по дате сборки {b}); более поздние события неизвестны"),
         medical="Медицинская оговорка", scope="Что не утверждается", note="Примечание",
         not_patent=("**Заявка ≠ патент.** Это патентная заявка, а не выданный патент; выдача не задокументирована. "
                     "Заявка — это заявление права на изобретение, а не научное подтверждение описанных в ней эффектов."),
@@ -313,6 +321,15 @@ def press_link(x, lang) -> str:
     return f"[{x['title_en']}]({ORG}/{x['repo']}/tree/main/{x['path']}) ({x['date']})"
 
 
+def age_line(m, a, lang) -> str:
+    """Age signal: the stage source is older than hub.stale_after_days, measured against the fixed hub.build_date
+    (never the wall clock, so --check stays deterministic). A withdrawn filing is final and gets none."""
+    hub = m["hub"]
+    if a["state"] == "withdrawn" or (hub["build_date"] - a["stage_as_of"]).days <= hub["stale_after_days"]:
+        return ""
+    return L[lang]["age"].format(n=hub["stale_after_days"], b=hub["build_date"].isoformat())
+
+
 def hero_alt(m, lang) -> str:
     """Alt of the hero: counts by stage and the latest stage date, from the same `track:` fields the figure draws."""
     apps = m["apps"]
@@ -353,7 +370,8 @@ def app_page(m, root, a, lang, prev, nxt):
     t = p.t
     o = p.head([("README", t["hub"]), ("docs/applications/README", t["apps"])], f"{a['number']} — {a['short_' + lang]}")
     o += p.figure(f"app-{a['id']}", t["fig_app"].format(num=a["number"], d=a["stage_as_of"].isoformat()))
-    o += [f"> {t['not_patent']}", ">", f"> {t['individuals'].format(d=ASSIGNMENT_AS_OF)}", ""]
+    o += [f"> {t['not_patent_card'].format(d=a['stage_as_of'].isoformat())}", ">",
+          f"> {t['individuals'].format(d=ASSIGNMENT_AS_OF)}", ""]
     if a.get("medical_disclaimer_" + lang):
         o += [f"> **{t['medical']}.** {flat(a['medical_disclaimer_' + lang])}", ""]
     if a.get("scope_note_" + lang):
@@ -383,7 +401,7 @@ def app_page(m, root, a, lang, prev, nxt):
         (t["kind"], t["kinds"][a["kind"]]),
         (t["family"], a["fam"]["name_" + lang]),
         (t["filed"], filed),
-        (t["stage"], f"{flat(a['stage_' + lang])} — *{status}*"),
+        (t["stage"], f"{flat(a['stage_' + lang])} — *{status}*" + (f" **{age_line(m, a, lang)}.**" if age_line(m, a, lang) else "")),
         (t["stage_src"], f"{src} ({a['stage_as_of'].isoformat()})"),
         (t["official"], publication(a, lang)),
     ])
@@ -454,7 +472,8 @@ def cps_page(m, root, lang):
             (t["cp_claimant"], t["cp_claimants"][c["claimant"]]),
             (t["cp_family"], p.link("docs/applications/README", fam["name_" + lang], fam["id"]) if fam and fam["apps"]
              else t["cp_no_app"]),
-            (t["cp_record"], f"[{rec}]({c['official_url']}) — {t['cp_verified'].format(c['verified'].isoformat())}"
+            (t["cp_record"], f"[{rec}]({c['official_url']}) — " + (c.get("verified_note_" + lang)
+                              or t['cp_verified'].format(c['verified'].isoformat()))
              if c.get("official_url") else t["none"]),
             (t["cp_note"], c.get("note_" + lang)),
         ])
@@ -509,6 +528,7 @@ def landing(m, root, lang):
                                for e in hub.get("ecosystem", []) if e.get("public")),
         "DESCRIPTION": flat(hub["description_" + lang]),
         "CHECK_DATE": hub["check_date"].isoformat(),
+        "LATEST_STAGE": max(a["stage_as_of"] for a in m["apps"]).isoformat(),
     }
     out = re.sub(r"\{\{(\w+)\}\}", lambda mm: str(vals[mm.group(1)]), tpl)
     return p.path, out.rstrip("\n").split("\n")
@@ -589,7 +609,8 @@ def llms(m) -> str:
          f"- [How to read this repository]({BLOB}/docs/agents/READING.md)", "", "## Applications"]
     for a in m["apps"]:
         o.append(f"- [{a['number']}]({BLOB}/docs/applications/{a['id']}.md): {a['short_en']}; filed "
-                 f"{a['filing_date'].isoformat()}; {flat(a['stage_en'])} (as of {a['stage_as_of'].isoformat()}, not confirmed after)"
+                 f"{a['filing_date'].isoformat()}; {flat(a['stage_en'])} (as of {a['stage_as_of'].isoformat()}, not confirmed after"
+                 + (f"; {age_line(m, a, 'en')}" if age_line(m, a, "en") else "") + ")"
                  + "".join(f"; {flat(a[k])}" for k in ("medical_disclaimer_en", "scope_note_en") if a.get(k)))
     o += ["", "## ASRP ecosystem"]
     o += [f"- [{e['repo']}]({ORG}/{e['repo']}): {e['role_en']}" for e in hub.get("ecosystem", []) if e.get("public")]

@@ -65,10 +65,10 @@ findings:
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2026-0347-1-stage
-  claim_en: 'KZ 2026/0347.1: Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented
-    — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after.'
-  claim_ru: 'KZ 2026/0347.1: Формальная экспертиза; ведомство установило срок ответа до 2026-08-18, итог не задокументирован
-    — По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Срок ответа 2026-08-18 истёк; его итог не задокументирован.'
+  claim_en: 'KZ 2026/0347.1: Formal examination; the office''s reply deadline of 2026-08-18 has passed, and the outcome is
+    not documented — per Kazpatent cabinet 2026-07-14; office query 2026-05-18 as of 2026-07-14; not confirmed after.'
+  claim_ru: 'KZ 2026/0347.1: Формальная экспертиза; срок ответа ведомству до 2026-08-18 истёк, итог не задокументирован —
+    По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено. Срок ответа 2026-08-18 истёк; его итог не задокументирован.'
   type: observation
   polarity: positive
   tier: raw
@@ -78,7 +78,7 @@ findings:
   evidence:
   - source: self
     locator: docs/applications/kz-2026-0347-1.md:36
-    quote: Stage | Formal examination; the office set a reply deadline of 2026-08-18, and the outcome is not documented
+    quote: Stage | Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented
     relation: supports
   independence:
     independent_sources: 0
@@ -108,7 +108,7 @@ findings:
   evidence:
   - source: self
     locator: docs/applications/kz-2026-0347-1.md:19
-    quote: This is a patent application, not a granted patent; no grant is documented.
+    quote: This is a patent application, not a granted patent; no grant is documented (as of
     relation: supports
   independence:
     independent_sources: 0
