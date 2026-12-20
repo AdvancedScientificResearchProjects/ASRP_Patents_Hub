@@ -51,6 +51,16 @@ Dates of filing, formal examination, withdrawal, office reply deadline and last 
 
 {{TIMELINE}}
 
+## How it connects
+
+<a id="how-it-connects"></a>
+
+{{LINKMAP}}
+
+{{LINKTABLE}}
+
+Every link is navigation, not evidence: a linked study does not validate an application, and a copyright registration covers a work, not an invention. Study statuses are as ASRP_Research_Hub shows them on the date in the table header and are not confirmed after that date; private studies are counted, not named.
+
 ## What this repository is
 
 {{DESCRIPTION}}

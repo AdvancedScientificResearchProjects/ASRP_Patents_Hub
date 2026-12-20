@@ -8,7 +8,7 @@ models:
 prompt_version: patents-hub-public/1.0
 inputs:
 - path: metadata.yaml
-  sha256: 168da0986207e2d878d0645a1c9a8ce49edcbee38bebe331596c427f5725e115
+  sha256: 689f526ba70acfa1c83c5c87806b019c33c68b3279a0f99204bb5b236c093b46
 - path: docs/applications/kz-2025-1095-1.md
   sha256: 23ceac007b8c0a42e06e29ca9227592f2d738a32c525d336000e0ee1bde6ea08
 - path: docs/applications/kz-2025-1096-1.md

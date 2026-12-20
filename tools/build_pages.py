@@ -101,6 +101,11 @@ L = {
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
         fig_timeline="Filing timeline 2024-11 to 2026-12: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
+        fig_link=("How it connects: each invention, its linked ASRP_Research_Hub studies with their status, the press "
+                  "archive cross-reference and related US Copyright registrations (works, not patents)"),
+        lk_cols=("Invention and its applications", "ASRP_Research_Hub studies (status as of {d})", "Press · US Copyright"),
+        lk_private="{n} private, not named ({s})", lk_stmt="applicants' statement", lk_ne="no effect established",
+        lk_wd="deemed withdrawn {d}", lk_checked="checked\u00a0{d}", lk_press="ASRP press archive",
         count_line="{n} patent applications · {f} families · {c} US copyright registrations · no grant is documented (as of each card's source date)",
         expected_fmt="{}",
         passport=("> **Passport:** `{id}` · status `{st}` · classification `{cl}` · repository visibility `{vis}` · "
@@ -160,6 +165,11 @@ L = {
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
         fig_timeline="Хронология заявок 2024-11 — 2026-12: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
+        fig_link=("Как это связано: каждое изобретение, связанные исследования ASRP_Research_Hub с их статусом, "
+                  "перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"),
+        lk_cols=("Изобретение и его заявки", "Исследования ASRP_Research_Hub (статус на {d})", "Пресса · US Copyright"),
+        lk_private="закрытых без названий: {n} ({s})", lk_stmt="утверждение заявителей", lk_ne="эффект не установлен",
+        lk_wd="считается отозванной с {d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
         count_line="патентных заявок: {n} · семейств: {f} · регистраций US Copyright: {c} · выдача не задокументирована (на дату источника в каждой карточке)",
         expected_fmt="{}",
         passport=("> **Паспорт:** `{id}` · статус `{st}` · классификация `{cl}` · видимость репозитория `{vis}` · "
@@ -525,6 +535,39 @@ def template_page(m, root, stem, name, lang, crumbs_title):
     return p.path, o
 
 
+def link_table(m, p, lang) -> list[str]:
+    """Clickable twin of the link-map figure (an SVG inside <img> has no live links): one row per family.
+    Public studies are linked; private ones are counted, never named (as in the figure)."""
+    t, studies = p.t, (m["rh"].get("studies") or {})
+    out = ["| " + " | ".join(c.format(d=m["rh"]["as_of"].isoformat()) for c in t["lk_cols"]) + " |", "|---|---|---|"]
+    for f in m["fams"]:
+        slugs, press, cps, stmt = [], [], [], set()
+        for a in f["apps"]:
+            lk = a["links"]
+            slugs += [x for x in lk.get("research_hub_studies") or [] if x not in slugs]
+            press += [x for x in lk.get("press") or [] if x not in press]
+            cps += [c for c in a["cps"] if c not in cps]
+            stmt |= set(lk.get("applicants_statement") or [])
+        apps = "<br>".join(p.link("docs/applications/" + a["id"], a["number"]) + (
+            f" ({t['lk_wd'].format(d=a['stage_as_of'].isoformat().replace('-', '\u2011'))})" if a["state"] == "withdrawn" else "")
+            for a in f["apps"])
+        pub = [f"[{studies[x]['title_' + lang]}]({RH_BLOB}/docs/studies/{x}.md) — "
+               f"{STUDY_STATUS[lang][study_status(studies[x])]}" for x in slugs if studies[x].get("visibility") == "public"]
+        priv = [STUDY_STATUS[lang][study_status(studies[x])] for x in slugs if studies[x].get("visibility") != "public"]
+        if priv:
+            pub.append(t["lk_private"].format(n=len(priv), s=", ".join(dict.fromkeys(priv))))
+        notes = ([f"*{t['lk_stmt']}*"] if "research_hub_studies" in stmt else []) + (
+            [f"**{t['lk_ne']}**"] if slugs and all(studies[x].get("no_effect") for x in slugs) else [])
+        st = "<br>".join(pub + ([" · ".join(notes)] if notes else [])) or t["none"]
+        rt = [press_link(dict(x, **{"label_" + lang: t["lk_press"]}), lang)
+              + f" ({t['lk_checked'].format(d=x['checked'].isoformat().replace('-', '\u2011'))})" for x in press]
+        rt += [p.link("docs/copyrights/README", f"`{c['number']}`", c["id"]) + f" {c['title_official']}"
+               + (f" (*{t['lk_stmt']}*)" if "us_copyrights" in stmt else "") for c in cps]
+        name = "**" + p.link("docs/applications/README", f["apps"][0]["short_" + lang], f["id"]) + "**"
+        out.append(f"| {name}<br>{apps} | {st} | {'<br>'.join(rt) or t['none']} |")
+    return out
+
+
 def landing(m, root, lang):
     p = Page(root, "README", lang)
     t = p.t
@@ -540,6 +583,8 @@ def landing(m, root, lang):
         "HERO": "\n".join(p.figure("hero-banner", hero_alt(m, lang))).strip(),
         "MAP": "\n".join(p.figure("portfolio-map", t["fig_map"])).strip(),
         "TIMELINE": "\n".join(p.figure("filing-timeline", t["fig_timeline"])).strip(),
+        "LINKMAP": "\n".join(p.figure("link-map", t["fig_link"])).strip(),
+        "LINKTABLE": "\n".join(link_table(m, p, lang)),
         "FRAMING": "\n".join(f"- {x}" for x in hub["framing_" + lang]),
         "TABLE": "\n".join(table),
         "PASSPORT": t["passport"].format(id=meta["id"], st=meta["status"], cl=meta["data_classification"],

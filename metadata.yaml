@@ -167,6 +167,9 @@ families:
 # stage_as_of + not_confirmed_after_*: every stage is shown with its date and "not confirmed after".
 # track: {step: registration|formal|substantive, state: current|passed_then_unknown|withdrawn, passed: {<step>: <date>},
 #   deadline: <office reply deadline>, withdrawn: <date deemed withdrawn>} — the stage as the figures draw it (tools/build_visuals.py). "decision" is never a step.
+# links.applicants_statement: [research_hub_studies | us_copyrights] — the relations this file's own text calls the
+#   applicants' statement; only these carry that label in the link map (tools/visuals_linkmap.py). press[].checked = the
+#   date the press archive page was checked for that cross-reference.
 applications:
 
   # ---------------------------------------------------------------- FBHFS
@@ -212,12 +215,14 @@ applications:
       research_hub_patent: kz-2025-1095-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_studies: [hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces, hyperbolic-daat-crystal, hyperbolic-platform]
       # source: asrp.research-hub/metadata.yaml:671
+      applicants_statement: [research_hub_studies]   # note_en: "the link is the applicants' own statement" (link map edge label)
       courses: []
       press:
         - repo: ASRP_ASRP.press_Documents   # public; README § Patent applications lists this application (checked 2026-12-20)
           anchor: patent-portfolio--патентный-портфель
           label_en: cross-reference in the ASRP press archive
           label_ru: перекрёстная ссылка в архиве прессы ASRP
+          checked: 2026-12-20
       # provenance (fact ids): fbhfs-patent.number-and-filing, fbhfs-patent.stage, fbhfs-patent.filed-2025-11-08,
       #   fbhfs-patent.formal-exam-positive-2026-03-18, fbhfs-patent.plasma-crystal-link-claimed, kazpatent.filing-dates-cabinet-vs-office
       us_copyrights: []
@@ -278,9 +283,11 @@ applications:
           anchor: patent-portfolio--патентный-портфель
           label_en: cross-reference in the ASRP press archive
           label_ru: перекрёстная ссылка в архиве прессы ASRP
+          checked: 2026-12-20
       # provenance (fact ids): gfs-patent.number-and-filing, gfs-patent.stage, gfs-patent.refiled-2025-11-08,
       #   research-hub.kc-gfs-patent-applicants-individuals-not-llp
       us_copyrights: [TXu002114560]
+      applicants_statement: [us_copyrights]   # number_history_en: same subject per "applicants' statement, as of 2026-04-04" (link map edge label)
 
   # ---------------------------------------------------------------- Biophotonic
   - id: kz-2025-1097-1
@@ -329,6 +336,7 @@ applications:
           anchor: patent-portfolio--патентный-портфель
           label_en: cross-reference in the ASRP press archive
           label_ru: перекрёстная ссылка в архиве прессы ASRP
+          checked: 2026-12-20
       # provenance (fact ids): biophotonic-patent.number-and-filing, biophotonic-patent.stage, biophotonic-patent.filed-2025-11-08
       us_copyrights: []
 
@@ -384,6 +392,7 @@ applications:
           anchor: patent-portfolio--патентный-портфель
           label_en: cross-reference in the ASRP press archive
           label_ru: перекрёстная ссылка в архиве прессы ASRP
+          checked: 2026-12-20
       # provenance (fact ids): axionetic-patent.number-and-filing, axionetic-patent.stage, axionetic-patent.c1-national
       us_copyrights: [VAu001586295]   # painting of project ASRP.art; a work, not the invention   # source: fact copyright-vau001586295.registration
 
@@ -486,6 +495,7 @@ applications:
           anchor: patent-portfolio--патентный-портфель
           label_en: cross-reference in the ASRP press archive
           label_ru: перекрёстная ссылка в архиве прессы ASRP
+          checked: 2026-12-20
       # provenance (fact ids): drift-patent.number-and-filing, drift-patent.stage-and-deadline, drift-patent.renumbering-413554,
       #   drift-patent.c1-413554, drift-patent.cabinet-date-is-fee-payment
       us_copyrights: []
@@ -531,6 +541,7 @@ applications:
           anchor: patent-portfolio--патентный-портфель
           label_en: cross-reference in the ASRP press archive
           label_ru: перекрёстная ссылка в архиве прессы ASRP
+          checked: 2026-12-20
       # provenance (fact ids): inspira-x-patent.number-and-filing, inspira-x-patent.stage, inspira-x-patent.not-in-cabinet-snapshot
       us_copyrights: []
 

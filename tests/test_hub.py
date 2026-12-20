@@ -219,6 +219,66 @@ class VisualReview2Test(unittest.TestCase):
             body = " ".join(re.findall(r">([^<]+)</text>", t))
             with self.subTest(lang=lang):
                 self.assertEqual(len(re.findall(pat, body)), 2, body)
+class LinkMapTest(unittest.TestCase):
+    """link-map figure: every variant exists, is accessible, draws only published filings and says
+    "applicants' statement" / "no effect" only where metadata.yaml says so."""
+    FILES = [f"docs/assets/visuals/link-map{m}.{l}.svg" for m in ("", "-mobile") for l in ("en", "ru")]
+
+    @classmethod
+    def setUpClass(cls):
+        import yaml
+        cls.meta = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+
+    def test_files_and_accessibility(self):
+        for f in self.FILES:
+            t = read(os.path.join(ROOT, f))
+            with self.subTest(f=f):
+                self.assertRegex(t, r'<svg[^>]*xml:lang="(en|ru)"[^>]*role="img"')
+                self.assertRegex(t, r"<title[ >]")
+                self.assertRegex(t, r"<desc[ >]")
+                self.assertIn('viewBox="0 0 %d ' % (380 if "mobile" in f else 1000), t)
+                self.assertNotIn("#34D399", t.upper())
+
+    def test_only_published_filings(self):
+        apps = self.meta["applications"]
+        for f in self.FILES:
+            t = read(os.path.join(ROOT, f))
+            with self.subTest(f=f):
+                for a in apps:
+                    if a.get("publish") is True:
+                        self.assertIn(a["number"], t)
+                    else:
+                        self.assertNotIn(a["number"], t)
+                for c in self.meta["copyrights"]:
+                    drawn = any(c["number"] in (a["links"].get("us_copyrights") or []) for a in apps if a.get("publish") is True)
+                    (self.assertIn if drawn else self.assertNotIn)(c["number"], t)
+
+    def test_statement_and_no_effect_follow_metadata(self):
+        apps = [a for a in self.meta["applications"] if a.get("publish") is True]
+        n_stmt = sum(len(set(x for a in apps if a["family"] == fam for x in a["links"].get("applicants_statement") or []))
+                     for fam in {a["family"] for a in apps})
+        st = self.meta["research_hub"]["studies"]
+        n_ne = 0
+        for fam in {a["family"] for a in apps}:
+            s = {x for a in apps if a["family"] == fam for x in a["links"].get("research_hub_studies") or []}
+            n_ne += bool(s) and all(st[x].get("no_effect") for x in s)
+        self.assertGreater(n_ne, 0)
+        for f in self.FILES:
+            t = read(os.path.join(ROOT, f))
+            body = t.split("</desc>", 1)[1]
+            with self.subTest(f=f):
+                word = "applicants" if ".en." in f else "утверждение"   # a label may wrap after this word
+                self.assertEqual(len(re.findall(r">[^<]*" + word, body)), n_stmt + 1)   # + the key
+                ne = "No effect established" if ".en." in f else "Эффект не установлен"
+                self.assertEqual(len(re.findall(ne + r"(?: \(per|</text>| \(по)", body)), n_ne)
+
+    def test_readme_section_and_table(self):
+        for name, head in (("README.md", "## How it connects"), ("README.ru.md", "## Как это связано")):
+            t = read(os.path.join(ROOT, name))
+            with self.subTest(f=name):
+                sec = t[t.index(head):]
+                self.assertIn("link-map", sec.split("\n## ", 1)[0])
+                self.assertRegex(sec, r"\| \*\*\[[^]]+\]\(docs/applications/README(\.ru)?\.md#fbhfs\)\*\*")
 
 
 class ForbiddenPathsTest(unittest.TestCase):
