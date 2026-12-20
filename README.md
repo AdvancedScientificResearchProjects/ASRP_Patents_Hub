@@ -65,6 +65,20 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
 
+## Timeline
+
+<a id="timeline"></a>
+
+Dates of filing, formal examination, withdrawal, office reply deadline and last stage source for each filing, from office documents and the Kazpatent cabinet. Nothing after a filing's last dated source is confirmed; nothing is projected.
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/filing-timeline-mobile.en.svg"><img src="docs/assets/visuals/filing-timeline.en.svg" width="100%" alt="Filing timeline 2024-11 to 2026-12: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed"></picture>
+
+<details><summary>Figure description</summary>
+
+Filing timeline, 2024-11 to 2026-12: dated stage events of 7 patent applications (not patents) by ASRP researchers, filed as individuals. Registry checked 2026-12-19; no event after a filing's last dated source is documented, and no decision to grant is documented for any filing. KZ 2025/1095.1 (FBHFS): filed 2025-11-08; formal examination passed 2026-03-18; stage per last dated source 2026-07-14: Substantive examination (formal examination passed 2026-03-18). KZ 2025/1096.1 (GFS): filed 2025-11-08; stage per last dated source 2026-07-14: Substantive examination. KZ 2025/1097.1 (Biophotonic optical system): filed 2025-11-08; stage per last dated source 2026-07-14: Substantive examination. KZ 2025/0592.1 (ASRP.art): filed 2025-06-20; formal examination passed 2025-09-17; stage per last dated source 2025-09-24: Formal examination passed 2025-09-17; later stage not confirmed. PCT/KZ2026/000010 (ASRP.art): filed 2026-03-07; deemed withdrawn 2026-05-12. KZ 2026/0347.1 (ASRP.drift): filed 2026-03-24; stage per last dated source 2026-07-14: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented; office reply deadline 2026-08-18 (passed, outcome not documented). KZ 2025/0914.1 (Inspira-X): filed 2025-09-20; formal examination passed 2025-12-11; stage per last dated source 2025-12-17: Formal examination passed 2025-12-11; the start of substantive examination is not documented.
+
+</details>
+
 ## What this repository is
 
 A registry of the patent applications filed by ASRP researchers (as individuals) with the Kazakhstan patent office (Kazpatent: national applications and one PCT application through the receiving office), and of related US Copyright registrations. It records number, official title, filing date, stage with its check date, and links to official public records where they exist and to ASRP studies. It does not publish application texts.

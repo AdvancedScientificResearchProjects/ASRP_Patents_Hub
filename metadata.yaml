@@ -166,7 +166,7 @@ families:
 # state: pending | withdrawn | unconfirmed — drives the publication line on the card (no promise for withdrawn filings).
 # stage_as_of + not_confirmed_after_*: every stage is shown with its date and "not confirmed after".
 # track: {step: registration|formal|substantive, state: current|passed_then_unknown|withdrawn, passed: {<step>: <date>},
-#   deadline: <office reply deadline>} — the stage as the figures draw it (tools/build_visuals.py). "decision" is never a step.
+#   deadline: <office reply deadline>, withdrawn: <date deemed withdrawn>} — the stage as the figures draw it (tools/build_visuals.py). "decision" is never a step.
 applications:
 
   # ---------------------------------------------------------------- FBHFS
@@ -407,7 +407,8 @@ applications:
     stage_ru: Считается отозванной с 2026-05-12 (ст. 14(3) PCT); кабинет на 2026-07-14 всё ещё показывал «Регистрация»
     stage_as_of: 2026-05-12
     stage_source: office notice of 2026-05-12 (prevails over the cabinet stage of 2026-07-14)
-    track: {step: registration, state: withdrawn}   # figures; mirrors stage_* above
+    track: {step: registration, state: withdrawn, withdrawn: 2026-05-12}   # figures; mirrors stage_* above
+    # source (track.withdrawn): fact axionetic-patent.pct-withdrawn-2026-05-12 (office notice of 2026-05-12, PCT Art. 14(3))
     stage_source_ru: уведомление ведомства от 2026-05-12 (имеет приоритет над стадией кабинета от 2026-07-14)
     # source: facts axionetic-patent.pct-withdrawn, axionetic-patent.pct-withdrawn-2026-05-12, axionetic-patent.c1-pct; cabinet 2026-07-14
     not_confirmed_after_en: Per the office notice of 2026-05-12; no later document. Not confirmed after.

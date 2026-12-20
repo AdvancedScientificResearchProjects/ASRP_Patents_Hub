@@ -41,6 +41,14 @@
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
 
+## Timeline
+
+<a id="timeline"></a>
+
+Dates of filing, formal examination, withdrawal, office reply deadline and last stage source for each filing, from office documents and the Kazpatent cabinet. Nothing after a filing's last dated source is confirmed; nothing is projected.
+
+{{TIMELINE}}
+
 ## What this repository is
 
 {{DESCRIPTION}}

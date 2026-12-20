@@ -100,6 +100,7 @@ L = {
                   "no decision documented. Applications by ASRP researchers, filed as individuals"),
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
+        fig_timeline="Filing timeline 2024-11 to 2026-12: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
         count_line="{n} patent applications · {f} families · {c} US copyright registrations · no grant is documented (as of each card's source date)",
         expected_fmt="{}",
         passport=("> **Passport:** `{id}` · status `{st}` · classification `{cl}` · repository visibility `{vis}` · "
@@ -158,6 +159,7 @@ L = {
                   "физическими лицами"),
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
+        fig_timeline="Хронология заявок 2024-11 — 2026-12: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
         count_line="патентных заявок: {n} · семейств: {f} · регистраций US Copyright: {c} · выдача не задокументирована (на дату источника в каждой карточке)",
         expected_fmt="{}",
         passport=("> **Паспорт:** `{id}` · статус `{st}` · классификация `{cl}` · видимость репозитория `{vis}` · "
@@ -522,6 +524,7 @@ def landing(m, root, lang):
         "GEN": GEN, "NAPP": len(m["apps"]), "NFAM": len(m["fams"]), "NCP": len(m["cps"]), "COUNTS": counts(m, lang),
         "HERO": "\n".join(p.figure("hero-banner", hero_alt(m, lang))).strip(),
         "MAP": "\n".join(p.figure("portfolio-map", t["fig_map"])).strip(),
+        "TIMELINE": "\n".join(p.figure("filing-timeline", t["fig_timeline"])).strip(),
         "FRAMING": "\n".join(f"- {x}" for x in hub["framing_" + lang]),
         "TABLE": "\n".join(table),
         "PASSPORT": t["passport"].format(id=meta["id"], st=meta["status"], cl=meta["data_classification"],
