@@ -84,7 +84,7 @@ S = {
         map_asof="Stage date per filing (right column; latest {d}); not confirmed after",
         map_note="Application ≠ patent. No decision to grant is documented for any filing. None is a certified medical device.",
         col_app="Application", col_date="Stage as of", stations_key="Stations",
-        wd_words="Deemed withdrawn {d}", studies="Linked ASRP studies: {n} (ASRP_Research_Hub)", studies_none="Linked ASRP studies: none",
+        wd_words="Deemed withdrawn {d}", studies="Linked ASRP studies: {n} (ASRP_Research_Hub)", studies_ne="Linked ASRP studies: {n} (none establishes an effect)", studies_none="Linked ASRP studies: none",
         two_filings="{n} separate filings per office documents",
         kinds={"national": "national", "PCT": "PCT"}, kind_desc={"national": "National", "PCT": "PCT"},
         not_patent="Application, not a patent",
@@ -97,7 +97,7 @@ S = {
         wd_suffix=" (withdrawn)", rail_desc="Stations: {st}.",
         card_desc="{num} — {short}; family: {fam}. {kind} application, not a patent. Stage: {stage}. {nca}",
         after_deadline="Status after the {d} reply deadline: unknown",
-        studies_desc="Linked ASRP studies: {n}.",
+        studies_desc="Linked ASRP studies: {n}.", studies_desc_ne="Linked ASRP studies: {n} (none establishes an effect).",
     ),
     "ru": dict(
         kicker="ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ", mark="ПНИР", title="Патентный хаб",
@@ -115,7 +115,7 @@ S = {
         map_asof="Дата стадии у каждой подачи (правая колонка; последняя {d}); позже не подтверждено",
         map_note="Заявка ≠ патент. Решение о выдаче ни по одной заявке не задокументировано. Ни одна не является сертифицированным медицинским изделием.",
         col_app="Заявка", col_date="Стадия на", stations_key="Станции",
-        wd_words="Считается отозванной с {d}", studies="Связанных исследований ASRP: {n} (ASRP_Research_Hub)", studies_none="Связанных исследований ASRP: нет",
+        wd_words="Считается отозванной с {d}", studies="Связанных исследований ASRP: {n} (ASRP_Research_Hub)", studies_ne="Связанных исследований ASRP: {n} (ни одно не устанавливает эффект)", studies_none="Связанных исследований ASRP: нет",
         two_filings="{n} отдельные подачи по документам ведомства",
         kinds={"national": "национальная", "PCT": "PCT"}, kind_desc={"national": "национальная", "PCT": "PCT"},
         not_patent="Заявка, а не патент",
@@ -129,7 +129,7 @@ S = {
         wd_suffix=" (отозвана)", rail_desc="Станции: {st}.",
         card_desc="{num} — {short}; family: {fam}. Заявка ({kind}), а не патент. Стадия: {stage}. {nca}",
         after_deadline="Статус после срока ответа {d}: неизвестен",
-        studies_desc="Связанных исследований ASRP: {n}.",
+        studies_desc="Связанных исследований ASRP: {n}.", studies_desc_ne="Связанных исследований ASRP: {n} (ни одно не устанавливает эффект).",
     ),
 }
 
@@ -319,9 +319,15 @@ def chip(cv: Canvas, x, yc, label, col, size, glyph=None, mono=False, rect=False
 
 
 # ------------------------------------------------------------------ data
+def no_effect(s: dict) -> bool:
+    """True only where the research hub says so (no_effect) or the study is planned (no results by definition)."""
+    return bool(s.get("no_effect")) or str(s.get("status", "")).startswith("Planned")
+
+
 def model():
     m = yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))
     apps = [a for a in m["applications"] if a.get("publish") is True]
+    rh = (m.get("research_hub") or {}).get("studies") or {}
     for a in apps:
         tr = a.get("track")
         if not tr:
@@ -333,6 +339,8 @@ def model():
         a["k"] = STEPS.index(tr["step"])
         a["wd"] = tr["state"] == "withdrawn"
         a["unknown"] = tr["state"] == "passed_then_unknown" or bool(tr.get("deadline"))
+        sl = a["links"].get("research_hub_studies") or []
+        a["no_effect"] = bool(sl) and all(no_effect(rh.get(x) or {}) for x in sl)
     fams = []
     for f in m["families"]:
         fa = [a for a in apps if a["family"] == f["id"]]
@@ -340,7 +348,8 @@ def model():
             studies = []
             for a in fa:
                 studies += [s for s in a["links"].get("research_hub_studies") or [] if s not in studies]
-            fams.append({**f, "apps": fa, "n_studies": len(studies)})   # counts only: some studies are private
+            fams.append({**f, "apps": fa, "n_studies": len(studies),   # counts only: some studies are private
+                         "no_effect": bool(studies) and all(no_effect(rh.get(x) or {}) for x in studies)})
     asof = max(a["stage_as_of"] for a in apps).isoformat()
     return apps, fams, asof
 
@@ -529,7 +538,8 @@ def map_desc(lang, apps, fams, asof):
         line = f"{f['name_' + lang]}: " + "; ".join(filing_line(lang, a) for a in f["apps"]) + "."
         if len(f["apps"]) > 1:
             line += " " + t["two_filings"].format(n=len(f["apps"])) + "."
-        line += " " + (t["studies_desc"].format(n=f["n_studies"]) if f["n_studies"] else t["studies_none"] + ".")
+        line += " " + (t["studies_desc_ne" if f["no_effect"] else "studies_desc"].format(n=f["n_studies"])
+                       if f["n_studies"] else t["studies_none"] + ".")
         parts.append(line)
     return " ".join(parts)
 
@@ -551,7 +561,7 @@ def family_notes(lang, f) -> list[str]:
     out = []
     if len(f["apps"]) > 1:
         out.append(t["two_filings"].format(n=len(f["apps"])))
-    out.append(t["studies"].format(n=f["n_studies"]) if f["n_studies"] else t["studies_none"])
+    out.append(t["studies_ne" if f["no_effect"] else "studies"].format(n=f["n_studies"]) if f["n_studies"] else t["studies_none"])
     return out
 
 
@@ -639,7 +649,7 @@ def card_desc(lang, a, fam):
         d += " " + t["alias"].format(x=x) + "."
     n = len(a["links"].get("research_hub_studies") or [])
     if n:
-        d += " " + t["studies_desc"].format(n=n)
+        d += " " + t["studies_desc_ne" if a["no_effect"] else "studies_desc"].format(n=n)
     return d
 
 

@@ -90,19 +90,24 @@ hub:
     (если они есть) и на исследования ASRP. Тексты заявок не публикуются.
 
 # ASRP_Research_Hub studies the applications are linked to (titles copied from its metadata.yaml, 2026-12-19).
+# status / visibility = its studies[].status / visibility (2026-12-19); shown next to every link, mapped as the research hub
+#   shows it (a private study with status Available is shown as "Not yet published").
+# no_effect: true = the research hub itself says no effect is established / not reproducible / no results claimed;
+#   studies with status Planned* have no results by definition. Only then may a figure say "none establishes an effect".
 research_hub:
   repo: ASRP_Research_Hub
+  as_of: 2026-12-19
   studies:
-    hyperbolic-agricultural: {title_en: "Hyperbolic Field — Agricultural", title_ru: "Hyperbolic Field — сельскохозяйственное"}
-    hyperbolic-blood-plasma: {title_en: "Hyperbolic Field — Blood Plasma", title_ru: "Hyperbolic Field — плазма крови"}
-    hyperbolic-saccharomyces: {title_en: "Hyperbolic Field — Saccharomyces cerevisiae", title_ru: "Hyperbolic Field — дрожжи Saccharomyces cerevisiae"}
-    hyperbolic-daat-crystal: {title_en: "Hyperbolic Field — DAAT Crystal", title_ru: "Hyperbolic Field — кристалл DAAT"}
-    hyperbolic-platform: {title_en: "Hyperbolic Field — Platform (theoretical umbrella)", title_ru: "Hyperbolic Field — платформа (теоретический зонтик)"}
-    global-forecasting-system: {title_en: "Global Forecasting System (GFS)", title_ru: "Глобальная система прогнозирования (GFS)"}
-    axionetic-art: {title_en: "Axionetic Sensing Reactions Platform in Art (ASRP.art)", title_ru: "Искусство и сознание (ASRP.art)"}
-    asrp-drift: {title_en: "ASRP.drift (neurointegration core)", title_ru: "ASRP.drift (ядро нейроинтеграции)"}
-    inspira-x: {title_en: "Inspira-X (respiratory analysis)", title_ru: "Inspira-X (респираторный анализ)"}
-  # source: asrp.research-hub/metadata.yaml:181-451 (studies[].title_en/ru); patents[] at :626-679
+    hyperbolic-agricultural: {title_en: "Hyperbolic Field — Agricultural", title_ru: "Hyperbolic Field — сельскохозяйственное", status: "Planned, no results", visibility: public}
+    hyperbolic-blood-plasma: {title_en: "Hyperbolic Field — Blood Plasma", title_ru: "Hyperbolic Field — плазма крови", status: Available, visibility: public, no_effect: true}   # "suggestive but inconclusive"
+    hyperbolic-saccharomyces: {title_en: "Hyperbolic Field — Saccharomyces cerevisiae", title_ru: "Hyperbolic Field — дрожжи Saccharomyces cerevisiae", status: Available, visibility: public, no_effect: true}   # "not yet a reproducible effect"
+    hyperbolic-daat-crystal: {title_en: "Hyperbolic Field — DAAT Crystal", title_ru: "Hyperbolic Field — кристалл DAAT", status: Available, visibility: private, no_effect: true}   # "No results are claimed here"
+    hyperbolic-platform: {title_en: "Hyperbolic Field — Platform (theoretical umbrella)", title_ru: "Hyperbolic Field — платформа (теоретический зонтик)", status: Planned, visibility: private}
+    global-forecasting-system: {title_en: "Global Forecasting System (GFS)", title_ru: "Глобальная система прогнозирования (GFS)", status: Planned, visibility: private}
+    axionetic-art: {title_en: "Axionetic Sensing Reactions Platform in Art (ASRP.art)", title_ru: "Искусство и сознание (ASRP.art)", status: Available, visibility: public}
+    asrp-drift: {title_en: "ASRP.drift (neurointegration core)", title_ru: "ASRP.drift (ядро нейроинтеграции)", status: Planned, visibility: private}   # "planned platform; no data in the hub"
+    inspira-x: {title_en: "Inspira-X (respiratory analysis)", title_ru: "Inspira-X (респираторный анализ)", status: Planned, visibility: private}
+  # source: asrp.research-hub/metadata.yaml:181-451 (studies[].title_en/ru, status, visibility, summary_en); patents[] at :626-679
 
 # Offices / Ведомства
 offices:
@@ -185,8 +190,12 @@ applications:
     number_history_ru: null
     medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
     medical_disclaimer_ru: Не сертифицированное и не зарегистрированное медицинское изделие; регуляторное одобрение и клиническая валидация не задокументированы. Ничто здесь не является медицинской рекомендацией.
-    note_en: The link to the hyperbolic-field studies is the applicants' own statement.
-    note_ru: Связь с исследованиями гиперболического поля — утверждение самих заявителей.
+    note_en: >-
+      No effect is established in any of these studies; the application text does not mention them; the link is the
+      applicants' own statement.
+    note_ru: >-
+      Ни в одном из этих исследований эффект не установлен; текст заявки их не упоминает; связь — утверждение самих
+      заявителей.
     # source: fact fbhfs-patent.plasma-crystal-link-claimed; asrp.research-hub/metadata.yaml:658-666
     links:
       research_hub_patent: kz-2025-1095-1   # anchor on ASRP_Research_Hub docs/patents/README.md

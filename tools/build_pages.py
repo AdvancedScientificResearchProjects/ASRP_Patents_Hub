@@ -60,7 +60,8 @@ L = {
         stage="Stage", stage_src="Stage source", status_src="per {src} as of {d}; not confirmed after that date",
         official="Official public record", hist="Number history", aliases="Other public number",
         aliases_note="incoming (pre-registration) number of the same application, not a patent number",
-        none="none", links="Links", rh_studies="Studies linked in ASRP_Research_Hub",
+        none="none", links="Links", rh_studies="Studies linked in ASRP_Research_Hub (navigation, not evidence)",
+        rh_status="status in ASRP_Research_Hub (as of {d}): {s}",
         rh_line="Research line linked in ASRP_Research_Hub", rh_entry="Entry in ASRP_Research_Hub",
         rh_entry_text="patent applications page", school="Courses (school)", press="Press",
         cps_rel="Related US copyright registrations",
@@ -113,7 +114,8 @@ L = {
         stage="Стадия", stage_src="Источник стадии", status_src="по источнику «{src}» на {d}; после этой даты не подтверждено",
         official="Официальная публичная запись", hist="История номера", aliases="Другой публичный номер",
         aliases_note="входящий (допрегистрационный) номер той же заявки, а не номер патента",
-        none="нет", links="Ссылки", rh_studies="Связанные исследования в ASRP_Research_Hub",
+        none="нет", links="Ссылки", rh_studies="Связанные исследования в ASRP_Research_Hub (навигация, не доказательство)",
+        rh_status="статус в ASRP_Research_Hub (на {d}): {s}",
         rh_line="Связанная исследовательская линия в ASRP_Research_Hub", rh_entry="Запись в ASRP_Research_Hub",
         rh_entry_text="страница патентных заявок", school="Курсы (школа)", press="Пресса",
         cps_rel="Связанные регистрации US Copyright",
@@ -322,9 +324,27 @@ def hero_alt(m, lang) -> str:
     return L[lang]["fig_hero"].format(n=len(apps), f=len(m["fams"]), d=d, s=sub, fo=fo, w=wd)
 
 
+# Study status words exactly as ASRP_Research_Hub tools/build_pages.py STATUS shows them.
+STUDY_STATUS = {"en": {"Available": "Available", "Planned, no results": "Planned, no results", "Planned": "Planned",
+                       "Not yet published": "Not yet published"},
+                "ru": {"Available": "Доступно", "Planned, no results": "Запланировано, результатов нет",
+                       "Planned": "Запланировано", "Not yet published": "Ещё не опубликовано"}}
+
+
+def study_status(s: dict) -> str:
+    """The status the research hub shows: a private study marked Available is shown as 'Not yet published'."""
+    st = s.get("status") or ""
+    return "Not yet published" if s.get("visibility") != "public" and st == "Available" else st
+
+
 def rh_study(m, slug, lang) -> str:
     s = (m["rh"].get("studies") or {}).get(slug) or {}
-    return f"[{s.get('title_' + lang, slug)}]({RH_BLOB}/docs/studies/{slug}.md)"
+    link = f"[{s.get('title_' + lang, slug)}]({RH_BLOB}/docs/studies/{slug}.md)"
+    st = study_status(s)
+    if not st:
+        return link
+    d = m["rh"]["as_of"].isoformat()
+    return f"{link} — {L[lang]['rh_status'].format(s=STUDY_STATUS[lang][st], d=d)}"
 
 
 # ------------------------------------------------------------------ pages
@@ -374,11 +394,9 @@ def app_page(m, root, a, lang, prev, nxt):
         for x in a.get("aliases_public") or []:
             o += [f"- {t['aliases']}: `{x}` — {t['aliases_note']}"]
         o += [""] if a.get("aliases_public") else []
-    if a.get("note_" + lang):
-        o += [f"**{t['note']}:** {flat(a['note_' + lang])}", ""]
     lk = a["links"]
     rows = []
-    studies = ", ".join(rh_study(m, s, lang) for s in lk.get("research_hub_studies") or [])
+    studies = "<br>".join(rh_study(m, s, lang) for s in lk.get("research_hub_studies") or [])
     if studies:
         rows.append((t["rh_studies"], studies))
     elif lk.get("research_hub_line_" + lang):
@@ -393,6 +411,8 @@ def app_page(m, root, a, lang, prev, nxt):
     rows.append((t["kn_link"], p.link("docs/knowledge/README", t["knowledge"], a["id"])))
     o += [f"## {t['links']}", ""]
     o += [f"| {t['field']} | {t['value']} |", "|---|---|"] + [f"| {k} | {v} |" for k, v in rows] + [""]
+    if a.get("note_" + lang):   # the caveat on the linked studies sits right under the Links table
+        o += [f"**{t['note']}:** {flat(a['note_' + lang])}", ""]
     o += p.foot(prev, nxt, up=("docs/applications/README", t["apps"]))
     return p.path, o
 
@@ -517,6 +537,12 @@ def jsonld(m) -> str:
         comment = (f"Filed {a['filing_date'].isoformat()}. {flat(a['stage_en'])} — per {a['stage_source']} as of "
                    f"{a['stage_as_of'].isoformat()}; not confirmed after. Filed by ASRP researchers as individuals; no "
                    f"assignment to the company is documented (as of {ASSIGNMENT_AS_OF}).")
+        st = a["links"].get("research_hub_studies") or []
+        if st:   # not `about`: the link to a study is navigation, not the application's subject or evidence
+            comment += (" Linked in ASRP_Research_Hub to the studies " + ", ".join(f"{RH_BLOB}/docs/studies/{s}.md" for s in st)
+                        + " (navigation, not evidence).")
+            if a.get("note_en"):
+                comment += " " + flat(a["note_en"])
         for k in ("medical_disclaimer_en", "scope_note_en"):
             if a.get(k):
                 comment += " " + flat(a[k])
@@ -524,7 +550,6 @@ def jsonld(m) -> str:
              "identifier": [a["number"]] + list(a.get("aliases_public") or []),
              "name": name, "additionalType": "patent application (not a granted patent)",
              "isPartOf": {"@id": f"{HUB_URL}#hub"},
-             "about": [{"@id": f"{RH_BLOB}/docs/studies/{s}.md"} for s in a["links"].get("research_hub_studies") or []],
              "comment": comment}
         if alt:
             n["alternateName"] = alt
