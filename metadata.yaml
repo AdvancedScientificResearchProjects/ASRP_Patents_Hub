@@ -173,7 +173,7 @@ source_repos:
   enabled: true
   label_en: "Source documents (external repository of an applicant; not maintained by ASRP)"
   label_ru: "Исходные документы (внешний репозиторий заявителя; ASRP его не ведёт)"
-  # set to "Denis Banchenko" only if the owner confirms naming the maintainer; null = no person is named anywhere
+  # set to the maintainer's display name only if the owner confirms naming them; null = no person is named anywhere
   maintainer_display: null
 
 # Applications / Заявки — one entry per filing.
