@@ -46,7 +46,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 | KZ 2025/1095.1 was filed on 2025-11-08. | E1 | stated | [KZ 2025/1095.1, line 33](../applications/kz-2025-1095-1.md) |
 | KZ 2025/1095.1: Substantive examination (formal examination passed 2026-03-18) — Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date. | E1 | stated | [KZ 2025/1095.1, line 34](../applications/kz-2025-1095-1.md) |
 | KZ 2025/1095.1 is an application, not a granted patent; no grant is documented (as of 2026-07-14; not confirmed after). | E1 | stated | [KZ 2025/1095.1, line 19](../applications/kz-2025-1095-1.md) |
-| KZ 2025/1095.1: the link to 5 ASRP_Research_Hub studies is the applicants' own statement; per ASRP_Research_Hub no effect is established in any of them (as of 2026-12-19). | E0 | stated | [KZ 2025/1095.1, line 49](../applications/kz-2025-1095-1.md) |
+| KZ 2025/1095.1: the link to 5 ASRP_Research_Hub studies is the applicants' own statement; per ASRP_Research_Hub no effect is established in any of them (as of 2026-12-19). | E0 | stated | [KZ 2025/1095.1, line 50](../applications/kz-2025-1095-1.md) |
 
 <a id="kz-2025-1096-1"></a>
 

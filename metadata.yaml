@@ -170,7 +170,7 @@ families:
 # generated output is byte-identical to a build without this block. Default OFF: the owner flips it.
 # Those repositories are not maintained or reviewed by ASRP; statuses there may be outdated (the dated stage on each card wins).
 source_repos:
-  enabled: false
+  enabled: true
   label_en: "Source documents (external repository of an applicant; not maintained by ASRP)"
   label_ru: "Исходные документы (внешний репозиторий заявителя; ASRP его не ведёт)"
   # set to "Denis Banchenko" only if the owner confirms naming the maintainer; null = no person is named anywhere

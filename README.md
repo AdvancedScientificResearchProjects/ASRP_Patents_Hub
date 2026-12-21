@@ -131,7 +131,7 @@ asrp.patents-hub/
 └── tools/        generators: build_*.py, check_links.py
 ```
 
-Every page under `docs/`, both READMEs, `llms.txt` and `knowledge/` are generated from `metadata.yaml`; never edit them by hand. Application texts, claims, abstracts, descriptions, figures and office correspondence are not in this repository.
+Every page under `docs/`, both READMEs, `llms.txt` and `knowledge/` are generated from `metadata.yaml`; never edit them by hand. Application texts, claims, abstracts, descriptions, figures and office correspondence are not in this repository. Application cards link to an applicant's external repository of source documents: it is not maintained by ASRP, its content is not reviewed here, and statuses there may be outdated; the dated stage on each card wins.
 
 ## ASRP ecosystem
 

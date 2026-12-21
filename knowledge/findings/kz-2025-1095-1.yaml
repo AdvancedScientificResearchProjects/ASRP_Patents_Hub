@@ -140,7 +140,7 @@ findings:
   evidence_level: E0
   evidence:
   - source: self
-    locator: docs/applications/kz-2025-1095-1.md:49
+    locator: docs/applications/kz-2025-1095-1.md:50
     quote: No effect is established in any of these studies
     relation: supports
   independence:

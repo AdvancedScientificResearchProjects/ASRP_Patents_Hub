@@ -125,7 +125,19 @@
      "@value": "Fractal biomedical system of hyperbolic fields (FBHFS) (translation, not official)"
     }
    ],
-   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1095-1"
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1095-1",
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "Source documents (external repository of an applicant; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; statuses there may be outdated; the dated stage of this record wins."
+    }
+   }
   },
   {
    "@type": "CreativeWork",
@@ -155,7 +167,19 @@
      "@value": "Global Forecasting System (GFS) (translation, not official)"
     }
    ],
-   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1096-1"
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1096-1",
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "Source documents (external repository of an applicant; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; statuses there may be outdated; the dated stage of this record wins."
+    }
+   }
   },
   {
    "@type": "CreativeWork",
@@ -185,7 +209,19 @@
      "@value": "Biophotonic optical neurodiagnostic system (translation, not official)"
     }
    ],
-   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1097-1"
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1097-1",
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "Source documents (external repository of an applicant; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; statuses there may be outdated; the dated stage of this record wins."
+    }
+   }
   },
   {
    "@type": "CreativeWork",
@@ -215,7 +251,19 @@
      "@value": "Platform for noogenetic measurement of reactions to art (translation, not official)"
     }
    ],
-   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0592-1"
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0592-1",
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "Source documents (external repository of an applicant; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; statuses there may be outdated; the dated stage of this record wins."
+    }
+   }
   },
   {
    "@type": "CreativeWork",
@@ -244,7 +292,19 @@
      "@language": "en",
      "@value": "Platform for noogenetic measurement of reactions to art (translation, not official)"
     }
-   ]
+   ],
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "Source documents (external repository of an applicant; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; statuses there may be outdated; the dated stage of this record wins."
+    }
+   }
   },
   {
    "@type": "CreativeWork",
@@ -278,7 +338,19 @@
    "sameAs": [
     "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2026-0347-1",
     "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-413554"
-   ]
+   ],
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "Source documents (external repository of an applicant; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; statuses there may be outdated; the dated stage of this record wins."
+    }
+   }
   },
   {
    "@type": "CreativeWork",
@@ -302,7 +374,19 @@
     "@language": "en",
     "@value": "Filed 2025-09-20. Formal examination passed 2025-12-11; the start of substantive examination is not documented — per office formal-examination result 2025-12-11; later document 2025-12-17 (no start of substantive examination documented) as of 2025-12-17; not confirmed after. Filed by ASRP researchers as individuals; no assignment to the company is documented (as of 2026-06-06). Linked in ASRP_Research_Hub to the studies https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md (navigation, not evidence). Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice. An application is an intellectual-property claim; it is not scientific validation of the effects it describes. Not covered by the hub licence (CC BY 4.0): see NOTICE."
    },
-   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0914-1"
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0914-1",
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "Source documents (external repository of an applicant; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; statuses there may be outdated; the dated stage of this record wins."
+    }
+   }
   },
   {
    "@type": "CreativeWork",
