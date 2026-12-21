@@ -1032,3 +1032,84 @@ class VisualReview6Test(unittest.TestCase):
                     self.assertIn(" ".join(title.split()[:2]), body.replace("\u00a0", " "))
                     self.assertNotIn("(links:", t)
                     self.assertNotIn("(ссылки:", t)
+
+
+class VisualReview7Test(unittest.TestCase):
+    """visual-review-7: D7 (every card's tables fit a 358-px phone column: no long Russian word without a soft hyphen),
+    D8 (a status phrase never splits across figure lines), D9 (private studies are named after their public
+    ASRP_Research_Hub page, marked "private", the same in the cards, the README link table and the link map)."""
+
+    @classmethod
+    def setUpClass(cls):
+        import yaml
+        m = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        cls.studies = m["research_hub"]["studies"]
+        cls.apps = [a for a in m["applications"] if a.get("publish") is True]
+        cls.linked = {s for a in cls.apps for s in a["links"].get("research_hub_studies") or []}
+        cls.private = sorted(s for s in cls.linked if cls.studies[s].get("visibility") != "public")
+
+    def test_card_tables_have_no_long_unbroken_russian_word(self):
+        """D7: card 1095 RU was 383/358 px ("сельскохозяйственное", 200 px, in a study link next to the 181-px
+        "ASRP_Research_Hub" label). In the studies row of every card (all 14), a Russian word over 16 letters carries
+        soft hyphens. (Rendered at 390 px all 14 cards measure <= 358 px: reports/design-fixes-7.md.)"""
+        cards = [p for p in public_files() if "/docs/applications/" in p.replace(os.sep, "/") and "README" not in p]
+        self.assertEqual(len(cards), 14)
+        for p in cards:
+            for ln in read_raw(p).splitlines():
+                if not ln.startswith("| ") or "/docs/studies/" not in ln:
+                    continue
+                vis = re.sub(r"\]\([^)]*\)", "]", ln)
+                for w in re.findall(r"[А-Яа-яЁё]{17,}", vis):
+                    with self.subTest(f=rel(p), w=w):
+                        self.fail(f"{w} has no soft hyphen")
+
+    def test_private_studies_named_everywhere(self):
+        """D9: no "not named" anywhere; every linked private study is named (and linked to its research-hub page) on
+        its card, in the README link table and figure description, and in all four link maps, marked private."""
+        self.assertTrue(self.private)
+        for f, lang in (("README.md", "en"), ("README.ru.md", "ru")):
+            t = read(os.path.join(ROOT, f)).replace("\u00a0", " ")
+            mark = "private · " if lang == "en" else "закрытое · "
+            with self.subTest(f=f):
+                self.assertNotIn("not named", t)
+                self.assertNotIn("без назван", t)
+                for s in self.private:
+                    title = self.studies[s]["title_" + lang]
+                    self.assertIn(f"[{title}](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/"
+                                  f"blob/main/docs/studies/{s}.md) — {mark}", t)
+                    self.assertIn(f"{title} ({mark}", t)                     # the figure description
+        for a in self.apps:
+            for lang, sfx in (("en", ""), ("ru", ".ru")):
+                t = read(os.path.join(ROOT, f"docs/applications/{a['id']}{sfx}.md")).replace("\u00a0", " ")
+                mark = "private · " if lang == "en" else "закрытое · "
+                for s in a["links"].get("research_hub_studies") or []:
+                    with self.subTest(card=a["id"], lang=lang, s=s):
+                        self.assertIn(f"/docs/studies/{s}.md)", t)
+                        if s in self.private:
+                            self.assertRegex(t, re.escape(f"docs/studies/{s}.md) — ") + r"[^|<]*: " + re.escape(mark))
+        for m in ("", "-mobile"):
+            for lang in ("en", "ru"):
+                n = f"link-map{m}.{lang}.svg"
+                t = read(os.path.join(ROOT, "docs/assets/visuals", n))
+                body = " ".join(re.findall(r">([^<]+)</text>", t.split("</desc>", 1)[1])).replace("\u00a0", " ")
+                with self.subTest(f=n):
+                    self.assertNotIn("not named", t)
+                    self.assertNotIn("без назван", t)
+                    for s in self.private:
+                        first = self.studies[s]["title_" + lang].split(" (")[0].split(" — ")[-1]
+                        self.assertIn(first, body)
+                    self.assertGreaterEqual(body.count("private · " if lang == "en" else "закрытое · "), len(self.private))
+
+    def test_status_phrase_never_split(self):
+        """D8: a figure line never ends inside "not yet published" / "ещё не опубликовано" / "позже не подтверждено"."""
+        for f in sorted(os.listdir(os.path.join(ROOT, "docs/assets/visuals"))):
+            if not f.endswith(".svg"):
+                continue
+            t = read(os.path.join(ROOT, "docs/assets/visuals", f)).replace("\u00a0", " ").split("</desc>", 1)[-1]
+            lines = re.findall(r">([^<]*)</text>", t)
+            text = "\n".join(lines)
+            with self.subTest(f=f):
+                for ph in ("not yet published", "ещё не опубликовано", "позже не подтверждено"):
+                    joined = re.sub(r"\s+", " ", text.lower())
+                    n_all, n_line = joined.count(ph), sum(x.lower().count(ph) for x in lines)
+                    self.assertEqual(n_all, n_line, ph)

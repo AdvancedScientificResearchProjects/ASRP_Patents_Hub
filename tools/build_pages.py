@@ -116,7 +116,7 @@ L = {
         lk_cols=("Invention · applications · records · studies<br>(study status as of {d})",),   # V4: one column, 358-px phone
         lk_studies="Studies:",
         lk_summary="Links as a table",
-        lk_private="{n} private, not named ({s})", lk_stmt="applicants' statement", lk_ne="no effect established",
+        lk_stmt="applicants' statement", lk_ne="no effect established",
         lk_wd="deemed withdrawn {d}", lk_checked="checked\u00a0{d}", lk_press="ASRP press archive",
         count_line="{n} patent applications · {f} families · {c} US copyright registrations · no grant is documented (as of each card's source date)",
         expected_fmt="{}",
@@ -198,7 +198,7 @@ L = {
         lk_cols=("Изобретение · заявки · записи · исследования<br>(статус исследований на {d})",),   # V4; titles: line below
         lk_studies="Исследования:",
         lk_summary="Связи таблицей",
-        lk_private="закрытых без названий: {n} ({s})", lk_stmt="утверждение заявителей", lk_ne="эффект не установлен",
+        lk_stmt="утверждение заявителей", lk_ne="эффект не установлен",
         lk_wd="считается отозванной с\u00a0{d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
         count_line="патентных заявок: {n} · семейств: {f} · регистраций US Copyright: {c} · выдача не задокументирована (на дату источника в каждой карточке)",
         expected_fmt="{}",
@@ -486,14 +486,33 @@ def study_status(s: dict) -> str:
     return "Not yet published" if s.get("visibility") != "public" and st == "Available" else st
 
 
+PRIVATE = {"en": "private", "ru": "закрытое"}
+
+
+def study_label(lang, s: dict, glue=False) -> str:
+    """The status shown next to a study's name: the research hub's word, and for a private study (its repository is
+    not yet published; ASRP_Research_Hub still has a public page for it) "private · <word>", e.g. "private · not yet
+    published" (visual-review-7 D9: private studies are named, as on the research hub's own pages). glue=True binds
+    each phrase with NBSP so a figure line breaks only at " · " or after a comma (visual-review-7 D8)."""
+    w = STUDY_STATUS[lang][study_status(s)] if study_status(s) else ""
+    parts = [w]
+    if s.get("visibility") != "public":
+        parts = [PRIVATE[lang]] + ([w[:1].lower() + w[1:]] if w else [])
+    if glue:
+        parts = [x.replace(" ", "\u00a0").replace(",\u00a0", ", ") for x in parts]   # may break after a comma
+    return "\u00a0· ".join(x for x in parts if x)
+
+
 def rh_study(m, slug, lang) -> str:
     s = (m["rh"].get("studies") or {}).get(slug) or {}
-    link = f"[{s.get('title_' + lang, slug)}]({RH_BLOB}/docs/studies/{slug}.md)"
-    st = study_status(s)
+    # soft hyphens in a long Russian word of the link text (visible text only), so the card's Links table fits a 358-px
+    # phone column ("сельскохозяйственное" was 200 px unbreakable: visual-review-7 D7)
+    link = f"[{shy(s.get('title_' + lang, slug))}]({RH_BLOB}/docs/studies/{slug}.md)"
+    st = study_label(lang, s)
     if not st:
         return link
     d = m["rh"]["as_of"].isoformat()
-    return f"{link} — {L[lang]['rh_status'].format(s=STUDY_STATUS[lang][st], d=d)}"
+    return f"{link} — {L[lang]['rh_status'].format(s=st, d=d)}"
 
 
 # ------------------------------------------------------------------ pages
@@ -734,7 +753,8 @@ def template_page(m, root, stem, name, lang, crumbs_title):
 def link_table(m, p, lang) -> list[str]:
     """Clickable twin of the link-map figure (an SVG inside <img> has no live links): one row per family, folded in
     <details> (the figure above shows the same edges). One column: invention, its filings, press and copyright
-    records, then its studies. Public studies are linked; private ones are counted, never named (as in the figure)."""
+    records, then its studies. Every study is named and linked to its ASRP_Research_Hub page; a private one is marked
+    "private · <status>" (as in the figure and on the cards; visual-review-7 D9)."""
     t, studies = p.t, (m["rh"].get("studies") or {})
     out = ["| " + " | ".join(c.format(d=nb(m["rh"]["as_of"])) for c in t["lk_cols"]) + " |", "|---|"]
     for f in m["fams"]:
@@ -748,11 +768,8 @@ def link_table(m, p, lang) -> list[str]:
         apps = "<br>".join(p.link("docs/applications/" + a["id"], a["number"]) + (
             f" ({t['lk_wd'].format(d=a['stage_as_of'].isoformat().replace('-', '\u2011'))})" if a["state"] == "withdrawn" else "")
             for a in f["apps"])
-        pub = [f"[{studies[x]['title_' + lang]}]({RH_BLOB}/docs/studies/{x}.md) — "
-               f"{STUDY_STATUS[lang][study_status(studies[x])]}" for x in slugs if studies[x].get("visibility") == "public"]
-        priv = [STUDY_STATUS[lang][study_status(studies[x])] for x in slugs if studies[x].get("visibility") != "public"]
-        if priv:
-            pub.append(t["lk_private"].format(n=len(priv), s=", ".join(dict.fromkeys(priv))))
+        pub = [f"[{studies[x]['title_' + lang]}]({RH_BLOB}/docs/studies/{x}.md) — {study_label(lang, studies[x])}"
+               for x in slugs]
         notes = ([f"*{t['lk_stmt']}*"] if "research_hub_studies" in stmt else []) + (
             [f"**{t['lk_ne']}**"] if slugs and all(studies[x].get("no_effect") for x in slugs) else [])
         st = "<br>".join(pub + ([" · ".join(notes)] if notes else [])) or t["none"]

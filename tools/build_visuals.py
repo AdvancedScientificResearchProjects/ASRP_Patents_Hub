@@ -152,7 +152,7 @@ S = {
 
 # ------------------------------------------------------------------ measuring (conservative, DejaVu-class)
 WIDE = set("MWЖШЩЮФЫmwжшщюфы")
-NARROW = set(" .,:;'|!il·()[]/-1")
+NARROW = set(" \u00a0.,:;'|!il·()[]/-1")   # NBSP advances like a space (visual-review-7 D8)
 
 
 def width(s: str, size: float, bold=False, mono=False, ls=0.0) -> float:
@@ -182,6 +182,7 @@ RU_SHORT = re.compile(r"(?:(?<=[\s(«])|^)(в|во|с|со|к|о|об|и|а|у|�
 def wrap(s: str, size: float, max_w: float, bold=False, mono=False, ls=0.0) -> list[str]:
     if CYR.search(s):   # a Russian line never ends on a short preposition / particle: glue it to the next word
         s = RU_SHORT.sub(lambda m: m[1] + "\u00a0", s)
+        s = re.sub("([Пп]озже) не\u00a0", "\\1\u00a0не\u00a0", s)   # "позже не подтверждено" is one phrase (visual-review-7 D8)
     lines, cur = [], ""
     for word in (w for w in s.split(" ") if w):   # split on plain spaces only: NBSP keeps "3 Formal" together
         cand = f"{cur} {word}".strip()
@@ -667,7 +668,7 @@ def portfolio_mobile(lang, apps, fams, asof):
     P = 16
     y = fig_header(cv, P, MW - 2 * P, t["map_title"], t["map_asof"].format(d=asof), mobile=True)
     y = note_strip(cv, lang, P, y - 4, MW - 2 * P, 13, 18) + 26
-    key = f"{t['stations_key']}: " + " · ".join(f"{i + 1}\u00a0{s}" for i, s in enumerate(t["stations"]))
+    key = f"{t['stations_key']}: " + " · ".join(f"{i + 1}\u00a0{s}".replace(" ", "\u00a0") for i, s in enumerate(t["stations"]))
     y = cv.block(P, y, key, 12, MW - 2 * P, 17, fill=C["muted"])
     y = mark_key(cv, lang, P, y + 4, MW - P, 12) + 32
     x0, dx = 40, 52
