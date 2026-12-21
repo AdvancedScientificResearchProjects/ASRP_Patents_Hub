@@ -165,14 +165,14 @@ families:
     # which carries the external repository link (copyrights[].source_repo_url).
 
 # External source-document repositories / Внешние репозитории с исходными документами (prepared 2026-12-21; owner decision).
-# Per application `source_repo_url` = ROOT url of an applicant's own public GitHub repository (never a file path).
+# Per application `source_repo_url` = ROOT url of an external public GitHub repository (never a file path).
 # Rendered on the cards, both READMEs, llms.txt and docs/data/registry.jsonld ONLY when enabled: true; with false the
 # generated output is byte-identical to a build without this block. Default OFF: the owner flips it.
 # Those repositories are not maintained or reviewed by ASRP; statuses there may be outdated (the dated stage on each card wins).
 source_repos:
   enabled: true
-  label_en: "Source documents (external repository of an applicant; not maintained by ASRP)"
-  label_ru: "Исходные документы (внешний репозиторий заявителя; ASRP его не ведёт)"
+  label_en: "Source documents (external repository; not maintained by ASRP)"
+  label_ru: "Исходные документы (внешний репозиторий; ASRP его не ведёт)"
   # the same mechanism on a US copyright record (copyrights[].source_repo_url): the repository holds the record of a work
   label_copyright_en: "External repository (named “Patent” by its owner; holds this copyright record; not maintained by ASRP)"
   label_copyright_ru: "Внешний репозиторий (владелец назвал его «Patent»; в нём эта запись об авторском праве; ASRP его не ведёт)"

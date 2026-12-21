@@ -726,7 +726,7 @@ if __name__ == "__main__":
 
 
 class SourceReposTest(unittest.TestCase):
-    """metadata.yaml source_repos: an applicant's external repository, linked by ROOT url only and only when enabled.
+    """metadata.yaml source_repos: an external repository, linked by ROOT url only and only when enabled.
     Both states are rendered in memory (tools/build_pages.render), whatever the committed flag is."""
 
     ROOT_URL = re.compile(r"https://github\.com/" + HANDLE + r"/Kazpatent_[A-Za-z0-9_-]+")
