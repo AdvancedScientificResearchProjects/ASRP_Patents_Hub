@@ -128,6 +128,7 @@ ASRP_Patents_Hub/
 ├── metadata.yaml source of truth: applications, copyrights
 ├── docs/         generated pages: applications, copyrights, …
 ├── knowledge/    knowledge corner 1.2: public registry facts
+├── private/      closed module, access restricted
 └── tools/        generators: build_*.py, check_links.py
 ```
 

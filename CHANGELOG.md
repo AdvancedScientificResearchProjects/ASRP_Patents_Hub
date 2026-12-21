@@ -18,6 +18,10 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
   its own number and filing date; titles compared factually. The open-question line about an internal record was
   removed from both cards and from the knowledge corner.
 
+### Added
+- `private/`: closed module (private submodule `ASRP_Patents_Hub_Sensitive`, relative url, `update = none`), access
+  restricted. Generators, link check and tests ignore it.
+
 ## [2026-12-19]
 
 ### Changed

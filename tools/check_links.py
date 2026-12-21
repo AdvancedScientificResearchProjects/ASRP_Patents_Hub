@@ -41,6 +41,7 @@ PERSONAL = re.compile(r"^https?://github\.com/(?!AdvancedScientificResearchProje
 CLOSED_FILE = ROOT / "tools" / "closed-repos.local.txt"
 CLOSED = ({ln.strip().lower() for ln in CLOSED_FILE.read_text(encoding="utf-8").splitlines()
            if ln.strip() and not ln.lstrip().startswith("#")} if CLOSED_FILE.exists() else set())
+CLOSED |= {"asrp_patents_hub_sensitive"}   # the closed module mounted at private/ (never linked; never scanned)
 TWINLESS = {"AGENTS.md", "CLAUDE.md"}
 
 

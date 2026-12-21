@@ -14,7 +14,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROR = "https://ror.org/03v7hjb52"
 PUBLIC_EXT = (".md", ".txt", ".svg", ".jsonld")
-SKIP_DIRS = {".git", "node_modules", "__pycache__", "tests", "tools"}  # tests/tools hold the rules themselves
+SKIP_DIRS = {".git", "node_modules", "__pycache__", "tests", "tools", "private"}  # tests/tools hold the rules; private/ = closed module
 
 
 def rel(p):
