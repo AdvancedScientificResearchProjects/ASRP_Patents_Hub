@@ -926,3 +926,13 @@ class OneNamePerSubjectTest(unittest.TestCase):
         text = "".join(read(p) for p in public_files())
         for old in ("ФБСГП", "ГСП (GFS)", "Fractal biomedical system of hyperbolic fields"):
             self.assertNotIn(old, text)
+
+
+class PrivatePointerNoteTest(unittest.TestCase):
+    """README says that private/ is only a pointer to a closed module, not part of the public registry (EN/RU)."""
+
+    def test_note(self):
+        self.assertIn("the public repository holds only a pointer (git submodule) to a closed module; its contents are "
+                      "not part of the public registry", read(os.path.join(ROOT, "README.md")))
+        self.assertIn("публичный репозиторий содержит только указатель (git-подмодуль) на закрытый модуль; его "
+                      "содержимое не входит в публичный реестр", read(os.path.join(ROOT, "README.ru.md")))

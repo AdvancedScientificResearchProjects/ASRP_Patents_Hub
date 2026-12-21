@@ -138,6 +138,8 @@ ASRP_Patents_Hub/
 
 Every page under `docs/`, both READMEs, `llms.txt` and `knowledge/` are generated from `metadata.yaml`; never edit them by hand. Application texts, claims, abstracts, descriptions, figures and office correspondence are not in this repository. Application cards link to an external repository of source documents: it is not maintained by ASRP, its content is not reviewed here, and statuses there may be outdated; the dated stage on each card wins.
 
+`private/`: the public repository holds only a pointer (git submodule) to a closed module; its contents are not part of the public registry.
+
 ## ASRP ecosystem
 
 Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml). Public ASRP repositories:
