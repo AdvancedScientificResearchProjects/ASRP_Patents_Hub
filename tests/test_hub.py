@@ -847,3 +847,20 @@ class SourceReposTest(unittest.TestCase):
             self.assertTrue(all(u in text for u in urls))
         else:
             self.assertNotIn(HANDLE, text.lower())
+
+
+class LinkMapHeadingTest(unittest.TestCase):
+    """The link map is about the subjects of patent applications, not 'inventions' (post-open audit P1c); EN/RU."""
+
+    def test_heading(self):
+        for f, title in (("README.md", "Patent application subjects, studies and records"),
+                         ("README.ru.md", "Предметы заявок, исследования и регистрации"),
+                         ("docs/assets/visuals/link-map.en.svg", "Patent application subjects, studies and records"),
+                         ("docs/assets/visuals/link-map-mobile.en.svg", "Patent application subjects, studies and records"),
+                         ("docs/assets/visuals/link-map.ru.svg", "Предметы заявок, исследования и регистрации"),
+                         ("docs/assets/visuals/link-map-mobile.ru.svg", "Предметы заявок, исследования и регистрации")):
+            s = read(os.path.join(ROOT, f))
+            with self.subTest(f=f):
+                self.assertIn(title, s)
+                self.assertNotIn("Inventions, studies and records", s)
+                self.assertNotIn("Изобретения, исследования и записи", s)

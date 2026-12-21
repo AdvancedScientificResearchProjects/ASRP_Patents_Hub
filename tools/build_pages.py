@@ -110,7 +110,7 @@ L = {
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
         fig_timeline="Filing timeline {start} to {end}: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
-        fig_link=("Inventions, studies and records: each invention, its linked ASRP_Research_Hub studies with their status, "
+        fig_link=("Patent application subjects, studies and records: each invention, its linked ASRP_Research_Hub studies with their status, "
                   "the press archive cross-reference and related US Copyright registrations (works, not patents)"),
         lk_cols=("Invention · applications · records · studies<br>(study status as of {d})",),   # V4: one column, 358-px phone
         lk_studies="Studies:",
@@ -190,7 +190,7 @@ L = {
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
         fig_timeline="Хронология заявок {start} — {end}: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
-        fig_link=("Изобретения, исследования и записи: каждое изобретение, связанные исследования ASRP_Research_Hub с их "
+        fig_link=("Предметы заявок, исследования и регистрации: каждое изобретение, связанные исследования ASRP_Research_Hub с их "
                   "статусом, перекрёстная ссылка в архиве прессы и связанные регистрации US Copyright (произведения, не патенты)"),
         lk_cols=("Изобретение · заявки · записи · исследования<br>(статус исследований на {d})",),   # V4; titles: line below
         lk_studies="Исследования:",

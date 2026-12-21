@@ -27,7 +27,7 @@ RELATIONS = ("research_hub_studies", "us_copyrights")   # allowed values of link
 
 S = {
     "en": dict(
-        title="Inventions, studies and records",
+        title="Patent application subjects, studies and records",
         asof=("Study status per ASRP_Research_Hub as of {rh}; press cross-references checked {pr}; "
               "copyright register checked {cp}; not confirmed after. Application ≠ patent."),
         asof_nopress=("Study status per ASRP_Research_Hub as of {rh}; copyright register checked {cp}; "
@@ -51,7 +51,7 @@ S = {
         d_cp="Related US Copyright registration {num}, \"{t}\" ({w}, {d}), a work, not a patent{stmt}.",
     ),
     "ru": dict(
-        title="Изобретения, исследования и записи",
+        title="Предметы заявок, исследования и регистрации",
         asof=("Статус исследований по ASRP_Research_Hub на {rh}; ссылки в прессе проверены {pr}; "
               "реестр авторского права проверен {cp}; позже не подтверждено. Заявка ≠ патент."),
         asof_nopress=("Статус исследований по ASRP_Research_Hub на {rh}; реестр авторского права проверен {cp}; "
