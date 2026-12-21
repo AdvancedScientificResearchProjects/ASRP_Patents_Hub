@@ -22,7 +22,7 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
   - [KZ 2025/0914.1](applications/kz-2025-0914-1.md) — Inspira-X
 - **[US copyright registrations](copyrights/README.md)** (3)
 - **[Knowledge corner](knowledge/README.md)**
-- Guides for agents and maintainers: [Reading the registry](agents/READING.md), [Working with the registry](agents/MAINTAINING.md)
+- Guides for agents and maintainers: [Reading the registry](agents/READING.md), [Working with the registry](agents/MAINTAINING.md), [What goes where](agents/PUBLISHING.md)
 - Machine-readable: [`metadata.yaml`](../metadata.yaml) · [`docs/data/registry.jsonld`](data/registry.jsonld) · [`llms.txt`](../llms.txt)
 
 ---

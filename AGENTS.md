@@ -15,6 +15,8 @@ file is **work**.
 | **Read** | Answer a question from the registry: which applications exist, a number, a filing date, a stage and its date, a number history, a related copyright registration | [`docs/agents/READING.md`](docs/agents/READING.md) ([RU](docs/agents/READING.ru.md)) |
 | **Work** | Change the registry: add or update an application or registration, a stage, a link; regenerate pages, figures or the knowledge corner; commit | [`docs/agents/MAINTAINING.md`](docs/agents/MAINTAINING.md) ([RU](docs/agents/MAINTAINING.ru.md)) |
 
+Before adding or moving anything, read [`docs/agents/PUBLISHING.md`](docs/agents/PUBLISHING.md) ([RU](docs/agents/PUBLISHING.ru.md)): what goes to the public tree, to `private/`, or nowhere.
+
 Reading changes no files. A mistake found while reading becomes a separate **work** task.
 
 ## What this repo is (and isn't)

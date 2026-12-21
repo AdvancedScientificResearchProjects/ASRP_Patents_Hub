@@ -22,7 +22,7 @@
   - [KZ 2025/0914.1](applications/kz-2025-0914-1.ru.md) — Inspira-X
 - **[Регистрации US Copyright](copyrights/README.ru.md)** (3)
 - **[Уголок знаний](knowledge/README.ru.md)**
-- Руководства для агентов и сопровождающих: [Как читать реестр](agents/READING.ru.md), [Как менять реестр](agents/MAINTAINING.ru.md)
+- Руководства для агентов и сопровождающих: [Как читать реестр](agents/READING.ru.md), [Как менять реестр](agents/MAINTAINING.ru.md), [Что куда публиковать](agents/PUBLISHING.ru.md)
 - Машиночитаемо: [`metadata.yaml`](../metadata.yaml) · [`docs/data/registry.jsonld`](data/registry.jsonld) · [`llms.txt`](../llms.txt)
 
 ---

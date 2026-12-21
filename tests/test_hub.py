@@ -745,6 +745,16 @@ class ForbiddenPathsTest(unittest.TestCase):
                 self.assertFalse(f.startswith(bad), f)
 
 
+class PublishingRoutingTest(unittest.TestCase):
+    def test_publishing_pages_exist_and_are_linked(self):
+        for p in ("docs/agents/PUBLISHING.md", "docs/agents/PUBLISHING.ru.md"):
+            self.assertTrue(os.path.isfile(os.path.join(ROOT, p)), p)
+        agents = read(os.path.join(ROOT, "AGENTS.md"))
+        self.assertIn("docs/agents/PUBLISHING.md", agents)
+        self.assertIn("docs/agents/PUBLISHING.ru.md", agents)
+        self.assertIn("docs/agents/PUBLISHING.md", read(os.path.join(ROOT, "CLAUDE.md")))
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -936,3 +946,4 @@ class PrivatePointerNoteTest(unittest.TestCase):
                       "not part of the public registry", read(os.path.join(ROOT, "README.md")))
         self.assertIn("публичный репозиторий содержит только указатель (git-подмодуль) на закрытый модуль; его "
                       "содержимое не входит в публичный реестр", read(os.path.join(ROOT, "README.ru.md")))
+

@@ -8,7 +8,7 @@ Writes:
     docs/applications/README(.ru).md              all public applications, by family
     docs/applications/<id>(.ru).md                one card per public application
     docs/copyrights/README(.ru).md                related US Copyright registrations (not patents)
-    docs/agents/READING(.ru).md, MAINTAINING(.ru).md   agent guides, from tools/templates/<NAME>.<lang>.md
+    docs/agents/READING(.ru).md, MAINTAINING(.ru).md, PUBLISHING(.ru).md   agent guides, from tools/templates/<NAME>.<lang>.md
     docs/data/registry.jsonld                     schema.org @graph (no "Patent" type; the Organization is only the
                                                   publisher of the registry dataset, never linked to an application)
     llms.txt                                      plain index for language models
@@ -100,7 +100,7 @@ L = {
         cp_record_text="U.S. Copyright Public Records: search the register for {n}{c}", cp_control=" (control number {})",
         cp_verified="checked in the official register on {}", cp_gloss="Title translation", cp_note="Note",
         sitemap_lead="Every page of the hub, generated from [`metadata.yaml`]({}).",
-        agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry",
+        agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry", publishing="What goes where",
         machine="Machine-readable", fig_desc="Figure description",
         fig_hero=("ASRP Patents Hub: {n} patent applications (not patents) in {f} families by stage, stage dates per filing, "
                   "latest {d} — {s} in substantive examination, {fo} at or past formal examination, {w} deemed withdrawn; "
@@ -180,7 +180,7 @@ L = {
         cp_record_text="U.S. Copyright Public Records: найдите в реестре номер {n}{c}", cp_control=" (контрольный номер {})",
         cp_verified="проверено в официальном реестре {}", cp_gloss="Перевод названия", cp_note="Примечание",
         sitemap_lead="Все страницы хаба, сгенерированные из [`metadata.yaml`]({}).",
-        agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как менять реестр",
+        agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как менять реестр", publishing="Что куда публиковать",
         machine="Машиночитаемо", fig_desc="Описание рисунка",
         fig_hero=("Патентный хаб ASRP: патентных заявок (не патентов) — {n}, семейств — {f}, по стадиям; дата стадии у "
                   "каждой подачи, последняя {d} — на экспертизе по существу: {s}; на формальной экспертизе или после неё: "
@@ -648,7 +648,7 @@ def sitemap(m, root, lang):
     o += [f"  - {p.link('docs/applications/' + a['id'], a['number'])} — {a['short_' + lang]}" for a in m["apps"]]
     o += [f"- **{p.link('docs/copyrights/README', t['cps'])}** ({len(m['cps'])})",
           f"- **{p.link('docs/knowledge/README', t['knowledge'])}**",
-          f"- {t['agents']}: {p.link('docs/agents/READING', t['reading'])}, {p.link('docs/agents/MAINTAINING', t['maintaining'])}",
+          f"- {t['agents']}: {p.link('docs/agents/READING', t['reading'])}, {p.link('docs/agents/MAINTAINING', t['maintaining'])}, {p.link('docs/agents/PUBLISHING', t['publishing'])}",
           f"- {t['machine']}: {p.raw('metadata.yaml', '`metadata.yaml`')} · {p.raw('docs/data/registry.jsonld', '`docs/data/registry.jsonld`')} · {p.raw('llms.txt', '`llms.txt`')}"]
     o += p.foot()
     return p.path, o
@@ -889,6 +889,7 @@ def render(root: Path, m: dict) -> dict[str, str]:
         put(sitemap(m, root, lang))
         put(template_page(m, root, "docs/agents/READING", "READING", lang, "reading"))
         put(template_page(m, root, "docs/agents/MAINTAINING", "MAINTAINING", lang, "maintaining"))
+        put(template_page(m, root, "docs/agents/PUBLISHING", "PUBLISHING", lang, "publishing"))
         put(landing(m, root, lang))
     files["docs/data/registry.jsonld"] = jsonld(m) + "\n"
     files["llms.txt"] = llms(m)

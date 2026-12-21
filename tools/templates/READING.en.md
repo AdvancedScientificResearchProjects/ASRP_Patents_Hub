@@ -1,5 +1,5 @@
 Mission **read**: answer a question from the registry without changing a file. A mistake found while reading becomes
-a separate **work** task ([Working with the registry](MAINTAINING.md)).
+a separate **work** task ([Working with the registry](MAINTAINING.md)). Before adding or moving anything, read [What goes where](PUBLISHING.md).
 
 ## Where the answer is
 
