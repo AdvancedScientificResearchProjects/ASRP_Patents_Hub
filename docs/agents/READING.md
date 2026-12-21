@@ -30,7 +30,7 @@ a separate **work** task ([Working with the registry](MAINTAINING.md)). Before a
 - **Application ≠ patent.** Say "patent application KZ …", never "patent", "patented" or "proven". No grant is
   documented (as of the dates on the cards).
 - Give every stage **with its date and source**: "substantive examination, per the Kazpatent cabinet as of
-  2026-07-14; not confirmed after".
+  2026‑07‑14; not confirmed after".
 - The applications were **filed by ASRP researchers as individuals**; never say that they belong to the company.
 - Do not name inventors or applicants; the hub does not publish them.
 - No medical promises: none of the systems is a certified or registered medical device; nothing here is medical advice.

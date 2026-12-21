@@ -175,11 +175,11 @@ families:
 # Those repositories are not maintained or reviewed by ASRP; statuses there may be outdated (the dated stage on each card wins).
 source_repos:
   enabled: true
-  label_en: "Source documents (external repository; not maintained by ASRP)"
-  label_ru: "Исходные документы (внешний репозиторий; ASRP его не ведёт)"
+  label_en: "Source documents (external)"
+  label_ru: "Исходные документы (внешние)"
   # the same mechanism on a US copyright record (copyrights[].source_repo_url): the repository holds the record of a work
-  label_copyright_en: "External repository (named “Patent” by its owner; holds this copyright record; not maintained by ASRP)"
-  label_copyright_ru: "Внешний репозиторий (владелец назвал его «Patent»; в нём эта запись об авторском праве; ASRP его не ведёт)"
+  label_copyright_en: "External repository"
+  label_copyright_ru: "Внешний репозиторий"
   # set to the maintainer's display name only if the owner confirms naming them; null = no person is named anywhere
   maintainer_display: null
 
@@ -643,8 +643,8 @@ copyrights:
     official_url: https://publicrecords.copyright.gov/
     official_record: null
     verified: 2026-12-19
-    verified_note_en: Found in the US Copyright Office public records search on 2026-12-19; record control number not captured, so only the register search is linked.
-    verified_note_ru: Найдена в поиске по публичным записям US Copyright Office 2026-12-19; контрольный номер записи не зафиксирован, поэтому дана ссылка только на поиск по реестру.
+    verified_note_en: found in the US Copyright Office public records search on 2026-12-19; record control number not captured, so only the register search is linked.
+    verified_note_ru: найдена в поиске по публичным записям US Copyright Office 2026-12-19; контрольный номер записи не зафиксирован, поэтому дана ссылка только на поиск по реестру.
     # source: fact us-copyrights.carried-as-is-note (as of 2026-11-20)
     note_en: Registered by the company as a work; it is not a patent application. The related applications were filed by ASRP researchers as individuals.
     note_ru: Зарегистрирована компанией как произведение; это не патентная заявка. Связанные заявки поданы исследователями ASRP как физическими лицами.

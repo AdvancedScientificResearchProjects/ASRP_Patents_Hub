@@ -9,7 +9,10 @@ Three columns, one row per invention (family, in metadata order):
 An edge also says "applicants' statement" only where metadata.yaml lists that relation in links.applicants_statement.
 Studies show the status ASRP_Research_Hub shows (a private study marked Available reads "Not yet published"); private
 studies are counted, never named. "No effect established" only where every linked study has no_effect: true.
-Entries whose `publish:` is not yes are never drawn: a copyright registration is drawn only through a drawn filing.
+Entries whose `publish:` is not yes are never drawn. A published copyright registration that no drawn filing links
+(Body Food System: a US copyright record of a text work; no patent application documented) is drawn in a closing
+"not linked to an application" group (dashed box, no edge), so every registration the README counts is in the figure.
+The header gives the copyright register check as the range of the drawn records' `verified` dates.
 A press-archive entry shared by every drawn invention is stated once, in the header, instead of one node per row; only
 an entry that differs is drawn as a node. Invention boxes are as tall as their content, centred on their study stack.
 
@@ -49,6 +52,9 @@ S = {
         d_ne="; no effect established in any of them (per ASRP_Research_Hub)",
         d_press="Cross-reference in the ASRP press archive (checked {d}).",
         d_cp="Related US Copyright registration {num}, \"{t}\" ({w}, {d}), a work, not a patent{stmt}.",
+        un_t="Not linked to an application", un_note="US copyright record of a text work; no patent application documented",
+        un_note_w="US copyright record of a work; no patent application documented",
+        d_un="Not linked to an application: US Copyright registration {num}, \"{t}\" ({w}, {d}): {n}.",
     ),
     "ru": dict(
         title="Предметы заявок, исследования и регистрации",
@@ -73,6 +79,9 @@ S = {
         d_ne="; ни в одном эффект не установлен (по ASRP_Research_Hub)",
         d_press="Перекрёстная ссылка в архиве прессы ASRP (проверено {d}).",
         d_cp="Связанная регистрация US Copyright {num}, «{t}» ({w}, {d}): произведение, а не патент{stmt}.",
+        un_t="Не связано с заявкой", un_note="запись US Copyright о текстовом произведении; патентная заявка не задокументирована",
+        un_note_w="запись US Copyright о произведении; патентная заявка не задокументирована",
+        d_un="Не связано с заявкой: регистрация US Copyright {num}, «{t}» ({w}, {d}): {n}.",
     ),
 }
 
@@ -111,10 +120,15 @@ def rows(bv, fams):
             private=[studies[s] for s in slugs if studies[s].get("visibility") != "public"],
             press=press, cps=cp, stmt=stmt,
             no_effect=bool(slugs) and all(bv.no_effect(studies[s]) for s in slugs)))
-    for k in ("pr", "cp"):
-        if len(dates[k]) > 1:
-            bv.fail(f"link map: more than one {k} check date {sorted(dates[k])}; the header states one")
-        dates[k] = next(iter(dates[k]), dates["rh"])
+    drawn = {c["number"] for r in out for c in r["cps"]}
+    unlinked = [c for c in cps.values() if c["number"] not in drawn]
+    dates["cp"] |= {c["verified"].isoformat() for c in unlinked}
+    if len(dates["pr"]) > 1:
+        bv.fail(f"link map: more than one press check date {sorted(dates['pr'])}; the header states one")
+    dates["pr"] = next(iter(dates["pr"]), dates["rh"])
+    cpd = sorted(dates["cp"])   # the register was checked per record: first – last, never one invented date
+    dates["cp"] = (cpd[0] if len(cpd) == 1 else f"{cpd[0]}\u00a0–\u00a0{cpd[-1]}") if cpd else dates["rh"]
+    dates["unlinked"] = unlinked
     # a press entry every drawn invention shares is stated once in the header; the rows keep only the others
     keys = [{(p["repo"], p.get("anchor")) for p in r["press"]} for r in out]
     common = set.intersection(*keys) if keys and len(out) > 1 else set()
@@ -174,7 +188,26 @@ def describe(bv, lang, rws, dates) -> str:
             parts.append(t["d_cp"].format(num=c["number"], t=c["title_official"], w=c["work_type_" + lang],
                                           d=c["date"].isoformat(),
                                           stmt=t["d_stmt"] if "us_copyrights" in r["stmt"] else ""))
-    return " ".join(parts)
+    for c in dates["unlinked"]:
+        parts.append(t["d_un"].format(num=c["number"], t=c["title_official"], w=c["work_type_" + lang],
+                                      d=c["date"].isoformat(), n=un_note(lang, c)))
+    return " ".join(parts).replace("\u00a0–\u00a0", " – ")
+
+
+def un_note(lang, c) -> str:
+    """'US copyright record of a text work; no patent application documented' (the text wording only for a text work)."""
+    t = S[lang]
+    return t["un_note"] if c["work_type_en"] == "text" else t["un_note_w"]
+
+
+def un_lines(bv, cv, lang, c, size, small, w):
+    """Lines of an unlinked registration's box: number, title, '<type>, <date>', the note (muted)."""
+    C = bv.C
+    ls = [(c["number"], C["text"], 700, True, size)]
+    ls += [(x, C["text"], 400, False, size) for x in fit(bv, cv, c["title_official"], size, w)]
+    ls += [(x, C["muted"], 400, False, small) for x in fit(bv, cv, work_line(c, lang), small, w)]
+    ls += [(x, C["muted"], 400, False, small) for x in fit(bv, cv, un_note(lang, c), small, w)]
+    return ls
 
 
 # ------------------------------------------------------------------ shared drawing bits
@@ -430,6 +463,21 @@ def desktop(bv, lang, rws, dates):
     for r in rws:
         cv.mark = len(cv.o)
         y = row_desktop(bv, cv, lang, r, y) + 6     # rows 16 apart (boxes inside a row: 8)
+    if dates["unlinked"]:   # registrations no drawn filing links: under the US Copyright column, dashed, no edge
+        cv.raw(f'<path d="M28 {y:.0f}H972" stroke="{C["border"]}" stroke-dasharray="4 3"/>')
+        y += 14
+        # heading in the studies column (no study, no filing), the box across inventions + US Copyright, no edge
+        hy = cv.block(LX0, y + 21, t["un_t"], FS, CX0 - 16 - LX0, LH, weight=700, fill=C["muted"])
+        for c in dates["unlinked"]:
+            ls = un_lines(bv, cv, lang, c, FS, FS, RX1 - CX0 - 20)
+            h = 30 + (len(ls) - 1) * LH
+            cv.raw(box(bv, CX0, y, RX1 - CX0, h, C["planned"], True))
+            yy = y + 21
+            for txt, fill, wt, mono, sz in ls:
+                cv.text(CX0 + 10, yy, txt, sz, weight=wt, fill=fill, mono=mono)
+                yy += LH
+            y += h + 8
+        y = max(y, hy) + 12
     y = key(bv, cv, lang, 28, y + 6, 14, W - 28)
     cv.raw(f'<path d="M28 {y + 16:.0f}H972" stroke="{C["border"]}"/>')
     y = cv.block(28, y + 40, t["foot"], 14, W - 56, 18, fill=C["muted"], mono=True)
@@ -513,6 +561,19 @@ def mobile(bv, lang, rws, dates):
         cv.o.insert(mark, f'<rect x="{P - 6}" y="{top:.1f}" width="{MW - 2 * P + 12}" height="{bottom - top:.1f}" rx="10" '
                           f'fill="{C["panel_hi"]}" stroke="{C["border"]}"/>')
         y = bottom + 14
+    if dates["unlinked"]:   # a final group: registrations no drawn filing links (dashed box, no edge)
+        top = y
+        yy = cv.block(P + 6, top + 22, t["un_t"], 13, MW - 2 * P - 12, 18, weight=700, fill=C["muted"]) + 2
+        for c in dates["unlinked"]:
+            ls = un_lines(bv, cv, lang, c, 13, 12, MW - 2 * P - 28)
+            h = 26 + (len(ls) - 1) * 17
+            cv.raw(box(bv, P + 4, yy - 4, MW - 2 * P - 8, h, C["planned"], True))
+            by = yy + 13
+            for txt, fill, wt, mono, sz in ls:
+                cv.text(P + 14, by, txt, sz, weight=wt, fill=fill, mono=mono)
+                by += 17
+            yy += h + 6
+        y = yy + 14
     cv.raw(f'<path d="M{P} {y - 4:.0f}H{MW - P}" stroke="{C["border"]}"/>')
     y = cv.block(P, y + 18, t["foot"], 12, MW - 2 * P, 17, fill=C["muted"], mono=True)
     return cv.finish(y + 2, t["title"], describe(bv, lang, rws, dates))

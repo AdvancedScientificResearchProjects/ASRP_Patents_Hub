@@ -67,7 +67,7 @@ L = {
         aliases_note="confirmed number of the same application, not a patent number",
         inferred={"incoming": "Incoming number (inferred equivalence)"}, inferred_note="not a patent number",
         none="none", links="Links", rh_studies="Studies linked in ASRP_Research_Hub (navigation, not evidence)",
-        rh_status="status in ASRP_Research_Hub (as of {d}): {s}",
+        rh_status="status there (as of {d}): {s}",   # the row label names ASRP_Research_Hub (D1: one 154-px token per column)
         rh_line="Research line linked in ASRP_Research_Hub", rh_entry="Entry in ASRP_Research_Hub",
         rh_entry_text="patent applications page", school="Courses (school)", press="Press",
         cps_rel="Related US copyright registrations",
@@ -106,7 +106,7 @@ L = {
                   "latest {d} — {s} in substantive examination, {fo} at or past formal examination, {w} deemed withdrawn; "
                   "no decision documented. Applications by ASRP researchers, filed as individuals"),
         fig_status=("Registry status panel: filings by stage with their stage dates, grants documented, withdrawn, "
-                    "stage data older than {n} days, official records linked; US Copyright register and link check {d}; "
+                    "stage data older than {n} days, official records linked; US Copyright register checked {cr}, links checked {d}; "
                     "Kazpatent stages as of each card's source date, latest {k}"),
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
@@ -120,12 +120,13 @@ L = {
         lk_wd="deemed withdrawn {d}", lk_checked="checked\u00a0{d}", lk_press="ASRP press archive",
         count_line="{n} patent applications · {f} families · {c} US copyright registrations · no grant is documented (as of each card's source date)",
         expected_fmt="{}",
-        chk_line="US Copyright register and link check: {d}{l}", chk_links=" (links: {d})",
+        chk_line="US Copyright register checked {cr} · links checked {l}",
         kz_line="Kazpatent stages: as of each card's source date, latest {d}",
         kz_basis=("Stages are based on office documents and the applicants' Kazpatent cabinet; no public Kazpatent "
                   "register record is linked yet."),
         src_caveat="external; content not reviewed by ASRP; statuses there may be outdated; see the dated stage above",
-        src_maint="maintained by {}",
+        src_maint="maintained by {}", src_link="external repository",
+        src_cp_named="named “Patent” by its owner; holds this copyright record",
         src_cp_caveat="external; content not reviewed by ASRP; dates there may differ from the official record, which wins",
         src_note=(" Application cards link to an external repository of source documents: it is not maintained by "
                   "ASRP, its content is not reviewed here, and statuses there may be outdated; the dated stage on each "
@@ -148,7 +149,7 @@ L = {
         aliases_note="подтверждённый номер той же заявки, а не номер патента",
         inferred={"incoming": "Входящий номер (выведенное соответствие)"}, inferred_note="не номер патента",
         none="нет", links="Ссылки", rh_studies="Связанные исследования в ASRP_Research_Hub (навигация, не доказательство)",
-        rh_status="статус в ASRP_Research_Hub (на {d}): {s}",
+        rh_status="статус там (на {d}): {s}",
         rh_line="Связанная исследовательская линия в ASRP_Research_Hub", rh_entry="Запись в ASRP_Research_Hub",
         rh_entry_text="страница патентных заявок", school="Курсы (школа)", press="Пресса",
         cps_rel="Связанные регистрации US Copyright",
@@ -187,8 +188,8 @@ L = {
                   "{fo}; считается отозванной: {w}; решений не задокументировано. Заявки исследователей ASRP, поданные "
                   "физическими лицами"),
         fig_status=("Панель статуса реестра: подачи по стадиям с датами стадий, задокументированные выдачи, отозванные, "
-                    "данные о стадии старше {n} дней, связанные официальные записи; проверка реестра US Copyright и "
-                    "ссылок {d}; стадии в Казпатенте — на дату источника в каждой карточке, последняя {k}"),
+                    "данные о стадии старше {n} дней, связанные официальные записи; реестр US Copyright проверен "
+                    "{cr}, ссылки проверены {d}; стадии в Казпатенте — на дату источника в каждой карточке, последняя {k}"),
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
         fig_timeline="Хронология заявок {start} — {end}: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
@@ -201,12 +202,13 @@ L = {
         lk_wd="считается отозванной с\u00a0{d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
         count_line="патентных заявок: {n} · семейств: {f} · регистраций US Copyright: {c} · выдача не задокументирована (на дату источника в каждой карточке)",
         expected_fmt="{}",
-        chk_line="Проверка реестра US Copyright и ссылок: {d}{l}", chk_links=" (ссылки: {d})",
+        chk_line="Реестр US Copyright проверен {cr} · ссылки проверены {l}",
         kz_line="Стадии в Казпатенте: на дату источника в каждой карточке, последняя {d}",
         kz_basis=("Стадии основаны на документах ведомства и кабинете заявителей в Казпатенте; ссылок на публичные "
                   "записи реестра Казпатента пока нет."),
         src_caveat="внешний ресурс; содержимое ASRP не проверяло; статусы там могут быть устаревшими; см. стадию с датой выше",
-        src_maint="ведёт {}",
+        src_maint="ведёт {}", src_link="внешний репозиторий",
+        src_cp_named="владелец назвал его «Patent»; в нём эта запись об авторском праве",
         src_cp_caveat="внешний ресурс; содержимое ASRP не проверяло; даты там могут расходиться с официальной записью, приоритет у неё",
         src_note=(" Карточки заявок ссылаются на внешний репозиторий с исходными документами: ASRP его не "
                   "ведёт, его содержимое здесь не проверялось, статусы там могут быть устаревшими; приоритет у стадии с "
@@ -259,15 +261,21 @@ def check_dates(meta: dict) -> dict:
     apps = [a for a in meta.get("applications") or [] if a.get("publish") is True]
     ver = sorted(c["verified"] for c in cps if c.get("verified"))
     return dict(reg=max([hub["check_date"]] + ver), links=hub["check_date"], kz=max(a["stage_as_of"] for a in apps),
+                cr=date_range(ver) if ver else "—",
                 cp_first=ver[0] if ver else None, cp_last=ver[-1] if ver else None,
                 kz_linked=any(a.get("official_url") for a in apps if str(a.get("office", "")).startswith("kazpatent")))
+
+
+def date_range(ds) -> str:
+    """'2026-12-19' or '2026-12-19 – 2026-12-21' (first – last of the given dates), ASCII dates."""
+    ds = sorted({d.isoformat() for d in ds})
+    return ds[0] if len(ds) == 1 else f"{ds[0]} – {ds[-1]}"
 
 
 def check_lines(meta: dict, lang: str) -> list[str]:
     """[register + link check, Kazpatent stages, basis of the stages] — README, llms.txt (EN) and the status figure."""
     c, t = check_dates(meta), L[lang]
-    out = [t["chk_line"].format(d=c["reg"].isoformat(),
-                                l=t["chk_links"].format(d=c["links"].isoformat()) if c["links"] < c["reg"] else ""),
+    out = [t["chk_line"].format(cr=c["cr"], l=c["links"].isoformat()),
            t["kz_line"].format(d=c["kz"].isoformat())]
     if not c["kz_linked"]:
         out.append(t["kz_basis"])
@@ -412,13 +420,20 @@ def source_url(m, a) -> str | None:
     return a.get("source_repo_url") if m["src"].get("enabled") is True else None
 
 
+def repo_link(u: str, lang: str) -> str:
+    """Link to an external repository ROOT with short link text (visual-review-6 D1/D2: the bare path was one 804-px
+    token that pushed the card tables off a 358-px phone column). The href stays the exact root url. The repository
+    name is not repeated as text: GitHub's sanitizer strips <wbr>, so it could not wrap, and the href carries it."""
+    return f"[{L[lang]['src_link']}]({u})"
+
+
 def source_row(m, a, lang):
     """(label, value) of the card's 'Source documents' row, or None when disabled or no url."""
     u = source_url(m, a)
     if not u:
         return None
     t, who = L[lang], m["src"].get("maintainer_display")
-    val = f"[{u.removeprefix('https://')}]({u}) — {t['src_caveat']}" + (f"; {t['src_maint'].format(who)}" if who else "")
+    val = f"{repo_link(u, lang)} — {t['src_caveat']}" + (f"; {t['src_maint'].format(who)}" if who else "")
     return (m["src"]["label_" + lang], val)
 
 
@@ -428,7 +443,7 @@ def cp_source_row(m, c, lang):
     if not u:
         return None
     t = L[lang]
-    return (m["src"]["label_copyright_" + lang], f"[{u.removeprefix('https://')}]({u}) — {t['src_cp_caveat']}")
+    return (m["src"]["label_copyright_" + lang], f"{repo_link(u, lang)} — {t['src_cp_named']}; {t['src_cp_caveat']}")
 
 
 def press_link(x, lang) -> str:
@@ -504,7 +519,7 @@ def app_page(m, root, a, lang, prev, nxt):
     status = flat(a["not_confirmed_after_" + lang])
     src = a["stage_source"] if lang == "en" else a["stage_source_ru"]
     if a.get("title_official_ru"):
-        title_off = a["title_official_ru"]
+        title_off = shy(a["title_official_ru"])
         if a.get("title_official_note_" + lang):
             title_off += f" ({a['title_official_note_' + lang]})"
     else:
@@ -521,7 +536,7 @@ def app_page(m, root, a, lang, prev, nxt):
         (t["family"], a["fam"]["name_" + lang]),
         (t["filed"], filed),
         (t["stage"], f"{flat(a['stage_' + lang])} — *{status}*" + (f" **{age_line(m, a, lang)}.**" if age_line(m, a, lang) else "")),
-        (t["stage_src"], f"{src} ({a['stage_as_of'].isoformat()})"),
+        (t["stage_src"], src if a["stage_as_of"].isoformat() in src else f"{src} ({a['stage_as_of'].isoformat()})"),
         (t["official"], publication(a, lang)),
     ])
     if a.get("number_history_" + lang) or a.get("aliases_public"):
@@ -556,6 +571,58 @@ def app_page(m, root, a, lang, prev, nxt):
         o += [f"**{t['note']}:** {flat(a['note_' + lang])}", ""]
     o += p.foot(prev, nxt, up=("docs/applications/README", t["apps"]))
     return p.path, o
+
+
+RU_V = "АЕЁИОУЫЭЮЯ"
+
+
+def shy(title: str) -> str:
+    """Soft hyphens (U+00AD) inside Russian words longer than 16 letters, at syllable joints (a single
+    consonant goes to the next syllable; of two or more, the first stays; never before Ь/Ъ/Й; at least 2 letters on
+    each side), so a 358-px phone column can break "НЕЙРОИНТЕГРАЦИОННОГО" or "задокументированная" (visual-review-6 D2). Table cells
+    only: the card's official title, a copyright record's note."""
+    def word(w):
+        if len(w) <= 16 or not w.isalpha() or not all("А" <= ch <= "я" or ch in "Ёё" for ch in w):
+            return w
+        vs = [i for i, ch in enumerate(w) if ch.upper() in RU_V]
+        cuts = []
+        for a, b in zip(vs, vs[1:]):
+            k = b - a - 1                                  # consonants between two vowels
+            if not k:
+                continue
+            cut = a + 1 if k == 1 or (k == 2 and w[a + 2].upper() in "РЛ" and w[a + 1].upper() not in "РЛЙМН") else a + 2
+            while cut < b and w[cut].upper() in "ЬЪЙ":
+                cut += 1
+            if 2 <= cut <= len(w) - 2 and (not cuts or cut - cuts[-1] >= 2):
+                cuts.append(cut)
+        return "".join(("\u00ad" if i in cuts else "") + ch for i, ch in enumerate(w))
+    return re.sub(r"\w+", lambda mm: word(mm.group(0)), title)
+
+
+DATE_RE = re.compile(r"(?<![\w/.#-])(\d{4})-(\d{2})-(\d{2})(?![\w/-])")
+# kept as typed: HTML comments, code spans, raw HTML tags (alt, src, href attributes), link targets, bare URLs
+SKIP = re.compile(r"<!--.*?-->|`[^`]*`|<code>.*?</code>|<[^>]*>|\]\([^)\s]*\)|https?://[^\s)\]>|]+")
+
+
+def prose_dates(text: str) -> str:
+    """Visible prose of a generated page: ISO dates with non-breaking hyphens (U+2011) and a date range bound with
+    NBSP, so a phone column never splits "2026-" / "12-21" (visual-review-6 D4). Headings (GitHub anchors), code, link
+    targets, URLs, comments and tag attributes keep ASCII; metadata.yaml, JSON-LD and llms.txt are never passed here."""
+    def chunk(s):
+        s = DATE_RE.sub("\\1\u2011\\2\u2011\\3", s)
+        return re.sub(r"(\d\d\u2011\d\d) – (\d{4}\u2011)", "\\1\u00a0–\u00a0\\2", s)
+
+    out = []
+    for line in text.split("\n"):
+        if line.startswith("#"):
+            out.append(line)
+            continue
+        pos, buf = 0, []
+        for mm in SKIP.finditer(line):
+            buf += [chunk(line[pos:mm.start()]), mm.group(0)]
+            pos = mm.end()
+        out.append("".join(buf) + chunk(line[pos:]))
+    return "\n".join(out)
 
 
 def nb(d) -> str:
@@ -633,7 +700,7 @@ def cps_page(m, root, lang):
             (t["cp_record"], f"[{rec}]({c['official_url']}) — " + (c.get("verified_note_" + lang)
                               or t['cp_verified'].format(c['verified'].isoformat()))
              if c.get("official_url") else t["none"]),
-            (t["cp_note"], flat(c["note_" + lang]) if c.get("note_" + lang) else None),
+            (t["cp_note"], shy(flat(c["note_" + lang])) if c.get("note_" + lang) else None),
         ] + [r for r in [cp_source_row(m, c, lang)] if r])
     o += p.foot(up=("docs/README", t["docs"]))
     return p.path, o
@@ -717,7 +784,7 @@ def landing(m, root, lang):
         "LINKMAP": "\n".join(p.figure("link-map", t["fig_link"])).strip(),
         "LINKTABLE": "\n".join(link_table(m, p, lang)),
         "STATUS": "\n".join(p.figure("status-panel", t["fig_status"].format(
-            d=check_dates(meta)["reg"].isoformat(), k=check_dates(meta)["kz"].isoformat(),
+            d=check_dates(meta)["links"].isoformat(), cr=check_dates(meta)["cr"], k=check_dates(meta)["kz"].isoformat(),
             n=hub["stale_after_days"]))).strip(),
         "CHECKS": "\n".join(f"- {x}" for x in check_lines(meta, lang)),
         "FRAMING": "\n".join(f"- {x}" for x in hub["framing_" + lang]),
@@ -878,7 +945,7 @@ def render(root: Path, m: dict) -> dict[str, str]:
     files = {}
 
     def put(kv):
-        files[kv[0]] = "\n".join(kv[1]).rstrip("\n") + "\n"
+        files[kv[0]] = prose_dates("\n".join(kv[1]).rstrip("\n")) + "\n"
 
     for lang in LANGS:
         for a, (x, y) in zip(m["apps"], chain(m["apps"])):

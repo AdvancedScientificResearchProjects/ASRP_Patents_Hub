@@ -96,7 +96,8 @@ def build(root: Path, pages: dict[str, str]):
 
     for a in m["apps"]:
         path = f"docs/applications/{a['id']}.md"
-        card = pages[path].split("\n")
+        # the card shows prose dates with U+2011 (build_pages.prose_dates); quotes are matched and kept in ASCII
+        card = pages[path].replace("\u2011", "-").replace("\u00ad", "").split("\n")
         sid = a["id"]
         fs = []
 

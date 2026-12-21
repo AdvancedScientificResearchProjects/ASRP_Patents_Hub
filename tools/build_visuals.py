@@ -190,7 +190,15 @@ def wrap(s: str, size: float, max_w: float, bold=False, mono=False, ls=0.0) -> l
             cur = word
         else:
             cur = cand
-    return lines + ([cur] if cur else [])
+    lines += [cur] if cur else []
+    # orphan guard (visual-review-6 D6): a last line of one word takes the previous line's last word, when the previous
+    # line keeps two or more words and the new last line still fits; the line count never changes
+    # (a last line glued with NBSP is a phrase on purpose, e.g. "(per ASRP_Research_Hub)", and stays)
+    if len(lines) > 1 and " " not in lines[-1] and "\u00a0" not in lines[-1] and lines[-2].count(" ") >= 2:
+        head, last = lines[-2].rsplit(" ", 1)
+        if width(f"{last} {lines[-1]}", size, bold, mono, ls) <= max_w:
+            lines[-2:] = [head, f"{last} {lines[-1]}"]
+    return lines
 
 
 def flat(s) -> str:

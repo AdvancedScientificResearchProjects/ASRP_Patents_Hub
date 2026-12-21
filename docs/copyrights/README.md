@@ -19,10 +19,10 @@ Registrations with the U.S. Copyright Office related to the application families
 | Registration number | `TXu002114560` |
 | Title (as registered) | Global Foresight System |
 | Work | text |
-| Registration date | 2018-08-27 |
+| Registration date | 2018‑08‑27 |
 | Claimant | an individual (name not copied) |
 | Related application family | [Global Forecasting System (GFS)](../applications/README.md#gfs) |
-| Official record | [U.S. Copyright Public Records: search the register for TXu002114560 (control number 30414706)](https://publicrecords.copyright.gov/) — checked in the official register on 2026-12-19 |
+| Official record | [U.S. Copyright Public Records: search the register for TXu002114560 (control number 30414706)](https://publicrecords.copyright.gov/) — checked in the official register on 2026‑12‑19 |
 
 <a id="txu002116250"></a>
 
@@ -33,12 +33,12 @@ Registrations with the U.S. Copyright Office related to the application families
 | Registration number | `TXu002116250` |
 | Title (as registered) | Body Food System |
 | Work | text |
-| Registration date | 2018-09-08 |
+| Registration date | 2018‑09‑08 |
 | Claimant | an individual (name not copied) |
 | Related application family | none: no patent application is confirmed for this work |
-| Official record | [U.S. Copyright Public Records: search the register for TXu002116250 (control number 30445851)](https://publicrecords.copyright.gov/) — checked in the official register on 2026-12-21 |
-| Note | Copyright record of a text work, not a patent and not a patent application. No patent application is documented for Body Food System (as of 2026-12-21; not confirmed after). The external repository linked here is named “Patent”; the registration documented for this work is this copyright record. |
-| External repository (named “Patent” by its owner; holds this copyright record; not maintained by ASRP) | [github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) — external; content not reviewed by ASRP; dates there may differ from the official record, which wins |
+| Official record | [U.S. Copyright Public Records: search the register for TXu002116250 (control number 30445851)](https://publicrecords.copyright.gov/) — checked in the official register on 2026‑12‑21 |
+| Note | Copyright record of a text work, not a patent and not a patent application. No patent application is documented for Body Food System (as of 2026‑12‑21; not confirmed after). The external repository linked here is named “Patent”; the registration documented for this work is this copyright record. |
+| External repository | [external repository](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) — named “Patent” by its owner; holds this copyright record; external; content not reviewed by ASRP; dates there may differ from the official record, which wins |
 
 <a id="vau001586295"></a>
 
@@ -49,10 +49,10 @@ Registrations with the U.S. Copyright Office related to the application families
 | Registration number | `VAu001586295` |
 | Title (as registered) | Bearer of Souls |
 | Work | painting (project ASRP.art) |
-| Registration date | 2026-01-04 |
+| Registration date | 2026‑01‑04 |
 | Claimant | Advanced Scientific Research Projects LLC |
 | Related application family | [ASRP.art (Axionetic Sensing Reactions Platform in Art)](../applications/README.md#axionetic-art) |
-| Official record | [U.S. Copyright Public Records: search the register for VAu001586295](https://publicrecords.copyright.gov/) — Found in the US Copyright Office public records search on 2026-12-19; record control number not captured, so only the register search is linked. |
+| Official record | [U.S. Copyright Public Records: search the register for VAu001586295](https://publicrecords.copyright.gov/) — found in the US Copyright Office public records search on 2026‑12‑19; record control number not captured, so only the register search is linked. |
 | Note | Registered by the company as a work; it is not a patent application. The related applications were filed by ASRP researchers as individuals. |
 
 

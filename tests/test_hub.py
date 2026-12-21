@@ -29,9 +29,15 @@ def public_files():
     return sorted(out)
 
 
-def read(p):
+def read_raw(p):
     with open(p, encoding="utf-8") as f:
         return f.read()
+
+
+def read(p):
+    """Text as a reader searches it: display-only U+2011 (non-breaking hyphen in prose dates) read as '-', soft
+    hyphens (U+00AD) dropped. ProseDatesTest checks the raw files."""
+    return read_raw(p).replace("\u2011", "-").replace("\u00ad", "")
 
 
 def run(*args):
@@ -289,7 +295,7 @@ class VisualReview2Test(unittest.TestCase):
 
     def test_table_dates_do_not_break(self):
         for f in ("README.md", "README.ru.md", "docs/applications/README.md", "docs/applications/README.ru.md"):
-            rows = [ln for ln in read(os.path.join(ROOT, f)).splitlines() if ln.startswith(("| [KZ", "| [PCT"))]
+            rows = [ln for ln in read_raw(os.path.join(ROOT, f)).splitlines() if ln.startswith(("| [KZ", "| [PCT"))]
             with self.subTest(f=f):
                 self.assertTrue(rows)
                 for r in rows:
@@ -319,7 +325,7 @@ class VisualReview3Test(unittest.TestCase):
                         ("README.ru.md", "| Заявка · подана | Стадия (на дату) |"),
                         ("docs/applications/README.md", "| Application · filed | Stage (as of) |"),
                         ("docs/applications/README.ru.md", "| Заявка · подана | Стадия (на дату) |")):
-            t = read(os.path.join(ROOT, f))
+            t = read_raw(os.path.join(ROOT, f))
             rows = [ln for ln in t.splitlines() if ln.startswith(("| [KZ", "| [PCT"))]
             filed, asof = ("filed", "as\u00a0of") if ".ru." not in f else ("подана", "на")
             with self.subTest(f=f):
@@ -459,7 +465,10 @@ class VisualReview4Test(unittest.TestCase):
                 for num, (rect, lines, attrs) in boxes.items():
                     with self.subTest(f=name, cp=num):
                         note = ("search link only", "ссылка на поиск")   # W1 note: a fifth line of the VAu box only
-                        keep = [i for i, x in enumerate(lines) if x not in note]
+                        un = ("US copyright record of a text work; no patent application documented "
+                              "запись US Copyright о текстовом произведении; патентная заявка не задокументирована")
+                        # D3: the unlinked box's note lines (a sentence, wraps freely) are not title / type lines
+                        keep = [i for i, x in enumerate(lines) if x not in note and not (i > 2 and x in un)]
                         lines, attrs_all = [lines[i] for i in keep], attrs
                         attrs = [attrs[i] for i in keep]
                         title = self.cps[num]["title_official"]
@@ -482,7 +491,8 @@ class VisualReview4Test(unittest.TestCase):
     def test_link_map_desktop_height(self):
         """V1/V6: the desktop link map stays <= 1100 px tall on a wide GitHub page (948-px column); RU is longer
         (2-line names, 3-line edge labels) and is held to its measured 2026-12-20 height."""
-        for lang, cap in (("en", 1100), ("ru", 1180)):
+        # visual-review-6 D3 adds the "not linked to an application" group (Body Food System): +~125 px
+        for lang, cap in (("en", 1200), ("ru", 1320)):
             with self.subTest(lang=lang):
                 self.assertLessEqual(svg_height(f"link-map.{lang}.svg") * 948 / 1000, cap)
 
@@ -572,9 +582,8 @@ class LinkMapTest(unittest.TestCase):
                         self.assertIn(a["number"], t)
                     else:
                         self.assertNotIn(a["number"], t)
-                for c in self.meta["copyrights"]:
-                    drawn = any(c["number"] in (a["links"].get("us_copyrights") or []) for a in apps if a.get("publish") is True)
-                    (self.assertIn if drawn else self.assertNotIn)(c["number"], t)
+                for c in self.meta["copyrights"]:   # every published registration is drawn (visual-review-6 D3)
+                    (self.assertIn if c.get("publish") is True else self.assertNotIn)(c["number"], t)
 
     def test_statement_and_no_effect_follow_metadata(self):
         apps = [a for a in self.meta["applications"] if a.get("publish") is True]
@@ -633,9 +642,11 @@ class StatusPanelTest(unittest.TestCase):
             self.assertIn(a["stage_as_of"].isoformat(), d)
         self.assertIn(f"older than {hub['stale_after_days']} days: {old} of {len(act)}", d)
         self.assertIn(f"US Copyright: {us} registrations found in the register", d)
-        reg = max([hub["check_date"]] + [c["verified"] for c in m["copyrights"] if c.get("publish") is True])
+        ver = sorted({c["verified"].isoformat() for c in m["copyrights"] if c.get("publish") is True})
+        cr = ver[0] if len(ver) == 1 else f"{ver[0]} – {ver[-1]}"
         kz = max(a["stage_as_of"] for a in apps)
-        self.assertIn(f"US Copyright register and link check: {reg.isoformat()}", d)
+        self.assertIn(f"US Copyright register checked {cr}; links checked {hub['check_date'].isoformat()}", d)
+        self.assertNotIn("register and link check:", d)
         self.assertIn(f"Kazpatent stages: as of each card's source date, latest {kz.isoformat()}", d)
         self.assertNotIn("Last registry check", d)
 
@@ -645,14 +656,18 @@ class StatusPanelTest(unittest.TestCase):
         import yaml
         m = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
         hub = m["hub"]
-        reg = max([hub["check_date"]] + [c["verified"] for c in m["copyrights"] if c.get("publish") is True])
+        ver = sorted({c["verified"].isoformat() for c in m["copyrights"] if c.get("publish") is True})
+        cr = ver[0] if len(ver) == 1 else f"{ver[0]} – {ver[-1]}"
+        lk = hub["check_date"].isoformat()
         kz = max(a["stage_as_of"] for a in m["applications"] if a.get("publish") is True).isoformat()
         en, ru, llm = (read(os.path.join(ROOT, f)) for f in ("README.md", "README.ru.md", "llms.txt"))
         for s in (en, llm):
-            self.assertIn(f"US Copyright register and link check: {reg.isoformat()}", s)
+            self.assertIn(f"US Copyright register checked {cr} · links checked {lk}", s.replace("\u00a0", " "))
+            self.assertNotIn("(links:", s)
             self.assertIn(f"Kazpatent stages: as of each card's source date, latest {kz}", s)
             self.assertIn("Stages are based on office documents and the applicants' Kazpatent cabinet", s)
-        self.assertIn(f"Проверка реестра US Copyright и ссылок: {reg.isoformat()}", ru)
+        self.assertIn(f"Реестр US Copyright проверен {cr} · ссылки проверены {lk}", ru.replace("\u00a0", " "))
+        self.assertNotIn("(ссылки:", ru)
         self.assertIn(f"Стадии в Казпатенте: на дату источника в каждой карточке, последняя {kz}", ru)
         self.assertIn("Стадии основаны на документах ведомства и кабинете заявителей в Казпатенте", ru)
         for s in (en, ru, llm):
@@ -825,7 +840,7 @@ class SourceReposTest(unittest.TestCase):
             for lang, must in (("en", ("not a patent application", "No patent application is documented")),
                                ("ru", ("не патентная заявка", "Патентная заявка по Body Food System не задокументирована"))):
                 page = files[self.bp.md("docs/copyrights/README", lang)]
-                sec = page.split(f'<a id="{c["id"]}"></a>', 1)[1].split("<a id=", 1)[0]
+                sec = page.split(f'<a id="{c["id"]}"></a>', 1)[1].split("<a id=", 1)[0].replace("\u00ad", "")   # soft hyphens (D2)
                 with self.subTest(c=c["id"], lang=lang):
                     rows = [ln for ln in sec.splitlines() if c["source_repo_url"] in ln]
                     self.assertEqual(len(rows), 1)
@@ -947,3 +962,73 @@ class PrivatePointerNoteTest(unittest.TestCase):
         self.assertIn("публичный репозиторий содержит только указатель (git-подмодуль) на закрытый модуль; его "
                       "содержимое не входит в публичный реестр", read(os.path.join(ROOT, "README.ru.md")))
 
+
+class VisualReview6Test(unittest.TestCase):
+    """visual-review-6: D1/D2 (no wide token in a card or copyright table), D3 (every registration drawn), D4 (prose
+    dates never split; two labelled check dates), D5 (one status-tile title on desktop and phone)."""
+
+    PAGES = [p for p in public_files() if p.endswith(".md") and "/docs/" in p.replace(os.sep, "/")] + [
+        os.path.join(ROOT, "README.md"), os.path.join(ROOT, "README.ru.md")]
+
+    def test_table_link_text_breaks(self):
+        """No visible token in a table row is longer than 40 characters without a break opportunity: link texts are
+        short ("external repository"); the url is only the href."""
+        for p in self.PAGES:
+            for ln in read_raw(p).splitlines():
+                if not ln.startswith("| "):
+                    continue
+                vis = re.sub(r"\]\([^)]*\)", "]", ln)                  # link targets are not shown
+                vis = re.sub(r"<wbr>", " ", vis)
+                vis = __import__("html").unescape(re.sub(r"<[^>]+>", " ", vis))
+                for tok in re.split(r"[\s\u00a0|]+", vis):
+                    with self.subTest(f=rel(p), tok=tok[:50]):
+                        self.assertLessEqual(len(tok), 40)
+
+    def test_source_link_href_is_root_and_text_is_short(self):
+        enabled, _, urls = source_repos()
+        if not enabled:
+            self.skipTest("source_repos disabled")
+        text = "".join(read_raw(p) for p in self.PAGES)
+        for u in urls:
+            self.assertRegex(text, r"\[(external repository|внешний репозиторий)\]\(" + re.escape(u) + r"\)")
+            self.assertNotIn(f"[{u.removeprefix('https://')}]", text)
+
+    def test_prose_dates_nonbreaking_but_machine_text_ascii(self):
+        for p in self.PAGES:
+            if "/docs/knowledge/" in p.replace(os.sep, "/"):
+                continue          # written by tools/build_knowledge.py (quotes kept in ASCII), not by build_pages
+            t = read_raw(p)
+            for ln in t.splitlines():
+                if ln.startswith("#"):
+                    self.assertNotIn("\u2011", ln, rel(p))           # headings: GitHub anchors stay ASCII
+            for m in re.finditer(r"\]\(([^)]*)\)|(?:src|srcset|href|alt)=\"([^\"]*)\"|`([^`]*)`|https?://\S+", t):
+                with self.subTest(f=rel(p), s=m.group(0)[:60]):
+                    self.assertNotIn("\u2011", m.group(0))
+            body = re.sub(r"<!--.*?-->|`[^`]*`|<code>.*?</code>|<[^>]*>|\]\([^)\s]*\)|https?://\S+", "", t, flags=re.S)
+            body = "\n".join(x for x in body.splitlines() if not x.startswith("#"))
+            with self.subTest(f=rel(p), kind="ascii date in prose"):
+                self.assertIsNone(re.search(r"(?<![\w/.#-])\d{4}-\d{2}-\d{2}(?![\w/-])", body))
+        for f in ("llms.txt", "metadata.yaml", "docs/data/registry.jsonld"):
+            self.assertNotIn("\u2011", read_raw(os.path.join(ROOT, f)), f)
+
+    def test_body_food_in_figures(self):
+        for n, must in (("link-map.en.svg", "US copyright record of a text work; no patent application documented"),
+                        ("link-map-mobile.en.svg", "US copyright record of a text work; no patent application documented"),
+                        ("link-map.ru.svg", "запись US Copyright о текстовом произведении; патентная заявка не задокументирована"),
+                        ("link-map-mobile.ru.svg", "запись US Copyright о текстовом произведении; патентная заявка не задокументирована")):
+            t = read(os.path.join(ROOT, "docs/assets/visuals", n))
+            body = " ".join(re.findall(r">([^<]+)</text>", t.split("</desc>", 1)[1])).replace("\u00a0", " ")
+            with self.subTest(f=n):
+                self.assertIn("TXu002116250", body)
+                self.assertIn(must, body)
+                self.assertNotIn(SURNAME, t.lower())
+
+    def test_status_tile_titles(self):
+        for lang, title in (("en", "Official public records"), ("ru", "Официальные публичные записи")):
+            for m in ("", "-mobile"):
+                t = read(os.path.join(ROOT, "docs/assets/visuals", f"status-panel{m}.{lang}.svg"))
+                body = " ".join(re.findall(r">([^<]+)</text>", t.split("</desc>", 1)[1]))
+                with self.subTest(lang=lang, m=m):
+                    self.assertIn(" ".join(title.split()[:2]), body.replace("\u00a0", " "))
+                    self.assertNotIn("(links:", t)
+                    self.assertNotIn("(ссылки:", t)
