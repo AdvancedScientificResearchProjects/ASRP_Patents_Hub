@@ -26,7 +26,7 @@ hub:
   status: Active                   # as of 2026-12-19
   visibility: public               # real GitHub visibility of THIS repo (opened by the owner)
   version: "2026.12"
-  check_date: 2026-12-19           # date of the last registry check (official copyright records, links); Kazpatent stages are as of each card's source date
+  check_date: 2026-12-19           # date of the last link check (official links of every page); the US Copyright register date shown is the latest of this and copyrights[].verified (tools/build_pages.py check_dates); Kazpatent stages are as of each card's source date
   build_date: 2026-12-20           # fixed date the age of each stage source is measured against (no wall-clock time in generated files)
   stale_after_days: 150            # a stage source older than this (vs build_date) gets an age line on its card
   organization: Advanced Scientific Research Projects LLC

@@ -633,7 +633,31 @@ class StatusPanelTest(unittest.TestCase):
             self.assertIn(a["stage_as_of"].isoformat(), d)
         self.assertIn(f"older than {hub['stale_after_days']} days: {old} of {len(act)}", d)
         self.assertIn(f"US Copyright: {us} registrations found in the register", d)
-        self.assertIn(f"Last registry check: {hub['check_date'].isoformat()}", d)
+        reg = max([hub["check_date"]] + [c["verified"] for c in m["copyrights"] if c.get("publish") is True])
+        kz = max(a["stage_as_of"] for a in apps)
+        self.assertIn(f"US Copyright register and link check: {reg.isoformat()}", d)
+        self.assertIn(f"Kazpatent stages: as of each card's source date, latest {kz.isoformat()}", d)
+        self.assertNotIn("Last registry check", d)
+
+    def test_readme_check_indicators(self):
+        """Two indicators, both computed from metadata: the US Copyright register + link check (latest of
+        hub.check_date and copyrights[].verified) and the Kazpatent stage dates (latest stage_as_of); RU in parallel."""
+        import yaml
+        m = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        hub = m["hub"]
+        reg = max([hub["check_date"]] + [c["verified"] for c in m["copyrights"] if c.get("publish") is True])
+        kz = max(a["stage_as_of"] for a in m["applications"] if a.get("publish") is True).isoformat()
+        en, ru, llm = (read(os.path.join(ROOT, f)) for f in ("README.md", "README.ru.md", "llms.txt"))
+        for s in (en, llm):
+            self.assertIn(f"US Copyright register and link check: {reg.isoformat()}", s)
+            self.assertIn(f"Kazpatent stages: as of each card's source date, latest {kz}", s)
+            self.assertIn("Stages are based on office documents and the applicants' Kazpatent cabinet", s)
+        self.assertIn(f"Проверка реестра US Copyright и ссылок: {reg.isoformat()}", ru)
+        self.assertIn(f"Стадии в Казпатенте: на дату источника в каждой карточке, последняя {kz}", ru)
+        self.assertIn("Стадии основаны на документах ведомства и кабинете заявителей в Казпатенте", ru)
+        for s in (en, ru, llm):
+            self.assertNotIn("Last registry check", s)
+            self.assertNotIn("Последняя проверка реестра", s)
 
     def test_found_vs_linked_count(self):
         """visual-review-5 W1: a registration without a record control number is 'found', but has no per-record link."""

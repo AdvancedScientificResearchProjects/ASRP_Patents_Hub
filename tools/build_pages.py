@@ -105,7 +105,8 @@ L = {
                   "latest {d} — {s} in substantive examination, {fo} at or past formal examination, {w} deemed withdrawn; "
                   "no decision documented. Applications by ASRP researchers, filed as individuals"),
         fig_status=("Registry status panel: filings by stage with their stage dates, grants documented, withdrawn, "
-                    "stage data older than {n} days, official records linked; last registry check {d}"),
+                    "stage data older than {n} days, official records linked; US Copyright register and link check {d}; "
+                    "Kazpatent stages as of each card's source date, latest {k}"),
         fig_map="Applications by stage: every filing on a five-station track, by family; withdrawn filing marked, stage date per filing",
         fig_app="{num}: stage track of the application (not a patent), as of {d}",
         fig_timeline="Filing timeline {start} to {end}: dated stage events of every filing, each mark labelled with its date; nothing after a filing's last dated source is confirmed",
@@ -118,6 +119,10 @@ L = {
         lk_wd="deemed withdrawn {d}", lk_checked="checked\u00a0{d}", lk_press="ASRP press archive",
         count_line="{n} patent applications · {f} families · {c} US copyright registrations · no grant is documented (as of each card's source date)",
         expected_fmt="{}",
+        chk_line="US Copyright register and link check: {d}{l}", chk_links=" (links: {d})",
+        kz_line="Kazpatent stages: as of each card's source date, latest {d}",
+        kz_basis=("Stages are based on office documents and the applicants' Kazpatent cabinet; no public Kazpatent "
+                  "register record is linked yet."),
         src_caveat="external; content not reviewed by ASRP; statuses there may be outdated; see the dated stage above",
         src_maint="maintained by {}",
         src_cp_caveat="external; content not reviewed by ASRP; dates there may differ from the official record, which wins",
@@ -180,7 +185,8 @@ L = {
                   "{fo}; считается отозванной: {w}; решений не задокументировано. Заявки исследователей ASRP, поданные "
                   "физическими лицами"),
         fig_status=("Панель статуса реестра: подачи по стадиям с датами стадий, задокументированные выдачи, отозванные, "
-                    "данные о стадии старше {n} дней, связанные официальные записи; последняя проверка реестра {d}"),
+                    "данные о стадии старше {n} дней, связанные официальные записи; проверка реестра US Copyright и "
+                    "ссылок {d}; стадии в Казпатенте — на дату источника в каждой карточке, последняя {k}"),
         fig_map="Заявки по стадиям: каждая подача на шкале из пяти станций, по семействам; отозванная отмечена, дата стадии у каждой подачи",
         fig_app="{num}: шкала стадий заявки (не патента) на {d}",
         fig_timeline="Хронология заявок {start} — {end}: датированные события стадий каждой подачи, у каждой отметки её дата; после последнего датированного источника подачи ничего не подтверждено",
@@ -193,6 +199,10 @@ L = {
         lk_wd="считается отозванной с\u00a0{d}", lk_checked="проверено\u00a0{d}", lk_press="архив прессы ASRP",
         count_line="патентных заявок: {n} · семейств: {f} · регистраций US Copyright: {c} · выдача не задокументирована (на дату источника в каждой карточке)",
         expected_fmt="{}",
+        chk_line="Проверка реестра US Copyright и ссылок: {d}{l}", chk_links=" (ссылки: {d})",
+        kz_line="Стадии в Казпатенте: на дату источника в каждой карточке, последняя {d}",
+        kz_basis=("Стадии основаны на документах ведомства и кабинете заявителей в Казпатенте; ссылок на публичные "
+                  "записи реестра Казпатента пока нет."),
         src_caveat="внешний ресурс; содержимое ASRP не проверяло; статусы там могут быть устаревшими; см. стадию с датой выше",
         src_maint="ведёт {}",
         src_cp_caveat="внешний ресурс; содержимое ASRP не проверяло; даты там могут расходиться с официальной записью, приоритет у неё",
@@ -234,6 +244,32 @@ def add_months(d: dt.date, n: int) -> dt.date:
         except ValueError:
             continue
     raise ValueError(d)
+
+
+def check_dates(meta: dict) -> dict:
+    """The two check indicators, from metadata only (never hardcoded):
+    reg   = latest of the link check (hub.check_date) and the per-record US Copyright register checks (copyrights[].verified);
+    links = hub.check_date (shown next to reg only when older);
+    kz    = latest Kazpatent stage date (applications[].stage_as_of of the public filings): stages are as of each card's
+            own source date, not of a registry check."""
+    hub = meta["hub"]
+    cps = [c for c in meta.get("copyrights") or [] if c.get("publish") is True]
+    apps = [a for a in meta.get("applications") or [] if a.get("publish") is True]
+    ver = sorted(c["verified"] for c in cps if c.get("verified"))
+    return dict(reg=max([hub["check_date"]] + ver), links=hub["check_date"], kz=max(a["stage_as_of"] for a in apps),
+                cp_first=ver[0] if ver else None, cp_last=ver[-1] if ver else None,
+                kz_linked=any(a.get("official_url") for a in apps if str(a.get("office", "")).startswith("kazpatent")))
+
+
+def check_lines(meta: dict, lang: str) -> list[str]:
+    """[register + link check, Kazpatent stages, basis of the stages] — README, llms.txt (EN) and the status figure."""
+    c, t = check_dates(meta), L[lang]
+    out = [t["chk_line"].format(d=c["reg"].isoformat(),
+                                l=t["chk_links"].format(d=c["links"].isoformat()) if c["links"] < c["reg"] else ""),
+           t["kz_line"].format(d=c["kz"].isoformat())]
+    if not c["kz_linked"]:
+        out.append(t["kz_basis"])
+    return out
 
 
 # ------------------------------------------------------------------ model
@@ -677,7 +713,9 @@ def landing(m, root, lang):
         "LINKMAP": "\n".join(p.figure("link-map", t["fig_link"])).strip(),
         "LINKTABLE": "\n".join(link_table(m, p, lang)),
         "STATUS": "\n".join(p.figure("status-panel", t["fig_status"].format(
-            d=hub["check_date"].isoformat(), n=hub["stale_after_days"]))).strip(),
+            d=check_dates(meta)["reg"].isoformat(), k=check_dates(meta)["kz"].isoformat(),
+            n=hub["stale_after_days"]))).strip(),
+        "CHECKS": "\n".join(f"- {x}" for x in check_lines(meta, lang)),
         "FRAMING": "\n".join(f"- {x}" for x in hub["framing_" + lang]),
         "TABLE": "\n".join(table),
         "PASSPORT": t["passport"].format(id=meta["id"], st=meta["status"], cl=meta["data_classification"],
@@ -685,8 +723,8 @@ def landing(m, root, lang):
         "ECOSYSTEM": "\n".join(f"- [{e['repo']}]({ORG}/{e['repo']}): {e['role_' + lang]}"
                                for e in hub.get("ecosystem", []) if e.get("public")),
         "DESCRIPTION": flat(hub["description_" + lang]),
-        "CHECK_DATE": hub["check_date"].isoformat(),
-        "LATEST_STAGE": max(a["stage_as_of"] for a in m["apps"]).isoformat(),
+        "CHECK_LINE": check_lines(meta, lang)[0],
+        "KZ_LINE": check_lines(meta, lang)[1],
         "SOURCE_NOTE": t["src_note"] if any(source_url(m, a) for a in m["apps"]) else "",
     }
     out = re.sub(r"\{\{(\w+)\}\}", lambda mm: str(vals[mm.group(1)]), tpl)
@@ -714,7 +752,7 @@ def jsonld(m) -> str:
     g = [org, {"@type": "Dataset", "@id": f"{HUB_URL}#hub", "name": en(hub["title_en"]), "alternateName": ru(hub["title_ru"]),
                "url": HUB_URL, "inLanguage": ["en", "ru"], "description": en(flat(hub["description_en"])),
                "publisher": {"@id": ROR}, "creator": {"@id": ROR}, "license": hub["license_url"], "usageInfo": notice,
-               "isAccessibleForFree": True, "version": str(hub["version"]), "dateModified": hub["check_date"].isoformat(),
+               "isAccessibleForFree": True, "version": str(hub["version"]), "dateModified": check_dates(m["meta"])["reg"].isoformat(),
                "keywords": [en(k) for k in hub["keywords_en"]] + [ru(k) for k in hub["keywords_ru"]],
                "comment": en(" ".join(hub["framing_en"]))}]
     for a in m["apps"]:
@@ -781,7 +819,7 @@ def jsonld(m) -> str:
 def llms(m) -> str:
     hub = m["hub"]
     o = [f"# {hub['title_en']}", "", f"> {flat(hub['description_en'])} Machine-readable data: {BLOB}/docs/data/registry.jsonld.",
-         "", "## Read first",
+         "", "## Checks"] + [f"- {x}" for x in check_lines(m["meta"], "en")] + ["", "## Read first",
          f"- [README]({BLOB}/README.md): overview and the list of applications (Russian: [README.ru.md]({BLOB}/README.ru.md))",
          f"- [Patent applications]({BLOB}/docs/applications/README.md): one card per application",
          f"- [US copyright registrations]({BLOB}/docs/copyrights/README.md): related registrations (not patents)",
