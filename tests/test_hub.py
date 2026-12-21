@@ -177,6 +177,24 @@ class CardsTest(unittest.TestCase):
                 self.assertRegex(t, r"\d{4}-\d{2}-\d{2}")
                 self.assertRegex(t, r"(?i)not confirmed after|не подтвержден\w*")
 
+    def test_every_stage_row_has_as_of_date_and_not_confirmed_after(self):
+        """Statuses are kept as recorded (owner, 2026-12-21): each published card's Stage row carries its stage_as_of date
+        and the entry's 'not confirmed after' sentence, in both languages."""
+        import yaml
+        meta = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        apps = [a for a in meta["applications"] if a.get("publish") is True]
+        self.assertGreaterEqual(len(apps), 7)
+        for a in apps:
+            for lang, sfx, word in (("en", "", r"(?i)not confirmed after"), ("ru", ".ru", r"не подтвержден\w*")):
+                with self.subTest(a=a["id"], lang=lang):
+                    nca = a["not_confirmed_after_" + lang]
+                    self.assertRegex(nca, word)
+                    self.assertRegex(nca, r"\d{4}-\d{2}-\d{2}")
+                    card = read(os.path.join(ROOT, "docs/applications", f"{a['id']}{sfx}.md"))
+                    row = [ln for ln in card.splitlines() if ln.startswith("| ") and nca in ln]
+                    self.assertEqual(len(row), 1)
+                    self.assertIn(a["stage_as_of"].isoformat(), card)
+
 
 class ArtFilingsTest(unittest.TestCase):
     """0592.1 and PCT/KZ2026/000010: two separate filings exactly as the documents show them; no ruling, no renumbering,
