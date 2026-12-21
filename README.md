@@ -69,7 +69,7 @@ Every stage is given with the date of its source and is **not confirmed after th
 
 <a id="status"></a>
 
-- US Copyright register and link check: 2026-12-21 (links: 2026-12-19)
+- US Copyright register and link check: 2026-12-21
 - Kazpatent stages: as of each card's source date, latest 2026-07-14
 - Stages are based on office documents and the applicants' Kazpatent cabinet; no public Kazpatent register record is linked yet.
 
@@ -77,7 +77,7 @@ Every stage is given with the date of its source and is **not confirmed after th
 
 <details><summary>Figure description: ASRP Patents Hub — registry status</summary>
 
-Registry status panel of the ASRP Patents Hub. Each value carries its own date and is not confirmed after it; applications, not patents. Filings by stage: Substantive exam: 3, stage as of 2026-07-14; Formal exam: 3, stage as of 2025-09-24 – 2026-07-14; Registration: 0 (+1 withdrawn), stage as of 2026-05-12. Grants documented: 0 (latest stage date 2026-07-14). Withdrawn: 1 (PCT/KZ2026/000010 (PCT): deemed withdrawn 2026-05-12). Stage data older than 150 days: 6 of 6 active filings, measured against the fixed build date 2026-12-20. Official public records: 0 Kazpatent linked; US Copyright: 3 registrations found in the register, per-record link for 2; checked 2026-12-19 – 2026-12-21. US Copyright register and link check: 2026-12-21 (links: 2026-12-19). Kazpatent stages: as of each card's source date, latest 2026-07-14.
+Registry status panel of the ASRP Patents Hub. Each value carries its own date and is not confirmed after it; applications, not patents. Filings by stage: Substantive exam: 3, stage as of 2026-07-14; Formal exam: 3, stage as of 2025-09-24 – 2026-07-14; Registration: 0 (+1 withdrawn), stage as of 2026-05-12. Grants documented: 0 (latest stage date 2026-07-14). Withdrawn: 1 (PCT/KZ2026/000010 (PCT): deemed withdrawn 2026-05-12). Stage data older than 150 days: 6 of 6 active filings, measured against the fixed build date 2026-12-21. Official public records: 0 Kazpatent linked; US Copyright: 3 registrations found in the register, per-record link for 2; checked 2026-12-19 – 2026-12-21. US Copyright register and link check: 2026-12-21. Kazpatent stages: as of each card's source date, latest 2026-07-14.
 
 </details>
 
@@ -91,7 +91,7 @@ Dates of filing, formal examination, withdrawal, office reply deadline and last 
 
 <details><summary>Figure description: Filing timeline</summary>
 
-Filing timeline, 2025-05 to 2026-12: dated stage events of 7 patent applications (not patents) by ASRP researchers, filed as individuals. Links checked 2026-12-19 (US Copyright register and Kazpatent stages: see the status panel); no event after a filing's last dated source is documented, and no decision to grant is documented for any filing. KZ 2025/1095.1 (FBHFS): filed 2025-11-08; formal examination passed 2026-03-18; stage per last dated source 2026-07-14: Substantive examination (formal examination passed 2026-03-18). KZ 2025/1096.1 (GFS): filed 2025-11-08; stage per last dated source 2026-07-14: Substantive examination. KZ 2025/1097.1 (Biophotonic optical system): filed 2025-11-08; stage per last dated source 2026-07-14: Substantive examination. KZ 2025/0592.1 (ASRP.art): filed 2025-06-20; formal examination passed 2025-09-17; stage per last dated source 2025-09-24: Formal examination passed 2025-09-17; later stage not confirmed. PCT/KZ2026/000010 (ASRP.art): filed 2026-03-07; deemed withdrawn 2026-05-12. KZ 2026/0347.1 (ASRP.drift): filed 2026-03-24; stage per last dated source 2026-07-14: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented; office reply deadline 2026-08-18 (passed, outcome not documented). KZ 2025/0914.1 (Inspira-X): filed 2025-09-20; formal examination passed 2025-12-11; stage per last dated source 2025-12-17: Formal examination passed 2025-12-11; the start of substantive examination is not documented.
+Filing timeline, 2025-05 to 2026-12: dated stage events of 7 patent applications (not patents) by ASRP researchers, filed as individuals. Links checked 2026-12-21 (US Copyright register and Kazpatent stages: see the status panel); no event after a filing's last dated source is documented, and no decision to grant is documented for any filing. KZ 2025/1095.1 (FBHFS): filed 2025-11-08; formal examination passed 2026-03-18; stage per last dated source 2026-07-14: Substantive examination (formal examination passed 2026-03-18). KZ 2025/1096.1 (GFS): filed 2025-11-08; stage per last dated source 2026-07-14: Substantive examination. KZ 2025/1097.1 (Biophotonic optical system): filed 2025-11-08; stage per last dated source 2026-07-14: Substantive examination. KZ 2025/0592.1 (ASRP.art): filed 2025-06-20; formal examination passed 2025-09-17; stage per last dated source 2025-09-24: Formal examination passed 2025-09-17; later stage not confirmed. PCT/KZ2026/000010 (ASRP.art): filed 2026-03-07; deemed withdrawn 2026-05-12. KZ 2026/0347.1 (ASRP.drift): filed 2026-03-24; stage per last dated source 2026-07-14: Formal examination; the office's reply deadline of 2026-08-18 has passed, and the outcome is not documented; office reply deadline 2026-08-18 (passed, outcome not documented). KZ 2025/0914.1 (Inspira-X): filed 2025-09-20; formal examination passed 2025-12-11; stage per last dated source 2025-12-17: Formal examination passed 2025-12-11; the start of substantive examination is not documented.
 
 </details>
 
@@ -169,7 +169,7 @@ Text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/`: MIT ([`LICENSE-CODE`
 
 <a id="disclaimer"></a>
 
-This repository is a **registry of patent applications**, not a patent register and not legal advice: it lists filings and their documented stages and does not assess them. **An application is not a patent**; no grant is documented for any filing listed here. None of the described systems is a certified or registered medical device, and **nothing here is medical advice**. The applications were filed by ASRP researchers as individuals; **no assignment to the company is documented** (as of 2026-06-06). Every stage is given as of the date of its source and is not confirmed after that date. US Copyright register and link check: 2026-12-21 (links: 2026-12-19). Kazpatent stages: as of each card's source date, latest 2026-07-14.
+This repository is a **registry of patent applications**, not a patent register and not legal advice: it lists filings and their documented stages and does not assess them. **An application is not a patent**; no grant is documented for any filing listed here. None of the described systems is a certified or registered medical device, and **nothing here is medical advice**. The applications were filed by ASRP researchers as individuals; **no assignment to the company is documented** (as of 2026-06-06). Every stage is given as of the date of its source and is not confirmed after that date. US Copyright register and link check: 2026-12-21. Kazpatent stages: as of each card's source date, latest 2026-07-14.
 
 ---
 
