@@ -905,3 +905,24 @@ class InferredNumberTest(unittest.TestCase):
             with self.subTest(f=f):
                 self.assertNotIn("KZ 413554 was its incoming", s)
                 self.assertNotIn("KZ 413554 — её входящий", s)
+
+
+class OneNamePerSubjectTest(unittest.TestCase):
+    """FBHFS and GFS: one main name + one abbreviation, the same abbreviation in EN and RU (post-open audit P2a).
+    The official Russian title (as filed) is shown separately and is not changed."""
+
+    def test_names(self):
+        import yaml
+        m = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        fams = {f["id"]: f for f in m["families"]}
+        for fid, ab in (("fbhfs", "FBHFS"), ("gfs", "GFS")):
+            f = fams[fid]
+            self.assertTrue(f["name_en"].endswith(f"({ab})") and f["name_ru"].endswith(f"({ab})"), fid)
+            for a in m["applications"]:
+                if a["family"] == fid:
+                    self.assertEqual(a["short_en"], ab)
+                    self.assertEqual(a["short_ru"], ab)
+                    self.assertIn(f"({ab})", a["title_official_ru"])
+        text = "".join(read(p) for p in public_files())
+        for old in ("ФБСГП", "ГСП (GFS)", "Fractal biomedical system of hyperbolic fields"):
+            self.assertNotIn(old, text)

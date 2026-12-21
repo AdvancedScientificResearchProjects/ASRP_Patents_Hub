@@ -28,7 +28,7 @@ Applications by stage. Stage date per filing (right column; latest 2026-07-14); 
 
 | Application · filed | Stage (as of) |
 |---|---|
-| [KZ 2025/1095.1](kz-2025-1095-1.md)<br>Fractal biomedical system of hyperbolic fields (FBHFS) (translation, not an official title)<br>filed 2025‑11‑08 | Substantive examination (formal examination passed 2026‑03‑18)<br>as of 2026‑07‑14 |
+| [KZ 2025/1095.1](kz-2025-1095-1.md)<br>Fractal Biomedical Hyperbolic Field System (FBHFS) (translation, not an official title)<br>filed 2025‑11‑08 | Substantive examination (formal examination passed 2026‑03‑18)<br>as of 2026‑07‑14 |
 
 <a id="gfs"></a>
 

@@ -142,9 +142,11 @@ offices:
 families:
   # names: ASRP_Research_Hub metadata.yaml patents[] (:629-677) and studies[] titles
   - id: fbhfs
+    # one main name + one abbreviation, the same abbreviation in EN and RU (as in the official title: "... (FBHFS)")
     name_en: Fractal Biomedical Hyperbolic Field System (FBHFS)
-    name_ru: Фрактальная биомедицинская система гиперболических полей (ФБСГП)
+    name_ru: Фрактальная биомедицинская система гиперболических полей (FBHFS)
   - id: gfs
+    # one main name + one abbreviation, the same in EN and RU (as in the official title: "... (GFS)")
     name_en: Global Forecasting System (GFS)
     name_ru: Глобальная система прогнозирования (GFS)
   - id: biophotonic
@@ -202,9 +204,9 @@ applications:
     state: pending
     title_official_ru: ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ (FBHFS)
     # source: cabinet 2026-07-14
-    title_en: Fractal biomedical system of hyperbolic fields (FBHFS)   # faithful translation, not an official title
+    title_en: Fractal Biomedical Hyperbolic Field System (FBHFS)   # translation, not an official title; the same wording as the main name (family name_en), so the subject has one EN name
     short_en: FBHFS
-    short_ru: ФБСГП
+    short_ru: FBHFS                  # the abbreviation of the official title; one abbreviation in EN and RU
     filing_date: 2025-11-08
     filing_date_source: office letter (notice of 2026-05-18)   # source: fact fbhfs-patent.filed-2025-11-08
     filing_date_cabinet: 2025-11-07                             # source: cabinet 2026-07-14; fact kazpatent.filing-dates-cabinet-vs-office
@@ -261,7 +263,7 @@ applications:
     # source: cabinet 2026-07-14
     title_en: Global Forecasting System (GFS)
     short_en: GFS
-    short_ru: ГСП (GFS)              # as ASRP_Research_Hub patents.name_ru
+    short_ru: GFS                    # the abbreviation of the official title; one abbreviation in EN and RU
     filing_date: 2025-11-08
     filing_date_source: office letters and applicant correspondence   # source: fact gfs-patent.refiled-2025-11-08
     filing_date_cabinet: 2025-11-07                                   # source: cabinet 2026-07-14
