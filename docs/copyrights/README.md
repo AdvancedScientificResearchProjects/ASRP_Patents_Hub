@@ -36,7 +36,9 @@ Registrations with the U.S. Copyright Office related to the application families
 | Registration date | 2018-09-08 |
 | Claimant | an individual (name not copied) |
 | Related application family | none: no patent application is confirmed for this work |
-| Official record | [U.S. Copyright Public Records: search the register for TXu002116250 (control number 30445851)](https://publicrecords.copyright.gov/) — checked in the official register on 2026-12-19 |
+| Official record | [U.S. Copyright Public Records: search the register for TXu002116250 (control number 30445851)](https://publicrecords.copyright.gov/) — checked in the official register on 2026-12-21 |
+| Note | Copyright record of a text work, not a patent and not a patent application. No patent application is documented for Body Food System (as of 2026-12-21; not confirmed after). The external repository linked here is named “Patent”; the registration documented for this work is this copyright record. |
+| External repository (named “Patent” by its owner; holds this copyright record; not maintained by ASRP) | [github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) — external; content not reviewed by ASRP; dates there may differ from the official record, which wins |
 
 <a id="vau001586295"></a>
 

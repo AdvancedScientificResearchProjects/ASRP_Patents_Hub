@@ -160,8 +160,9 @@ families:
   - id: body-food-system
     name_en: Body Food System (BFS)
     name_ru: Body Food System (BFS)
-    # An applicant's external repository exists for this family, but it has no public application entry here (filing not
-    # documented), so no source_repo_url is set and no link is rendered.
+    # No patent application is documented for this family (fact body-food-system.no-filing-documented, open): it has no
+    # application entry. Its only documented record is the US copyright registration TXu002116250 (copyrights below),
+    # which carries the external repository link (copyrights[].source_repo_url).
 
 # External source-document repositories / Внешние репозитории с исходными документами (prepared 2026-12-21; owner decision).
 # Per application `source_repo_url` = ROOT url of an applicant's own public GitHub repository (never a file path).
@@ -172,6 +173,9 @@ source_repos:
   enabled: true
   label_en: "Source documents (external repository of an applicant; not maintained by ASRP)"
   label_ru: "Исходные документы (внешний репозиторий заявителя; ASRP его не ведёт)"
+  # the same mechanism on a US copyright record (copyrights[].source_repo_url): the repository holds the record of a work
+  label_copyright_en: "External repository (named “Patent” by its owner; holds this copyright record; not maintained by ASRP)"
+  label_copyright_ru: "Внешний репозиторий (владелец назвал его «Patent»; в нём эта запись об авторском праве; ASRP его не ведёт)"
   # set to the maintainer's display name only if the owner confirms naming them; null = no person is named anywhere
   maintainer_display: null
 
@@ -596,9 +600,20 @@ copyrights:
     related_family: body-food-system
     official_url: https://publicrecords.copyright.gov/
     official_record: "30445851"
-    verified: 2026-12-19
-    # source: U.S. Copyright Public Records (search, 2026-12-19); facts copyright-txu002116250.registration,
-    #   body-food-system.public-record-30445851; no patent application is documented: fact body-food-system.no-filing-documented
+    verified: 2026-12-21
+    # source: U.S. Copyright Public Records API (simple_search_dsl, keyword TXu002116250, 2026-12-21): 1 hit, "Body Food
+    #   System.", text, registration date 2018-09-08 (effective date), control number 30445851; facts
+    #   copyright-txu002116250.registration, body-food-system.us-copyright-2018-09-08, body-food-system.public-record-30445851
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent   # repo ROOT only; rendered only when source_repos.enabled
+    note_en: >-
+      Copyright record of a text work, not a patent and not a patent application. No patent application is documented for
+      Body Food System (as of 2026-12-21; not confirmed after). The external repository linked here is named “Patent”; the
+      registration documented for this work is this copyright record.
+    note_ru: >-
+      Запись об авторском праве на текстовое произведение, а не патент и не патентная заявка. Патентная заявка по Body
+      Food System не задокументирована (на 2026-12-21; позже не подтверждено). Внешний репозиторий по ссылке назван
+      «Patent»; задокументированная регистрация этого произведения — данная запись об авторском праве.
+    # source: facts body-food-system.no-filing-documented (open), body-food-system.c27-application (open)
   - id: vau001586295
     publish: yes
     number: VAu001586295

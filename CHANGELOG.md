@@ -11,6 +11,9 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 ### Changed
 - Repository renamed to `ASRP_Patents_Hub` (formerly asrp.patents-hub, 2026-12-21): URLs, passport id, JSON-LD
   `@id`s, CITATION.cff, `.asrp/project.yaml`, llms.txt, LICENSE/NOTICE and agent guides use the new name.
+- Body Food System shown as what it is: US copyright record TXu002116250 of a text work (re-checked in the official
+  register 2026-12-21), not a patent application; no patent application is documented. Its external repository is
+  linked by root url through `source_repos`, with that caveat. llms.txt lists the copyright records.
 
 ## [2026-12-19]
 

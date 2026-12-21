@@ -427,7 +427,19 @@
    "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/NOTICE",
    "comment": {
     "@language": "en",
-    "@value": "Registered with the U.S. Copyright Office on 2018-09-08 (registration date). Search the register (https://publicrecords.copyright.gov/) for TXu002116250. Not covered by the hub licence (CC BY 4.0): see NOTICE. The registered work is not in this repository."
+    "@value": "Registered with the U.S. Copyright Office on 2018-09-08 (registration date). Search the register (https://publicrecords.copyright.gov/) for TXu002116250. Not covered by the hub licence (CC BY 4.0): see NOTICE. The registered work is not in this repository. Copyright record of a text work, not a patent and not a patent application. No patent application is documented for Body Food System (as of 2026-12-21; not confirmed after). The external repository linked here is named “Patent”; the registration documented for this work is this copyright record."
+   },
+   "subjectOf": {
+    "@type": "CreativeWork",
+    "url": "https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent",
+    "name": {
+     "@language": "en",
+     "@value": "External repository (named “Patent” by its owner; holds this copyright record; not maintained by ASRP)"
+    },
+    "disambiguatingDescription": {
+     "@language": "en",
+     "@value": "External; content not reviewed by ASRP; dates there may differ from the official record, which wins."
+    }
    }
   },
   {
@@ -448,7 +460,7 @@
    "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/NOTICE",
    "comment": {
     "@language": "en",
-    "@value": "Registered with the U.S. Copyright Office on 2026-01-04 (registration date). Search the register (https://publicrecords.copyright.gov/) for VAu001586295. Not covered by the hub licence (CC BY 4.0): see NOTICE. The registered work is not in this repository."
+    "@value": "Registered with the U.S. Copyright Office on 2026-01-04 (registration date). Search the register (https://publicrecords.copyright.gov/) for VAu001586295. Not covered by the hub licence (CC BY 4.0): see NOTICE. The registered work is not in this repository. Registered by the company as a work; it is not a patent application. The related applications were filed by ASRP researchers as individuals."
    }
   }
  ]

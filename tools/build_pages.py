@@ -120,6 +120,7 @@ L = {
         expected_fmt="{}",
         src_caveat="external; content not reviewed by ASRP; statuses there may be outdated; see the dated stage above",
         src_maint="maintained by {}",
+        src_cp_caveat="external; content not reviewed by ASRP; dates there may differ from the official record, which wins",
         src_note=(" Application cards link to an applicant's external repository of source documents: it is not maintained by "
                   "ASRP, its content is not reviewed here, and statuses there may be outdated; the dated stage on each "
                   "card wins."),
@@ -194,6 +195,7 @@ L = {
         expected_fmt="{}",
         src_caveat="внешний ресурс; содержимое ASRP не проверяло; статусы там могут быть устаревшими; см. стадию с датой выше",
         src_maint="ведёт {}",
+        src_cp_caveat="внешний ресурс; содержимое ASRP не проверяло; даты там могут расходиться с официальной записью, приоритет у неё",
         src_note=(" Карточки заявок ссылаются на внешний репозиторий заявителя с исходными документами: ASRP его не "
                   "ведёт, его содержимое здесь не проверялось, статусы там могут быть устаревшими; приоритет у стадии с "
                   "датой в карточке."),
@@ -263,6 +265,10 @@ def load_model(root: Path) -> dict:
         u = a.get("source_repo_url")
         if u and not SRC_ROOT.fullmatch(u):
             sys.exit(f"build_pages: application {a['id']!r}: source_repo_url must be a repository ROOT url: {u}")
+    for c in cps:
+        u = c.get("source_repo_url")
+        if u and not SRC_ROOT.fullmatch(u):
+            sys.exit(f"build_pages: copyright {c['id']!r}: source_repo_url must be a repository ROOT url: {u}")
     return {"src": src, "meta": meta, "hub": meta["hub"], "fams": [f for f in fams.values() if f["apps"]], "allfams": fams,
             "apps": order, "cps": cps, "rh": meta.get("research_hub") or {}}
 
@@ -376,6 +382,15 @@ def source_row(m, a, lang):
     t, who = L[lang], m["src"].get("maintainer_display")
     val = f"[{u.removeprefix('https://')}]({u}) — {t['src_caveat']}" + (f"; {t['src_maint'].format(who)}" if who else "")
     return (m["src"]["label_" + lang], val)
+
+
+def cp_source_row(m, c, lang):
+    """(label, value) of a copyright record's external-repository row, or None when disabled or no url."""
+    u = source_url(m, c)
+    if not u:
+        return None
+    t = L[lang]
+    return (m["src"]["label_copyright_" + lang], f"[{u.removeprefix('https://')}]({u}) — {t['src_cp_caveat']}")
 
 
 def press_link(x, lang) -> str:
@@ -578,8 +593,8 @@ def cps_page(m, root, lang):
             (t["cp_record"], f"[{rec}]({c['official_url']}) — " + (c.get("verified_note_" + lang)
                               or t['cp_verified'].format(c['verified'].isoformat()))
              if c.get("official_url") else t["none"]),
-            (t["cp_note"], c.get("note_" + lang)),
-        ])
+            (t["cp_note"], flat(c["note_" + lang]) if c.get("note_" + lang) else None),
+        ] + [r for r in [cp_source_row(m, c, lang)] if r])
     o += p.foot(up=("docs/README", t["docs"]))
     return p.path, o
 
@@ -754,7 +769,11 @@ def jsonld(m) -> str:
              "isPartOf": {"@id": f"{HUB_URL}#hub"}, "usageInfo": notice,
              "comment": en(f"Registered with the U.S. Copyright Office on {c['date'].isoformat()} (registration date). "
                            f"Search the register ({c['official_url']}) for {c['number']}.{excluded} The registered work is "
-                           "not in this repository.")}
+                           "not in this repository." + (f" {flat(c['note_en'])}" if c.get("note_en") else ""))}
+        if source_url(m, c):
+            n["subjectOf"] = {"@type": "CreativeWork", "url": source_url(m, c), "name": en(m["src"]["label_copyright_en"]),
+                              "disambiguatingDescription": en("External; content not reviewed by ASRP; dates there may "
+                                                              "differ from the official record, which wins.")}
         g.append(n)
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False, indent=1)
 
@@ -779,6 +798,16 @@ def llms(m) -> str:
             line += (" Source" if line.endswith(".") else "; source") + (
                 " documents (external repository of an applicant; not maintained or reviewed by ASRP; statuses there "
                 f"may be outdated): {source_url(m, a)}")
+        o.append(line)
+    o += ["", "## US copyright registrations (works, not patents)"]
+    for c in m["cps"]:
+        line = (f"- [{c['number']}]({BLOB}/docs/copyrights/README.md#{c['id']}): {c['title_official']}; "
+                f"{c.get('work_type_en')}; registered {c['date'].isoformat()}")
+        if c.get("note_en"):
+            line += f". {flat(c['note_en'])}"
+        if source_url(m, c):
+            line += (" External repository (holds this copyright record; not maintained or reviewed by ASRP; dates there "
+                     f"may differ from the official record): {source_url(m, c)}")
         o.append(line)
     o += ["", "## ASRP ecosystem"]
     o += [f"- [{e['repo']}]({ORG}/{e['repo']}): {e['role_en']}" + (

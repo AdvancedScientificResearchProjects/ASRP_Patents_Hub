@@ -52,7 +52,8 @@ def source_repos():
     import yaml
     meta = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
     sr = meta.get("source_repos") or {}
-    urls = {a["source_repo_url"] for a in meta["applications"] if a.get("publish") is True and a.get("source_repo_url")}
+    urls = {a["source_repo_url"] for a in meta["applications"] + (meta.get("copyrights") or [])
+            if a.get("publish") is True and a.get("source_repo_url")}
     return sr.get("enabled") is True, sr.get("maintainer_display"), urls
 
 
@@ -709,7 +710,7 @@ class SourceReposTest(unittest.TestCase):
 
     def test_enabled_renders_root_links_with_label(self):
         m, files = self.render(True)
-        urls = {a["source_repo_url"] for a in m["apps"] if a.get("source_repo_url")}
+        urls = {a["source_repo_url"] for a in m["apps"] + m["cps"] if a.get("source_repo_url")}
         for a in m["apps"]:
             for lang in ("en", "ru"):
                 card = files[self.bp.md(f"docs/applications/{a['id']}", lang)]
@@ -729,13 +730,36 @@ class SourceReposTest(unittest.TestCase):
                 self.assertNotIn(SURNAME, strip_allowed(v, urls).lower())
         graph = json.loads(files["docs/data/registry.jsonld"])["@graph"]
         subj = [n["subjectOf"] for n in graph if "subjectOf" in n]
-        self.assertEqual(len(subj), len([a for a in m["apps"] if a.get("source_repo_url")]))
+        self.assertEqual(len(subj), len([a for a in m["apps"] + m["cps"] if a.get("source_repo_url")]))
         for x in subj:
             self.assertEqual(set(x), {"@type", "url", "name", "disambiguatingDescription"})   # no owner/creator/org
             self.assertIn(x["url"], urls)
         self.assertTrue(all(u in files["llms.txt"] for u in urls))
         for name in ("README.md", "README.ru.md"):
             self.assertIn(self.bp.L["en" if name == "README.md" else "ru"]["src_note"].strip(), files[name])
+
+    def test_copyright_record_with_repo_says_not_an_application(self):
+        """Body Food System: a US copyright record of a text work; the external repo is named 'Patent', but no patent
+        application is documented. The row and the note say so on both languages; no person, no company ownership."""
+        m, files = self.render(True)
+        cps = [c for c in m["cps"] if c.get("source_repo_url")]
+        self.assertTrue(cps)
+        for c in cps:
+            self.assertRegex(c["source_repo_url"], "^" + self.ROOT_URL.pattern + "$")
+            self.assertEqual(c["claimant"], "individual")
+            for lang, must in (("en", ("not a patent application", "No patent application is documented")),
+                               ("ru", ("не патентная заявка", "Патентная заявка по Body Food System не задокументирована"))):
+                page = files[self.bp.md("docs/copyrights/README", lang)]
+                sec = page.split(f'<a id="{c["id"]}"></a>', 1)[1].split("<a id=", 1)[0]
+                with self.subTest(c=c["id"], lang=lang):
+                    rows = [ln for ln in sec.splitlines() if c["source_repo_url"] in ln]
+                    self.assertEqual(len(rows), 1)
+                    self.assertIn(m["src"]["label_copyright_" + lang], rows[0])
+                    for w in must:
+                        self.assertIn(w, sec)
+                    self.assertNotIn("ASRP owns", sec)
+        _, off = self.render(False)
+        self.assertNotIn(HANDLE, off[self.bp.md("docs/copyrights/README", "en")].lower())
 
     def test_maintainer_named_only_when_set(self):
         _, files = self.render(True, who="Test Maintainer")

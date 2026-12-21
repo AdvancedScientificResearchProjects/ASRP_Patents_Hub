@@ -11,7 +11,8 @@ Rules:
   4. Closed-link guard (always an error): a link to a private ASRP repository (metadata.yaml ecosystem entries with
      public: false, and the names in tools/closed-repos.local.txt) or to a personal GitHub account's repositories.
      Sole exception: while metadata.yaml source_repos.enabled is true, the exact repository ROOT urls given as
-     applications[].source_repo_url (an applicant's external repository); any other path in that account is an error.
+     applications[].source_repo_url or copyrights[].source_repo_url (external repository); any other path in that
+     account is an error.
   5. External URLs are listed with --list; --online also requests each one (HEAD, then GET) and reports failures.
 
     python3 tools/check_links.py [--list] [--online]     # exit 1 on any error
@@ -95,7 +96,8 @@ def main() -> int:
     a = ap.parse_args()
     meta = yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))
     closed = CLOSED | {e["repo"].lower() for e in meta["hub"].get("ecosystem", []) if not e.get("public")}
-    allowed = ({x["source_repo_url"] for x in meta["applications"] if x.get("publish") is True and x.get("source_repo_url")}
+    allowed = ({x["source_repo_url"] for x in meta["applications"] + (meta.get("copyrights") or [])
+                if x.get("publish") is True and x.get("source_repo_url")}
                if (meta.get("source_repos") or {}).get("enabled") is True else set())
 
     top = ["README.md", "README.ru.md", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "CONTRIBUTING.ru.md",
