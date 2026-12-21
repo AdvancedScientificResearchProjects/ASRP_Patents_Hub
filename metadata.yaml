@@ -6,7 +6,9 @@ schema: asrp.patents_hub/1
 # Schema v1, modelled on asrp.research_hub/2 (ASRP_Research_Hub metadata.yaml).
 # One entry per FILING (national and PCT are separate entries joined by `family`). The application NUMBER is the primary
 # key. Incoming (вх.) numbers are office-internal and are not published here; the one exception is KZ 413554, which
-# ASRP_Research_Hub already shows as an anchor (`aliases_public`).
+# ASRP_Research_Hub already shows as an anchor. Its identity with KZ 2026/0347.1 is INFERRED, so it is never an identifier
+# or alias: it sits in `inferred_numbers` (card row "Incoming number (inferred equivalence)", JSON-LD PropertyValue).
+# `aliases_public` = other public numbers CONFIRMED by a document to be the same application (none so far).
 # Every fact carries `# source:` = a dated office document, the Kazpatent cabinet record of 2026-07-14, a plain fact id
 # of the ASRP fact base, or a public registry file:line.
 #   "cabinet" = the Kazpatent applicant-cabinet record as of 2026-07-14; its stage dates are sync dates and its "filing
@@ -476,7 +478,12 @@ applications:
     family: drift
     publish: yes
     number: KZ 2026/0347.1
-    aliases_public: [KZ 413554]      # incoming number already public on ASRP_Research_Hub (anchor kz-413554)
+    aliases_public: []               # no other number is confirmed by a document to be this application
+    inferred_numbers:                # identity INFERRED, not documented: never an identifier or alias
+      - value: KZ 413554             # incoming number already public on ASRP_Research_Hub (anchor kz-413554)
+        kind: incoming
+        basis_en: identity inferred from date and title; no single document shows both numbers
+        basis_ru: тождество выведено из даты и названия; ни один документ не показывает оба номера
     # source: facts drift-patent.c1-413554, drift-patent.renumbering-413554; asrp.research-hub/metadata.yaml:628-632
     office: kazpatent
     kind: national
@@ -503,8 +510,8 @@ applications:
     not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     official_url: null
     source_repo_url: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent   # repo ROOT only; rendered only when source_repos.enabled
-    number_history_en: Treated as one application (inferred). KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
-    number_history_ru: Рассматривается как одна заявка (вывод). KZ 413554 — её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.
+    number_history_en: Treated as one application (inferred). KZ 413554 is taken to be its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
+    number_history_ru: Рассматривается как одна заявка (вывод). KZ 413554 принимается за её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.
     # source: fact drift-patent.renumbering-413554
     medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
     medical_disclaimer_ru: Не сертифицированное и не зарегистрированное медицинское изделие; регуляторное одобрение и клиническая валидация не задокументированы. Ничто здесь не является медицинской рекомендацией.

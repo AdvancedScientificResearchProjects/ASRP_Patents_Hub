@@ -310,8 +310,7 @@
    "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2026-0347-1.md",
    "identifier": [
-    "KZ 2026/0347.1",
-    "KZ 413554"
+    "KZ 2026/0347.1"
    ],
    "name": {
     "@language": "ru",
@@ -333,6 +332,14 @@
     {
      "@language": "en",
      "@value": "Platform of neurointegrative isomorphic resonance for resonant integrative functional transcommunication (translation, not official)"
+    }
+   ],
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "inferred number equivalence (incoming number)",
+     "value": "KZ 413554",
+     "description": "identity inferred from date and title; no single document shows both numbers"
     }
    ],
    "sameAs": [

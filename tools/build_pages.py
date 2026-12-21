@@ -64,7 +64,8 @@ L = {
         family="Family", filed="Filing date", filed_cab="the Kazpatent cabinet lists {d}, which is not the filing date",
         stage="Stage", stage_src="Stage source", status_src="per {src} as of {d}; not confirmed after that date",
         official="Official public record", hist="Number history", aliases="Other public number",
-        aliases_note="incoming (pre-registration) number of the same application, not a patent number",
+        aliases_note="confirmed number of the same application, not a patent number",
+        inferred={"incoming": "Incoming number (inferred equivalence)"}, inferred_note="not a patent number",
         none="none", links="Links", rh_studies="Studies linked in ASRP_Research_Hub (navigation, not evidence)",
         rh_status="status in ASRP_Research_Hub (as of {d}): {s}",
         rh_line="Research line linked in ASRP_Research_Hub", rh_entry="Entry in ASRP_Research_Hub",
@@ -144,7 +145,8 @@ L = {
         family="Семейство", filed="Дата подачи", filed_cab="кабинет Казпатента показывает {d}, это не дата подачи",
         stage="Стадия", stage_src="Источник стадии", status_src="по источнику «{src}» на {d}; после этой даты не подтверждено",
         official="Официальная публичная запись", hist="История номера", aliases="Другой публичный номер",
-        aliases_note="входящий (допрегистрационный) номер той же заявки, а не номер патента",
+        aliases_note="подтверждённый номер той же заявки, а не номер патента",
+        inferred={"incoming": "Входящий номер (выведенное соответствие)"}, inferred_note="не номер патента",
         none="нет", links="Ссылки", rh_studies="Связанные исследования в ASRP_Research_Hub (навигация, не доказательство)",
         rh_status="статус в ASRP_Research_Hub (на {d}): {s}",
         rh_line="Связанная исследовательская линия в ASRP_Research_Hub", rh_entry="Запись в ASRP_Research_Hub",
@@ -509,6 +511,8 @@ def app_page(m, root, a, lang, prev, nxt):
         title_off = t["title_none"]
     o += p.facts([
         (t["number"], f"`{a['number']}`"),
+        *[(t["inferred"][x["kind"]], f"`{x['value']}` — {x['basis_' + lang]}; {t['inferred_note']}")
+          for x in a.get("inferred_numbers") or []],
         (t["title_off"], title_off),
         (t.get("title_work_row"), f"{a['title_ru_working']} ({t['title_work']})" if a.get("title_ru_working") else None),
         (t["title_en"], title_en),
@@ -777,13 +781,18 @@ def jsonld(m) -> str:
                 comment += " " + flat(a[k])
         comment += " " + hub["framing_en"][2] + excluded
         n = {"@type": "CreativeWork", "@id": f"{BLOB}/docs/applications/{a['id']}.md",
-             "identifier": [a["number"]] + list(a.get("aliases_public") or []),
+             "identifier": [a["number"]] + list(a.get("aliases_public") or []),   # confirmed numbers only
              "name": name, "disambiguatingDescription": en("Patent application (not a granted patent)." + (
                  f" {a['title_official_note_en']}." if a.get("title_official_note_en") else "")),
              "isPartOf": {"@id": f"{HUB_URL}#hub"}, "usageInfo": notice,
              "comment": en(comment)}
         if alt:
             n["alternateName"] = alt
+        # an INFERRED number equivalence is never an identifier or alternateName: a PropertyValue that says so
+        inf = [{"@type": "PropertyValue", "name": f"inferred number equivalence ({x['kind']} number)", "value": x["value"],
+                "description": x["basis_en"]} for x in a.get("inferred_numbers") or []]
+        if inf:
+            n["additionalProperty"] = inf
         # sameAs: the research hub's node for the same application (its @id and alias anchors), so the graphs join;
         # only when the hub entry IS this application (the PCT filing is a note on the national entry there, not a node).
         same = []

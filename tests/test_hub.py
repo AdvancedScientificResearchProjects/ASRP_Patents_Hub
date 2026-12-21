@@ -864,3 +864,44 @@ class LinkMapHeadingTest(unittest.TestCase):
                 self.assertIn(title, s)
                 self.assertNotIn("Inventions, studies and records", s)
                 self.assertNotIn("Изобретения, исследования и записи", s)
+
+
+class InferredNumberTest(unittest.TestCase):
+    """KZ 413554 = KZ 2026/0347.1 is INFERRED (no single document shows both numbers): never an identifier or alias.
+    Anchors of the research hub's entry (sameAs ...#kz-413554) are navigation and stay."""
+
+    def test_jsonld_property_value_not_identifier(self):
+        g = json.loads(read(os.path.join(ROOT, "docs/data/registry.jsonld")))["@graph"]
+        for n in g:
+            for k in ("identifier", "alternateName", "name"):
+                with self.subTest(id=n.get("@id"), k=k):
+                    self.assertNotIn("413554", json.dumps(n.get(k), ensure_ascii=False))
+        drift = next(n for n in g if n.get("@id", "").endswith("/kz-2026-0347-1.md"))
+        self.assertEqual(drift["identifier"], ["KZ 2026/0347.1"])
+        pv = drift["additionalProperty"]
+        self.assertEqual(len(pv), 1)
+        self.assertEqual(pv[0]["@type"], "PropertyValue")
+        self.assertEqual(pv[0]["name"], "inferred number equivalence (incoming number)")
+        self.assertEqual(pv[0]["value"], "KZ 413554")
+        self.assertIn("no single document shows both numbers", pv[0]["description"])
+        self.assertIn("inferred", pv[0]["description"])
+
+    def test_card_row_and_figures(self):
+        en = read(os.path.join(ROOT, "docs/applications/kz-2026-0347-1.md"))
+        ru = read(os.path.join(ROOT, "docs/applications/kz-2026-0347-1.ru.md"))
+        self.assertIn("| Incoming number (inferred equivalence) | `KZ 413554` —", en)
+        self.assertIn("| Входящий номер (выведенное соответствие) | `KZ 413554` —", ru)
+        for s in (en, ru):
+            self.assertNotIn("Other public number", s)
+            self.assertNotIn("Другой публичный номер", s)
+        for f in ("app-kz-2026-0347-1.en.svg", "app-kz-2026-0347-1-mobile.en.svg"):
+            self.assertIn("(inferred equivalence)", read(os.path.join(ROOT, "docs/assets/visuals", f)))
+        for f in ("app-kz-2026-0347-1.ru.svg", "app-kz-2026-0347-1-mobile.ru.svg"):
+            self.assertIn("(выведенное соответствие)", read(os.path.join(ROOT, "docs/assets/visuals", f)))
+
+    def test_no_text_states_it_as_fact(self):
+        for f in public_files():
+            s = read(f)
+            with self.subTest(f=f):
+                self.assertNotIn("KZ 413554 was its incoming", s)
+                self.assertNotIn("KZ 413554 — её входящий", s)
