@@ -15,7 +15,7 @@
 </details>
 
 <!-- asrp.memory:passport -->
-> **Паспорт:** `asrp.patents-hub` · статус `active` · классификация `INTERNAL` · видимость репозитория `private` · путь в памяти `sources/legal/patents-hub` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
+> **Паспорт:** `ASRP_Patents_Hub` · статус `active` · классификация `INTERNAL` · видимость репозитория `private` · путь в памяти `sources/legal/patents-hub` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
 
 ## Сначала прочтите
 
@@ -123,7 +123,7 @@
 Реестр патентных заявок, поданных исследователями ASRP (как физическими лицами) в патентное ведомство Казахстана (Казпатент: национальные заявки и одна заявка PCT через получающее ведомство), и связанных регистраций US Copyright. Фиксирует номер, официальное название, дату подачи, стадию с датой проверки и ссылки на официальные публичные записи (если они есть) и на исследования ASRP. Тексты заявок не публикуются.
 
 ```text
-asrp.patents-hub/
+ASRP_Patents_Hub/
 ├── README.md     эта страница (+ README.ru.md), из tools/templates/
 ├── metadata.yaml источник истины: заявки, регистрации
 ├── docs/         сгенерированные страницы: заявки, регистрации, …

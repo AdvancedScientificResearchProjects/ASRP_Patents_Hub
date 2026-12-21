@@ -1,4 +1,4 @@
-# metadata.yaml — asrp.patents-hub (2026-12-19)
+# metadata.yaml — ASRP_Patents_Hub (2026-12-19)
 # Machine-readable source of truth / Машиночитаемый источник истины.
 # Every page under docs/, both READMEs, llms.txt, docs/data/registry.jsonld and knowledge/ are generated from this file
 # by tools/build_pages.py and tools/build_knowledge.py; never edit them by hand.
@@ -19,8 +19,7 @@ schema: asrp.patents_hub/1
 # `publish:` per entry — only `yes` entries are rendered.
 
 hub:
-  name: asrp.patents-hub           # current repository name
-  proposed_name: ASRP_Patents_Hub  # proposed name; not adopted
+  name: ASRP_Patents_Hub           # current repository name (renamed 2026-12-21)
   title_en: ASRP Patents Hub
   title_ru: Патентный хаб ASRP
   type: registry-hub               # navigation index of filings, not a store of application texts
@@ -638,7 +637,7 @@ excluded:
     # source: facts gms-patent.no-number and the technology-set entity's no-number fact (its id is not copied here)
 
 # --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
-id: asrp.patents-hub                 # proposed new name ASRP_Patents_Hub (hub.proposed_name), not adopted
+id: ASRP_Patents_Hub
 title: "ASRP Patents Hub"
 title_ru: "Патентный хаб ASRP"
 organization: Advanced Scientific Research Projects LLC

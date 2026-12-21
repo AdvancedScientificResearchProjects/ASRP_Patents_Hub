@@ -70,7 +70,7 @@ Every link is navigation, not evidence: a linked study does not validate an appl
 {{DESCRIPTION}}
 
 ```text
-asrp.patents-hub/
+ASRP_Patents_Hub/
 ├── README.md     this page (+ README.ru.md), from tools/templates/
 ├── metadata.yaml source of truth: applications, copyrights
 ├── docs/         generated pages: applications, copyrights, …

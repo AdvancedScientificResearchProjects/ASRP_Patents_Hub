@@ -39,7 +39,7 @@ import visuals_timeline   # noqa: E402  (axis_start: the timeline alt names the 
 
 ROOT = Path(__file__).resolve().parents[1]
 ORG = "https://github.com/AdvancedScientificResearchProjects"
-REPO = "asrp.patents-hub"
+REPO = "ASRP_Patents_Hub"
 HUB_URL = f"{ORG}/{REPO}"
 BLOB = f"{HUB_URL}/blob/main"
 RH_BLOB = f"{ORG}/ASRP_Research_Hub/blob/main"

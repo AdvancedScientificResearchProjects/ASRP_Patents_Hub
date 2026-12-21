@@ -1,13 +1,12 @@
 schema: asrp.project_bootstrap.v1
 # Machine-independent: no absolute paths, no generation time. Paths are relative to the repository
-# root of a checkout at <workspace>/asrp.patents-hub, with the control-plane repositories as siblings.
+# root of a checkout at <workspace>/ASRP_Patents_Hub, with the control-plane repositories as siblings.
 project:
-  name: asrp.patents-hub
-  proposed_name: ASRP_Patents_Hub   # proposed name; not adopted
+  name: ASRP_Patents_Hub
   path: .
-  repository_name: asrp.patents-hub
-  repository_id: asrp.patents-hub
-  github: https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub
+  repository_name: ASRP_Patents_Hub
+  repository_id: ASRP_Patents_Hub
+  github: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub
   visibility: private               # 2026-12-19: stays private for now
   level: legal
   role: registry hub — patent applications by ASRP researchers (filed as individuals) and related US copyright registrations; holds no application texts

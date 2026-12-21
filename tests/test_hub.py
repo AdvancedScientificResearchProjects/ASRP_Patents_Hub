@@ -325,7 +325,7 @@ class VisualReview3Test(unittest.TestCase):
         for f in ("README.md", "README.ru.md"):
             t = read(os.path.join(ROOT, f))
             with self.subTest(f=f):
-                self.assertIn("```text\nasrp.patents-hub/", t)
+                self.assertIn("```text\nASRP_Patents_Hub/", t)
                 tree = t.split("```text\n", 1)[1].split("\n```", 1)[0]
                 self.assertLessEqual(max(len(x) for x in tree.split("\n")), 72)
 

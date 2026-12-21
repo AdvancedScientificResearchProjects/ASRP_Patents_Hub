@@ -15,7 +15,7 @@ ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage; st
 </details>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `asrp.patents-hub` · status `active` · classification `INTERNAL` · repository visibility `private` · memory path `sources/legal/patents-hub` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
+> **Passport:** `ASRP_Patents_Hub` · status `active` · classification `INTERNAL` · repository visibility `private` · memory path `sources/legal/patents-hub` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
 
 ## Read this first
 
@@ -123,7 +123,7 @@ Every link is navigation, not evidence: a linked study does not validate an appl
 A registry of the patent applications filed by ASRP researchers (as individuals) with the Kazakhstan patent office (Kazpatent: national applications and one PCT application through the receiving office), and of related US Copyright registrations. It records number, official title, filing date, stage with its check date, and links to official public records where they exist and to ASRP studies. It does not publish application texts.
 
 ```text
-asrp.patents-hub/
+ASRP_Patents_Hub/
 ├── README.md     this page (+ README.ru.md), from tools/templates/
 ├── metadata.yaml source of truth: applications, copyrights
 ├── docs/         generated pages: applications, copyrights, …

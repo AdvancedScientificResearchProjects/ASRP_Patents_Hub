@@ -8,6 +8,10 @@
 
 ## [Unreleased]
 
+### Изменено
+- Репозиторий переименован в `ASRP_Patents_Hub` (2026-12-21): новое имя в URL, id паспорта, `@id` JSON-LD,
+  CITATION.cff, `.asrp/project.yaml`, llms.txt, LICENSE/NOTICE и руководствах для агентов.
+
 ## [2026-12-19]
 
 ### Изменено

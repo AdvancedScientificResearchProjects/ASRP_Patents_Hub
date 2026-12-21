@@ -8,6 +8,10 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+### Changed
+- Repository renamed to `ASRP_Patents_Hub` (formerly asrp.patents-hub, 2026-12-21): URLs, passport id, JSON-LD
+  `@id`s, CITATION.cff, `.asrp/project.yaml`, llms.txt, LICENSE/NOTICE and agent guides use the new name.
+
 ## [2026-12-19]
 
 ### Changed

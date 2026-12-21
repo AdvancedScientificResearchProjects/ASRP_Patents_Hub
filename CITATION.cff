@@ -6,8 +6,8 @@ authors:
   - name: "Advanced Scientific Research Projects LLC"
     alias: "Advanced Scientific Research Projects (ASRP)"
     website: "https://asrp.tech"
-repository-code: "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub"
-url: "https://github.com/AdvancedScientificResearchProjects/asrp.patents-hub"
+repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub"
+url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub"
 license: CC-BY-4.0
 keywords:
   - patent applications

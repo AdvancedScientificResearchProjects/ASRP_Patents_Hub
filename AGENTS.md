@@ -1,4 +1,4 @@
-# AGENTS.md — asrp.patents-hub
+# AGENTS.md — ASRP_Patents_Hub
 
 Entry point for every runtime that opens this repository (Claude Code, Codex, OpenCode, a human).
 Runtime-specific bootstrap files ([`CLAUDE.md`](CLAUDE.md)) point here and never restate these rules.

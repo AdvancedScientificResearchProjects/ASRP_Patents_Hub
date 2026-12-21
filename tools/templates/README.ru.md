@@ -70,7 +70,7 @@
 {{DESCRIPTION}}
 
 ```text
-asrp.patents-hub/
+ASRP_Patents_Hub/
 ├── README.md     эта страница (+ README.ru.md), из tools/templates/
 ├── metadata.yaml источник истины: заявки, регистрации
 ├── docs/         сгенерированные страницы: заявки, регистрации, …
