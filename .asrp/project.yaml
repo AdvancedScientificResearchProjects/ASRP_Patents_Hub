@@ -7,7 +7,7 @@ project:
   repository_name: ASRP_Patents_Hub
   repository_id: ASRP_Patents_Hub
   github: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub
-  visibility: private               # 2026-12-19: stays private for now
+  visibility: public                # opened by the owner
   level: legal
   role: registry hub — patent applications by ASRP researchers (filed as individuals) and related US copyright registrations; holds no application texts
 control_plane:

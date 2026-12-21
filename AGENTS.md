@@ -40,4 +40,4 @@ descriptions, claims, abstracts, figures and correspondence live in a closed mod
 - **No personal data**, no inventor or applicant names, no application text, no quote or paraphrase of one.
 - Do not link personal GitHub accounts or closed repositories; `tools/check_links.py` enforces it.
 - "ТОО ПНИР" is the official name; do not "correct" it.
-- The repository **stays private** until a decision to open it; `hub.visibility` in `metadata.yaml` records it.
+- The repository is **public**; `hub.visibility` in `metadata.yaml` records it. Closed material lives only in `private/`.

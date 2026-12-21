@@ -15,7 +15,7 @@ ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage; st
 </details>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `ASRP_Patents_Hub` · status `active` · classification `INTERNAL` · repository visibility `private` · memory path `sources/legal/patents-hub` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
+> **Passport:** `ASRP_Patents_Hub` · status `active` · classification `PUBLIC` · repository visibility `public` · memory path `sources/legal/patents-hub` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
 
 ## Read this first
 

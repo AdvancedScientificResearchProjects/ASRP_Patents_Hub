@@ -15,7 +15,7 @@
 </details>
 
 <!-- asrp.memory:passport -->
-> **Паспорт:** `ASRP_Patents_Hub` · статус `active` · классификация `INTERNAL` · видимость репозитория `private` · путь в памяти `sources/legal/patents-hub` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
+> **Паспорт:** `ASRP_Patents_Hub` · статус `active` · классификация `PUBLIC` · видимость репозитория `public` · путь в памяти `sources/legal/patents-hub` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
 
 ## Сначала прочтите
 

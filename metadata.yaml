@@ -24,7 +24,7 @@ hub:
   title_ru: Патентный хаб ASRP
   type: registry-hub               # navigation index of filings, not a store of application texts
   status: Active                   # as of 2026-12-19
-  visibility: private              # real GitHub visibility of THIS repo (2026-12-19: stays private for now)
+  visibility: public               # real GitHub visibility of THIS repo (opened by the owner)
   version: "2026.12"
   check_date: 2026-12-19           # date of the last registry check (official copyright records, links); Kazpatent stages are as of each card's source date
   build_date: 2026-12-20           # fixed date the age of each stage source is measured against (no wall-clock time in generated files)
@@ -667,7 +667,7 @@ organization: Advanced Scientific Research Projects LLC
 github_org: AdvancedScientificResearchProjects
 type: hub
 status: active
-data_classification: INTERNAL      # PUBLIC only after a decision to open the repository
+data_classification: PUBLIC        # the owner opened the repository
 description: "Registry of patent applications by ASRP researchers (filed as individuals; no grant is documented as of each card's source date) and related US Copyright registrations: number, title, filing date, dated stage, official links."
 description_ru: "Реестр патентных заявок исследователей ASRP (поданы физлицами; выдача не задокументирована на дату источника в каждой карточке) и связанных регистраций US Copyright: номер, название, дата подачи, стадия с датой, официальные ссылки."
 language: [en, ru]
