@@ -161,6 +161,20 @@ families:
   - id: body-food-system
     name_en: Body Food System (BFS)
     name_ru: Body Food System (BFS)
+    # An applicant's external repository exists for this family, but it has no public application entry here (filing not
+    # documented), so no source_repo_url is set and no link is rendered.
+
+# External source-document repositories / Внешние репозитории с исходными документами (prepared 2026-12-21; owner decision).
+# Per application `source_repo_url` = ROOT url of an applicant's own public GitHub repository (never a file path).
+# Rendered on the cards, both READMEs, llms.txt and docs/data/registry.jsonld ONLY when enabled: true; with false the
+# generated output is byte-identical to a build without this block. Default OFF: the owner flips it.
+# Those repositories are not maintained or reviewed by ASRP; statuses there may be outdated (the dated stage on each card wins).
+source_repos:
+  enabled: false
+  label_en: "Source documents (external repository of an applicant; not maintained by ASRP)"
+  label_ru: "Исходные документы (внешний репозиторий заявителя; ASRP его не ведёт)"
+  # set to "Denis Banchenko" only if the owner confirms naming the maintainer; null = no person is named anywhere
+  maintainer_display: null
 
 # Applications / Заявки — one entry per filing.
 # state: pending | withdrawn | unconfirmed — drives the publication line on the card (no promise for withdrawn filings).
@@ -200,6 +214,7 @@ applications:
     not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     # source: fact kazpatent.foreign-applicant-attorney-requirement (open, as of 2026-06-06); content not published
     official_url: null               # no official public record linked yet (registers not searched automatically, 2026-12-19)
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent   # repo ROOT only; rendered only when source_repos.enabled
     number_history_en: null
     number_history_ru: null
     medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.
@@ -256,6 +271,7 @@ applications:
     not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     # source: fact kazpatent.foreign-applicant-attorney-requirement (open, as of 2026-06-06); content not published
     official_url: null
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent   # repo ROOT only; rendered only when source_repos.enabled
     number_history_en: >-
       A new filing, not a renumbering. The related US copyright registration (TXu002114560) is titled "Global Foresight
       System"; the application says "Forecasting". The registration covers a 2018 text work, not the system or method
@@ -316,6 +332,7 @@ applications:
     not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     # source: fact kazpatent.foreign-applicant-attorney-requirement (open, as of 2026-06-06); content not published
     official_url: null
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent   # repo ROOT only; rendered only when source_repos.enabled
     number_history_en: null
     number_history_ru: null
     medical_disclaimer_en: >-
@@ -370,6 +387,7 @@ applications:
     not_confirmed_after_en: Per office documents as of 2025-09-24; not confirmed after.
     not_confirmed_after_ru: По документам ведомства на 2025-09-24; позже не подтверждено.
     official_url: null
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent   # repo ROOT only; rendered only when source_repos.enabled
     medical_disclaimer_en: Nothing here is medical or psychological advice.
     medical_disclaimer_ru: Ничто здесь не является медицинской или психологической рекомендацией.
     medical_chip: false              # advice note only; no "not a certified medical device" chip
@@ -423,6 +441,7 @@ applications:
     not_confirmed_after_en: Per the office notice of 2026-05-12; no later document. Not confirmed after.
     not_confirmed_after_ru: По уведомлению ведомства от 2026-05-12; более поздних документов нет. Позже не подтверждено.
     official_url: null
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent   # repo ROOT only; rendered only when source_repos.enabled
     medical_disclaimer_en: Nothing here is medical or psychological advice.
     medical_disclaimer_ru: Ничто здесь не является медицинской или психологической рекомендацией.
     medical_chip: false              # advice note only; no "not a certified medical device" chip
@@ -472,6 +491,7 @@ applications:
     not_confirmed_after_en: Per the Kazpatent cabinet as of 2026-07-14; not confirmed after that date.
     not_confirmed_after_ru: По кабинету Казпатента на 2026-07-14; после этой даты не подтверждено.
     official_url: null
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent   # repo ROOT only; rendered only when source_repos.enabled
     number_history_en: Treated as one application (inferred). KZ 413554 was its incoming (pre-registration) number; KZ 2026/0347.1 is the number assigned at registration. The identity is inferred from date and title; no single document shows both numbers.
     number_history_ru: Рассматривается как одна заявка (вывод). KZ 413554 — её входящий (допрегистрационный) номер; KZ 2026/0347.1 — номер, присвоенный при регистрации. Тождество выведено из даты и названия; ни один документ не показывает оба номера вместе.
     # source: fact drift-patent.renumbering-413554
@@ -527,6 +547,7 @@ applications:
     not_confirmed_after_en: Per office documents as of 2025-12-17; not confirmed after. Not in the Kazpatent cabinet snapshot of 2026-07-14.
     not_confirmed_after_ru: По документам ведомства на 2025-12-17; позже не подтверждено. В снимке кабинета Казпатента от 2026-07-14 отсутствует.
     official_url: null
+    source_repo_url: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent   # repo ROOT only; rendered only when source_repos.enabled
     number_history_en: null
     number_history_ru: null
     medical_disclaimer_en: Not a certified or registered medical device; no regulatory clearance or clinical validation is documented. Nothing here is medical advice.

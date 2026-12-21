@@ -10,6 +10,8 @@ Rules:
      first lines.
   4. Closed-link guard (always an error): a link to a private ASRP repository (metadata.yaml ecosystem entries with
      public: false, and the names in tools/closed-repos.local.txt) or to a personal GitHub account's repositories.
+     Sole exception: while metadata.yaml source_repos.enabled is true, the exact repository ROOT urls given as
+     applications[].source_repo_url (an applicant's external repository); any other path in that account is an error.
   5. External URLs are listed with --list; --online also requests each one (HEAD, then GET) and reports failures.
 
     python3 tools/check_links.py [--list] [--online]     # exit 1 on any error
@@ -93,6 +95,8 @@ def main() -> int:
     a = ap.parse_args()
     meta = yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))
     closed = CLOSED | {e["repo"].lower() for e in meta["hub"].get("ecosystem", []) if not e.get("public")}
+    allowed = ({x["source_repo_url"] for x in meta["applications"] if x.get("publish") is True and x.get("source_repo_url")}
+               if (meta.get("source_repos") or {}).get("enabled") is True else set())
 
     top = ["README.md", "README.ru.md", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "CONTRIBUTING.ru.md",
            "CHANGELOG.md", "CHANGELOG.ru.md"]
@@ -121,7 +125,7 @@ def main() -> int:
                 if g and g.group(1).lower().removesuffix(".git") in closed:
                     errors.append(f"{rp}:{i}: link to a closed repository: {target}")
                     continue
-                if PERSONAL.match(target):
+                if PERSONAL.match(target) and target not in allowed:
                     errors.append(f"{rp}:{i}: link to a repository outside the organization: {target}")
                     continue
                 if re.match(r"^[a-z][a-z0-9+.-]*:", target, re.I):

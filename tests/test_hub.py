@@ -43,6 +43,26 @@ def cards():
             if os.path.basename(p) not in ("README.md", "README.ru.md")]
 
 
+HANDLE = "denis" + "banchenko"   # split so the handle is not a literal in this file
+SURNAME = "banch" + "enko"
+
+
+def source_repos():
+    """(enabled, maintainer_display, {source_repo_url of published entries}) from metadata.yaml."""
+    import yaml
+    meta = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+    sr = meta.get("source_repos") or {}
+    urls = {a["source_repo_url"] for a in meta["applications"] if a.get("publish") is True and a.get("source_repo_url")}
+    return sr.get("enabled") is True, sr.get("maintainer_display"), urls
+
+
+def strip_allowed(text, urls):
+    """Remove the exact allowed root urls (also as link text without the scheme), longest first."""
+    for u in sorted(urls, key=len, reverse=True):
+        text = text.replace(u, "").replace(u.removeprefix("https://"), "")
+    return text
+
+
 def svgs():
     return sorted(glob.glob(os.path.join(ROOT, "docs/assets/visuals/*.svg")))
 
@@ -136,8 +156,13 @@ class WordingTest(unittest.TestCase):
                     self.assertEqual(m.lower(), "info@asrp.tech")
             with self.subTest(f=rel(p), kind="iin"):
                 self.assertIsNone(iin.search(t), "12-digit number (IIN-like)")
+            enabled, who, urls = source_repos()
+            rest = strip_allowed(t, urls if enabled else set())   # the handle is allowed only inside those root urls
             with self.subTest(f=rel(p), kind="handle"):
-                self.assertNotIn("denis" + "banchenko", t.lower())  # split so the handle is not in this file
+                self.assertNotIn(HANDLE, rest.lower())
+            with self.subTest(f=rel(p), kind="maintainer name"):
+                if not (enabled and who):
+                    self.assertNotIn(SURNAME, rest.lower())
 
 
 class CardsTest(unittest.TestCase):
@@ -656,3 +681,80 @@ class ForbiddenPathsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SourceReposTest(unittest.TestCase):
+    """metadata.yaml source_repos: an applicant's external repository, linked by ROOT url only and only when enabled.
+    Both states are rendered in memory (tools/build_pages.render), whatever the committed flag is."""
+
+    ROOT_URL = re.compile(r"https://github\.com/" + HANDLE + r"/Kazpatent_[A-Za-z0-9_-]+")
+    ANY = re.compile(r"github\.com/" + HANDLE + r"[^\s)\]\"'<>|,;]*", re.I)
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_pages
+        cls.bp = build_pages
+
+    def render(self, enabled, who=None):
+        m = self.bp.load_model(self.bp.ROOT)
+        m["src"] = dict(m["src"], enabled=enabled, maintainer_display=who)
+        return m, self.bp.render(self.bp.ROOT, m)
+
+    def test_metadata_urls_are_roots(self):
+        _, _, urls = source_repos()
+        self.assertTrue(urls)
+        for u in urls:
+            self.assertRegex(u, "^" + self.ROOT_URL.pattern + "$")
+
+    def test_enabled_renders_root_links_with_label(self):
+        m, files = self.render(True)
+        urls = {a["source_repo_url"] for a in m["apps"] if a.get("source_repo_url")}
+        for a in m["apps"]:
+            for lang in ("en", "ru"):
+                card = files[self.bp.md(f"docs/applications/{a['id']}", lang)]
+                if not a.get("source_repo_url"):
+                    self.assertNotIn(HANDLE, card.lower())
+                    continue
+                with self.subTest(a=a["id"], lang=lang):
+                    rows = [ln for ln in card.splitlines() if a["source_repo_url"] in ln]
+                    self.assertEqual(len(rows), 1)
+                    self.assertIn(m["src"]["label_" + lang], rows[0])
+                    self.assertIn(self.bp.L[lang]["src_caveat"], rows[0])
+        for k, v in files.items():
+            for hit in self.ANY.findall(v):
+                with self.subTest(f=k, hit=hit):   # only exact repository roots, never a file path
+                    self.assertIn("https://" + hit if not hit.startswith("http") else hit, urls)
+            with self.subTest(f=k, kind="no person named"):
+                self.assertNotIn(SURNAME, strip_allowed(v, urls).lower())
+        graph = json.loads(files["docs/data/registry.jsonld"])["@graph"]
+        subj = [n["subjectOf"] for n in graph if "subjectOf" in n]
+        self.assertEqual(len(subj), len([a for a in m["apps"] if a.get("source_repo_url")]))
+        for x in subj:
+            self.assertEqual(set(x), {"@type", "url", "name", "disambiguatingDescription"})   # no owner/creator/org
+            self.assertIn(x["url"], urls)
+        self.assertTrue(all(u in files["llms.txt"] for u in urls))
+        for name in ("README.md", "README.ru.md"):
+            self.assertIn(self.bp.L["en" if name == "README.md" else "ru"]["src_note"].strip(), files[name])
+
+    def test_maintainer_named_only_when_set(self):
+        _, files = self.render(True, who="Test Maintainer")
+        self.assertIn("maintained by Test Maintainer", files["docs/applications/kz-2025-1095-1.md"])
+        _, files = self.render(True)
+        self.assertNotIn("; maintained by", "".join(files.values()))
+
+    def test_disabled_has_no_trace(self):
+        _, files = self.render(False)
+        for k, v in files.items():
+            with self.subTest(f=k):
+                self.assertNotIn(HANDLE, v.lower())
+                self.assertNotIn("subjectOf", v)
+                self.assertNotIn(SURNAME, v.lower())
+
+    def test_committed_state_matches_disk(self):
+        enabled, _, urls = source_repos()
+        text = "".join(read(p) for p in public_files())
+        if enabled:
+            self.assertTrue(all(u in text for u in urls))
+        else:
+            self.assertNotIn(HANDLE, text.lower())
