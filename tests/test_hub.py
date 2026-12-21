@@ -178,6 +178,29 @@ class CardsTest(unittest.TestCase):
                 self.assertRegex(t, r"(?i)not confirmed after|не подтвержден\w*")
 
 
+class ArtFilingsTest(unittest.TestCase):
+    """0592.1 and PCT/KZ2026/000010: two separate filings exactly as the documents show them; no ruling, no renumbering,
+    no claim that they are one filing or the same invention (owner, 2026-12-21)."""
+    IDS = ("kz-2025-0592-1", "pct-kz2026-000010")
+    BANNED = re.compile(r"(?i)renumber|перенумер|ruling|решени\w* владельца|internal record|внутренн\w* запис|"
+                        r"one filing|одна ли|same invention|то же изобретение|open question|открытый вопрос")
+
+    def test_cards_and_knowledge(self):
+        texts = [os.path.join(ROOT, "docs/applications", f"{i}{s}.md") for i in self.IDS for s in ("", ".ru")]
+        texts += [os.path.join(ROOT, "knowledge", d, f"{i}.yaml") for i in self.IDS for d in ("findings", "documents")]
+        texts += [os.path.join(ROOT, "docs/knowledge", n) for n in ("README.md", "README.ru.md")]
+        for p in texts:
+            t = read(p)
+            with self.subTest(f=rel(p)):
+                if "documents" not in p:
+                    self.assertTrue(re.search(r"two separate filings|две отдельные подачи|separate filings|отдельные подачи", t))
+                if "docs/knowledge" not in p:
+                    self.assertIsNone(self.BANNED.search(t))
+        for i in self.IDS:
+            for s, w in (("", "two separate filings"), (".ru", "две отдельные подачи")):
+                self.assertIn(w, read(os.path.join(ROOT, "docs/applications", f"{i}{s}.md")))
+
+
 class CardGeometryTest(unittest.TestCase):
     """visual-review-5 W2: the family name wraps in the left column and never runs under the STAGE column."""
     def test_name_lines_stay_left_of_stage_column(self):

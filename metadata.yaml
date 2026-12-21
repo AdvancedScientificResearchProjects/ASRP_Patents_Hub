@@ -371,10 +371,16 @@ applications:
     kind: national
     state: unconfirmed
     title_official_ru: ПЛАТФОРМА НООГЕНЕТИЧЕСКОГО ИЗМЕРЕНИЯ РЕАКЦИЙ НА ИСКУССТВО
-    title_official_note_en: Russian title as in the family's cabinet record, PCT/KZ2026/000010
-    title_official_note_ru: русское название — как в записи кабинета по семейству, PCT/KZ2026/000010
-    # source: cabinet 2026-07-14 (record of the PCT filing of this family); the English title of this application is
-    #   in fact axionetic-patent.number-and-filing (2025-09-15 reply); no 0592.1 document with the Russian title is cited
+    title_official_note_en: >-
+      Russian title taken from the Kazpatent cabinet record of the separate filing PCT/KZ2026/000010; no 0592.1 document
+      with a Russian title is cited here. The English title in the 0592.1 correspondence (reply of 2025-09-15) has the same
+      wording as the translation below
+    title_official_note_ru: >-
+      русское название взято из записи кабинета Казпатента по отдельной подаче PCT/KZ2026/000010; документ по 0592.1 с
+      русским названием здесь не приводится. Английское название в переписке по 0592.1 (ответ от 2025-09-15) совпадает
+      по формулировке с переводом ниже
+    # source: cabinet 2026-07-14 (record of PCT/KZ2026/000010); English title of 0592.1: facts
+    #   axionetic-patent.number-and-filing, axionetic-patent.correspondence-ids (2025-09-15 reply)
     title_en: Platform for noogenetic measurement of reactions to art
     short_en: ASRP.art                # kind (national/PCT) is shown next to every number
     short_ru: ПНИР.искусство (ASRP.art)  # as ASRP_Research_Hub patents.name_ru
@@ -395,15 +401,14 @@ applications:
     medical_disclaimer_ru: Ничто здесь не является медицинской или психологической рекомендацией.
     medical_chip: false              # advice note only; no "not a certified medical device" chip
     number_history_en: >-
-      Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. The PCT
-      application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12.
+      Per office documents, KZ 2025/0592.1 (national, filed 2025-06-20) and PCT/KZ2026/000010 (international, filed
+      2026-03-07) are two separate filings, each with its own number and filing date. The PCT application is deemed
+      withdrawn since 2026-05-12; the documents give no later status for KZ 2025/0592.1.
     number_history_ru: >-
-      По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) — отдельные подачи.
-      Заявка PCT подана 2026-03-07 и считается отозванной с 2026-05-12.
-    # source: facts axionetic-patent.c1-national, axionetic-patent.pct-filed-2026-03-07, axionetic-patent.pct-withdrawn
-    open_question_en: An internal record differs on whether the national and the PCT filing are one filing; under review (as of 2026-07-14).
-    open_question_ru: Внутренняя запись расходится с документами в вопросе, одна ли это подача (национальная и PCT); на рассмотрении (на 2026-07-14).
-    # source: fact axionetic-patent.renumbering-ruling-contradicted (open)
+      По документам ведомства, KZ 2025/0592.1 (национальная, подана 2025-06-20) и PCT/KZ2026/000010 (международная,
+      подана 2026-03-07) — две отдельные подачи, у каждой свой номер и дата подачи. Заявка PCT считается отозванной с
+      2026-05-12; более позднего статуса KZ 2025/0592.1 документы не дают.
+    # source: facts axionetic-patent.c1-national, axionetic-patent.pct-filed-2026-03-07, axionetic-patent.pct-withdrawn-2026-05-12
     links:
       research_hub_patent: kz-2025-0592-1   # anchor on ASRP_Research_Hub docs/patents/README.md
       research_hub_studies: [axionetic-art]   # source: asrp.research-hub/metadata.yaml:651
@@ -448,12 +453,15 @@ applications:
     medical_disclaimer_en: Nothing here is medical or psychological advice.
     medical_disclaimer_ru: Ничто здесь не является медицинской или психологической рекомендацией.
     medical_chip: false              # advice note only; no "not a certified medical device" chip
-    number_history_en: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings.
-    number_history_ru: По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) — отдельные подачи.
-    # source: facts axionetic-patent.c1-national, axionetic-patent.pct-withdrawn
-    open_question_en: An internal record differs on whether the national and the PCT filing are one filing; under review (as of 2026-07-14).
-    open_question_ru: Внутренняя запись расходится с документами в вопросе, одна ли это подача (национальная и PCT); на рассмотрении (на 2026-07-14).
-    # source: fact axionetic-patent.renumbering-ruling-contradicted (open)
+    number_history_en: >-
+      Per office documents, PCT/KZ2026/000010 (international, filed 2026-03-07) and KZ 2025/0592.1 (national, filed
+      2025-06-20) are two separate filings, each with its own number and filing date. Titles compared: the Russian title of
+      this PCT record and the English title in the 0592.1 correspondence (reply of 2025-09-15) have the same wording.
+    number_history_ru: >-
+      По документам ведомства, PCT/KZ2026/000010 (международная, подана 2026-03-07) и KZ 2025/0592.1 (национальная,
+      подана 2025-06-20) — две отдельные подачи, у каждой свой номер и дата подачи. Сравнение названий: русское название
+      этой записи PCT и английское название в переписке по 0592.1 (ответ от 2025-09-15) совпадают по формулировке.
+    # source: facts axionetic-patent.c1-pct, axionetic-patent.pct-filed-2026-03-07, axionetic-patent.c1-national; cabinet 2026-07-14
     links:
       research_hub_patent: kz-2025-0592-1   # the research hub shows this PCT only as a note on the national entry
       research_hub_studies: [axionetic-art]   # the research hub carries this PCT only as a note on kz-2025-0592-1 (metadata.yaml:648)

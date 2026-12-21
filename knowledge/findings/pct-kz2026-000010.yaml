@@ -126,10 +126,13 @@ findings:
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-pct-kz2026-000010-number-history
-  claim_en: 'PCT/KZ2026/000010: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are
-    separate filings.'
-  claim_ru: 'PCT/KZ2026/000010: По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная)
-    — отдельные подачи.'
+  claim_en: 'PCT/KZ2026/000010: Per office documents, PCT/KZ2026/000010 (international, filed 2026-03-07) and KZ 2025/0592.1
+    (national, filed 2025-06-20) are two separate filings, each with its own number and filing date. Titles compared: the
+    Russian title of this PCT record and the English title in the 0592.1 correspondence (reply of 2025-09-15) have the same
+    wording.'
+  claim_ru: 'PCT/KZ2026/000010: По документам ведомства, PCT/KZ2026/000010 (международная, подана 2026-03-07) и KZ 2025/0592.1
+    (национальная, подана 2025-06-20) — две отдельные подачи, у каждой свой номер и дата подачи. Сравнение названий: русское
+    название этой записи PCT и английское название в переписке по 0592.1 (ответ от 2025-09-15) совпадают по формулировке.'
   type: observation
   polarity: positive
   tier: raw
@@ -139,7 +142,8 @@ findings:
   evidence:
   - source: self
     locator: docs/applications/pct-kz2026-000010.md:40
-    quote: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings
+    quote: Per office documents, PCT/KZ2026/000010 (international, filed 2026-03-07) and KZ 2025/0592.1 (national, filed 2025-06-20)
+      are two separate filings, each with its own number and filing date
     relation: supports
   independence:
     independent_sources: 0

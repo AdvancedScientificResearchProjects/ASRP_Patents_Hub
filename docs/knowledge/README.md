@@ -81,7 +81,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 | KZ 2025/0592.1 was filed on 2025-06-20. | E1 | stated | [KZ 2025/0592.1, line 33](../applications/kz-2025-0592-1.md) |
 | KZ 2025/0592.1: Formal examination passed 2025-09-17; later stage not confirmed — Per office documents as of 2025-09-24; not confirmed after. | E1 | stated | [KZ 2025/0592.1, line 34](../applications/kz-2025-0592-1.md) |
 | KZ 2025/0592.1 is an application, not a granted patent; no grant is documented (as of 2025-09-24; not confirmed after). | E1 | stated | [KZ 2025/0592.1, line 19](../applications/kz-2025-0592-1.md) |
-| KZ 2025/0592.1: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. The PCT application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12. | E1 | stated | [KZ 2025/0592.1, line 40](../applications/kz-2025-0592-1.md) |
+| KZ 2025/0592.1: Per office documents, KZ 2025/0592.1 (national, filed 2025-06-20) and PCT/KZ2026/000010 (international, filed 2026-03-07) are two separate filings, each with its own number and filing date. The PCT application is deemed withdrawn since 2026-05-12; the documents give no later status for KZ 2025/0592.1. | E1 | stated | [KZ 2025/0592.1, line 40](../applications/kz-2025-0592-1.md) |
 
 <a id="pct-kz2026-000010"></a>
 
@@ -93,7 +93,7 @@ Findings: `f-kz-2025-0592-1-number-history` (same), `f-pct-kz2026-000010-number-
 | PCT/KZ2026/000010 was filed on 2026-03-07. | E1 | stated | [PCT/KZ2026/000010, line 33](../applications/pct-kz2026-000010.md) |
 | PCT/KZ2026/000010: Deemed withdrawn since 2026-05-12 (PCT Art. 14(3)); the cabinet of 2026-07-14 still showed "Registration" — Per the office notice of 2026-05-12; no later document. Not confirmed after. | E1 | stated | [PCT/KZ2026/000010, line 34](../applications/pct-kz2026-000010.md) |
 | PCT/KZ2026/000010 is an application, not a granted patent; no grant is documented (as of 2026-05-12; not confirmed after). | E1 | stated | [PCT/KZ2026/000010, line 19](../applications/pct-kz2026-000010.md) |
-| PCT/KZ2026/000010: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings. | E1 | stated | [PCT/KZ2026/000010, line 40](../applications/pct-kz2026-000010.md) |
+| PCT/KZ2026/000010: Per office documents, PCT/KZ2026/000010 (international, filed 2026-03-07) and KZ 2025/0592.1 (national, filed 2025-06-20) are two separate filings, each with its own number and filing date. Titles compared: the Russian title of this PCT record and the English title in the 0592.1 correspondence (reply of 2025-09-15) have the same wording. | E1 | stated | [PCT/KZ2026/000010, line 40](../applications/pct-kz2026-000010.md) |
 
 <a id="kz-2026-0347-1"></a>
 

@@ -128,10 +128,12 @@ findings:
   checked: '2026-12-19'
   origin: agent:2026-12-19:run-patents-hub-public-0001
 - id: f-kz-2025-0592-1-number-history
-  claim_en: 'KZ 2025/0592.1: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate
-    filings. The PCT application was filed 2026-03-07 and is deemed withdrawn since 2026-05-12.'
-  claim_ru: 'KZ 2025/0592.1: По документам ведомства, KZ 2025/0592.1 (национальная) и PCT/KZ2026/000010 (международная) —
-    отдельные подачи. Заявка PCT подана 2026-03-07 и считается отозванной с 2026-05-12.'
+  claim_en: 'KZ 2025/0592.1: Per office documents, KZ 2025/0592.1 (national, filed 2025-06-20) and PCT/KZ2026/000010 (international,
+    filed 2026-03-07) are two separate filings, each with its own number and filing date. The PCT application is deemed withdrawn
+    since 2026-05-12; the documents give no later status for KZ 2025/0592.1.'
+  claim_ru: 'KZ 2025/0592.1: По документам ведомства, KZ 2025/0592.1 (национальная, подана 2025-06-20) и PCT/KZ2026/000010
+    (международная, подана 2026-03-07) — две отдельные подачи, у каждой свой номер и дата подачи. Заявка PCT считается отозванной
+    с 2026-05-12; более позднего статуса KZ 2025/0592.1 документы не дают.'
   type: observation
   polarity: positive
   tier: raw
@@ -141,7 +143,8 @@ findings:
   evidence:
   - source: self
     locator: docs/applications/kz-2025-0592-1.md:40
-    quote: Per office documents, KZ 2025/0592.1 (national) and PCT/KZ2026/000010 (international) are separate filings
+    quote: Per office documents, KZ 2025/0592.1 (national, filed 2025-06-20) and PCT/KZ2026/000010 (international, filed 2026-03-07)
+      are two separate filings, each with its own number and filing date
     relation: supports
   independence:
     independent_sources: 0

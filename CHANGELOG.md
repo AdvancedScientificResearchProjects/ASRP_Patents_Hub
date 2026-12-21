@@ -14,6 +14,9 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 - Body Food System shown as what it is: US copyright record TXu002116250 of a text work (re-checked in the official
   register 2026-12-21), not a patent application; no patent application is documented. Its external repository is
   linked by root url through `source_repos`, with that caveat. llms.txt lists the copyright records.
+- KZ 2025/0592.1 and PCT/KZ2026/000010 worded strictly as the documents show them: two separate filings, each with
+  its own number and filing date; titles compared factually. The open-question line about an internal record was
+  removed from both cards and from the knowledge corner.
 
 ## [2026-12-19]
 

@@ -235,7 +235,7 @@
    },
    "disambiguatingDescription": {
     "@language": "en",
-    "@value": "Patent application (not a granted patent). Russian title as in the family's cabinet record, PCT/KZ2026/000010."
+    "@value": "Patent application (not a granted patent). Russian title taken from the Kazpatent cabinet record of the separate filing PCT/KZ2026/000010; no 0592.1 document with a Russian title is cited here. The English title in the 0592.1 correspondence (reply of 2025-09-15) has the same wording as the translation below."
    },
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub#hub"

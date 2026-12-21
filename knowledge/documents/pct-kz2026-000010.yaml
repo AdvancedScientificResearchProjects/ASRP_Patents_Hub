@@ -30,10 +30,8 @@ document:
   links_other_hubs: []
   open_questions_en:
   - Per the office notice of 2026-05-12; no later document. Not confirmed after.
-  - An internal record differs on whether the national and the PCT filing are one filing; under review (as of 2026-07-14).
   open_questions_ru:
   - По уведомлению ведомства от 2026-05-12; более поздних документов нет. Позже не подтверждено.
-  - Внутренняя запись расходится с документами в вопросе, одна ли это подача (национальная и PCT); на рассмотрении (на 2026-07-14).
   verification:
     semantic: pending
     verified_by: null
