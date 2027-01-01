@@ -8,11 +8,11 @@
 
 [Application records](docs/applications/README.md) · [Two filings for ASRP.art](docs/applications/README.md#axionetic-art) · [US copyright registrations](docs/copyrights/README.md)
 
+{{HERO}}
+
 The applicants filed as individuals. As of 2026-06-06, no assignment to ASRP had been documented. The registry excludes application texts and lists {{NCP}} related US copyright registrations separately.
 
 **The [PCT filing](docs/applications/pct-kz2026-000010.md) is deemed withdrawn as of 12 May 2026.** The office notice takes precedence over the portal, which still displayed “Registration” on 14 July 2026. Each stage is current only as of its own source date.
-
-{{HERO}}
 
 <!-- asrp.memory:passport -->
 {{PASSPORT}}

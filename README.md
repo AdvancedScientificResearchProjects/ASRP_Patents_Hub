@@ -8,10 +8,6 @@
 
 [Application records](docs/applications/README.md) · [Two filings for ASRP.art](docs/applications/README.md#axionetic-art) · [US copyright registrations](docs/copyrights/README.md)
 
-The applicants filed as individuals. As of 2026‑06‑06, no assignment to ASRP had been documented. The registry excludes application texts and lists 3 related US copyright registrations separately.
-
-**The [PCT filing](docs/applications/pct-kz2026-000010.md) is deemed withdrawn as of 12 May 2026.** The office notice takes precedence over the portal, which still displayed “Registration” on 14 July 2026. Each stage is current only as of its own source date.
-
 <picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage, stage dates per filing, latest 2026-07-14 — 3 in substantive examination, 3 at or past formal examination, 1 deemed withdrawn; no decision documented. Applications by ASRP researchers, filed as individuals"></picture>
 
 <details><summary>Figure description: ASRP Patents Hub</summary>
@@ -19,6 +15,10 @@ The applicants filed as individuals. As of 2026‑06‑06, no assignment to ASRP
 ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage; stage dates per filing, latest 2026‑07‑14 — 3 in substantive examination, 3 at or past formal examination, 1 deemed withdrawn; no decision documented. Applications by ASRP researchers, filed as individuals. Stations: Preparation, Registration, Formal exam, Substantive exam, Decision. KZ 2025/1095.1 (FBHFS, national): Substantive examination (formal examination passed 2026‑03‑18); as of 2026‑07‑14; KZ 2025/1096.1 (GFS, national): Substantive examination; as of 2026‑07‑14; KZ 2025/1097.1 (Biophotonic optical system, national): Substantive examination; as of 2026‑07‑14; KZ 2025/0592.1 (ASRP.art, national): Formal examination passed 2025‑09‑17; later stage not confirmed; as of 2025‑09‑24; PCT/KZ2026/000010 (ASRP.art, PCT): Deemed withdrawn since 2026‑05‑12 (PCT Art. 14(3)); the cabinet of 2026‑07‑14 still showed "Registration"; as of 2026‑05‑12 (withdrawn); KZ 2026/0347.1 (ASRP.drift, national): Formal examination; the office's reply deadline of 2026‑08‑18 has passed, and the outcome is not documented; as of 2026‑07‑14; KZ 2025/0914.1 (Inspira-X, national): Formal examination passed 2025‑12‑11; the start of substantive examination is not documented; as of 2025‑12‑17.
 
 </details>
+
+The applicants filed as individuals. As of 2026‑06‑06, no assignment to ASRP had been documented. The registry excludes application texts and lists 3 related US copyright registrations separately.
+
+**The [PCT filing](docs/applications/pct-kz2026-000010.md) is deemed withdrawn as of 12 May 2026.** The office notice takes precedence over the portal, which still displayed “Registration” on 14 July 2026. Each stage is current only as of its own source date.
 
 <!-- asrp.memory:passport -->
 > **Passport:** `ASRP_Patents_Hub` · status `active` · classification `PUBLIC` · repository visibility `public` · memory path `sources/legal/patents-hub` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
