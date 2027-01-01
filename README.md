@@ -8,13 +8,7 @@
 
 [Application records](docs/applications/README.md) · [Two filings for ASRP.art](docs/applications/README.md#axionetic-art) · [US copyright registrations](docs/copyrights/README.md)
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage, stage dates per filing, latest 2026-07-14 — 3 in substantive examination, 3 at or past formal examination, 1 deemed withdrawn; no decision documented. Applications by ASRP researchers, filed as individuals"></picture>
-
-<details><summary>Figure description: ASRP Patents Hub</summary>
-
-ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage; stage dates per filing, latest 2026‑07‑14 — 3 in substantive examination, 3 at or past formal examination, 1 deemed withdrawn; no decision documented. Applications by ASRP researchers, filed as individuals. Stations: Preparation, Registration, Formal exam, Substantive exam, Decision. KZ 2025/1095.1 (FBHFS, national): Substantive examination (formal examination passed 2026‑03‑18); as of 2026‑07‑14; KZ 2025/1096.1 (GFS, national): Substantive examination; as of 2026‑07‑14; KZ 2025/1097.1 (Biophotonic optical system, national): Substantive examination; as of 2026‑07‑14; KZ 2025/0592.1 (ASRP.art, national): Formal examination passed 2025‑09‑17; later stage not confirmed; as of 2025‑09‑24; PCT/KZ2026/000010 (ASRP.art, PCT): Deemed withdrawn since 2026‑05‑12 (PCT Art. 14(3)); the cabinet of 2026‑07‑14 still showed "Registration"; as of 2026‑05‑12 (withdrawn); KZ 2026/0347.1 (ASRP.drift, national): Formal examination; the office's reply deadline of 2026‑08‑18 has passed, and the outcome is not documented; as of 2026‑07‑14; KZ 2025/0914.1 (Inspira-X, national): Formal examination passed 2025‑12‑11; the start of substantive examination is not documented; as of 2025‑12‑17.
-
-</details>
+<a href="docs/applications/README.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One drawing branches into two filing records for ASRP.art. The PCT filing is deemed withdrawn."></picture></a>
 
 The applicants filed as individuals. As of 2026‑06‑06, no assignment to ASRP had been documented. The registry excludes application texts and lists 3 related US copyright registrations separately.
 
@@ -70,6 +64,18 @@ Applications by stage. Stage date per filing (right column; latest 2026‑07‑1
 | [KZ 2025/0914.1](docs/applications/kz-2025-0914-1.md)<br>Inspira-X<br>filed 2025‑09‑20 | Formal examination passed 2025‑12‑11<br>as of 2025‑12‑17 |
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
+
+<details><summary>Applications by review stage</summary>
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage, stage dates per filing, latest 2026-07-14 — 3 in substantive examination, 3 at or past formal examination, 1 deemed withdrawn; no decision documented. Applications by ASRP researchers, filed as individuals"></picture>
+
+<details><summary>Figure description: ASRP Patents Hub</summary>
+
+ASRP Patents Hub: 7 patent applications (not patents) in 6 families by stage; stage dates per filing, latest 2026‑07‑14 — 3 in substantive examination, 3 at or past formal examination, 1 deemed withdrawn; no decision documented. Applications by ASRP researchers, filed as individuals. Stations: Preparation, Registration, Formal exam, Substantive exam, Decision. KZ 2025/1095.1 (FBHFS, national): Substantive examination (formal examination passed 2026‑03‑18); as of 2026‑07‑14; KZ 2025/1096.1 (GFS, national): Substantive examination; as of 2026‑07‑14; KZ 2025/1097.1 (Biophotonic optical system, national): Substantive examination; as of 2026‑07‑14; KZ 2025/0592.1 (ASRP.art, national): Formal examination passed 2025‑09‑17; later stage not confirmed; as of 2025‑09‑24; PCT/KZ2026/000010 (ASRP.art, PCT): Deemed withdrawn since 2026‑05‑12 (PCT Art. 14(3)); the cabinet of 2026‑07‑14 still showed "Registration"; as of 2026‑05‑12 (withdrawn); KZ 2026/0347.1 (ASRP.drift, national): Formal examination; the office's reply deadline of 2026‑08‑18 has passed, and the outcome is not documented; as of 2026‑07‑14; KZ 2025/0914.1 (Inspira-X, national): Formal examination passed 2025‑12‑11; the start of substantive examination is not documented; as of 2025‑12‑17.
+
+</details>
+
+</details>
 
 ## Status
 

@@ -8,7 +8,7 @@
 
 [Карточки заявок](docs/applications/README.ru.md) · [Две подачи по ASRP.art](docs/applications/README.ru.md#axionetic-art) · [Регистрации авторских прав в США](docs/copyrights/README.ru.md)
 
-{{HERO}}
+<a href="docs/applications/README.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Один чертёж расходится на две регистрационные записи. Две подачи по ASRP.art относятся к одному изобретению. Заявка PCT считается отозванной."></picture></a>
 
 Заявители выступают как физические лица. На 6 июня 2026 года передача прав компании не задокументирована. Тексты заявок в реестре не публикуются. Связанные регистрации авторских прав в США ({{NCP}}) собраны отдельно.
 
@@ -46,6 +46,12 @@
 {{TABLE}}
 
 Каждая стадия указана с датой источника и **после этой даты не подтверждена**. Подробности, история номера и ссылки на исследования ASRP — в карточке заявки.
+
+<details><summary>Заявки по стадиям рассмотрения</summary>
+
+{{HERO}}
+
+</details>
 
 ## Статус
 

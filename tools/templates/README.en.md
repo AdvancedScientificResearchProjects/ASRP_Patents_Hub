@@ -8,7 +8,7 @@
 
 [Application records](docs/applications/README.md) · [Two filings for ASRP.art](docs/applications/README.md#axionetic-art) · [US copyright registrations](docs/copyrights/README.md)
 
-{{HERO}}
+<a href="docs/applications/README.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One drawing branches into two filing records for ASRP.art. The PCT filing is deemed withdrawn."></picture></a>
 
 The applicants filed as individuals. As of 2026-06-06, no assignment to ASRP had been documented. The registry excludes application texts and lists {{NCP}} related US copyright registrations separately.
 
@@ -46,6 +46,12 @@ The applicants filed as individuals. As of 2026-06-06, no assignment to ASRP had
 {{TABLE}}
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
+
+<details><summary>Applications by review stage</summary>
+
+{{HERO}}
+
+</details>
 
 ## Status
 
