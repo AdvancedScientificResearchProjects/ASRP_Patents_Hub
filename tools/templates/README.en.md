@@ -4,9 +4,15 @@
 
 {{GEN}}
 
-**ASRP Patents Hub is the registry of patent applications filed by ASRP researchers as individuals with the Kazakhstan patent office (Kazpatent), one of them a PCT application filed through it.** It lists {{NAPP}} applications in {{NFAM}} families and {{NCP}} related US copyright registrations, with one card per application. No assignment of the applications to the company is documented (as of 2026-06-06), and this hub holds no application texts.
+**ASRP researchers filed {{NAPP}} applications covering {{NFAM}} families of inventions.** The national filings went to Kazpatent. One family, ASRP.art, also has an international PCT filing through the same office. Each entry identifies the latest documented stage and its date. No grant is documented.
 
-{{HERO}}
+[Application records](docs/applications/README.md) · [Two filings for ASRP.art](docs/applications/README.md#axionetic-art) · [US copyright registrations](docs/copyrights/README.md)
+
+<a href="docs/applications/README.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One drawing branches into two filing records for ASRP.art. The PCT filing is deemed withdrawn."></picture></a>
+
+The applicants filed as individuals. As of 2026-06-06, no assignment to ASRP had been documented. The registry excludes application texts and lists {{NCP}} related US copyright registrations separately.
+
+**The [PCT filing](docs/applications/pct-kz2026-000010.md) is deemed withdrawn as of 12 May 2026.** The office notice takes precedence over the portal, which still displayed “Registration” on 14 July 2026. Each stage is current only as of its own source date.
 
 <!-- asrp.memory:passport -->
 {{PASSPORT}}
@@ -41,6 +47,12 @@
 
 Every stage is given with the date of its source and is **not confirmed after that date**. Details, number history and links to ASRP studies are on each card.
 
+<details><summary>Applications by review stage</summary>
+
+{{HERO}}
+
+</details>
+
 ## Status
 
 <a id="status"></a>
@@ -48,6 +60,8 @@ Every stage is given with the date of its source and is **not confirmed after th
 {{CHECKS}}
 
 {{STATUS}}
+
+<a href="docs/applications/README.md#axionetic-art"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="One invention, two filings. ASRP.art has a national filing in Kazakhstan and a PCT filing deemed withdrawn. Compare the filing histories."></picture></a>
 
 ## Timeline
 
